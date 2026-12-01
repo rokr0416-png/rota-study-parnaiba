@@ -85,3 +85,28 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,
 .subject-pct{font-size:1.45rem;color:var(--accent)}
 .topic-list{margin-top:15px}
 @media(max-width:720px){.discipline-list{grid-template-columns:1fr}.official-source{align-items:flex-start}.exam-numbers{justify-content:space-between;gap:12px}.source-actions a{font-size:.76rem}.discipline-card{padding:14px 13px}}
+
+/* V5 — leitura orientada, sem desviar do minimalismo aprovado. */
+.lesson-page{max-width:1190px;margin:0 auto;padding-bottom:32px}
+.lesson-metadata{display:flex;gap:12px;flex-wrap:wrap;margin:15px 0 22px;color:var(--muted);font-size:.87rem}
+.lesson-metadata span{display:inline-flex;align-items:center;gap:6px}
+.lesson-objective{border-left:3px solid var(--accent);margin-bottom:18px}
+.lesson-objective p{font-size:1.03rem;line-height:1.65;margin:10px 0 0}
+.lesson-columns{display:grid;grid-template-columns:minmax(0,1fr) minmax(235px,290px);gap:18px;align-items:start}
+.lesson-main{min-width:0;display:flex;flex-direction:column;gap:14px}
+.lesson-chapter h2,.lesson-recall h2,.lesson-source h2{font-size:1.16rem;letter-spacing:-.02em;line-height:1.35;margin:0 0 13px}
+.lesson-chapter p{font-size:1rem;line-height:1.85;margin:13px 0 0;color:var(--text);max-width:76ch}
+.lesson-recall ol{margin:12px 0;padding-left:24px}
+.lesson-recall li{line-height:1.65;margin:11px 0;padding-left:4px}
+.lesson-source{display:flex;flex-direction:column;gap:10px}
+.lesson-source a{color:var(--accent);display:inline-flex;align-items:center;gap:8px;text-decoration:underline;text-underline-offset:3px;font-size:.92rem}
+.lesson-sticky{position:sticky;top:96px;display:flex;flex-direction:column;gap:13px}
+.lesson-sticky h3{margin:0;font-size:1.12rem}
+.lesson-sticky p{line-height:1.55;margin:0}
+.lesson-ready{display:flex;justify-content:space-between;align-items:center;gap:14px;border:1px solid var(--line2);background:var(--panel-2);padding:15px;border-radius:12px;margin:14px 0}
+.lesson-ready strong,.lesson-ready small{display:block}.lesson-ready small{font-size:.8rem;color:var(--muted);margin-top:6px}
+.practice-feature{margin-top:20px;display:flex;gap:16px;align-items:center;justify-content:space-between}
+.practice-feature p{line-height:1.55;max-width:70ch;margin-top:10px}
+.practice-feature-actions{display:flex;align-items:center;gap:9px;flex-wrap:wrap;flex-shrink:0}
+@media(max-width:900px){.lesson-columns{grid-template-columns:1fr}.lesson-sticky{position:static}.lesson-metadata{gap:9px}.practice-feature{align-items:stretch;flex-direction:column}.practice-feature-actions{flex-wrap:wrap}}
+@media(max-width:520px){.lesson-chapter p{line-height:1.7}.lesson-ready{flex-direction:column;align-items:flex-start}.practice-feature-actions>*{flex:1 1 145px}.lesson-metadata span{width:100%}}
