@@ -1,37 +1,27 @@
-# ROTA STUDY — GCM Parnaíba
+# ROTA STUDY — plataforma GCM Parnaíba
 
-Plataforma de estudos, versão V3 minimalista para a Guarda Municipal de Parnaíba.
+Versão 4: matriz de estudos verificada com o Edital nº 001/2026 da IGEDUC, divisão do conteúdo em 187 unidades (74 preservadas da versão anterior + 113 desdobramentos), navegação por disciplina e planejamento diário que considera os pesos oficiais.
 
-## Publicação via Netlify
-- Tipo: **site estático**.
-- Branch: `main`.
-- Build command: **deixe vazio** (não há compilação).
-- Publish directory: `.` (raiz do repositório).
-- Vincule este repositório ao **site existente** da Netlify, não crie outro, para preservar o endereço e armazenamento já usados.
+## Fonte
+
+[Edital oficial IGEDUC](https://www.igeduc.org.br/informacoes/190), Anexo II, pp. 27–29. Veja [AUDITORIA_EDITAL.md](./AUDITORIA_EDITAL.md) para a correspondência e limitações.
+
+## Publicação Netlify
+
+Site estático. Branch `main`; sem comando de build; publicar a pasta `.`. Manter o **site Netlify existente** para preservar endereço e armazenamento local.
 
 ## Arquivos
-- `index.html`: documento inicial.
-- `styles.css`: visual minimalista responsivo.
-- `data.js`: mapa inicial e questões demonstrativas.
-- `app.js`: planejamento rotativo diário com metas estáveis, revisões espaçadas, avaliações, navegação e armazenamento local.
-- `manifest.webmanifest`, `sw.js`, `icon.svg`: PWA básico / uso offline.
 
-## Limites da versão
-Esta é uma versão demonstrativa. Os 74 tópicos ainda exigem conferência integral com o Anexo II e eventuais aditivos do edital. O banco inclui 20 questões demonstrativas, não uma coleção completa de questões oficiais. Ainda não há contas, sincronização na nuvem, aulas completas ou ranking real.
+- `index.html`: entrada e manifesto.
+- `styles.css`: interface responsiva minimalista.
+- `data.js`: trilha detalhada e questões demonstrativas.
+- `app.js`: interface, planejamento, armazenamento, questões, avaliações e backup.
+- `sw.js`, `icon.svg`, `manifest.webmanifest`: PWA/offline.
 
-## Persistência
-As anotações, questões e metas ficam armazenadas no **navegador/dispositivo**, não no GitHub ou Netlify. Faça backup na tela **Ajustes → Exportar** antes de alterar domínios ou limpar dados. Publicações no mesmo domínio normalmente preservam os dados locais, mas nenhum backup automático está configurado.
+## Limitações atuais
 
-## Manutenção
-Atualize `sw.js` e seu identificador de cache ao lançar versões importantes de arquivos estáticos. O service worker da versão inicial usa rede primeiro, com cache como fallback quando offline. Não suba senhas nem informações pessoais ao repositório (atualmente público).
+O conteúdo não é curso completo. Os 187 nomes são unidades pedagógicas; algumas têm sobreposição porque os 74 originais foram preservados. O banco de 20 questões é demonstrativo e NÃO foi apresentado pela IGEDUC. Não há conteúdo completo por tópico, banco oficial de 60 questões, sincronização na nuvem, contas ou classificação entre alunos.
 
-## Atualização V3: planejamento guiado
-- Agenda as dez disciplinas em rodízio; com os cinco dias padrão, cada uma entra no plano semanal.
-- Mantém as três metas diárias estáveis durante o dia, mesmo após concluir uma delas.
-- Respeita dias de descanso; permite replanejamento do dia enquanto nenhuma meta foi concluída.
-- Após estudar, programa revisões em intervalos progressivos; o usuário confirma cada revisão.
-- O simulado previsto no dia só é concluído ao finalizar as questões.
-- Reaproveita os dados locais da V2 (mesma chave de armazenamento), sem migração destrutiva.
-- Minutos associados a metas são **estimados**, não medidos por cronômetro.
+## Proteção de dados
 
-O conteúdo do edital e o banco de questões continuam demonstrativos e dependem de validação em fontes oficiais.
+O progresso fica salvo por origem/domínio no navegador do usuário com `rota-study-state`. Exportar o backup JSON antes de limpar o navegador ou alterar domínio. A atualização não migra dados para servidor e não envia anotações ao GitHub.

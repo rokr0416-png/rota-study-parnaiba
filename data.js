@@ -1,17 +1,176 @@
-/* Conteúdo demonstrativo original. A grade inicial deve ser confrontada item a item com o Anexo II oficial. */
+/* ROTA STUDY — mapa inicial preservado e complementado com conferência do edital oficial (01/12/2026). */
 const SUBJECTS=[
  {id:'port',name:'Língua Portuguesa',short:'Português',icon:'Aa',q:10,pts:15,topics:['Interpretação e compreensão textual','Gêneros e tipologias textuais','Classes de palavras e morfologia','Sintaxe da oração e do período','Concordância verbal e nominal','Regência e crase','Pontuação e reescrita','Coesão, coerência e semântica']},
  {id:'rlm',name:'Raciocínio Lógico e Matemático',short:'Raciocínio lógico',icon:'∑',q:5,pts:5,topics:['Operações, frações e porcentagens','Razões, proporções e regra de três','Equações e problemas','Proposições e conectivos lógicos','Negação, equivalência e implicação','Tabelas-verdade e argumentos','Conjuntos e sequências','Combinatória e probabilidade']},
- {id:'tic',name:'Tecnologia da Informação e Comunicação',short:'Informática e TIC',icon:'⌘',q:5,pts:5,topics:['Sistemas operacionais e arquivos','Editores de texto e planilhas','Internet, navegadores e redes','Segurança da informação e golpes digitais','Proteção de dados e privacidade','Inteligência artificial e automação','Videomonitoramento e reconhecimento facial']},
+ {id:'tic',name:'Conhecimentos de Tecnologia da Informação e Comunicação',short:'Informática e TIC',icon:'⌘',q:5,pts:5,topics:['Sistemas operacionais e arquivos','Editores de texto e planilhas','Internet, navegadores e redes','Segurança da informação e golpes digitais','Proteção de dados e privacidade','Inteligência artificial e automação','Videomonitoramento e reconhecimento facial']},
  {id:'reg',name:'Conhecimentos Regionais de Parnaíba',short:'Regionais',icon:'PI',q:5,pts:5,topics:['História e formação de Parnaíba','Território, localização e limites','Rio Parnaíba e Delta do Parnaíba','População e indicadores oficiais do IBGE','Economia, turismo e patrimônio','Cultura, meio ambiente e áreas protegidas','Organização político-administrativa municipal']},
  {id:'mun',name:'Legislação Municipal',short:'Leis municipais',icon:'§',q:5,pts:5,topics:['Lei Orgânica do Município','Estrutura e organização administrativa local','Normas da Guarda Municipal de Parnaíba','Estatuto e regime dos servidores','Deveres, proibições e responsabilidades','Normas e alterações municipais pertinentes']},
  {id:'ctb',name:'Legislação de Trânsito',short:'Trânsito',icon:'↗',q:10,pts:25,topics:['Sistema Nacional de Trânsito e competências','Normas gerais de circulação e conduta','Sinalização e engenharia de tráfego','Habilitação, registro e licenciamento','Infrações e enquadramentos','Medidas administrativas e penalidades','Fiscalização, autuação e processo administrativo','Recursos, JARI e procedimentos','Crimes de trânsito e Lei Seca']},
  {id:'adm',name:'Direito Administrativo',short:'Administrativo',icon:'≡',q:5,pts:7.5,topics:['Princípios e organização administrativa','Administração direta e indireta','Atos e atributos administrativos','Anulação, revogação e convalidação','Poderes administrativos e poder de polícia','Serviços públicos, bens e responsabilidade civil','Lei 13.022/2014 e guardas municipais']},
  {id:'const',name:'Direito Constitucional',short:'Constitucional',icon:'⚖',q:5,pts:12.5,topics:['Princípios fundamentais','Direitos e garantias fundamentais','Nacionalidade e direitos políticos','Organização do Estado e municípios','Administração Pública e agentes públicos','Segurança Pública e art. 144','Remédios constitucionais e direitos coletivos']},
- {id:'penal',name:'Direito Penal e Legislação Especial',short:'Penal',icon:'◇',q:5,pts:12.5,topics:['Princípios e aplicação da lei penal','Fato típico, ilicitude e culpabilidade','Excludentes e concurso de pessoas','Crimes contra a pessoa e patrimônio','Crimes contra a Administração Pública','Lei de Drogas e Estatuto do Desarmamento','ECA e Lei Maria da Penha','Abuso de Autoridade e legislação especial']},
+ {id:'penal',name:'Direito Penal',short:'Penal',icon:'◇',q:5,pts:12.5,topics:['Princípios e aplicação da lei penal','Fato típico, ilicitude e culpabilidade','Excludentes e concurso de pessoas','Crimes contra a pessoa e patrimônio','Crimes contra a Administração Pública','Lei de Drogas e Estatuto do Desarmamento','ECA e Lei Maria da Penha','Abuso de Autoridade e legislação especial']},
  {id:'dh',name:'Direitos Humanos',short:'Direitos humanos',icon:'◎',q:5,pts:7.5,topics:['Dignidade, universalidade e igualdade','Declaração Universal dos Direitos Humanos','Convenção Americana de Direitos Humanos','Direitos da pessoa abordada e presa','Prisão em flagrante e audiência de custódia','Busca pessoal, domiciliar e direitos fundamentais','Uso da força, algemas e proporcionalidade']}
 ];
-const ALL_TOPICS=SUBJECTS.flatMap(s=>s.topics.map((title,i)=>({id:s.id+':'+i,subject:s.id,order:i,title})));
+// Referência: edital oficial nº 001/2026, Anexo II, páginas 27 a 29,
+// publicado no portal do Instituto IGEDUC. Os títulos abaixo são uma decomposição
+// pedagógica de trechos expressos do edital, não uma transcrição do anexo.
+// Mantemos os índices dos 74 tópicos pré-existentes: o progresso do usuário NÃO
+// é associado a outro assunto quando o mapa é ampliado.
+const EDITAL_REFERENCE={
+  name:'Edital nº 001/2026 — GCM Parnaíba (PI)',
+  published:'2026-11-30',
+  verified:'2026-12-01',
+  annex:'Anexo II, páginas 27–29',
+  pdf:'https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/38372155-f2d8-4d45-afbc-05596f3a0b34.pdf',
+  listing:'https://www.igeduc.org.br/informacoes/190',
+  examQuestions:60,
+  examPoints:100,
+  passPoints:60
+};
+const BASE_TOPIC_COUNTS=Object.fromEntries(SUBJECTS.map(s=>[s.id,s.topics.length]));
+const OFFICIAL_ADDONS={
+  port:[
+    'Ortografia oficial: emprego das letras, acentuação e hífen',
+    'Gêneros de documentos do serviço público: relatórios, ofícios e ocorrências',
+    'Referenciação, substituição, repetição e conectores textuais',
+    'Tempos e modos verbais na interpretação e na reescrita',
+    'Coordenação e subordinação de orações e de termos',
+    'Colocação dos pronomes átonos',
+    'Significação de palavras, substituições e equivalência semântica',
+    'Reorganização de períodos e reescrita em diferentes níveis de formalidade'
+  ],
+  rlm:[
+    'Números reais: potenciação, radiciação e expressões numéricas',
+    'Múltiplos, divisores, máximo divisor comum e mínimo múltiplo comum',
+    'Equações e inequações do 1º e do 2º graus',
+    'Divisão em partes direta e inversamente proporcionais',
+    'Médias aritméticas e regra de três composta',
+    'Argumentação lógica, validade de argumentos e diagramas',
+    'Arranjos, permutações, combinações e cálculo de probabilidades'
+  ],
+  tic:[
+    'Hardware, software, sistemas operacionais e periféricos',
+    'Edição de documentos, planilhas e apresentações em suítes livres e proprietárias',
+    'Gerenciamento de pastas, programas e cópias de arquivos',
+    'Redes LAN, MAN e WAN; comunicação de dados',
+    'Transmissão por par trançado, cabo coaxial, fibra óptica e Wi-Fi',
+    'Modem, switch, roteador e ponto de acesso',
+    'Internet, intranet, busca, pesquisa e correio eletrônico',
+    'Armazenamento em nuvem, sincronização, compartilhamento e backup',
+    'Confidencialidade, integridade, disponibilidade e controle de acesso',
+    'Engenharia social, phishing, falsidade digital e fraudes de pagamento',
+    'Aprendizado de máquina, IA generativa, assistentes e elaboração de prompts',
+    'Erros de identificação, viés algorítmico e limites do reconhecimento facial',
+    'Videomonitoramento urbano, registros eletrônicos e proteção de imagens'
+  ],
+  reg:[
+    'Origem, povoamento e evolução político-administrativa de Parnaíba',
+    'Relevo, clima, vegetação, hidrografia e limites municipais',
+    'Manifestações culturais, festas, personalidades e patrimônio local',
+    'Organização política do Município e símbolos municipais',
+    'Atividades econômicas: comércio, serviços, agropecuária e extrativismo',
+    'Fontes exigidas pela IGEDUC: atos municipais, IBGE e patrimônio oficial'
+  ],
+  mun:[
+    'Lei Orgânica: competências e organização dos Poderes municipais',
+    'Lei Municipal nº 1.989/2003: criação, estrutura e atribuições da Guarda',
+    'Lei nº 1.989/2003, arts. 28 a 31: jornada, regime e escalas',
+    'Lei Complementar nº 023/2013: organização e cargos',
+    'Lei Complementar nº 010/2017 e alterações nº 014/2017 e nº 020/2018',
+    'Leis Complementares nº 053/2021 e nº 096/2025: requisitos de ingresso',
+    'Lei nº 1.366/1992: deveres, proibições e responsabilidade do servidor',
+    'Lei nº 1.366/1992: procedimento e regime disciplinar'
+  ],
+  ctb:[
+    'CTB, arts. 1º a 4º: segurança, objetivos e responsabilidade',
+    'SNT, arts. 5º a 25: estrutura, órgãos e competências',
+    'Órgãos municipais, CTB arts. 21, 24 e 25: competências e convênios',
+    'CETRAN art. 14 e JARI arts. 16 e 17: composição e competência',
+    'Conduta e proteção de pedestres e ciclistas',
+    'Educação para o trânsito, cidadania e fiscalização',
+    'Sinalização: espécies, hierarquia e obediência',
+    'Veículos: classificação, segurança, registro e identificação',
+    'CTB, art. 280, § 4º: agente da autoridade e auto de infração',
+    'Penalidades versus medidas: remoção, retenção e recolhimento',
+    'Autuação, notificação e defesa da autuação',
+    'Recursos administrativos de trânsito à JARI e ao CETRAN',
+    'Crimes de trânsito, CTB arts. 291 a 312-B'
+  ],
+  adm:[
+    'Agentes públicos: espécies e distinções',
+    'Princípios administrativos: motivação, proporcionalidade e autotutela',
+    'Poder de polícia: ciclo, limites, vinculação e discricionariedade',
+    'Abuso de poder e desvio de finalidade',
+    'Atributos dos atos: legitimidade, imperatividade e autoexecutoriedade',
+    'Serviços públicos: concessão, permissão e autorização',
+    'Bens de uso comum, especial e dominicais; afetação e desafetação',
+    'Bens públicos: imprescritibilidade, impenhorabilidade e uso particular',
+    'Responsabilidade civil do Estado, art. 37, § 6º: excludentes e regresso',
+    'Lei nº 13.022/2014: controle, corregedoria, ouvidoria e vedações'
+  ],
+  const:[
+    'Constituição, arts. 1º a 4º: princípios fundamentais',
+    'Art. 5º: legalidade, intimidade, domicílio, sigilo e direitos do preso',
+    'Art. 5º: devido processo, contraditório e ampla defesa',
+    'Art. 6º: direitos sociais',
+    'Arts. 12 a 16: nacionalidade e direitos políticos',
+    'Habeas corpus, habeas data, mandados e ação popular',
+    'Arts. 18, 19, 21 a 24 e 30: competências federativas',
+    'Arts. 29 a 31: Município e organização político-administrativa',
+    'Arts. 37 a 41: concurso, estabilidade, acumulação e servidores',
+    'Art. 144, §§ 8º e 10: guardas municipais e segurança viária'
+  ],
+  penal:[
+    'Código Penal: lei penal no tempo e no espaço',
+    'Crime consumado e tentado; desistência e arrependimentos',
+    'Crime impossível e causas de exclusão da ilicitude; excesso',
+    'Imputabilidade, menoridade, emoção, paixão e embriaguez',
+    'Concurso de pessoas e concurso de crimes',
+    'Crimes contra a vida, lesão corporal, periclitação e rixa',
+    'Liberdade individual: ameaça, cárcere, perseguição e violência psicológica',
+    'Patrimônio: furto, roubo, extorsão, dano, estelionato e receptação',
+    'Dignidade sexual: estupro, importunação, assédio e registro íntimo',
+    'Fé pública e paz pública: falsidade de identidade e documentos',
+    'Administração Pública: peculato, concussão, corrupção e prevaricação',
+    'Administração Pública: resistência, desobediência e desacato',
+    'Lei nº 7.716/1989 e Lei nº 14.532/2023: discriminação e injúria racial',
+    'Lei nº 8.072/1990: crimes hediondos',
+    'Lei nº 9.455/1997: tortura',
+    'Lei nº 10.826/2003: porte por guardas e crimes dos arts. 12 a 21',
+    'Lei nº 11.340/2006: violência doméstica e medidas protetivas',
+    'Lei nº 11.343/2006: art. 28; crimes dos arts. 33 a 39 e majorantes do art. 40',
+    'ECA: ato infracional arts. 103–109, medidas 112–125 e Título VII',
+    'Estatuto da Pessoa Idosa, arts. 93 a 108: crimes',
+    'Estatuto da Pessoa com Deficiência: crimes e infrações',
+    'Lei nº 13.869/2019: dolo específico, condutas e efeitos da condenação'
+  ],
+  dh:[
+    'Direitos humanos: universalidade, indivisibilidade, igualdade e não discriminação',
+    'Declaração Universal de 1948: vida, liberdade e proteção contra tortura',
+    'Convenção Americana: garantias e proteção judicial',
+    'Comissão e Corte Interamericanas de Direitos Humanos',
+    'Constituição, art. 5º, §§ 2º e 3º: incorporação de tratados',
+    'CPP, arts. 301 a 310: flagrante e apresentação do preso',
+    'CPP, art. 306: comunicação da prisão e nota de culpa',
+    'Flagrante preparado e esperado; Súmula 145 do STF',
+    'CPP, arts. 240 a 250: buscas; art. 244 e fundada suspeita',
+    'Ingresso em domicílio: inviolabilidade e flagrante delito',
+    'Prisão preventiva e temporária; controle judicial da prisão',
+    'Audiência de custódia, relaxamento e liberdade provisória',
+    'Direito ao silêncio, advogado, integridade e identificação do agente',
+    'Regras de Mandela e Súmula Vinculante nº 11: tratamento e algemas',
+    'Lei nº 9.099/1995, arts. 69 a 76: termo circunstanciado',
+    'ECA, arts. 171 a 178: apreensão de adolescente e garantias'
+  ]
+};
+for(const s of SUBJECTS){
+  // Novos itens são APENAS acrescentados. Os IDs "port:0", etc. não mudam.
+  s.topics.push(...(OFFICIAL_ADDONS[s.id]||[]));
+}
+// A divisão em tópicos é pedagógica: o edital define assuntos, não a quantidade
+// de cartões do ROTA STUDY. A cada retificação, conferir o link oficial novamente.
+const ALL_TOPICS=SUBJECTS.flatMap(s=>s.topics.map((title,i)=>({id:s.id+':'+i,subject:s.id,order:i,title,origin:i<BASE_TOPIC_COUNTS[s.id]?'initial':'annex-detail'})));
+
 const GUIDE={
  port:'Leia a frase completa, identifique a função de cada termo e justifique a regra. Evite estudar apenas definições isoladas.',
  rlm:'Escreva os dados, traduza-os para símbolos ou equações e confira o resultado. Explique por que cada operação foi escolhida.',
