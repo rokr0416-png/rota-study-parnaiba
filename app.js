@@ -193,6 +193,8 @@ function renderLessons(){
 /* Leitor interno: conteúdo original preservado, formatação segura e posição por aula. */
 const READING_TERMS=['capacidade psicomotora alterada','alteração da capacidade psicomotora','multa multiplicada por dez','suspensão do direito de dirigir por 12 meses','detenção de seis meses a três anos','direito à contraprova','pelo menos dois sinais','ao menos dois sinais','competência privativa','competências privativas','listas privativas','delegação por convênio','maioria absoluta','consulta pública','30 dias','120 dias','dois anos','CONTRAN','SENATRAN','CETRAN','CONTRANDIFE','JARI','PRF','RENACH','RENAVAM','RENAINF','pré-teste','art. 165-A','art. 165','art. 306','art. 277','art. 24-A','art. 24','art. 22','art. 25'];
 const READING_REFERENCES={
+ 'ctb:1':[{label:'CTB — deveres e circulação',chapter:0,paragraphs:[0,1,2]},{label:'CTB — preferência e prioridade',chapter:1,paragraphs:[0,1,2,3]},{label:'CTB — manobras e ultrapassagem',chapter:2,paragraphs:[0,1,2,3]},{label:'CTB — luzes e cruzamentos',chapter:3,paragraphs:[0,1,2]},{label:'CTB — parada e usuários vulneráveis',chapter:4,paragraphs:[0,1,2]},{label:'CTB — classificação e velocidade',chapter:5,paragraphs:[0,1,2]},{label:'CTB — transporte e competições',chapter:6,paragraphs:[0,1,2]}],
+ 'ctb:2':[{label:'CTB — implantação e espécies',chapter:0,paragraphs:[0,1,2]},{label:'CTB — hierarquia',chapter:2,paragraphs:[0,1,2]},{label:'CTB — validade da sinalização',chapter:3,paragraphs:[0,1,2,3]},{label:'CTB — engenharia de tráfego',chapter:4,paragraphs:[0,1,2]},{label:'CTB — obras e interdições',chapter:5,paragraphs:[0,1,2]}],
  'ctb:8':[{label:'CTB — enquadramentos e consequências',chapter:0,paragraphs:[0,1,2]},{label:'CTB — procedimentos e prova',chapter:1,paragraphs:[0,1]},{label:'Resolução CONTRAN — síntese da regulamentação abordada',chapter:2,paragraphs:[0,1,2]}],
  'ctb:0':[{label:'CTB — composição do SNT',chapter:0,paragraphs:[0,2]},{label:'CTB — funções normativas e recursais',chapter:1,paragraphs:[0,1]},{label:'CTB — competências e delegação',chapter:4,paragraphs:[0,1,2,3]},{label:'CTB — atuação municipal',chapter:5,paragraphs:[0,1,2,3]}]
 };
@@ -216,6 +218,8 @@ function renderLawNotes(l,page=null){
 }
 function renderLawComparison(l,page){
  const sets={
+  'ctb:1':{page:5,title:'Velocidades máximas sem sinalização',headers:['Tipo de via','Automóveis, camionetas, caminhonetes e motocicletas','Demais veículos'],rows:[['Trânsito rápido','80 km/h','80 km/h'],['Arterial','60 km/h','60 km/h'],['Coletora','40 km/h','40 km/h'],['Local','30 km/h','30 km/h'],['Rodovia — pista dupla','110 km/h','90 km/h'],['Rodovia — pista simples','100 km/h','90 km/h'],['Estrada','60 km/h','60 km/h']]},
+  'ctb:2':{page:2,title:'Ordem de prevalência',headers:['Prioridade','Instrução'],rows:[['1ª','Ordens do agente'],['2ª','Indicações do semáforo'],['3ª','Demais sinais'],['4ª','Normas gerais de trânsito']]},
   'ctb:8':{page:0,title:'Compare os três enquadramentos',headers:['Dispositivo','Natureza','Elemento central'],rows:[['Art. 165','Administrativa','Direção sob influência'],['Art. 165-A','Administrativa','Recusa ao procedimento'],['Art. 306','Penal','Capacidade psicomotora alterada']]},
   'ctb:0':{page:4,title:'Mapa de competências',headers:['Dispositivo','Regra','Atenção'],rows:[['Art. 22, § 2º','Privativa — Estado/DF','Lista específica'],['Art. 24, § 4º','Privativa — Município','Lista específica'],['Art. 24-A','Concorrente','Respeitar as listas privativas'],['Art. 24-A, parágrafo único','Delegação','Convênio do art. 25']]}
  };
