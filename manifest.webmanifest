@@ -1,0 +1,17 @@
+{
+  "name": "Rota Study | GCM Parnaíba",
+  "short_name": "Rota Study",
+  "description": "Estude com direção, sem distrações",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f6f7f6",
+  "theme_color": "#f6f7f6",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
