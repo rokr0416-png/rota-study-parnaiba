@@ -45,3 +45,15 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,
 }
 @media(max-width:370px){.quick-stats{gap:6px}.compact-stat{padding:12px 9px}.compact-stat strong{font-size:1.15rem}.stat small{font-size:.57rem}.task-main strong{font-size:.75rem}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Evolução v3: revisões sem interferir no minimalismo */
+.review-mini{display:grid;gap:1px;border-top:1px solid var(--line);margin:16px 0 8px}
+.review-row{background:transparent;border:0;border-bottom:1px solid var(--line);color:var(--text);padding:14px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;text-align:left;width:100%;cursor:pointer;font:inherit}
+.review-row:hover,.review-row:focus-visible{color:var(--accent)}
+.review-row span{min-width:0;display:grid;gap:4px}
+.review-row strong{font-size:.94rem;font-weight:650;line-height:1.35}
+.review-row small{font-size:.77rem;color:var(--muted)}
+.review-empty{display:flex;align-items:center;gap:10px;padding:18px 0;color:var(--muted);font-size:.93rem}
+.review-reminder{padding:12px 14px;background:var(--panel-2);border:1px solid var(--line);border-radius:10px;color:var(--muted);font-size:.86rem;margin:15px 0}
+.review-reminder b{color:var(--text)}
+@media(max-width:620px){.review-row{padding:12px 0}.review-mini{margin-top:12px}}
