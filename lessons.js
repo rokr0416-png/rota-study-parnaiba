@@ -2886,3 +2886,745 @@ for(const item of [
     "source": "CTB, art. 284, caput e § 1º."
   }
 ]){const q=qa('ctb',"Fiscalização, autuação e processo administrativo",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:6";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V24 — recursos e crimes em espécie. Sínteses autorais; CTB consolidado e Súmula 575/STJ consultados em 01/12/2026. */
+LESSONS["ctb:7"]={
+  "id": "ctb:7",
+  "title": "Recursos administrativos de trânsito",
+  "subtitle": "CTB, arts. 285 a 290-A · JARI, segunda instância e prescrição",
+  "minutes": 50,
+  "updated": "01/12/2026",
+  "objective": "Compreender o percurso do recurso contra penalidades de trânsito, identificar os órgãos julgadores e distinguir os prazos de interposição, encaminhamento e julgamento.",
+  "chapters": [
+    {
+      "title": "1. Defesa prévia e recurso contra penalidade",
+      "paras": [
+        "A defesa prévia ocorre antes da aplicação da penalidade. O recurso administrativo, por sua vez, permite questionar uma penalidade já imposta. Essa distinção determina a etapa do procedimento, a autoridade que recebe a manifestação e o órgão responsável pelo julgamento.",
+        "O recurso inicial é apresentado à autoridade que aplicou a penalidade, conforme o art. 285. A JARI vinculada ao órgão é responsável pelo julgamento. A autoridade recebe o recurso e promove seu encaminhamento; não se deve confundir essa função com o julgamento pela Junta.",
+        "A notificação da penalidade informa o prazo para recorrer, que não pode ser inferior a 30 dias contados da notificação (art. 282, § 4º). Para apresentar defesa ou recurso, não se pode exigir, como condição de admissibilidade, documentos emitidos pelo próprio órgão autuador (art. 285, § 4º)."
+      ]
+    },
+    {
+      "title": "2. Efeito suspensivo e admissibilidade",
+      "paras": [
+        "O efeito suspensivo impede que a penalidade recorrida produza seus efeitos durante a tramitação, nos limites legais. O art. 285 atribui esse efeito ao recurso contra a penalidade, mas exclui aquele apresentado fora do prazo ou por parte ilegítima. Recurso intempestivo é aquele protocolado após o prazo aplicável e deve ser arquivado.",
+        "A tempestividade e a legitimidade são condições distintas. Uma pessoa legitimada pode recorrer fora do prazo, assim como uma pessoa sem legitimidade pode protocolar no prazo. Em ambas as situações, o art. 285, § 1º, afasta o efeito suspensivo.",
+        "Recebido o recurso tempestivo, a autoridade deve enviá-lo à JARI em dez dias, contados da interposição. O prazo de encaminhamento não é o prazo de julgamento. Este último é de 24 meses a partir do recebimento pelo órgão julgador, conforme § 6º."
+      ]
+    },
+    {
+      "title": "3. Pagamento e apresentação em outra localidade",
+      "paras": [
+        "O interessado não precisa pagar a multa para recorrer (art. 286). Caso tenha efetuado o pagamento e a penalidade seja afastada no julgamento, tem direito à restituição da importância com a atualização prevista no § 2º. O pagamento ordinário não implica renúncia automática ao recurso.",
+        "Quando a infração ocorre em localidade diferente daquela em que o veículo está licenciado, o recurso pode ser apresentado ao órgão de trânsito da residência ou do domicílio do infrator. Esse órgão deve encaminhá-lo prontamente à autoridade que impôs a penalidade, com os documentos necessários (art. 287).",
+        "A possibilidade de protocolo em outra localidade facilita o exercício da defesa, mas não transfere a competência de julgamento. Uma multa municipal de outra cidade, por exemplo, não passa a ser julgada pela JARI da cidade de residência simplesmente porque o recurso foi recebido ali."
+      ]
+    },
+    {
+      "title": "4. Segunda instância e legitimidade para recorrer",
+      "paras": [
+        "O art. 288 admite novo recurso contra a decisão da JARI no prazo de 30 dias a partir da publicação ou notificação. Se a Junta negar provimento ao recurso, pode recorrer o responsável pela infração. Se acolher o recurso, a autoridade que impôs a penalidade pode impugnar a decisão.",
+        "Para penalidades estaduais e municipais, a segunda instância cabe ao CETRAN do respectivo Estado; para penalidades distritais, ao CONTRANDIFE. Quando a penalidade foi aplicada por órgão ou entidade federal, o art. 289 prevê colegiado especial composto por dirigentes de JARI, com disciplina própria quando houver apenas uma Junta.",
+        "O julgamento de segunda instância deve ocorrer em 24 meses, contados do recebimento pelo órgão julgador. Não confunda os 30 dias para interpor o recurso com os 24 meses para decidir. A origem da penalidade determina a instância competente, independentemente do local de residência do recorrente."
+      ]
+    },
+    {
+      "title": "5. Prescrição e encerramento do processo",
+      "paras": [
+        "O art. 289-A estabelece a prescrição da pretensão punitiva quando os recursos não são julgados nos prazos dos arts. 285, § 6º, e 289. Essa previsão está em vigor desde janeiro de 2024. Ela não se confunde com a decadência decorrente do atraso na expedição da notificação da penalidade, prevista no art. 282, § 7º.",
+        "A instância administrativa encerra-se nas hipóteses do art. 290: julgamento do recurso de segunda instância; ausência de recurso no prazo legal; ou pagamento com reconhecimento da infração e pedido de encerramento, sem apresentação de defesa ou recurso. Esgotados os recursos, as penalidades são cadastradas no RENACH.",
+        "Os prazos processuais do CTB não se suspendem, salvo força maior comprovada de acordo com a regulamentação do CONTRAN (art. 290-A). Encerramento administrativo não significa impossibilidade absoluta de controle judicial: são esferas distintas."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual prazo de envio à JARI?",
+    "Qual prazo de julgamento em cada instância?",
+    "Quem pode recorrer de decisão favorável da JARI?",
+    "Qual prazo de recurso de segunda instância?",
+    "Em que situações se encerra a instância administrativa?"
+  ],
+  "sources": [
+    {
+      "label": "Senado Federal — CTB consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:7"]=[
+  [
+    "Quem recebe e quem julga o recurso inicial?",
+    "A autoridade que aplicou a penalidade recebe; a JARI competente julga."
+  ],
+  [
+    "Quando o recurso não tem efeito suspensivo?",
+    "Quando intempestivo ou apresentado por parte ilegítima."
+  ],
+  [
+    "É necessário pagar a multa para recorrer?",
+    "Não, conforme art. 286."
+  ],
+  [
+    "Quem julga segunda instância de multa municipal?",
+    "O CETRAN do Estado correspondente."
+  ],
+  [
+    "Qual consequência do atraso no julgamento dos recursos além do prazo legal?",
+    "Prescrição da pretensão punitiva, art. 289-A."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:7"]=[
+  "Dez dias desde a interposição do recurso tempestivo.",
+  "24 meses do recebimento pelo respectivo órgão julgador.",
+  "A autoridade que impôs a penalidade.",
+  "30 dias da publicação ou notificação da decisão.",
+  "Julgamento da segunda instância, ausência de recurso tempestivo ou pagamento com reconhecimento e pedido de encerramento sem defesa ou recurso."
+];
+LAW_NOTES["ctb:7"]=[
+  {
+    "id": "ctb-7-note-0",
+    "chapter": 0,
+    "article": "CTB · Arts. 282, § 4º, e 285",
+    "title": "Recurso inicial",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Prazo mínimo de 30 dias; apresentação perante a autoridade e julgamento pela JARI.",
+    "trap": "Defesa prévia antecede a penalidade."
+  },
+  {
+    "id": "ctb-7-note-1",
+    "chapter": 1,
+    "article": "CTB · Art. 285",
+    "title": "Efeito e prazos",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "O recurso tem efeito suspensivo, salvo intempestividade ou ilegitimidade; envio em dez dias e julgamento em 24 meses.",
+    "trap": "Não trocar os termos iniciais."
+  },
+  {
+    "id": "ctb-7-note-2",
+    "chapter": 2,
+    "article": "CTB · Arts. 286 e 287",
+    "title": "Pagamento e protocolo",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Não se exige pagamento para recorrer; admite-se protocolo na residência ou domicílio na hipótese do art. 287.",
+    "trap": "Protocolo não altera competência."
+  },
+  {
+    "id": "ctb-7-note-3",
+    "chapter": 3,
+    "article": "CTB · Arts. 288 e 289",
+    "title": "Segunda instância",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "CETRAN, CONTRANDIFE ou colegiado federal, conforme origem da penalidade.",
+    "trap": "Prazo de interposição: 30 dias."
+  },
+  {
+    "id": "ctb-7-note-4",
+    "chapter": 4,
+    "article": "CTB · Arts. 289-A a 290-A",
+    "title": "Prescrição e encerramento",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Atraso no julgamento gera prescrição; as hipóteses de encerramento estão no art. 290.",
+    "trap": "Não confundir prescrição com decadência."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Sobre o recurso do art. 285, analise: I. É interposto perante a autoridade que aplicou a penalidade. II. O recurso intempestivo tem efeito suspensivo. III. Recebido recurso tempestivo, a autoridade o encaminha à JARI em dez dias da interposição. Está correto:",
+    "options": [
+      "I, apenas.",
+      "II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "III também é verdadeira.",
+      "II é falsa.",
+      "I e III correspondem ao caput e § 2º; II contraria § 1º.",
+      "II é falsa e I verdadeira.",
+      "II é falsa."
+    ],
+    "source": "CTB, art. 285."
+  },
+  {
+    "mode": "lei",
+    "q": "Qual alternativa distingue corretamente os prazos do recurso à JARI?",
+    "options": [
+      "Dez dias para encaminhamento e 24 meses para julgamento, com termos iniciais próprios.",
+      "Dez dias para julgamento e 24 meses para encaminhamento.",
+      "30 dias para julgamento em qualquer hipótese.",
+      "24 meses para o interessado recorrer.",
+      "180 dias para julgamento e 360 para encaminhamento."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Encaminhamento desde interposição e julgamento desde recebimento pelo julgador.",
+      "Inverte os prazos.",
+      "A regra atual prevê 24 meses.",
+      "O prazo de interposição é diferente.",
+      "Os prazos remetem à notificação de penalidade."
+    ],
+    "source": "CTB, art. 285, §§ 2º e 6º."
+  },
+  {
+    "mode": "lei",
+    "q": "De acordo com o art. 288, o recurso contra decisão de provimento da JARI pode ser interposto:",
+    "options": [
+      "Pelo CONTRAN, em qualquer caso.",
+      "Pelo proprietário necessariamente.",
+      "Pelo responsável pela infração, exclusivamente.",
+      "Pela autoridade que impôs a penalidade, em 30 dias da publicação ou notificação.",
+      "Pelo agente autuador em nome próprio, em 60 dias."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O artigo define legitimidade específica.",
+      "Não é essa a regra para decisão favorável.",
+      "O responsável recorre do não provimento.",
+      "Correta. Art. 288, caput e § 1º.",
+      "Prazo e legitimidade não correspondem à lei."
+    ],
+    "source": "CTB, art. 288."
+  },
+  {
+    "mode": "lei",
+    "q": "O não julgamento do recurso nos prazos dos arts. 285, § 6º, e 289 enseja:",
+    "options": [
+      "Aumento de multa.",
+      "Prescrição da pretensão punitiva.",
+      "Cassação da habilitação.",
+      "Renúncia presumida do recorrente.",
+      "Apenas novo prazo automático."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não há majoração por atraso do julgador.",
+      "Correta. É a consequência do art. 289-A.",
+      "Não decorre cassação.",
+      "O atraso não equivale a renúncia.",
+      "A lei prevê prescrição."
+    ],
+    "source": "CTB, art. 289-A."
+  },
+  {
+    "mode": "lei",
+    "q": "Constitui hipótese de encerramento da instância administrativa segundo o art. 290:",
+    "options": [
+      "Qualquer pagamento, mesmo acompanhado de recurso.",
+      "A mera lavratura do auto.",
+      "A indicação do condutor.",
+      "A apresentação de defesa prévia.",
+      "A não interposição do recurso no prazo legal."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Pagamento ordinário não equivale a encerramento.",
+      "A lavratura inicia o procedimento.",
+      "Identificação tem finalidade diferente.",
+      "Defesa integra o processo.",
+      "Correta. Art. 290, II."
+    ],
+    "source": "CTB, art. 290."
+  },
+  {
+    "mode": "caso",
+    "q": "Após receber multa municipal, o interessado protocola recurso tempestivo sem efetuar pagamento. O órgão recusa seu recebimento exclusivamente pela ausência de pagamento. Qual análise é correta?",
+    "options": [
+      "A recusa é indevida, pois o recurso independe do recolhimento da multa.",
+      "O pagamento é requisito de toda defesa.",
+      "A recusa é correta se a multa for grave.",
+      "O recurso só pode ser judicial.",
+      "O interessado precisa pagar metade do valor."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 286.",
+      "A lei dispensa pagamento para recorrer.",
+      "A natureza não cria essa condição.",
+      "Há recurso administrativo.",
+      "Não há depósito parcial obrigatório."
+    ],
+    "source": "CTB, art. 286."
+  },
+  {
+    "mode": "caso",
+    "q": "A JARI de um Município piauiense nega provimento ao recurso de multa municipal. O responsável apresenta novo recurso no prazo. Quem o julga?",
+    "options": [
+      "CONTRAN.",
+      "JARI de outro Município.",
+      "CETRAN do Piauí.",
+      "Polícia Rodoviária Federal.",
+      "CONTRANDIFE."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não é segunda instância municipal.",
+      "O órgão competente é o conselho estadual.",
+      "Correta. Art. 289, II.",
+      "Não é competência da PRF.",
+      "É o conselho do Distrito Federal."
+    ],
+    "source": "CTB, art. 289, II."
+  },
+  {
+    "mode": "caso",
+    "q": "O condutor recorre de penalidade depois do prazo legal. Alega que todo recurso deve suspender efeitos até julgamento do mérito. Qual conclusão se ajusta ao art. 285?",
+    "options": [
+      "Todo recurso tem efeito suspensivo sem exceção.",
+      "A intempestividade afasta o efeito suspensivo e implica arquivamento.",
+      "Somente a natureza da infração importa.",
+      "O prazo é automaticamente restituído.",
+      "A JARI deve converter a multa em advertência."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O § 1º contém exceção.",
+      "Correta. §§ 1º e 5º.",
+      "A tempestividade é relevante.",
+      "Não há restituição automática.",
+      "Não decorre conversão."
+    ],
+    "source": "CTB, art. 285, §§ 1º e 5º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma infração ocorre em cidade diferente da localidade de licenciamento. O infrator apresenta recurso perante o órgão de trânsito de seu domicílio. O órgão alega que isso transfere a ele a competência para decidir a multa. Qual conclusão?",
+    "options": [
+      "O domicílio sempre define o julgador.",
+      "O protocolo é proibido.",
+      "A multa passa a ser federal.",
+      "O protocolo é admitido, mas o recurso deve ser encaminhado à autoridade que impôs a penalidade.",
+      "A multa deve ser anulada."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O protocolo não altera competência.",
+      "Art. 287 permite apresentação nessa hipótese.",
+      "A origem não muda.",
+      "Correta. Art. 287 e parágrafo único.",
+      "Não existe nulidade por esse motivo."
+    ],
+    "source": "CTB, art. 287."
+  },
+  {
+    "mode": "caso",
+    "q": "Um recurso tempestivo permanece sem julgamento por 25 meses após recebimento pela JARI, sem causa de suspensão de prazo. Qual efeito legal específico?",
+    "options": [
+      "Decadência por atraso da notificação de autuação.",
+      "Renúncia automática.",
+      "Aplicação de multa em dobro.",
+      "Transferência obrigatória ao CONTRAN.",
+      "Prescrição da pretensão punitiva."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Trata-se de prazo de julgamento, não expedição.",
+      "O recorrente não renunciou.",
+      "Não existe multa em dobro por isso.",
+      "O efeito não é transferência de competência.",
+      "Correta. Arts. 285, § 6º, e 289-A."
+    ],
+    "source": "CTB, arts. 285 e 289-A."
+  }
+]){const q=qa('ctb',"Recursos administrativos de trânsito",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:7";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["ctb:21"]={
+  "id": "ctb:21",
+  "title": "Crimes de trânsito: disposições gerais e crimes em espécie",
+  "subtitle": "CTB, arts. 291 a 312-B · crimes culposos, perigo, socorro e responsabilização",
+  "minutes": 75,
+  "updated": "01/12/2026",
+  "objective": "Identificar os elementos dos crimes de trânsito, distinguir os tipos penais de infrações administrativas e compreender as consequências jurídicas e as regras especiais do CTB.",
+  "chapters": [
+    {
+      "title": "1. Disposições gerais e aplicação da legislação penal",
+      "paras": [
+        "Os crimes de trânsito previstos no CTB são submetidos às regras gerais do Código Penal e do Código de Processo Penal, salvo disposição especial do próprio Código de Trânsito. A Lei nº 9.099/1995 também se aplica quando compatível (art. 291). A constatação de uma infração administrativa não determina, por si só, a configuração de um crime.",
+        "Na lesão corporal culposa de trânsito, o art. 291, § 1º, prevê aplicação das regras de composição civil, transação penal e representação da Lei nº 9.099/1995, ressalvadas três situações: influência de álcool ou substância psicoativa; participação em disputa ou demonstração automobilística não autorizada em via pública; e excesso de velocidade de 50 km/h acima do máximo permitido. Nessas hipóteses excepcionais deve ser instaurado inquérito policial.",
+        "A suspensão ou proibição judicial de habilitação pode ser aplicada isolada ou cumulativamente com outras penas e tem duração de dois meses a cinco anos (arts. 292 e 293). Em situação que exija proteção da ordem pública, o juiz pode determinar medida cautelar fundamentada, conforme art. 294. Essa medida não se confunde com suspensão administrativa por pontos."
+      ]
+    },
+    {
+      "title": "2. Consequências penais, agravantes e socorro à vítima",
+      "paras": [
+        "Os arts. 295 e 296 tratam da comunicação das restrições judiciais aos órgãos de trânsito e da aplicação de suspensão ao réu reincidente em crime do CTB. A multa reparatória do art. 297 destina-se à vítima ou a seus sucessores quando houver prejuízo material demonstrado. Seu valor não pode ultrapassar esse prejuízo e é descontado da indenização civil.",
+        "O art. 298 prevê agravantes relacionadas, entre outras situações, ao perigo para várias pessoas, grande risco patrimonial, uso de veículo sem placa ou com placa falsa ou adulterada, falta de habilitação ou categoria inadequada, atividade que exija cuidados especiais no transporte, alterações que afetem a segurança do veículo e utilização de faixa destinada a pedestres. A incidência deve respeitar as regras penais que impedem valorar duas vezes o mesmo fato.",
+        "Quando um condutor presta socorro pronto e integral à vítima de sinistro de trânsito, o art. 301 afasta a prisão em flagrante e a exigência de fiança. Essa proteção incentiva o atendimento imediato, mas não exclui a investigação nem a eventual responsabilização pelo crime."
+      ]
+    },
+    {
+      "title": "3. Homicídio culposo e lesão corporal culposa",
+      "paras": [
+        "O homicídio culposo do art. 302 consiste em causar a morte na direção de veículo automotor por culpa, isto é, mediante violação do dever de cuidado, sem intenção de matar nem assunção do risco de produzir o resultado. A pena básica é detenção de dois a quatro anos, com suspensão ou proibição de habilitação. A existência de sinistro e morte não basta: devem ser demonstrados os elementos da responsabilidade penal.",
+        "A pena aumenta de um terço à metade quando presentes as hipóteses do § 1º: falta de habilitação, prática em faixa de pedestres ou calçada, omissão de socorro quando possível sem risco pessoal, ou condução profissional de veículo de transporte de passageiros. Se houver condução sob influência de álcool ou substância psicoativa nas condições do § 3º, a pena privativa de liberdade é reclusão de cinco a oito anos.",
+        "O art. 303 trata da lesão corporal culposa na direção de veículo automotor, com detenção de seis meses a dois anos e suspensão ou proibição de habilitação. Aplica-se aumento de um terço à metade nas hipóteses do art. 302, § 1º. Quando a capacidade psicomotora estiver alterada por álcool ou substância psicoativa e resultar lesão grave ou gravíssima, o § 2º prevê reclusão de dois a cinco anos, além das outras penas."
+      ]
+    },
+    {
+      "title": "4. Omissão de socorro e afastamento do local",
+      "paras": [
+        "O art. 304 pune o condutor que deixa de prestar socorro imediato à vítima ou, havendo justa causa para não fazê-lo diretamente, não solicita auxílio da autoridade pública. A pena é detenção de seis meses a um ano ou multa, se o fato não integrar crime mais grave. O socorro prestado por terceiros, a morte instantânea ou a existência de ferimentos leves não afastam automaticamente o tipo penal, conforme seu parágrafo único.",
+        "O art. 305 trata do afastamento do local do sinistro com a finalidade de escapar à responsabilidade penal ou civil. A pena é detenção de seis meses a um ano ou multa. O elemento que distingue essa figura é a finalidade de fugir à responsabilidade; sair para solicitar ajuda não caracteriza automaticamente o delito.",
+        "As duas figuras têm elementos distintos. Na omissão de socorro, examina-se o dever de assistência e a possibilidade de prestar ou solicitar auxílio. No afastamento do local, examina-se a finalidade da conduta. Em qualquer caso, a avaliação deve considerar os fatos comprovados, sem presumir intenção a partir da simples saída do local."
+      ]
+    },
+    {
+      "title": "5. Embriaguez, violação de suspensão e disputa automobilística",
+      "paras": [
+        "O art. 306, aprofundado na aula de Lei Seca, pune a condução com capacidade psicomotora alterada em razão de álcool ou substância psicoativa. A pena é detenção de seis meses a três anos, multa e suspensão ou proibição de habilitação. A recusa ao teste, isoladamente, não comprova esse crime.",
+        "O art. 307 pune a violação da suspensão ou proibição imposta com fundamento no CTB, com detenção de seis meses a um ano, multa e nova restrição de duração idêntica. O parágrafo único alcança o condenado que deixa de entregar a habilitação no prazo do art. 293, § 1º. Na aplicação penal, é necessário considerar a natureza da ordem violada, distinguindo a cassação administrativa do art. 263 das consequências criminais.",
+        "O art. 308 abrange disputa, competição, corrida ou demonstração de perícia automobilística não autorizada em via pública, na direção de veículo automotor, quando cria risco à segurança pública ou privada. A pena básica é detenção de seis meses a três anos, multa e restrição de habilitação. Se resultar lesão grave ou morte sem intenção nem assunção do risco do resultado, as penas privativas são, respectivamente, reclusão de três a seis ou de cinco a dez anos."
+      ]
+    },
+    {
+      "title": "6. Direção sem habilitação, entrega do veículo e velocidade perigosa",
+      "paras": [
+        "Dirigir sem habilitação ou com direito de dirigir cassado, em via pública, constitui o crime do art. 309 quando gera perigo de dano. A pena é detenção de seis meses a um ano ou multa. A falta de habilitação, sem o perigo exigido pelo tipo penal, não basta para configurar esse crime, embora possa constituir infração administrativa.",
+        "O art. 310 pune quem entrega, permite ou confia a direção a pessoa não habilitada, cassada, suspensa ou sem condições de dirigir com segurança por saúde ou embriaguez. A pena é detenção de seis meses a um ano ou multa. Segundo a Súmula 575 do STJ, não é necessário demonstrar lesão ou perigo concreto na condução para caracterizar esse delito. A distinção em relação ao art. 309 é especialmente importante em provas.",
+        "O art. 311 pune a velocidade incompatível com a segurança em locais indicados no dispositivo, como proximidades de escolas, hospitais e áreas com grande concentração de pessoas, desde que exista perigo de dano. A pena é detenção de seis meses a um ano ou multa. Não se confunde com a classificação percentual do excesso de velocidade do art. 218."
+      ]
+    },
+    {
+      "title": "7. Fraude processual e regras especiais de substituição da pena",
+      "paras": [
+        "O art. 312 prevê crime quando alguém altera artificialmente o estado de lugar, coisa ou pessoa em sinistro com vítima para induzir a erro policial, perito ou juiz. A pena é detenção de seis meses a um ano ou multa. A regra alcança a alteração fraudulenta mesmo antes do início formal da investigação ou do processo. Não se deve confundir manipulação fraudulenta com alterações necessárias ao socorro.",
+        "Se houver substituição da pena privativa de liberdade por restritiva de direitos nos crimes dos arts. 302 a 312, o art. 312-A estabelece prestação de serviços à comunidade ou a entidades públicas em atividades ligadas ao resgate, atendimento ou recuperação de vítimas de trânsito. O artigo disciplina a modalidade quando a substituição é cabível, não garante sua concessão.",
+        "O art. 312-B impede a aplicação do art. 44, I, do Código Penal às hipóteses do homicídio culposo do art. 302, § 3º, e da lesão do art. 303, § 2º. Para a prova, identifique precisamente os dois tipos qualificados previstos, sem estender essa regra automaticamente a todos os crimes de trânsito."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual duração da suspensão ou proibição judicial do art. 293?",
+    "Quais penas dos arts. 302, § 3º, e 303, § 2º?",
+    "A omissão de socorro deixa de ser crime porque terceiros socorreram?",
+    "O que exige o art. 311 além da velocidade incompatível?",
+    "Quais tipos são atingidos pelo art. 312-B?"
+  ],
+  "sources": [
+    {
+      "label": "Senado Federal — CTB consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    },
+    {
+      "label": "STJ — Súmula 575",
+      "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&h=true&i=1&l=10&livre=575&materia=%22DIREITO+PENAL%22&ordenacao=MAT&p=false"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:21"]=[
+  [
+    "Quais situações excepcionam a aplicação dos arts. 74, 76 e 88 da Lei 9.099 à lesão culposa?",
+    "Álcool ou substância psicoativa, disputa ou demonstração não autorizada em via pública e excesso de 50 km/h acima da máxima."
+  ],
+  [
+    "Qual efeito do socorro pronto e integral do art. 301?",
+    "Não se impõe prisão em flagrante nem se exige fiança; não elimina a responsabilidade penal."
+  ],
+  [
+    "Quais penas básicas dos arts. 302 e 303?",
+    "Homicídio: detenção de dois a quatro anos; lesão: seis meses a dois anos; ambos com restrição de habilitação."
+  ],
+  [
+    "O que distingue arts. 304 e 305?",
+    "Omissão de assistência e afastamento com finalidade de fugir à responsabilidade, respectivamente."
+  ],
+  [
+    "O art. 308 exige resultado lesivo?",
+    "Não; o caput exige situação de risco. Lesão grave e morte podem qualificar o delito."
+  ],
+  [
+    "Qual a diferença entre os arts. 309 e 310 quanto ao perigo?",
+    "O 309 exige perigo de dano; o 310 dispensa lesão ou perigo concreto, conforme Súmula 575/STJ."
+  ],
+  [
+    "O art. 312 exige investigação já instaurada?",
+    "Não, conforme parágrafo único."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:21"]=[
+  "Dois meses a cinco anos.",
+  "Reclusão de cinco a oito e de dois a cinco anos, respectivamente, além das demais penas previstas.",
+  "Não automaticamente; o art. 304, parágrafo único, abrange a hipótese.",
+  "Local previsto no tipo e perigo de dano.",
+  "Art. 302, § 3º, e art. 303, § 2º."
+];
+LAW_NOTES["ctb:21"]=[
+  {
+    "id": "ctb-21-note-0",
+    "chapter": 0,
+    "article": "CTB · Arts. 291 a 294",
+    "title": "Regras gerais",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "CP, CPP e Lei 9.099 aplicam-se nos limites do CTB; suspensão judicial tem regime próprio.",
+    "trap": "Não confundir excesso de 50 km/h do art. 291 com percentual do art. 218."
+  },
+  {
+    "id": "ctb-21-note-1",
+    "chapter": 1,
+    "article": "CTB · Arts. 297 a 301",
+    "title": "Multa reparatória e socorro",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Multa reparatória atende ao prejuízo material; socorro pronto e integral afasta flagrante e fiança.",
+    "trap": "Socorro não implica absolvição."
+  },
+  {
+    "id": "ctb-21-note-2",
+    "chapter": 2,
+    "article": "CTB · Arts. 302 e 303",
+    "title": "Crimes culposos",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Tipos básicos e hipóteses qualificadas têm penas diferentes.",
+    "trap": "Homicídio sob influência e lesão grave com alteração psicomotora não são idênticos."
+  },
+  {
+    "id": "ctb-21-note-3",
+    "chapter": 3,
+    "article": "CTB · Arts. 304 e 305",
+    "title": "Socorro e afastamento",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Os tipos protegem deveres distintos e têm elementos próprios.",
+    "trap": "Socorro de terceiros não exclui automaticamente omissão."
+  },
+  {
+    "id": "ctb-21-note-4",
+    "chapter": 4,
+    "article": "CTB · Arts. 306 a 308",
+    "title": "Crimes de condução",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Embriaguez, violação de restrição e disputa não autorizada possuem requisitos diferentes.",
+    "trap": "A recusa isolada não prova o art. 306."
+  },
+  {
+    "id": "ctb-21-note-5",
+    "chapter": 5,
+    "article": "CTB · Arts. 309 a 311",
+    "title": "Perigo concreto e abstrato",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Arts. 309 e 311 exigem perigo de dano. Art. 310 dispensa prova de perigo concreto segundo STJ.",
+    "trap": "Diferenciar quem conduz e quem entrega."
+  },
+  {
+    "id": "ctb-21-note-6",
+    "chapter": 6,
+    "article": "CTB · Arts. 312 a 312-B",
+    "title": "Fraude e substituição",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Fraude pode ocorrer antes da investigação; prestação de serviços quando substituição cabível.",
+    "trap": "Não presumir substituição de pena."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "No homicídio culposo na direção de veículo automotor, a pena privativa de liberdade do art. 302, § 3º, quando presente a influência de álcool ou substância psicoativa, é:",
+    "options": [
+      "Detenção de seis meses a dois anos.",
+      "Reclusão de cinco a oito anos.",
+      "Detenção de dois a quatro anos.",
+      "Reclusão de dois a cinco anos.",
+      "Reclusão de três a seis anos."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Faixa básica da lesão culposa.",
+      "Correta. Art. 302, § 3º.",
+      "Faixa básica do homicídio culposo.",
+      "Faixa do art. 303, § 2º.",
+      "Faixa do art. 308, § 1º."
+    ],
+    "source": "CTB, arts. 302 e 303."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a multa reparatória do art. 297, assinale a correta.",
+    "options": [
+      "Destina-se exclusivamente ao órgão de trânsito.",
+      "Independe de prejuízo material.",
+      "Pode exceder o prejuízo demonstrado.",
+      "É destinada à vítima ou sucessores, limitada ao prejuízo material demonstrado.",
+      "Não é descontada da indenização civil."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O destinatário é a vítima ou sucessores.",
+      "O prejuízo material é pressuposto.",
+      "O § 1º estabelece limite.",
+      "Correta. Caput e § 1º.",
+      "O § 3º prevê desconto."
+    ],
+    "source": "CTB, art. 297."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando o art. 291, § 1º, qual situação constitui exceção às regras dos arts. 74, 76 e 88 da Lei 9.099 na lesão corporal culposa de trânsito?",
+    "options": [
+      "Mera inexistência de seguro.",
+      "Veículo com licenciamento regular.",
+      "Condução sob influência de álcool.",
+      "Infração administrativa leve anterior.",
+      "Condutor profissional, em qualquer caso."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não está no rol.",
+      "Regularidade do veículo não é exceção.",
+      "Correta. Inciso I.",
+      "Não é situação prevista.",
+      "A profissão isolada não consta do § 1º."
+    ],
+    "source": "CTB, art. 291, §§ 1º e 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da fraude processual do art. 312 do CTB, é correto afirmar que:",
+    "options": [
+      "Pode ocorrer antes do início formal do procedimento, desde que presentes os elementos do tipo.",
+      "Exige condenação penal anterior.",
+      "Não se aplica a sinistro com vítima.",
+      "Exige necessariamente processo judicial já em curso.",
+      "É infração exclusivamente administrativa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Parágrafo único.",
+      "Não há esse requisito.",
+      "O sinistro com vítima integra o tipo.",
+      "O parágrafo único afasta essa restrição.",
+      "Trata-se de crime."
+    ],
+    "source": "CTB, art. 312."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 312-B afasta o art. 44, I, do Código Penal especificamente para:",
+    "options": [
+      "Todo crime do CTB.",
+      "Somente o art. 309.",
+      "Apenas o art. 306.",
+      "Arts. 304 e 305.",
+      "Art. 302, § 3º, e art. 303, § 2º."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A regra é específica.",
+      "Não está no rol.",
+      "Não está no rol.",
+      "Não estão no rol.",
+      "Correta. São os dispositivos expressos."
+    ],
+    "source": "CTB, art. 312-B."
+  },
+  {
+    "mode": "caso",
+    "q": "Após sinistro com vítima, o condutor presta pronto e integral socorro. A equipe verifica indícios de homicídio culposo. Qual efeito específico do art. 301?",
+    "options": [
+      "Extinção automática da punibilidade.",
+      "Não imposição de prisão em flagrante nem exigência de fiança, sem afastar investigação.",
+      "Dispensa de toda prova.",
+      "Conversão do crime em infração leve.",
+      "Isenção obrigatória de reparação civil."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O socorro não extingue o crime.",
+      "Correta. É a garantia legal.",
+      "A investigação continua possível.",
+      "Não altera natureza do fato.",
+      "O artigo não prevê isenção civil."
+    ],
+    "source": "CTB, art. 301."
+  },
+  {
+    "mode": "caso",
+    "q": "Um adulto entrega conscientemente a direção de automóvel a pessoa não habilitada. Não se comprova lesão nem perigo concreto na condução. Considerando o art. 310 e a Súmula 575 do STJ, qual conclusão?",
+    "options": [
+      "O crime exige lesão grave.",
+      "A conduta é necessariamente atípica.",
+      "O perigo concreto é exigido pelo art. 310.",
+      "A falta de perigo concreto não impede a configuração do art. 310.",
+      "Somente quem dirige pode responder criminalmente."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Lesão não é exigida.",
+      "O tipo pune a entrega nas condições legais.",
+      "A súmula dispensa a prova de perigo concreto.",
+      "Correta. Art. 310 e Súmula 575.",
+      "O tipo alcança quem entrega, permite ou confia."
+    ],
+    "source": "CTB, art. 310; Súmula 575/STJ."
+  },
+  {
+    "mode": "caso",
+    "q": "Um condutor não habilitado dirige automóvel em via pública. A fiscalização comprova a ausência de habilitação, mas nenhum perigo de dano. Considerando exclusivamente os fatos narrados e o art. 309:",
+    "options": [
+      "O crime exige perigo de dano; permanece possível a infração administrativa.",
+      "O crime é necessariamente consumado pela falta de habilitação.",
+      "Configura automaticamente o art. 310 pelo motorista.",
+      "A ausência de perigo elimina também qualquer infração administrativa.",
+      "A conduta configura homicídio culposo."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O perigo integra o tipo do art. 309.",
+      "Falta elemento expressamente exigido.",
+      "Art. 310 trata da entrega ou permissão.",
+      "A esfera administrativa tem requisitos próprios.",
+      "Não há resultado morte."
+    ],
+    "source": "CTB, arts. 162 e 309."
+  },
+  {
+    "mode": "caso",
+    "q": "O condutor deixa de prestar auxílio imediato à vítima, sem justa causa, mas terceiros prestam socorro. Considerando presentes os demais elementos do art. 304 e inexistente crime mais grave, assinale a correta.",
+    "options": [
+      "O auxílio de terceiros torna a conduta necessariamente atípica.",
+      "A omissão só é punível se a vítima morrer.",
+      "O socorro por terceiros não exclui a incidência do tipo.",
+      "Aplica-se exclusivamente multa administrativa.",
+      "Somente existe crime se ocorrer fuga do local."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O parágrafo único contempla o socorro de terceiros.",
+      "Não há requisito de morte.",
+      "Correta. Art. 304, parágrafo único.",
+      "O artigo é penal.",
+      "A fuga é figura distinta."
+    ],
+    "source": "CTB, art. 304."
+  },
+  {
+    "mode": "caso",
+    "q": "Um motorista participa de disputa automobilística não autorizada em via pública, criando risco à segurança. Da conduta resulta lesão grave, sem que tenha querido ou assumido o risco de produzi-la. Qual pena privativa de liberdade prevê o art. 308, § 1º?",
+    "options": [
+      "Detenção de seis meses a um ano.",
+      "Detenção de dois a quatro anos.",
+      "Reclusão de cinco a dez anos.",
+      "Reclusão de dois a cinco anos.",
+      "Reclusão de três a seis anos."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é a pena da forma qualificada.",
+      "Não corresponde ao § 1º.",
+      "É a faixa do § 2º, resultado morte.",
+      "É a faixa do art. 303, § 2º.",
+      "Correta. Lesão grave nas condições do § 1º."
+    ],
+    "source": "CTB, art. 308, § 1º."
+  }
+]){const q=qa('ctb',"Crimes de trânsito: disposições gerais e crimes em espécie",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:21";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
