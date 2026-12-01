@@ -6942,3 +6942,753 @@ for(const item of [
     "source": "Lei 13.022/2014, arts. 2º e 11."
   }
 ]){const q=qa('adm',"Agentes públicos: espécies, vínculos e ingresso",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:7";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V29 — Serviços e bens públicos; legislação oficial e classificações doutrinárias. */
+LESSONS["adm:12"]={
+  "id": "adm:12",
+  "title": "Serviços públicos: prestação, delegação e continuidade",
+  "subtitle": "CF, arts. 30 e 175; Lei 8.987/1995 · concessão, permissão, autorização e controle",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Compreender o regime dos serviços públicos, distinguir prestação direta e delegada, reconhecer as condições do serviço adequado e identificar as formas de extinção das concessões.",
+  "chapters": [
+    {
+      "title": "1. Conceito e titularidade dos serviços públicos",
+      "paras": [
+        "Serviço público é uma atividade destinada a atender necessidades coletivas cuja prestação o ordenamento atribui ao poder público, sob regime jurídico próprio. A existência de interesse coletivo, isoladamente, não transforma qualquer atividade privada em serviço público. A definição depende das atribuições constitucionais e legais.",
+        "A Constituição distribui competências entre os entes federativos. O art. 30, V, atribui aos Municípios a organização e a prestação dos serviços de interesse local, diretamente ou por concessão ou permissão, incluindo transporte coletivo, que possui caráter essencial. Outros serviços seguem a distribuição constitucional pertinente.",
+        "Titularidade e execução são conceitos diferentes. O ente titular responde pela organização e regulação do serviço, mesmo quando sua execução é atribuída a outra pessoa. A contratação de uma concessionária para operar transporte coletivo municipal não transfere à empresa a competência constitucional do Município."
+      ]
+    },
+    {
+      "title": "2. Prestação direta, delegação e modalidades",
+      "paras": [
+        "Na prestação direta, o ente responsável utiliza sua estrutura administrativa. Também pode descentralizar a execução a entidade da Administração indireta conforme a lei. Na delegação a particulares, o prestador executa a atividade sob controle do poder concedente, sem ingressar automaticamente na Administração indireta.",
+        "O art. 175 da Constituição prevê prestação direta ou mediante concessão ou permissão, sempre por licitação quando utilizadas essas modalidades. Pela Lei 8.987/1995, a concessão é outorgada a pessoa jurídica ou consórcio de empresas, mediante concorrência ou diálogo competitivo, por prazo determinado e por conta e risco do concessionário. Sua formalização ocorre por contrato.",
+        "A permissão também exige licitação, mas pode ser outorgada a pessoa física ou jurídica e possui caráter precário. O art. 40 determina contrato de adesão, inclusive quanto à revogabilidade unilateral. A autorização, por sua vez, depende da previsão normativa setorial: em algumas atividades aparece como ato administrativo; em outras, possui regime legal específico. Não se deve estender a disciplina da Lei 8.987 automaticamente a toda autorização."
+      ]
+    },
+    {
+      "title": "3. Classificações e regime dos serviços",
+      "paras": [
+        "A doutrina distingue serviços gerais, ou uti universi, destinados indistintamente à coletividade, e serviços individuais, ou uti singuli, cujo usuário pode ser identificado. A iluminação de vias públicas exemplifica o primeiro grupo; o transporte coletivo de passageiros ilustra o segundo.",
+        "Outra distinção considera a possibilidade de prestação por particulares. Existem atividades cuja execução pode ser delegada e outras relacionadas a funções estatais cujo núcleo não pode ser transferido indiscriminadamente. A classificação não dispensa o exame das atribuições constitucionais e das normas especiais.",
+        "A remuneração depende do regime de cada serviço. Tarifas são preços cobrados conforme a disciplina legal e contratual da prestação; taxas são tributos que obedecem aos requisitos constitucionais e tributários. Não existe uma regra segundo a qual todo serviço público é gratuito ou necessariamente financiado por tarifa."
+      ]
+    },
+    {
+      "title": "4. Serviço adequado e interrupções",
+      "paras": [
+        "A Lei 8.987/1995 exige que a concessionária ou permissionária satisfaça as necessidades dos usuários com regularidade, continuidade, segurança, eficiência, atualização tecnológica, generalidade, cortesia e modicidade tarifária. A atualidade envolve não só modernização, mas conservação, melhoria e expansão da estrutura de atendimento.",
+        "A continuidade não significa impossibilidade absoluta de interrupção. O art. 6º admite interrupção em emergência ou, após aviso prévio, por razões técnicas ou de segurança e por inadimplemento do usuário, considerado o interesse coletivo. É indispensável observar também as normas específicas do setor.",
+        "Quando a interrupção decorre de inadimplemento, a lei impede que seu início ocorra em sexta-feira, sábado, domingo, feriado ou véspera de feriado. Essa restrição não deve ser confundida com a disciplina de uma situação emergencial. O exercício das prerrogativas da prestadora permanece sujeito à legislação e ao controle."
+      ]
+    },
+    {
+      "title": "5. Fiscalização e direitos dos usuários",
+      "paras": [
+        "A delegação não elimina o dever de fiscalização do poder concedente. A Lei 8.987/1995 prevê controle sobre a qualidade da prestação e cooperação dos usuários. O contrato estabelece parâmetros de desempenho, obrigações e condições tarifárias, sob as regras aplicáveis.",
+        "O usuário tem direito a atendimento adequado e a informações necessárias à defesa de seus interesses. Também pode comunicar irregularidades e deve colaborar para a conservação dos bens pelos quais recebe o serviço. A prestação por empresa privada não afasta os mecanismos de controle público.",
+        "O poder concedente pode intervir na concessão para assegurar a prestação adequada e o cumprimento das obrigações legais e contratuais. Conforme os arts. 32 e 33, a intervenção ocorre por decreto com indicação do interventor, prazo, objetivos e limites, seguida de procedimento administrativo em até 30 dias, assegurada defesa. O procedimento deve terminar em até 180 dias, sob pena de invalidade da intervenção."
+      ]
+    },
+    {
+      "title": "6. Extinção da concessão e reversão",
+      "paras": [
+        "A concessão pode terminar pelo advento do termo contratual, encampação, caducidade, rescisão, anulação e pelas hipóteses relativas à extinção ou falência da concessionária descritas no art. 35. Cada forma possui pressupostos próprios; o nome utilizado pelo administrador não substitui a causa jurídica.",
+        "Encampação é a retomada antecipada por interesse público, mediante lei autorizativa específica e pagamento prévio da indenização cabível. A caducidade decorre de inadimplemento da concessionária, observadas a oportunidade de corrigir falhas, a apuração administrativa e a ampla defesa. A indenização na caducidade, quando devida, não precisa ser paga previamente à sua declaração.",
+        "A rescisão por iniciativa da concessionária, fundada em descumprimento contratual do concedente, exige ação judicial própria, sem paralisação até o trânsito em julgado. Extinta a concessão, os bens reversíveis previstos no edital e contrato retornam ao poder concedente, que assume a prestação. Nem todo bem privado da concessionária é automaticamente reversível."
+      ]
+    }
+  ],
+  "recall": [
+    "Permissão de serviço público dispensa licitação?",
+    "Como se formaliza a permissão?",
+    "Em quais dias não pode começar interrupção por inadimplemento?",
+    "A concessionária pode parar o serviço enquanto tramita ação de rescisão?",
+    "Todos os bens da concessionária revertem?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "Lei 8.987/1995 — concessões e permissões",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:12"]=[
+  [
+    "O que distingue titularidade e execução?",
+    "A titularidade permanece com o ente competente; a execução pode ser delegada conforme a lei."
+  ],
+  [
+    "Quem pode receber concessão e permissão?",
+    "Concessão: pessoa jurídica ou consórcio de empresas. Permissão: pessoa física ou jurídica."
+  ],
+  [
+    "Qual diferença entre tarifa e taxa?",
+    "Tarifa é preço sujeito ao regime do serviço; taxa é tributo."
+  ],
+  [
+    "A continuidade impede toda interrupção?",
+    "Não. A lei admite emergência e hipóteses legais após aviso, observadas as regras setoriais."
+  ],
+  [
+    "Qual prazo para instaurar o procedimento após intervenção?",
+    "Até 30 dias; conclusão em até 180 dias."
+  ],
+  [
+    "O que distingue encampação e caducidade?",
+    "Encampação: interesse público, lei específica e indenização prévia. Caducidade: inadimplemento da concessionária e processo com defesa."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:12"]=[
+  "Não. A Constituição e a Lei 8.987/1995 exigem licitação.",
+  "Contrato de adesão, art. 40.",
+  "Sexta, sábado, domingo, feriado ou véspera de feriado.",
+  "Não, até decisão judicial transitada em julgado, art. 39.",
+  "Não. A reversão alcança os bens, direitos e privilégios definidos pelo edital e contrato."
+];
+LAW_NOTES["adm:12"]=[
+  {
+    "id": "adm-12-note-0",
+    "chapter": 0,
+    "article": "CF, arts. 30, V, e 175",
+    "title": "Titularidade",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "O Município organiza os serviços de interesse local, inclusive transporte coletivo.",
+    "trap": "Delegar execução não transfere titularidade."
+  },
+  {
+    "id": "adm-12-note-1",
+    "chapter": 1,
+    "article": "Lei 8.987/1995, arts. 2º, 4º e 40",
+    "title": "Concessão e permissão",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+    "comment": "Ambas exigem licitação e formalização contratual; diferem nos destinatários e regime.",
+    "trap": "Autorização tem disciplina setorial."
+  },
+  {
+    "id": "adm-12-note-2",
+    "chapter": 2,
+    "article": "CF, arts. 145, II, e 175",
+    "title": "Remuneração",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Taxa é tributo; tarifa tem regime de preço do serviço.",
+    "trap": "Não confundir usuário identificável com gratuidade obrigatória."
+  },
+  {
+    "id": "adm-12-note-3",
+    "chapter": 3,
+    "article": "Lei 8.987/1995, art. 6º",
+    "title": "Continuidade",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+    "comment": "Interrupções legais não equivalem necessariamente a descontinuidade ilícita.",
+    "trap": "Observar aviso e limites de calendário para inadimplemento."
+  },
+  {
+    "id": "adm-12-note-4",
+    "chapter": 4,
+    "article": "Lei 8.987/1995, arts. 3º, 7º, 32 e 33",
+    "title": "Controle",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+    "comment": "Intervenção exige decreto e procedimento com defesa.",
+    "trap": "Intervenção não significa extinção automática."
+  },
+  {
+    "id": "adm-12-note-5",
+    "chapter": 5,
+    "article": "Lei 8.987/1995, arts. 35 a 39",
+    "title": "Extinção",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+    "comment": "Encampação, caducidade e rescisão possuem causas e procedimentos distintos.",
+    "trap": "Não confundir retomada por interesse público com inadimplemento."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Segundo a Lei 8.987/1995, a concessão de serviço público pode ser atribuída mediante licitação a:",
+    "options": [
+      "Qualquer pessoa física, por prazo indeterminado.",
+      "Pessoa jurídica ou consórcio de empresas, por prazo determinado e por sua conta e risco.",
+      "Exclusivamente autarquia do ente titular.",
+      "Pessoa física, necessariamente por contrato precário.",
+      "Empresa escolhida livremente, sem licitação."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Pessoa física não é destinatária da concessão nessa definição.",
+      "Correta. Art. 2º, II.",
+      "A lei admite outras pessoas jurídicas e consórcios.",
+      "A descrição aproxima-se da permissão, não da concessão.",
+      "A licitação é exigida."
+    ],
+    "source": "Lei 8.987/1995, art. 2º, II."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 40 da Lei 8.987/1995, a permissão de serviço público é formalizada por:",
+    "options": [
+      "Decreto sem procedimento licitatório.",
+      "Contrato de trabalho.",
+      "Contrato de adesão, observadas precariedade e revogabilidade unilateral.",
+      "Ato judicial constitutivo.",
+      "Instrumento de doação."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A permissão exige licitação e contrato.",
+      "Não há vínculo de emprego.",
+      "Correta. Art. 40.",
+      "Não se exige decisão judicial constitutiva.",
+      "Não transfere propriedade por doação."
+    ],
+    "source": "Lei 8.987/1995, art. 40."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à continuidade do serviço, a Lei 8.987/1995 admite, observados os requisitos legais, interrupção:",
+    "options": [
+      "Em qualquer dia por inadimplemento, independentemente de aviso.",
+      "Por mera conveniência do prestador, sem motivo.",
+      "Somente por decisão judicial.",
+      "Em emergência ou, após aviso, nas hipóteses técnicas, de segurança ou inadimplemento consideradas pela lei.",
+      "Exclusivamente quando o usuário solicitar."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Há exigências de aviso e restrições de dias.",
+      "Não há liberdade irrestrita.",
+      "A lei prevê hipóteses administrativas.",
+      "Correta. Art. 6º, §§ 3º e 4º.",
+      "Não se limita a pedido do usuário."
+    ],
+    "source": "Lei 8.987/1995, art. 6º."
+  },
+  {
+    "mode": "lei",
+    "q": "O procedimento administrativo instaurado após a declaração de intervenção na concessão deve ser concluído, sob pena de invalidade da intervenção, em até:",
+    "options": [
+      "30 dias.",
+      "60 dias.",
+      "90 dias.",
+      "120 dias.",
+      "180 dias."
+    ],
+    "correct": 4,
+    "explanations": [
+      "30 dias é prazo de instauração.",
+      "Não corresponde ao limite.",
+      "Não é o prazo legal.",
+      "Não é o prazo do § 2º.",
+      "Correta. Art. 33, § 2º."
+    ],
+    "source": "Lei 8.987/1995, art. 33."
+  },
+  {
+    "mode": "lei",
+    "q": "A encampação da concessão caracteriza-se pela retomada antecipada do serviço:",
+    "options": [
+      "Por interesse público, mediante lei autorizativa específica e prévio pagamento da indenização cabível.",
+      "Por inadimplemento do usuário, sem procedimento.",
+      "Por falta contratual da concessionária, exclusivamente.",
+      "Por vontade da concessionária sem decisão judicial.",
+      "Pela chegada do termo contratual, necessariamente."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 37.",
+      "Não é causa de encampação.",
+      "Trata-se de hipótese de caducidade.",
+      "Rescisão por iniciativa da concessionária possui regime próprio.",
+      "O término regular é forma distinta."
+    ],
+    "source": "Lei 8.987/1995, art. 37."
+  },
+  {
+    "mode": "caso",
+    "q": "O Município delega a operação do transporte coletivo a uma concessionária. O gestor afirma que a titularidade constitucional do serviço passa a pertencer à empresa durante o contrato. Qual conclusão?",
+    "options": [
+      "A titularidade permanece com o Município; a execução é delegada.",
+      "A empresa passa a ser ente federativo.",
+      "O contrato extingue o dever de fiscalização municipal.",
+      "A empresa ingressa automaticamente na Administração direta.",
+      "O serviço deixa necessariamente de ser público."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A delegação alcança execução.",
+      "Não cria ente político.",
+      "O poder concedente continua fiscalizando.",
+      "Concessionária privada não é órgão.",
+      "A natureza pública permanece."
+    ],
+    "source": "CF, arts. 30, V, e 175; Lei 8.987/1995, art. 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma prestadora pretende iniciar, na sexta-feira, interrupção por inadimplemento de usuário já avisado, sem emergência. Segundo o regime geral do art. 6º, a medida:",
+    "options": [
+      "É válida porque houve aviso.",
+      "Não pode ter início nesse dia.",
+      "É obrigatória em qualquer sexta-feira.",
+      "É válida se a tarifa estiver vencida há mais de um dia.",
+      "É vedada permanentemente em qualquer dia."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O aviso não afasta a restrição legal de calendário.",
+      "Correta. O § 4º impede início na sexta-feira.",
+      "A norma estabelece proibição, não obrigação.",
+      "O vencimento não afasta a restrição.",
+      "A lei não proíbe toda interrupção."
+    ],
+    "source": "Lei 8.987/1995, art. 6º, § 4º."
+  },
+  {
+    "mode": "caso",
+    "q": "Concessionária presta serviço de forma inadequada e descumpre reiteradamente cláusulas contratuais. Após comunicação das falhas, oportunidade de correção e processo com defesa, verifica-se inadimplemento suficiente para extinguir a concessão. Qual instituto corresponde à situação?",
+    "options": [
+      "Encampação exclusivamente.",
+      "Advento do termo.",
+      "Caducidade.",
+      "Desafetação.",
+      "Convalidação."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Encampação decorre de interesse público, não dessa falta contratual.",
+      "Não se narra fim do prazo.",
+      "Correta. Art. 38.",
+      "É instituto relativo à destinação de bens.",
+      "Não se trata de saneamento de vício."
+    ],
+    "source": "Lei 8.987/1995, art. 38."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma concessionária ajuíza ação para rescindir contrato por descumprimento do poder concedente. Enquanto não há decisão transitada em julgado, decide unilateralmente paralisar o serviço. A conduta:",
+    "options": [
+      "É obrigatória para assegurar indenização.",
+      "É autorizada pelo simples ajuizamento.",
+      "É permitida pela natureza privada da empresa.",
+      "Contraria o art. 39, parágrafo único.",
+      "Converte automaticamente a rescisão em encampação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A lei exige continuidade nessa hipótese.",
+      "A ação não autoriza paralisação.",
+      "O regime do serviço impõe deveres.",
+      "Correta. O serviço não pode ser interrompido nessa hipótese antes do trânsito em julgado.",
+      "Os institutos têm fundamentos distintos."
+    ],
+    "source": "Lei 8.987/1995, art. 39."
+  },
+  {
+    "mode": "caso",
+    "q": "Encerrado regularmente um contrato de concessão, o poder concedente pretende incorporar todos os bens privados da prestadora, inclusive aqueles sem vinculação à concessão nem previsão de reversibilidade. Qual análise é adequada?",
+    "options": [
+      "Todo patrimônio privado reverte automaticamente.",
+      "A reversão nunca alcança instalações.",
+      "A extinção transfere a propriedade da empresa inteira.",
+      "O Município não pode assumir o serviço.",
+      "A reversão alcança os bens e direitos reversíveis definidos no edital e no contrato."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não existe reversão geral do patrimônio privado.",
+      "Instalações reversíveis podem ser utilizadas.",
+      "A empresa não é incorporada automaticamente.",
+      "A lei prevê assunção do serviço.",
+      "Correta. Art. 35, §§ 1º a 3º."
+    ],
+    "source": "Lei 8.987/1995, art. 35."
+  }
+]){const q=qa('adm',"Serviços públicos: prestação, delegação e continuidade",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:12";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["adm:13"]={
+  "id": "adm:13",
+  "title": "Bens públicos: classificação, proteção e utilização",
+  "subtitle": "Código Civil, arts. 98 a 103 · afetação, desafetação, alienação e uso particular",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as categorias de bens públicos, compreender seu regime de proteção e identificar os requisitos para uso privativo, desafetação e alienação.",
+  "chapters": [
+    {
+      "title": "1. Conceito e titularidade dos bens públicos",
+      "paras": [
+        "O art. 98 do Código Civil considera públicos os bens do domínio nacional pertencentes às pessoas jurídicas de direito público interno. A titularidade é o critério básico dessa definição. Um imóvel municipal, uma viatura de autarquia e um edifício da União são exemplos.",
+        "Os bens pertencentes a entidades de direito privado da Administração indireta são, em regra, bens particulares segundo a classificação civil. Contudo, aqueles diretamente vinculados à prestação de serviços públicos podem receber proteção especial, conforme o regime aplicável. Não se deve afirmar que todo patrimônio de empresa estatal tem necessariamente o mesmo regime dos bens de uma autarquia.",
+        "A Constituição identifica bens da União e dos Estados nos arts. 20 e 26. A identificação de um bem como público não resolve, sozinha, qual ente é proprietário ou qual autoridade pode autorizar seu uso. A competência depende da titularidade e da legislação pertinente."
+      ]
+    },
+    {
+      "title": "2. Uso comum, uso especial e bens dominicais",
+      "paras": [
+        "Os bens de uso comum do povo destinam-se à utilização coletiva, como ruas e praças. O uso ordinário ocorre conforme sua destinação, respeitando regras gerais de segurança e conservação. Uma praça aberta à população permanece de uso comum mesmo quando a Administração estabelece horário de funcionamento.",
+        "Os bens de uso especial estão destinados a serviço ou estabelecimento público, como escola municipal, unidade administrativa ou sede de guarda municipal. A restrição de acesso a determinadas dependências não modifica sua natureza pública nem sua destinação.",
+        "Os dominicais integram o patrimônio disponível das pessoas jurídicas de direito público, sem destinação imediata ao uso coletivo ou a um serviço específico. A expressão disponível significa possibilidade jurídica de alienação conforme a lei, e não liberdade absoluta de dispor. Um terreno municipal sem destinação pública específica pode enquadrar-se nessa categoria."
+      ]
+    },
+    {
+      "title": "3. Afetação e desafetação",
+      "paras": [
+        "Afetação corresponde à destinação de um bem a uma finalidade pública, como utilização de terreno municipal para construir uma escola. Desafetação retira essa destinação, permitindo, conforme o regime jurídico, sua passagem à categoria dominical. A doutrina utiliza esses termos para explicar mudanças na destinação do patrimônio.",
+        "O art. 100 do Código Civil impede a alienação de bens de uso comum e de uso especial enquanto mantiverem essa classificação. A desafetação, quando juridicamente válida, pode remover esse impedimento, mas não equivale à venda do imóvel. A alienação exige procedimento próprio.",
+        "O abandono físico ou a interrupção temporária de um serviço não bastam, em qualquer situação, para concluir que houve desafetação. Deve-se verificar a destinação jurídica e as exigências da legislação do ente competente, inclusive eventual necessidade de autorização legislativa."
+      ]
+    },
+    {
+      "title": "4. Imprescritibilidade, impenhorabilidade e alienabilidade",
+      "paras": [
+        "A imprescritibilidade impede a aquisição de bens públicos por usucapião. O art. 102 do Código Civil não distingue categorias, e os arts. 183, § 3º, e 191, parágrafo único, da Constituição vedam usucapião de imóveis públicos. Assim, um terreno dominical não deixa de ser imprescritível porque não está afetado a serviço público.",
+        "A impenhorabilidade decorre do regime patrimonial e de execução contra a Fazenda Pública. Em vez da expropriação comum de bens públicos, os pagamentos judiciais seguem, quando aplicável, o sistema de precatórios e requisições de pequeno valor do art. 100 da Constituição. A proteção não significa que o Estado esteja dispensado de pagar suas dívidas.",
+        "A inalienabilidade é relativa à destinação do bem. Bens de uso comum e especial não podem ser alienados enquanto conservarem essa condição; bens dominicais podem ser alienados observadas as exigências legais. Não se deve confundir alienabilidade com possibilidade de usucapião ou penhora."
+      ]
+    },
+    {
+      "title": "5. Alienação e requisitos legais",
+      "paras": [
+        "Alienação é a transferência de titularidade do bem. A Lei 14.133/2021, art. 76, condiciona a alienação no seu âmbito de aplicação à justificativa do interesse público e à avaliação prévia. Para imóveis, exige, como regra, autorização legislativa e licitação por leilão, ressalvadas as exceções expressas.",
+        "Os imóveis adquiridos em procedimentos judiciais ou por dação em pagamento seguem a disciplina especial do § 1º, que dispensa autorização legislativa e mantém avaliação prévia e leilão. Para bens móveis, a regra também é leilão, com hipóteses legais de dispensa. Não se pode generalizar as exceções de um caso a todos os demais.",
+        "Exemplo: a venda de terreno municipal sem destinação especial não pode ser decidida apenas pelo interesse pessoal de um gestor. É necessário verificar o domínio, a classificação, a justificativa pública, a avaliação, a autorização quando exigida e o procedimento de alienação. O patrimônio continua protegido até a conclusão regular da transferência."
+      ]
+    },
+    {
+      "title": "6. Uso comum e uso privativo por particulares",
+      "paras": [
+        "O art. 103 do Código Civil admite uso comum gratuito ou remunerado, conforme previsão legal da entidade responsável. A gratuidade não é elemento indispensável da classificação de uso comum. A cobrança, quando existente, deve possuir fundamento jurídico.",
+        "Na classificação administrativa usual, a autorização de uso é ato unilateral geralmente precário; a permissão de uso também possui natureza tipicamente precária, enquanto a concessão de uso é formalizada contratualmente e costuma oferecer maior estabilidade jurídica ao uso privativo. As condições concretas dependem das normas aplicáveis e da finalidade do bem.",
+        "A concessão de direito real de uso possui regime distinto, constituindo direito real nas condições legais. A autorização de ocupação de espaço público por particular, qualquer que seja o instrumento, não transfere automaticamente propriedade. O agente de fiscalização deve verificar a existência de título válido e suas condições, observando competência e procedimento antes de qualquer medida."
+      ]
+    }
+  ],
+  "recall": [
+    "Uma escola municipal em funcionamento é bem de qual categoria?",
+    "Uma praça pública aberta à população é bem de qual categoria?",
+    "Quando bens de uso comum e especial são inalienáveis?",
+    "O uso comum é necessariamente gratuito?",
+    "Qual diferença entre concessão de uso e alienação?"
+  ],
+  "sources": [
+    {
+      "label": "Código Civil — arts. 98 a 103",
+      "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+      "label": "Constituição Federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "Lei 14.133/2021 — art. 76",
+      "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:13"]=[
+  [
+    "Qual critério básico do art. 98 do Código Civil?",
+    "Titularidade por pessoa jurídica de direito público interno."
+  ],
+  [
+    "Quais categorias o art. 99 estabelece?",
+    "Uso comum do povo, uso especial e dominicais."
+  ],
+  [
+    "Desafetação equivale à alienação?",
+    "Não. Retira a destinação pública; eventual alienação segue procedimento próprio."
+  ],
+  [
+    "Bens dominicais podem ser adquiridos por usucapião?",
+    "Não. A vedação abrange todas as categorias de bens públicos."
+  ],
+  [
+    "Qual modalidade licitatória geral para alienação de imóveis no art. 76?",
+    "Leilão, observadas as exceções legais."
+  ],
+  [
+    "Uso privativo por particular transfere automaticamente a propriedade?",
+    "Não. Depende do título e regime jurídico, sem transferência automática do domínio."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:13"]=[
+  "Uso especial.",
+  "Uso comum do povo.",
+  "Enquanto conservarem sua qualificação, art. 100.",
+  "Não. Pode ser gratuito ou retribuído conforme previsão legal, art. 103.",
+  "Concessão atribui uso nas condições do título; alienação transfere titularidade."
+];
+LAW_NOTES["adm:13"]=[
+  {
+    "id": "adm-13-note-0",
+    "chapter": 0,
+    "article": "CC, art. 98",
+    "title": "Titularidade",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "comment": "A definição civil se baseia na pessoa jurídica proprietária.",
+    "trap": "Distinguir bens de estatais e bens de pessoas de direito público."
+  },
+  {
+    "id": "adm-13-note-1",
+    "chapter": 1,
+    "article": "CC, art. 99",
+    "title": "Categorias",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "comment": "Uso comum, especial e dominical distinguem-se pela destinação.",
+    "trap": "Dominical continua sendo bem público."
+  },
+  {
+    "id": "adm-13-note-2",
+    "chapter": 2,
+    "article": "CC, arts. 100 e 101",
+    "title": "Destinação",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "comment": "Alienação de bem afetado exige observar sua destinação e o regime legal.",
+    "trap": "Desafetação não é venda."
+  },
+  {
+    "id": "adm-13-note-3",
+    "chapter": 3,
+    "article": "CC, art. 102; CF, arts. 100, 183 e 191",
+    "title": "Proteção patrimonial",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "comment": "Usucapião é vedada; a execução contra Fazenda segue regime constitucional.",
+    "trap": "Alienabilidade não elimina imprescritibilidade."
+  },
+  {
+    "id": "adm-13-note-4",
+    "chapter": 4,
+    "article": "Lei 14.133/2021, art. 76",
+    "title": "Alienação",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+    "comment": "Interesse público justificado, avaliação e demais requisitos conforme o bem.",
+    "trap": "Exceções legais não autorizam dispensa geral."
+  },
+  {
+    "id": "adm-13-note-5",
+    "chapter": 5,
+    "article": "CC, art. 103",
+    "title": "Uso dos bens",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "comment": "Uso comum pode ser gratuito ou retribuído; uso privativo segue o título aplicável.",
+    "trap": "Permissão de uso não é permissão de serviço público."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 99 do Código Civil, são bens públicos de uso especial:",
+    "options": [
+      "Todos os bens pertencentes a particulares contratados.",
+      "Edifícios e terrenos destinados a serviços ou estabelecimentos administrativos.",
+      "Apenas terrenos sem destinação pública.",
+      "Exclusivamente ruas e praças.",
+      "Somente bens móveis de empresas privadas."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O contrato não altera automaticamente a titularidade.",
+      "Correta. Art. 99, II.",
+      "A descrição corresponde em regra a dominicais.",
+      "Ruas e praças exemplificam uso comum.",
+      "Não é o critério legal."
+    ],
+    "source": "CC, art. 99, II."
+  },
+  {
+    "mode": "lei",
+    "q": "A alienação dos bens dominicais, segundo o art. 101 do Código Civil:",
+    "options": [
+      "É vedada em qualquer circunstância.",
+      "É livre, independentemente da lei.",
+      "É possível, observadas as exigências legais.",
+      "Depende apenas da vontade do ocupante.",
+      "Produz usucapião automaticamente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O art. 101 admite alienação.",
+      "Existem requisitos legais.",
+      "Correta. Regra expressa.",
+      "O ocupante não dispõe do bem público.",
+      "Alienação e usucapião são distintas."
+    ],
+    "source": "CC, art. 101."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos dos arts. 100 a 102 do Código Civil, assinale a alternativa correta.",
+    "options": [
+      "Bens dominicais admitem usucapião.",
+      "Bens de uso especial são livremente alienáveis enquanto afetados.",
+      "Somente bens de uso comum são imprescritíveis.",
+      "Bens públicos não estão sujeitos a usucapião, independentemente da categoria.",
+      "A desafetação transforma automaticamente bem público em particular."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A vedação alcança dominicais.",
+      "O art. 100 impede alienação enquanto qualificados.",
+      "A vedação é geral.",
+      "Correta. Art. 102.",
+      "A titularidade pública pode permanecer."
+    ],
+    "source": "CC, arts. 100 a 102."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 103 do Código Civil, o uso comum dos bens públicos:",
+    "options": [
+      "Deve ser sempre gratuito.",
+      "Deve ser sempre remunerado.",
+      "Depende sempre de concessão contratual individual.",
+      "Não admite disciplina pelo ente responsável.",
+      "Pode ser gratuito ou retribuído, conforme estabelecido legalmente."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A lei admite remuneração.",
+      "Também admite gratuidade.",
+      "Uso comum não exige título individual em todo caso.",
+      "A lei prevê disciplina da entidade.",
+      "Correta. Art. 103."
+    ],
+    "source": "CC, art. 103."
+  },
+  {
+    "mode": "lei",
+    "q": "No regime do art. 76 da Lei 14.133/2021, a alienação de imóvel público exige, como regra geral e ressalvadas as hipóteses legais:",
+    "options": [
+      "Interesse público justificado, avaliação, autorização legislativa e licitação por leilão.",
+      "Somente avaliação informal.",
+      "Licitação por pregão em qualquer caso.",
+      "Apenas concordância do ocupante.",
+      "Ausência de interesse público demonstrado."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Caput e inciso I.",
+      "Avaliação é requisito, mas não único.",
+      "A modalidade indicada é leilão.",
+      "O ocupante não substitui a autoridade.",
+      "A justificativa é exigida."
+    ],
+    "source": "Lei 14.133/2021, art. 76."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma escola pública municipal permanece destinada ao ensino, embora esteja fechada durante as férias. Para fins de classificação civil, o imóvel é:",
+    "options": [
+      "Bem de uso especial.",
+      "Bem dominical necessariamente.",
+      "Bem particular do diretor.",
+      "Bem de uso comum por não funcionar diariamente.",
+      "Bem sem titularidade."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A destinação institucional permanece.",
+      "O fechamento temporário não demonstra desafetação.",
+      "O Município é titular.",
+      "A destinação é serviço específico.",
+      "O bem possui titularidade."
+    ],
+    "source": "CC, art. 99, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Particular ocupa durante décadas terreno dominical municipal, alegando posse prolongada e ausência de serviço no local. Pretende adquirir o domínio por usucapião. Qual conclusão?",
+    "options": [
+      "Adquire automaticamente após cinco anos.",
+      "A pretensão encontra vedação legal e constitucional, pois o imóvel é público.",
+      "A categoria dominical elimina imprescritibilidade.",
+      "A falta de uso transforma o terreno em particular.",
+      "O Município deve transferir o imóvel sem procedimento."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O prazo não supera a vedação.",
+      "Correta. CC, art. 102 e CF, arts. 183 e 191.",
+      "Dominicais também são imprescritíveis.",
+      "Ausência de afetação não muda titularidade.",
+      "Não há transferência automática."
+    ],
+    "source": "CC, art. 102; CF, art. 183, § 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um Município retira validamente a destinação de imóvel anteriormente utilizado por repartição, sem transferir seu domínio. Qual instituto descreve a retirada da destinação?",
+    "options": [
+      "Penhora.",
+      "Usucapião.",
+      "Desafetação.",
+      "Encampação.",
+      "Alienação já concluída."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não se trata de execução patrimonial.",
+      "Não há aquisição por posse.",
+      "Correta. A destinação é retirada.",
+      "Encampação refere-se a serviço concedido.",
+      "A titularidade permanece."
+    ],
+    "source": "CC, arts. 99 a 101; doutrina sobre afetação."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma Administração pretende vender praça ainda destinada ao uso coletivo, afirmando que a simples avaliação do valor permite aliená-la imediatamente. Qual análise?",
+    "options": [
+      "Avaliação basta para vender qualquer bem.",
+      "A praça é sempre dominical.",
+      "A venda não exige interesse público.",
+      "Enquanto mantiver a qualificação de uso comum, a praça é inalienável.",
+      "O uso coletivo produz usucapião pelo Município."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Há outros requisitos e limites de destinação.",
+      "É bem de uso comum.",
+      "Interesse público deve ser justificado.",
+      "Correta. Art. 100 do CC.",
+      "O Município já é titular no caso."
+    ],
+    "source": "CC, art. 100; Lei 14.133/2021, art. 76."
+  },
+  {
+    "mode": "caso",
+    "q": "Um particular recebe permissão válida para utilizar espaço público em condições delimitadas e afirma que se tornou proprietário do local. Qual conclusão?",
+    "options": [
+      "A permissão transfere automaticamente o domínio.",
+      "A permissão transforma o bem em particular por decurso de um mês.",
+      "O título equivale necessariamente a escritura de compra e venda.",
+      "O Município perde a competência de fiscalizar o uso.",
+      "A permissão de uso não implica, por si só, transferência de propriedade."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Uso e domínio são distintos.",
+      "Não há transformação automática.",
+      "Permissão não é alienação.",
+      "A Administração mantém controle nos limites legais.",
+      "Correta. O título disciplina o uso, não aliena automaticamente o bem."
+    ],
+    "source": "Doutrina sobre uso privativo; CC, arts. 98 a 103."
+  }
+]){const q=qa('adm',"Bens públicos: classificação, proteção e utilização",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:13";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
