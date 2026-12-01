@@ -5410,3 +5410,761 @@ for(const item of [
 LESSONS['ctb:0'].chapters[3].paras.push("O Anexo I do CTB distingue operação de trânsito, fiscalização e policiamento ostensivo de trânsito. Operar envolve acompanhar tecnicamente a circulação e as condições de parada e estacionamento para reduzir obstáculos e orientar usuários. Fiscalizar consiste em controlar o cumprimento das normas no exercício da competência administrativa. O policiamento ostensivo de trânsito é atribuído às Polícias Militares na definição legal; o patrulhamento ostensivo é exercido pela PRF. Uma ação de orientação diante de veículo imobilizado pode ser operação de trânsito sem necessariamente envolver autuação. Essas funções se relacionam, mas não são equivalentes, e devem respeitar as atribuições de cada órgão.");
 LESSONS['ctb:0'].sources.push({label:"Câmara dos Deputados — Lei 14.599/2023, definições do Anexo I do CTB",url:"https://www2.camara.leg.br/legin/fed/lei/2023/lei-14599-19-junho-2023-794340-normaatualizada-pl.html"});
 LAW_NOTES['ctb:0'].push({"id":"ctb-0-operacao-anexo","chapter":3,"article":"CTB · Anexo I","title":"Operação, fiscalização e policiamento","source":"Câmara dos Deputados — Lei 14.599/2023","url":"https://www2.camara.leg.br/legin/fed/lei/2023/lei-14599-19-junho-2023-794340-normaatualizada-pl.html","comment":"A operação organiza a circulação; a fiscalização controla a observância das normas; o policiamento ostensivo de trânsito e o patrulhamento possuem atribuições próprias.","trap":"Não tratar toda ação de orientação como autuação, nem equiparar automaticamente funções de órgãos distintos."});
+
+/* V27 — atos administrativos e autotutela. Legislação federal e jurisprudência do STF; classificações doutrinárias identificadas. */
+LESSONS["adm:2"]={
+  "id": "adm:2",
+  "title": "Atos administrativos: elementos, atributos e classificação",
+  "subtitle": "Competência, finalidade, forma, motivo, objeto, vinculação e discricionariedade",
+  "minutes": 70,
+  "updated": "01/12/2026",
+  "objective": "Identificar os elementos de validade e os atributos dos atos administrativos, distinguir as principais classificações e aplicar esses conceitos à atuação dos agentes públicos.",
+  "chapters": [
+    {
+      "title": "1. Conceito e distinções fundamentais",
+      "paras": [
+        "A Administração Pública manifesta suas decisões por diferentes instrumentos. Na classificação doutrinária usual, o ato administrativo é uma manifestação unilateral de vontade praticada pela Administração ou por quem exerça função administrativa, submetida ao regime de direito público e destinada a produzir efeitos jurídicos. A concessão de uma licença e a imposição de uma multa são exemplos.",
+        "Nem toda atuação material da Administração constitui ato administrativo em sentido estrito. A decisão de interditar um estabelecimento produz efeito jurídico; a instalação da barreira que executa essa decisão é atividade material. Contratos administrativos, por sua vez, envolvem acordo de vontades e possuem regime próprio.",
+        "A expressão atos da Administração é mais ampla: abrange também manifestações regidas predominantemente pelo direito privado, atos materiais e outros comportamentos. Para identificar um ato administrativo, observe a função exercida, o regime jurídico e o efeito pretendido, e não apenas a identidade de quem o pratica."
+      ]
+    },
+    {
+      "title": "2. Elementos de validade: competência, finalidade, forma, motivo e objeto",
+      "paras": [
+        "A doutrina costuma identificar cinco elementos do ato administrativo a partir dos vícios descritos no art. 2º da Lei nº 4.717/1965. A competência indica quem pode praticar o ato; a finalidade corresponde ao resultado público previsto na norma; e a forma é o modo pelo qual a decisão se exterioriza. Esses três elementos não se tornam livres escolhas do agente simplesmente porque o ato contém margem de discricionariedade.",
+        "O motivo corresponde aos pressupostos de fato e de direito que fundamentam a decisão. O objeto é seu conteúdo ou efeito jurídico imediato. Em uma multa, a ocorrência da conduta proibida e a norma aplicável constituem o motivo; a imposição da sanção constitui o objeto. A proteção do interesse tutelado pela norma é a finalidade.",
+        "A forma escrita é a regra do processo administrativo federal, mas nem sempre existe exigência de uma forma solene específica. O art. 22 da Lei nº 9.784/1999 admite liberdade de forma quando a lei não exigir determinada formalidade. Uma ordem de parada dada por gesto de agente competente pode produzir efeito jurídico sem documento escrito naquele momento, conforme a legislação de trânsito."
+      ]
+    },
+    {
+      "title": "3. Competência, delegação e avocação",
+      "paras": [
+        "A competência decorre do ordenamento jurídico. Na Administração Federal, o art. 11 da Lei nº 9.784/1999 estabelece seu caráter irrenunciável, admitindo delegação e avocação nas hipóteses legais. Delegar não significa abandonar definitivamente a titularidade: transfere-se o exercício de parte das atribuições nos limites do ato de delegação.",
+        "O art. 12 admite delegação a órgão ou titular ainda que não exista subordinação hierárquica, se não houver impedimento legal e as circunstâncias justificarem a medida. O art. 13 impede delegar a edição de atos normativos, a decisão de recursos administrativos e matérias de competência exclusiva. A delegação e sua revogação devem ser publicadas oficialmente; a decisão praticada por delegação deve indicar essa condição.",
+        "A avocação é a assunção temporária de competência atribuída a órgão hierarquicamente inferior. Pelo art. 15, exige caráter excepcional e motivos relevantes devidamente justificados. Diferentemente da delegação, pressupõe vínculo hierárquico. As regras aqui descritas são da lei federal; procedimentos municipais devem respeitar seu regime próprio e os princípios constitucionais."
+      ]
+    },
+    {
+      "title": "4. Vinculação, discricionariedade e motivação",
+      "paras": [
+        "No ato vinculado, a norma determina a solução quando satisfeitos os pressupostos legais. Uma licença regularmente requerida, quando preenchidos todos os requisitos e não houver margem legal de escolha, deve ser concedida. No ato discricionário, a lei admite escolha entre soluções juridicamente legítimas, considerando conveniência e oportunidade.",
+        "Discricionariedade não significa liberdade para atuar fora da finalidade, dos limites de competência ou dos critérios de proporcionalidade. O mérito administrativo corresponde à avaliação de conveniência e oportunidade dentro da margem permitida pelo Direito. O Judiciário pode controlar a legalidade dessa atuação, inclusive o desvio de finalidade, sem substituir livremente uma escolha administrativa legítima por sua preferência.",
+        "Motivo não se confunde com motivação. O primeiro é a situação fática e jurídica que autoriza a decisão; a segunda é a exposição das razões. O art. 50 da Lei nº 9.784/1999 exige fundamentação em situações como sanções, recursos e decisões que afetem direitos. Pela teoria dos motivos determinantes, os fundamentos apresentados vinculam a validade do ato: a justificativa não pode repousar em fato inexistente ou falso."
+      ]
+    },
+    {
+      "title": "5. Atributos dos atos administrativos",
+      "paras": [
+        "A presunção de legitimidade indica que o ato é considerado conforme o Direito até demonstração em contrário; a presunção de veracidade refere-se aos fatos declarados pela Administração. Ambas são relativas. Um auto de infração pode fundamentar o processo administrativo, mas o interessado pode demonstrar erro de identificação, de enquadramento ou de constatação.",
+        "A imperatividade permite impor obrigações independentemente da concordância do destinatário. Não está presente em todos os atos: a emissão de uma certidão, por exemplo, não impõe uma obrigação nova ao requerente. A autoexecutoriedade permite, nas hipóteses legalmente autorizadas ou de urgência que a justifique, executar diretamente determinada providência sem prévia autorização judicial, respeitadas as garantias pertinentes.",
+        "A multa ilustra a diferença entre imposição e execução. A Administração pode aplicá-la unilateralmente, mas a cobrança forçada do patrimônio do devedor exige os instrumentos legais de cobrança, não uma apreensão arbitrária de bens. Parte da doutrina distingue exigibilidade, que utiliza meios indiretos de coerção, e executoriedade, que envolve execução material direta. A tipicidade, também destacada na doutrina, exige correspondência com as figuras e finalidades previstas no ordenamento."
+      ]
+    },
+    {
+      "title": "6. Classificação e aplicação prática",
+      "paras": [
+        "Quanto aos destinatários, atos gerais estabelecem disciplina aplicável a um conjunto indeterminado de pessoas, enquanto atos individuais se dirigem a pessoas ou situações determinadas. Quanto à formação, ato simples resulta da manifestação de um único órgão, ainda que colegiado; ato complexo depende da conjugação de manifestações de órgãos distintos; ato composto envolve ato principal e manifestação acessória de aprovação ou controle, conforme classificação doutrinária.",
+        "Quanto ao conteúdo, é comum distinguir atos normativos, ordinatórios, negociais, enunciativos e punitivos. Regulamentos disciplinam matérias nos limites legais; ordens de serviço organizam a atividade interna; licenças e autorizações permitem atividades sob condições próprias; certidões atestam fatos ou registros; sanções impõem consequências por infrações. As categorias doutrinárias podem variar, por isso o enunciado e a fonte indicada na questão merecem atenção.",
+        "Perfeição, validade e eficácia também são conceitos distintos. O ato perfeito completou sua formação; o válido respeita os requisitos jurídicos; o eficaz está apto a produzir seus efeitos. Um ato regularmente formado pode depender de publicação ou condição para produzir efeitos. Na prova, identifique primeiro qual elemento ou atributo está em discussão, evitando confundir defeito de validade com ausência temporária de eficácia."
+      ]
+    }
+  ],
+  "recall": [
+    "A presunção de legitimidade é absoluta?",
+    "Delegação federal exige hierarquia?",
+    "Avocação federal pode ser permanente?",
+    "O mérito administrativo impede controle judicial de legalidade?",
+    "Um ato simples pode emanar de órgão colegiado?"
+  ],
+  "sources": [
+    {
+      "label": "Lei 9.784/1999 — processo administrativo federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "label": "Lei 4.717/1965 — ação popular e vícios dos atos",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:2"]=[
+  [
+    "O que distingue ato administrativo de atividade material?",
+    "O ato produz efeitos jurídicos; a atividade material executa providências concretas."
+  ],
+  [
+    "Quais são os cinco elementos do ato?",
+    "Competência, finalidade, forma, motivo e objeto."
+  ],
+  [
+    "Quais matérias não podem ser delegadas pela Lei 9.784/1999?",
+    "Edição de atos normativos, decisão de recursos administrativos e competência exclusiva."
+  ],
+  [
+    "Motivo e motivação são sinônimos?",
+    "Não. Motivo é o pressuposto fático e jurídico; motivação é a exposição dos fundamentos."
+  ],
+  [
+    "A autoexecutoriedade permite executar qualquer multa por apreensão direta de bens?",
+    "Não. Cobrança forçada deve seguir os instrumentos legais; execução direta exige fundamento próprio."
+  ],
+  [
+    "Qual diferença entre ato perfeito, válido e eficaz?",
+    "Formação concluída; conformidade jurídica; aptidão para produzir efeitos, respectivamente."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:2"]=[
+  "Não. Admite prova em contrário.",
+  "Não necessariamente, conforme art. 12.",
+  "Não; é excepcional, temporária e motivada, art. 15.",
+  "Não. A discricionariedade está limitada pelo ordenamento.",
+  "Sim. O critério é o número de órgãos participantes da formação, não o número de pessoas."
+];
+LAW_NOTES["adm:2"]=[
+  {
+    "id": "adm-2-note-0",
+    "chapter": 0,
+    "article": "Conceito doutrinário",
+    "title": "Ato e atividade material",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "comment": "Ato em sentido estrito manifesta decisão jurídica unilateral sob regime público.",
+    "trap": "O fato de partir de órgão público não basta para caracterizá-lo."
+  },
+  {
+    "id": "adm-2-note-1",
+    "chapter": 1,
+    "article": "Lei 4.717/1965, art. 2º",
+    "title": "Elementos e vícios",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "comment": "Os vícios descritos no artigo fundamentam a classificação usual dos cinco elementos.",
+    "trap": "Motivo é fundamento; objeto é o efeito imediato."
+  },
+  {
+    "id": "adm-2-note-2",
+    "chapter": 2,
+    "article": "Lei 9.784/1999, arts. 11 a 15",
+    "title": "Competência",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Delegação e avocação têm requisitos distintos no regime federal.",
+    "trap": "Decidir recurso administrativo não é delegável."
+  },
+  {
+    "id": "adm-2-note-3",
+    "chapter": 3,
+    "article": "Lei 9.784/1999, arts. 2º e 50",
+    "title": "Motivação e limites",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "A fundamentação permite controle da decisão e de sua finalidade.",
+    "trap": "Mérito não se confunde com imunidade ao controle."
+  },
+  {
+    "id": "adm-2-note-4",
+    "chapter": 4,
+    "article": "Atributos — classificação doutrinária",
+    "title": "Prerrogativas e limites",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Presunções relativas, imperatividade e execução direta possuem alcance próprio.",
+    "trap": "Nem todo ato é imperativo ou autoexecutório."
+  },
+  {
+    "id": "adm-2-note-5",
+    "chapter": 5,
+    "article": "Lei 9.784/1999, art. 22",
+    "title": "Forma e classificação",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "A formalidade específica depende de previsão legal; classificação de formação é doutrinária.",
+    "trap": "Perfeição, validade e eficácia não são equivalentes."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos da Lei nº 9.784/1999, é vedada a delegação de:",
+    "options": [
+      "Competência não exclusiva de natureza operacional, em qualquer caso.",
+      "Decisão de recursos administrativos.",
+      "Atividade técnica atribuída a órgão sem subordinação, em qualquer caso.",
+      "Atribuição parcial admitida pela lei.",
+      "Atividade administrativa de instrução processual, necessariamente."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A vedação não alcança toda atividade operacional.",
+      "Correta. Art. 13, II.",
+      "O art. 12 admite delegação sem subordinação.",
+      "Delegação parcial pode ser admitida.",
+      "Não existe proibição genérica de instrução."
+    ],
+    "source": "Lei 9.784/1999, arts. 12 e 13."
+  },
+  {
+    "mode": "lei",
+    "q": "A avocação de competência, no regime da Lei nº 9.784/1999, deve ser:",
+    "options": [
+      "Permanente e imotivada.",
+      "Realizada entre particulares independentes.",
+      "Excepcional, temporária e justificada por motivos relevantes, quanto a órgão hierarquicamente inferior.",
+      "Obrigatória em qualquer procedimento recursal.",
+      "Realizada sem observar hierarquia."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O art. 15 exige temporalidade e justificativa.",
+      "A regra envolve órgãos administrativos.",
+      "Correta. São os requisitos do art. 15.",
+      "Não é regra de todo recurso.",
+      "Há exigência de hierarquia."
+    ],
+    "source": "Lei 9.784/1999, art. 15."
+  },
+  {
+    "mode": "lei",
+    "q": "A Lei nº 4.717/1965 caracteriza o desvio de finalidade quando:",
+    "options": [
+      "O resultado do ato viola regra relativa ao objeto, exclusivamente.",
+      "O agente não possui atribuição legal para praticar o ato, exclusivamente.",
+      "O ato carece de formalidade indispensável, exclusivamente.",
+      "O agente visa fim diverso daquele previsto, expressa ou implicitamente, na regra de competência.",
+      "O ato se torna inconveniente apenas depois de sua prática."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Descreve ilegalidade do objeto.",
+      "Descreve incompetência.",
+      "Descreve vício de forma.",
+      "Correta. Art. 2º, parágrafo único, e.",
+      "Inconveniência posterior não caracteriza necessariamente desvio."
+    ],
+    "source": "Lei 4.717/1965, art. 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a forma no processo administrativo federal, assinale a alternativa compatível com o art. 22 da Lei nº 9.784/1999.",
+    "options": [
+      "Todo ato exige escritura pública.",
+      "A forma é sempre irrelevante, mesmo quando prescrita em lei.",
+      "A autenticação em cartório é indispensável em qualquer hipótese.",
+      "Toda manifestação deve ser exclusivamente oral.",
+      "Os atos não dependem de forma determinada senão quando a lei expressamente a exigir."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há exigência geral de escritura.",
+      "A previsão legal precisa ser observada.",
+      "Não há exigência universal de cartório.",
+      "A forma escrita é prevista no § 1º.",
+      "Correta. Art. 22, caput."
+    ],
+    "source": "Lei 9.784/1999, art. 22."
+  },
+  {
+    "mode": "lei",
+    "q": "De acordo com o art. 50 da Lei nº 9.784/1999, devem ser motivados, com indicação dos fatos e fundamentos jurídicos, os atos que:",
+    "options": [
+      "Imponham ou agravem deveres, encargos ou sanções.",
+      "Sejam praticados por particulares em relações exclusivamente privadas.",
+      "Não tenham relação com nenhuma decisão administrativa, em todos os casos.",
+      "Dependam exclusivamente de vontade pessoal do agente, sem fundamento legal.",
+      "Sejam apenas documentos pessoais do interessado."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 50, II.",
+      "A lei disciplina atos administrativos.",
+      "Não é hipótese expressa indicada.",
+      "Vontade pessoal não constitui fundamento legítimo.",
+      "Não corresponde ao dispositivo."
+    ],
+    "source": "Lei 9.784/1999, art. 50, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Agente competente aplica multa fundamentada em norma válida e conduta efetivamente constatada. O infrator afirma que a sanção só produzirá efeitos se ele concordar. Qual atributo explica a imposição unilateral?",
+    "options": [
+      "Imperatividade.",
+      "Presunção absoluta de veracidade.",
+      "Revogabilidade.",
+      "Desconcentração.",
+      "Convalidação."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A obrigação pode ser imposta sem anuência do destinatário.",
+      "As presunções são relativas.",
+      "Revogação trata da retirada do ato.",
+      "Desconcentração distribui competências.",
+      "Convalidação corrige vício sanável."
+    ],
+    "source": "Doutrina administrativa: atributos do ato."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma Administração pretende cobrar multa vencida mediante retirada imediata de bens do devedor, sem procedimento de cobrança legalmente previsto. Invoca a autoexecutoriedade de todos os atos. Qual análise é correta?",
+    "options": [
+      "A autoexecutoriedade existe em todos os atos sem restrição.",
+      "A cobrança forçada deve observar os meios legalmente previstos; a imposição unilateral da multa não autoriza apreensão arbitrária de bens.",
+      "A presunção de legitimidade elimina o devido processo.",
+      "A multa não pode ser aplicada administrativamente.",
+      "A cobrança é questão exclusiva de conveniência."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A execução direta depende de fundamento próprio.",
+      "Correta. Distingue imposição da sanção e execução patrimonial.",
+      "A presunção admite controle e prova contrária.",
+      "A multa pode ser imposta pela autoridade competente.",
+      "Há limites legais de cobrança."
+    ],
+    "source": "Doutrina administrativa: imperatividade e autoexecutoriedade; CF, art. 5º, LIV."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autoridade indefere requerimento afirmando que o interessado não apresentou documento obrigatório. O processo demonstra que o documento estava regularmente juntado e não existe outro fundamento para a negativa. Qual aspecto merece controle?",
+    "options": [
+      "Forma societária do órgão.",
+      "Hierarquia entre entes federativos.",
+      "Motivo do ato e sua correspondência com os fundamentos declarados.",
+      "Capital votante.",
+      "Categoria de bem público."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não é questão de organização societária.",
+      "Não há conflito federativo descrito.",
+      "Correta. O fundamento de fato declarado não corresponde aos autos.",
+      "Capital não é elemento em análise.",
+      "Não há classificação patrimonial."
+    ],
+    "source": "Lei 4.717/1965, art. 2º, d; teoria dos motivos determinantes."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma junta colegiada delibera no âmbito de sua competência, sem necessidade de manifestação de outro órgão para formar a decisão. Na classificação quanto à formação, o ato é:",
+    "options": [
+      "Complexo necessariamente, por haver vários membros.",
+      "Composto necessariamente, por haver votação.",
+      "Bilateral contratual.",
+      "Simples, pois resulta da manifestação de um único órgão.",
+      "Inexistente até aprovação de outro Poder."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Número de membros não define complexidade.",
+      "Votação interna não exige ato acessório.",
+      "Deliberação não é acordo contratual.",
+      "Correta. Um órgão colegiado pode produzir ato simples.",
+      "Não há exigência adicional narrada."
+    ],
+    "source": "Doutrina administrativa: classificação quanto à formação."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autoridade escolhe entre duas medidas permitidas pela lei, mas a alternativa escolhida é usada exclusivamente para beneficiar amigo, sem finalidade pública. Como se examina o ato?",
+    "options": [
+      "A discricionariedade exclui o controle judicial.",
+      "A competência torna qualquer finalidade legítima.",
+      "O mérito permite contrariar a finalidade legal.",
+      "O ato é válido por existir escolha autorizada.",
+      "A margem de escolha não afasta o controle de legalidade e de finalidade."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A legalidade é controlável.",
+      "Competência e finalidade são elementos distintos.",
+      "O mérito tem limites jurídicos.",
+      "A escolha precisa respeitar a finalidade.",
+      "Correta. Discricionariedade não permite desvio."
+    ],
+    "source": "Lei 4.717/1965, art. 2º; Lei 9.784/1999, art. 2º."
+  }
+]){const q=qa('adm',"Atos administrativos: elementos, atributos e classificação",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:2";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["adm:3"]={
+  "id": "adm:3",
+  "title": "Anulação, revogação, convalidação e extinção dos atos",
+  "subtitle": "Autotutela, vícios sanáveis, decadência, efeitos e segurança jurídica",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as formas de revisão e extinção dos atos administrativos, reconhecer os limites da autotutela e identificar quando é possível preservar um ato por convalidação.",
+  "chapters": [
+    {
+      "title": "1. Autotutela e controle dos atos administrativos",
+      "paras": [
+        "A Administração tem o dever de controlar a conformidade de sua atuação com o ordenamento. As Súmulas 346 e 473 do STF reconhecem a possibilidade de revisar os próprios atos. O art. 53 da Lei nº 9.784/1999 distingue duas providências: anular atos ilegais e revogar atos válidos quando razões de conveniência ou oportunidade o justificarem.",
+        "A autotutela não depende, em regra, de autorização judicial prévia. Contudo, deve observar competência, motivação, procedimento, segurança jurídica e garantias dos interessados. O Tema 138 do STF reforça a necessidade de processo administrativo quando o desfazimento de ato já produziu efeitos concretos sobre interesses individuais.",
+        "O Poder Judiciário, quando provocado, pode invalidar atos ilegais. Não lhe cabe revogar atos de outra esfera administrativa apenas por discordar da avaliação de conveniência e oportunidade. O controle judicial de legalidade não elimina a margem de escolha legítima atribuída ao administrador."
+      ]
+    },
+    {
+      "title": "2. Anulação: ilegalidade e consequências",
+      "paras": [
+        "A anulação decorre de vício de legalidade existente no ato. A incompetência, o vício de forma, a ilegalidade do objeto, a inexistência de motivos e o desvio de finalidade são hipóteses de nulidade tratadas pelo art. 2º da Lei nº 4.717/1965 no contexto da ação popular. No regime administrativo geral, a possibilidade de saneamento depende da natureza do defeito e da legislação aplicável.",
+        "Na classificação tradicional, a anulação produz efeitos retroativos (ex tunc), pois enfrenta defeito presente desde a origem. Essa regra não autoriza afirmar que todos os efeitos concretos serão sempre eliminados sem exceção. A segurança jurídica, a boa-fé, a proteção de terceiros e as normas sobre consequências da invalidação devem ser consideradas.",
+        "Exemplo: uma autorização foi emitida com fundamento em documento falso apresentado pelo interessado. Se o vício for comprovado e não puder ser sanado, a Administração deve avaliar a invalidação mediante procedimento adequado. Não se trata de revogação por mudança de conveniência, pois o problema está na legalidade originária."
+      ]
+    },
+    {
+      "title": "3. Revogação: conveniência e oportunidade",
+      "paras": [
+        "A revogação retira um ato válido porque sua manutenção deixou de atender à avaliação administrativa de conveniência e oportunidade. Seus efeitos são, em regra, prospectivos (ex nunc), preservando efeitos regularmente produzidos. A autoridade deve agir dentro da competência e justificar a escolha conforme o regime jurídico.",
+        "Não se revogam atos vinculados quando a lei não deixa margem para essa escolha, nem atos com efeitos integralmente consumados. Direitos adquiridos devem ser respeitados, conforme a Súmula 473 do STF. Também não se utiliza a revogação para encobrir um vício de legalidade: atos ilegais exigem tratamento próprio.",
+        "Uma autorização de uso precário de bem público, quando juridicamente revogável, pode ser retirada diante de necessidade superveniente devidamente fundamentada. Já uma licença vinculada regularmente concedida não pode ser retirada por mero capricho administrativo. O nome do ato não é suficiente; é necessário verificar seu regime e os direitos envolvidos."
+      ]
+    },
+    {
+      "title": "4. Convalidação e vícios sanáveis",
+      "paras": [
+        "A convalidação preserva um ato que possui defeito juridicamente sanável, corrigindo-o. Pelo art. 55 da Lei nº 9.784/1999, a Administração pode convalidar seus atos quando a medida não causar lesão ao interesse público nem prejuízo a terceiros. A decisão precisa demonstrar que esses requisitos foram atendidos.",
+        "Na classificação doutrinária usual, vício de competência não exclusiva e vício de forma não essencial podem ser sanáveis. A competência exclusiva não pode ser corrigida pela simples ratificação de autoridade diversa; a forma essencial exigida pela lei também impede esse saneamento. Vícios de finalidade, motivo e objeto, em regra, não são convalidáveis como simples correção do ato original.",
+        "A convalidação normalmente retroage à origem (ex tunc), preservando efeitos do ato regularizado. Se uma decisão foi assinada por autoridade incompetente, mas a competência não é exclusiva e o conteúdo é legal, a autoridade competente pode avaliar a ratificação, desde que não haja lesão ao interesse público ou prejuízo a terceiros. Não se deve concluir que qualquer erro é automaticamente corrigível."
+      ]
+    },
+    {
+      "title": "5. Decadência, boa-fé e consequências da invalidação",
+      "paras": [
+        "O art. 54 da Lei nº 9.784/1999 estabelece prazo de cinco anos para a Administração Federal anular atos que gerem efeitos favoráveis aos destinatários, contado da prática do ato, salvo má-fé comprovada. Em caso de efeitos patrimoniais contínuos, a contagem começa com a percepção do primeiro pagamento. Medida administrativa que importe impugnação à validade constitui exercício do direito de anular.",
+        "Esse prazo é regra do processo administrativo federal. É necessário examinar o regime próprio dos Estados e Municípios e a jurisprudência aplicável, em vez de transferir automaticamente o art. 54 a qualquer situação. A decadência protege a estabilidade das relações, mas não elimina as distinções relativas à má-fé ou aos regimes jurídicos específicos.",
+        "Os arts. 20 e 21 da LINDB exigem consideração das consequências práticas e indicação expressa das consequências jurídicas e administrativas da invalidação. Quando cabível, devem ser indicadas condições proporcionais e equânimes de regularização. O art. 24 orienta a revisão de situações já constituídas considerando as orientações gerais da época, impedindo a invalidação de situações plenamente constituídas apenas por mudança posterior de orientação geral."
+      ]
+    },
+    {
+      "title": "6. Outras formas de extinção dos atos",
+      "paras": [
+        "Além da anulação e da revogação, a doutrina distingue outras situações de extinção. A cassação ocorre quando o beneficiário deixa de cumprir condições necessárias à manutenção de um ato inicialmente válido. A caducidade decorre de norma superveniente incompatível com a manutenção do ato; a contraposição ocorre quando outro ato produz efeitos incompatíveis com os do anterior, como exoneração em relação à nomeação.",
+        "O ato também pode extinguir-se pelo cumprimento de seus efeitos, pelo fim do prazo de vigência ou pelo desaparecimento de seu objeto. Uma autorização temporária que termina no dia previsto não precisa ser revogada por conveniência para deixar de produzir efeitos. Essas classificações são doutrinárias, e a legislação específica pode empregar os termos de modo diferente.",
+        "Para resolver um caso, identifique o momento e a origem do problema. Se o defeito existia desde a formação, avalie anulação ou convalidação. Se o ato era válido e deixou de ser conveniente, examine a revogação. Se houve descumprimento posterior das condições pelo beneficiário, considere a cassação. Se a incompatibilidade surgiu por norma posterior, examine a caducidade. Em todos os casos, verifique o procedimento e as garantias aplicáveis."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais efeitos temporais são tradicionalmente atribuídos à anulação e à revogação?",
+    "O Judiciário pode revogar atos de outra Administração por mérito?",
+    "Vício de competência exclusiva é ordinariamente sanável?",
+    "Qual prazo decadencial federal para ato favorável?",
+    "A revisão de ato com efeitos concretos pode ignorar contraditório e ampla defesa?"
+  ],
+  "sources": [
+    {
+      "label": "Lei 9.784/1999 — processo administrativo federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "label": "Lei 4.717/1965 — ação popular e vícios dos atos",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+    },
+    {
+      "label": "LINDB — arts. 20 a 24",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+    },
+    {
+      "label": "STF — Súmula 473",
+      "url": "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false"
+    },
+    {
+      "label": "STF — Tema 138",
+      "url": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=138"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:3"]=[
+  [
+    "Quem pode exercer autotutela sobre os próprios atos?",
+    "A Administração, nos limites de sua competência e das garantias legais."
+  ],
+  [
+    "Qual é a causa da anulação?",
+    "Ilegalidade ou vício de validade do ato."
+  ],
+  [
+    "Qual é a causa da revogação?",
+    "Conveniência e oportunidade em relação a ato válido e revogável."
+  ],
+  [
+    "Quais requisitos do art. 55 para convalidar?",
+    "Defeito sanável, ausência de lesão ao interesse público e de prejuízo a terceiros."
+  ],
+  [
+    "Qual termo inicial da decadência federal para efeitos patrimoniais contínuos?",
+    "Percepção do primeiro pagamento."
+  ],
+  [
+    "Como distinguir cassação e caducidade?",
+    "Cassação: descumprimento de condições pelo beneficiário; caducidade: norma superveniente incompatível, na classificação usual."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:3"]=[
+  "Anulação: ex tunc, com ressalvas; revogação: ex nunc, em regra.",
+  "Não; pode controlar legalidade, quando provocado.",
+  "Não.",
+  "Cinco anos, salvo má-fé comprovada, art. 54.",
+  "Não; observar devido processo, conforme Tema 138/STF."
+];
+LAW_NOTES["adm:3"]=[
+  {
+    "id": "adm-3-note-0",
+    "chapter": 0,
+    "article": "Lei 9.784/1999, art. 53; Súmula 473/STF",
+    "title": "Autotutela",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Administração controla seus atos; permanece controle judicial.",
+    "trap": "Não confundir revogação com anulação."
+  },
+  {
+    "id": "adm-3-note-1",
+    "chapter": 1,
+    "article": "Lei 4.717/1965, art. 2º; LINDB, art. 21",
+    "title": "Invalidação",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "comment": "Vícios de legalidade motivam invalidação, com exame das consequências.",
+    "trap": "Ex tunc não significa eliminação automática de todos os efeitos."
+  },
+  {
+    "id": "adm-3-note-2",
+    "chapter": 2,
+    "article": "Súmula 473/STF",
+    "title": "Revogação",
+    "source": "STF — jurisprudência",
+    "url": "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false",
+    "comment": "Mérito administrativo de ato válido, respeitados direitos adquiridos.",
+    "trap": "Ato ilegal não deve ser tratado como simples inconveniência."
+  },
+  {
+    "id": "adm-3-note-3",
+    "chapter": 3,
+    "article": "Lei 9.784/1999, art. 55",
+    "title": "Convalidação",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Admite-se defeito sanável sem lesão ao interesse público ou prejuízo a terceiros.",
+    "trap": "Competência exclusiva e forma essencial não são sanáveis pela regra doutrinária usual."
+  },
+  {
+    "id": "adm-3-note-4",
+    "chapter": 4,
+    "article": "Lei 9.784/1999, art. 54; LINDB, arts. 20, 21 e 24",
+    "title": "Segurança jurídica",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Prazo federal, boa-fé e consequências da invalidação limitam a revisão.",
+    "trap": "Distinguir o prazo federal de regimes locais."
+  },
+  {
+    "id": "adm-3-note-5",
+    "chapter": 5,
+    "article": "Classificação doutrinária",
+    "title": "Extinção",
+    "source": "Planalto — referência legislativa",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+    "comment": "Cassação, caducidade e contraposição distinguem fatos supervenientes.",
+    "trap": "A terminologia específica da lei pode variar."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 53 da Lei nº 9.784/1999, a Administração:",
+    "options": [
+      "Pode revogar atos ilegais apenas para evitar controle judicial.",
+      "Só pode rever ato com autorização judicial.",
+      "Deve anular atos com vício de legalidade e pode revogá-los por conveniência ou oportunidade, respeitados os direitos adquiridos.",
+      "Deve revogar todo ato válido, mesmo sem motivo.",
+      "Não possui autotutela."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Ilegalidade fundamenta anulação, não revogação por mérito.",
+      "Autotutela permite revisão administrativa.",
+      "Correta. Art. 53; revogação refere-se a ato válido.",
+      "Não há esse dever geral.",
+      "O artigo reconhece autotutela."
+    ],
+    "source": "Lei 9.784/1999, art. 53."
+  },
+  {
+    "mode": "lei",
+    "q": "Para a convalidação prevista no art. 55 da Lei nº 9.784/1999, exige-se:",
+    "options": [
+      "Defeito sanável, sem lesão ao interesse público nem prejuízo a terceiros.",
+      "Qualquer vício, desde que a autoridade prefira manter o ato.",
+      "Demonstração de prejuízo a terceiros.",
+      "Competência exclusiva de autoridade diferente da que ratifica.",
+      "Obrigatória aprovação judicial prévia."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. São as condições legais.",
+      "O vício deve ser sanável.",
+      "A ausência de prejuízo é requisito.",
+      "Não constitui autorização geral de saneamento.",
+      "A lei admite decisão da própria Administração."
+    ],
+    "source": "Lei 9.784/1999, art. 55."
+  },
+  {
+    "mode": "lei",
+    "q": "No regime federal, tratando-se de ato com efeitos patrimoniais contínuos, o prazo decadencial do art. 54 começa:",
+    "options": [
+      "No último pagamento.",
+      "No encerramento do exercício financeiro.",
+      "Somente quando o beneficiário apresenta defesa.",
+      "Na percepção do primeiro pagamento.",
+      "No dia da eventual revogação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é o termo inicial legal.",
+      "Exercício financeiro não é o critério.",
+      "Defesa não define início.",
+      "Correta. Art. 54, § 1º.",
+      "Revogação é instituto diferente."
+    ],
+    "source": "Lei 9.784/1999, art. 54, § 1º."
+  },
+  {
+    "mode": "lei",
+    "q": "De acordo com o art. 21 da LINDB, a decisão que decretar a invalidação de ato deve:",
+    "options": [
+      "Omitir seus efeitos concretos.",
+      "Indicar expressamente as consequências jurídicas e administrativas.",
+      "Ser baseada exclusivamente em valores abstratos.",
+      "Ignorar possibilidades de regularização.",
+      "Produzir necessariamente efeitos retroativos sem ressalva."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O artigo exige indicação de consequências.",
+      "Correta. Art. 21, caput.",
+      "O art. 20 exige considerar consequências práticas.",
+      "O parágrafo único disciplina regularização quando cabível.",
+      "As consequências devem ser examinadas conforme o regime."
+    ],
+    "source": "LINDB, arts. 20 e 21."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme a Súmula 473 do STF, a autotutela administrativa:",
+    "options": [
+      "Elimina toda apreciação judicial.",
+      "Permite revogação de direitos adquiridos em qualquer caso.",
+      "Só abrange atos praticados por particulares.",
+      "Proíbe anulação de atos ilegais.",
+      "Admite anulação de atos ilegais e revogação por mérito, ressalvada a apreciação judicial."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A súmula ressalva controle judicial.",
+      "Direitos adquiridos devem ser respeitados.",
+      "Trata dos próprios atos administrativos.",
+      "Reconhece possibilidade de anulação.",
+      "Correta. Resume a distinção da súmula."
+    ],
+    "source": "Súmula 473/STF."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autorização precária, regularmente concedida, tornou-se incompatível com nova necessidade administrativa de uso do local. A norma permite sua retirada por conveniência. Sem vício de origem, a providência correspondente é:",
+    "options": [
+      "Revogação, mediante decisão competente e fundamentada.",
+      "Anulação por ilegalidade originária.",
+      "Convalidação por vício de forma.",
+      "Cassação por descumprimento do beneficiário, necessariamente.",
+      "Declaração de inexistência do ato."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O motivo é superveniente e de mérito.",
+      "Não foi apontada ilegalidade inicial.",
+      "Não existe defeito de forma narrado.",
+      "Não há descumprimento descrito.",
+      "O ato foi regularmente constituído."
+    ],
+    "source": "Lei 9.784/1999, art. 53; Súmula 473/STF."
+  },
+  {
+    "mode": "caso",
+    "q": "Um ato federal foi praticado por autoridade incompetente, em matéria de competência não exclusiva. O conteúdo é legal, o vício é sanável e não há lesão ao interesse público nem prejuízo a terceiros. Qual medida pode ser avaliada pela autoridade competente?",
+    "options": [
+      "Revogação obrigatória por mérito.",
+      "Convalidação.",
+      "Cassação do direito do destinatário por infração.",
+      "Invalidação judicial obrigatória, sem alternativa.",
+      "Manutenção do defeito sem qualquer correção."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O problema é vício de validade, não mérito.",
+      "Correta. Os requisitos do art. 55 estão presentes.",
+      "Não se descreve infração do beneficiário.",
+      "A lei permite saneamento pela Administração.",
+      "O defeito deve ser corrigido pela decisão de saneamento."
+    ],
+    "source": "Lei 9.784/1999, art. 55; classificação doutrinária."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma Administração pretende desfazer ato que já produziu efeitos concretos sobre direito de interessado, sem permitir qualquer manifestação, alegando a Súmula 473. Qual conclusão se ajusta ao Tema 138 do STF?",
+    "options": [
+      "A autotutela sempre dispensa processo.",
+      "A publicação da anulação substitui a defesa prévia.",
+      "O desfazimento deve observar processo administrativo com contraditório e ampla defesa na situação descrita.",
+      "Somente o particular precisa observar garantias processuais.",
+      "O Judiciário não pode examinar a matéria."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Há limites constitucionais à autotutela.",
+      "Publicação não equivale à oportunidade de defesa.",
+      "Correta. O Tema 138 compatibiliza autotutela e garantias processuais.",
+      "A Administração deve observar tais garantias.",
+      "O controle judicial permanece."
+    ],
+    "source": "STF, Tema 138; CF, art. 5º, LV."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma permissão válida depende da manutenção de condições sanitárias. Posteriormente, o beneficiário descumpre as condições exigidas e a autoridade inicia o procedimento de retirada previsto na norma. Na classificação doutrinária usual, trata-se de:",
+    "options": [
+      "Anulação por vício de origem necessariamente.",
+      "Caducidade por nova lei, sem descumprimento.",
+      "Convalidação.",
+      "Cassação.",
+      "Revogação fundada exclusivamente em conveniência, sem fato imputável ao beneficiário."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O ato era inicialmente válido.",
+      "A causa é descumprimento, não norma superveniente.",
+      "Não há saneamento de vício originário.",
+      "Correta. Cassação decorre de descumprimento das condições.",
+      "O fundamento descrito não é mero mérito."
+    ],
+    "source": "Doutrina administrativa: formas de extinção."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autorização válida tornou-se juridicamente incompatível com lei superveniente que proibiu a atividade antes permitida. Não há defeito original nem descumprimento anterior do beneficiário. Segundo a classificação usual, a situação corresponde à:",
+    "options": [
+      "Convalidação.",
+      "Anulação por incompetência originária.",
+      "Cassação disciplinar do agente.",
+      "Presunção de legitimidade.",
+      "Caducidade."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há vício sanável.",
+      "Não foi descrito defeito original.",
+      "Não é sanção disciplinar.",
+      "A presunção é atributo, não forma de extinção.",
+      "Correta. Norma posterior incompatível caracteriza caducidade na classificação usual."
+    ],
+    "source": "Doutrina administrativa: formas de extinção."
+  }
+]){const q=qa('adm',"Anulação, revogação, convalidação e extinção dos atos",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:3";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
