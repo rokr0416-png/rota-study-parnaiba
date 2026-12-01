@@ -535,3 +535,75 @@ const LAW_NOTES={
     }
   ]
 };
+
+const CHAPTER_RECALL={
+  "ctb:8": [
+    [
+      "Diferencie os arts. 165, 165-A e 306.",
+      "165: dirigir sob influência; 165-A: recusar procedimento; 306: conduzir veículo automotor com capacidade psicomotora alterada."
+    ],
+    [
+      "O etilômetro é o único meio de prova?",
+      "Não. Os arts. 277 e 306 admitem outros meios, conforme os requisitos legais e o direito à contraprova."
+    ],
+    [
+      "O pré-teste basta para autuar?",
+      "Não. É triagem; a constatação por sinais exige pelo menos dois sinais que, em conjunto, comprovem a alteração."
+    ],
+    [
+      "A sanção administrativa impede a apuração penal?",
+      "Não. Cada esfera exige seus próprios pressupostos."
+    ],
+    [
+      "Quais elementos do enunciado devem ser identificados?",
+      "Procedimento oferecido, recusa, sinais, validade do teste e natureza administrativa ou penal."
+    ]
+  ],
+  "ctb:0": [
+    [
+      "Quais quatro perguntas orientam a análise do SNT?",
+      "Quem estabelece a regra, quem executa, qual a circunscrição e quem aprecia o recurso."
+    ],
+    [
+      "Diferencie CONTRAN, SENATRAN e câmaras temáticas.",
+      "CONTRAN normatiza e coordena; SENATRAN executa e supervisiona; câmaras assessoram tecnicamente."
+    ],
+    [
+      "Quem julga o recurso inicial de penalidade municipal?",
+      "JARI vinculada ao órgão que aplicou a penalidade; nos casos do art. 14, V, o recurso seguinte cabe ao CETRAN."
+    ],
+    [
+      "Em que condição a PM fiscaliza trânsito?",
+      "Quando e conforme convênio, como agente do órgão executivo de trânsito ou rodoviário (art. 23, III)."
+    ],
+    [
+      "Competência privativa é necessariamente indelegável?",
+      "Não. As atribuições privativas indicadas no art. 24-A podem ser delegadas mediante convênio do art. 25."
+    ],
+    [
+      "Qual o limite em estacionamento privado de uso coletivo?",
+      "A extensão prevista no art. 24, § 3º, restringe-se a infrações de uso de vagas reservadas."
+    ],
+    [
+      "Art. 233 em via municipal: competência necessariamente municipal?",
+      "Não. Atribuição reservada ao órgão estadual/DF, ressalvada delegação válida."
+    ]
+  ]
+};
+const FINAL_RECALL_ANSWERS={
+  "ctb:8": [
+    "165: dirigir sob influência; 165-A: recusar procedimento; 306: conduzir veículo automotor com capacidade psicomotora alterada.",
+    "Multa de dez vezes e suspensão por 12 meses.",
+    "Não. Recusa isolada não comprova o crime.",
+    "Pelo menos dois sinais que, em conjunto, comprovem a alteração, registrados conforme a norma.",
+    "Resolução CONTRAN nº 432/2013."
+  ],
+  "ctb:0": [
+    "CONTRAN normatiza e coordena; SENATRAN executa e supervisiona; CETRAN exerce funções normativas, consultivas e julgadoras estaduais; JARI julga recursos contra penalidades.",
+    "Consulta pública: mínimo de 30 dias; aprovação da deliberação urgente: até 120 dias.",
+    "Estado/DF: arts. 165-D, 233, 240, 241, 242, 243 e art. 330, § 5º. Município: arts. 95, 181, 182, 183, 218, 219, art. 231, V e X, arts. 245, 246 e 279-A.",
+    "A extensão prevista no inciso VI restringe-se a infrações de uso de vagas reservadas.",
+    "As competências privativas indicadas no art. 24-A podem ser delegadas mediante convênio do art. 25.",
+    "JARI do órgão que aplicou a penalidade; nos casos do art. 14, V, CETRAN na etapa seguinte."
+  ]
+};
