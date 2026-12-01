@@ -9232,3 +9232,787 @@ for(const item of [
     "source": "CF, art. 5º, LXIII."
   }
 ]){const q=qa('const',"Direitos e garantias fundamentais: liberdades, processo e direitos do preso",item.q,item.options,item.correct,item.explanations);q.lessonId="const:1";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V32 — nacionalidade, direitos políticos e remédios constitucionais. CF consolidada e legislação específica. */
+LESSONS["const:2"]={
+  "id": "const:2",
+  "title": "Nacionalidade e direitos políticos",
+  "subtitle": "CF, arts. 12 a 16 · brasileiros natos e naturalizados, soberania popular, elegibilidade e restrições",
+  "minutes": 75,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as hipóteses de nacionalidade brasileira e compreender as condições de participação política, elegibilidade, inelegibilidade e restrição de direitos políticos.",
+  "chapters": [
+    {
+      "title": "1. Nacionalidade originária e derivada",
+      "paras": [
+        "A nacionalidade é o vínculo jurídico-político entre a pessoa e o Estado. A nacionalidade originária decorre das hipóteses constitucionais de nascimento; a derivada resulta da naturalização. Cidadania, em sentido político estrito, refere-se ao exercício de direitos políticos e não se confunde integralmente com a nacionalidade.",
+        "São brasileiros natos os nascidos no Brasil, mesmo de pais estrangeiros, salvo quando estes estiverem a serviço de seu país. Também são natos os nascidos no exterior de pai ou mãe brasileira quando qualquer deles estiver a serviço da República Federativa do Brasil. A Constituição combina critérios territoriais e de filiação.",
+        "Para filho de pai ou mãe brasileira nascido no exterior fora dessa situação de serviço, o art. 12, I, c, oferece caminhos alternativos: registro em repartição brasileira competente ou residência no Brasil acompanhada de opção pela nacionalidade após a maioridade, em qualquer tempo. O registro consular regular não exige cumulativamente residência e opção."
+      ]
+    },
+    {
+      "title": "2. Naturalização, equiparação e cargos privativos",
+      "paras": [
+        "A naturalização depende dos requisitos legais. Aos originários de países de língua portuguesa, a Constituição exige apenas residência ininterrupta por um ano e idoneidade moral para a hipótese do art. 12, II, a. A hipótese extraordinária do inciso II, b, alcança estrangeiro de qualquer nacionalidade residente no Brasil há mais de quinze anos ininterruptos, sem condenação penal, mediante requerimento.",
+        "Portugueses com residência permanente podem receber os direitos inerentes ao brasileiro, havendo reciprocidade e observadas as exceções constitucionais. Essa equiparação não equivale automaticamente à naturalização. A legislação não pode criar livremente distinções entre brasileiros natos e naturalizados: as exceções precisam de previsão constitucional.",
+        "Os cargos privativos de nato são os de Presidente e Vice-Presidente da República, presidências da Câmara dos Deputados e do Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa. A exigência não se estende genericamente a deputados, senadores, prefeitos, ministros de todos os tribunais ou integrantes de guardas municipais."
+      ]
+    },
+    {
+      "title": "3. Perda da nacionalidade e símbolos nacionais",
+      "paras": [
+        "A EC 131/2023 modificou o art. 12, § 4º. A aquisição de outra nacionalidade deixou de ser, por si só, fundamento para perder a brasileira. É necessário distinguir a obtenção de nacionalidade estrangeira de um pedido expresso de perda da nacionalidade perante autoridade brasileira competente.",
+        "O cancelamento da naturalização por sentença judicial permanece possível nas hipóteses de fraude no processo de naturalização ou atentado à ordem constitucional e ao Estado Democrático. A perda por pedido expresso ressalva situações que produzam apatridia, isto é, ausência de nacionalidade. A renúncia não impede a reaquisição da nacionalidade brasileira originária nos termos da lei.",
+        "O art. 13 estabelece o português como idioma oficial e identifica bandeira, hino, armas e selo nacionais como símbolos da República. Estados, Distrito Federal e Municípios podem possuir símbolos próprios."
+      ]
+    },
+    {
+      "title": "4. Sufrágio, voto e participação direta",
+      "paras": [
+        "O art. 14 prevê sufrágio universal e voto direto, secreto e com igual valor. Sufrágio é o direito de participação política; voto é um dos instrumentos de seu exercício. O plebiscito consulta previamente a população sobre uma decisão; o referendo submete decisão já adotada à apreciação popular. A iniciativa popular permite apresentar propostas legislativas conforme os requisitos aplicáveis.",
+        "Alistamento e voto são obrigatórios, em regra, a partir dos 18 anos; facultativos para analfabetos, maiores de 70 anos e jovens de 16 a 17 anos. Estrangeiros e conscritos durante o serviço militar obrigatório não podem alistar-se, ressalvada a situação constitucional específica dos portugueses equiparados quando titulares de direitos políticos.",
+        "A possibilidade de votar não significa possibilidade de ser eleito. Os analfabetos podem votar facultativamente, mas são inelegíveis, assim como os inalistáveis. As consultas populares municipais sobre questões locais aprovadas pelas Câmaras podem ocorrer junto às eleições municipais, na disciplina do art. 14, §§ 12 e 13."
+      ]
+    },
+    {
+      "title": "5. Condições de elegibilidade e idades mínimas",
+      "paras": [
+        "Elegibilidade é a aptidão jurídica para concorrer a mandato eletivo. O art. 14, § 3º, exige nacionalidade brasileira, pleno exercício dos direitos políticos, alistamento eleitoral, domicílio eleitoral na circunscrição, filiação partidária e idade mínima, conforme a lei. A Constituição não admite candidatura avulsa como regra geral.",
+        "As idades mínimas constitucionais são 35 anos para Presidente, Vice-Presidente e Senador; 30 para Governador e Vice-Governador; 21 para deputados federais, estaduais e distritais, Prefeito, Vice-Prefeito e juiz de paz; e 18 para Vereador. Não se deve confundir idade para votar com idade para candidatura.",
+        "Presidente, governadores e prefeitos, inclusive quem os sucedeu ou substituiu no curso do mandato, podem ser reeleitos para um único período subsequente. Para concorrer a outro cargo, os titulares indicados no § 6º devem renunciar até seis meses antes do pleito. Essa renúncia não é exigida pelo dispositivo para disputar a própria reeleição."
+      ]
+    },
+    {
+      "title": "6. Inelegibilidades, militares e impugnação de mandato",
+      "paras": [
+        "A inelegibilidade reflexa do art. 14, § 7º, alcança cônjuge e parentes até segundo grau, inclusive por adoção, dos titulares indicados, no território de sua jurisdição, abrangendo substitutos nos seis meses anteriores ao pleito. A exceção constitucional protege quem já possui mandato eletivo e concorre à reeleição. A aplicação depende do vínculo, território e circunstâncias concretas.",
+        "O militar alistável é elegível mediante condições especiais: com menos de dez anos de serviço, deve afastar-se da atividade; com mais de dez, será agregado e, se eleito, passará à inatividade na diplomação. Essa disciplina militar não se transfere automaticamente aos guardas municipais, que integram instituição civil.",
+        "Lei complementar pode prever outras inelegibilidades para proteger probidade, moralidade e legitimidade das eleições. O mandato eletivo pode ser impugnado perante a Justiça Eleitoral em quinze dias da diplomação, instruído com provas de abuso do poder econômico, corrupção ou fraude. A ação tramita em segredo de justiça, com responsabilidade do autor por atuação temerária ou de manifesta má-fé."
+      ]
+    },
+    {
+      "title": "7. Perda, suspensão e anterioridade eleitoral",
+      "paras": [
+        "O art. 15 proíbe cassação de direitos políticos. Admite perda ou suspensão nas hipóteses constitucionais: cancelamento da naturalização por sentença definitiva, incapacidade civil absoluta, condenação criminal definitiva enquanto durarem seus efeitos, recusa de obrigação geral ou prestação alternativa nos termos do art. 5º, VIII, e improbidade administrativa conforme art. 37, § 4º. O artigo enumera as hipóteses sem classificar expressamente cada uma como perda ou suspensão.",
+        "A condenação criminal transitada em julgado suspende direitos políticos enquanto subsistirem seus efeitos. Não se deve equiparar investigação ou prisão cautelar a condenação definitiva. A suspensão por improbidade depende da decisão e do regime jurídico aplicável, e não da simples alegação de irregularidade.",
+        "A anterioridade eleitoral do art. 16 distingue vigência e aplicação: lei que altera o processo eleitoral entra em vigor na publicação, mas não se aplica à eleição realizada até um ano da sua vigência. O objetivo é evitar mudanças nas regras do processo eleitoral que prejudiquem a segurança jurídica e a igualdade da disputa."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual requisito temporal constitucional para naturalização extraordinária?",
+    "Quem não pode alistar-se durante o serviço militar obrigatório?",
+    "Quais instrumentos de participação direta estão no art. 14?",
+    "Quando chefe do Executivo deve renunciar para concorrer a outro cargo?",
+    "A Constituição permite cassação de direitos políticos?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — arts. 12 a 16",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "EC 131/2023 — perda da nacionalidade",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["const:2"]=[
+  [
+    "Filho de brasileira nascido no exterior e registrado em repartição competente precisa optar depois dos 18 anos?",
+    "Não. O registro é uma via alternativa à residência seguida de opção."
+  ],
+  [
+    "Quais cargos são privativos de nato?",
+    "Presidente e Vice-Presidente, presidências da Câmara e Senado, Ministro do STF, carreira diplomática, oficial das Forças Armadas e Ministro da Defesa."
+  ],
+  [
+    "Adquirir outra nacionalidade causa perda automática da brasileira?",
+    "Não, conforme EC 131/2023."
+  ],
+  [
+    "Analfabeto pode votar e ser eleito?",
+    "Pode votar facultativamente, mas é inelegível."
+  ],
+  [
+    "Qual idade mínima para Senador e Prefeito?",
+    "35 e 21 anos, respectivamente."
+  ],
+  [
+    "Qual prazo da ação de impugnação de mandato eletivo?",
+    "15 dias da diplomação."
+  ],
+  [
+    "Lei eleitoral nova entra em vigor apenas um ano depois?",
+    "Não. Vigora na publicação, mas não se aplica à eleição ocorrida até um ano da vigência."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:2"]=[
+  "Mais de quinze anos de residência ininterrupta, sem condenação penal e mediante requerimento.",
+  "Os conscritos.",
+  "Plebiscito, referendo e iniciativa popular.",
+  "Até seis meses antes do pleito.",
+  "Não. Admite perda ou suspensão apenas nas hipóteses constitucionais."
+];
+LAW_NOTES["const:2"]=[
+  {
+    "id": "const-2-note-0",
+    "chapter": 0,
+    "article": "CF, art. 12, I",
+    "title": "Nacionalidade originária",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Nascimento e filiação definem as hipóteses.",
+    "trap": "Registro e residência seguida de opção são alternativas."
+  },
+  {
+    "id": "const-2-note-1",
+    "chapter": 1,
+    "article": "CF, art. 12, II e §§ 1º a 3º",
+    "title": "Naturalização e cargos",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Distinguir nacionalidade, equiparação e cargos reservados.",
+    "trap": "Presidente da Câmara não equivale a qualquer deputado."
+  },
+  {
+    "id": "const-2-note-2",
+    "chapter": 2,
+    "article": "CF, art. 12, §§ 4º e 5º; EC 131/2023",
+    "title": "Perda da nacionalidade",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+    "comment": "Aquisição de nacionalidade estrangeira não basta para perda.",
+    "trap": "Pedido expresso ressalva apatridia."
+  },
+  {
+    "id": "const-2-note-3",
+    "chapter": 3,
+    "article": "CF, art. 14, caput e §§ 1º, 2º e 4º",
+    "title": "Voto e alistamento",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Facultatividade não equivale a elegibilidade.",
+    "trap": "Analfabeto vota, mas não pode ser eleito."
+  },
+  {
+    "id": "const-2-note-4",
+    "chapter": 4,
+    "article": "CF, art. 14, §§ 3º, 5º e 6º",
+    "title": "Elegibilidade",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Requisitos cumulativos, idades e reeleição.",
+    "trap": "Renúncia para disputar outro cargo."
+  },
+  {
+    "id": "const-2-note-5",
+    "chapter": 5,
+    "article": "CF, art. 14, §§ 7º a 13",
+    "title": "Restrições eleitorais",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Inelegibilidade reflexa, militares e impugnação.",
+    "trap": "Guarda municipal não é força militar."
+  },
+  {
+    "id": "const-2-note-6",
+    "chapter": 6,
+    "article": "CF, arts. 15 e 16",
+    "title": "Direitos políticos e anterioridade",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Cassação vedada; distinguir vigência e aplicação.",
+    "trap": "Condenação não definitiva não equivale à hipótese do art. 15, III."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considerando o art. 12, I, c, da Constituição, são brasileiros natos os nascidos no exterior de pai brasileiro ou mãe brasileira quando:",
+    "options": [
+      "Possuírem exclusivamente registro no país estrangeiro.",
+      "Forem registrados em repartição brasileira competente ou residirem no Brasil e optarem pela nacionalidade após a maioridade.",
+      "Forem naturalizados após residência de quinze anos.",
+      "Residirem no Brasil antes dos dezesseis anos, sem outras condições.",
+      "Obtiverem registro brasileiro e, cumulativamente, opção após a maioridade."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O registro estrangeiro isolado não atende à hipótese.",
+      "Correta. As duas vias são alternativas.",
+      "Naturalização é nacionalidade derivada.",
+      "Residência isolada não basta nessa via.",
+      "A alternativa transforma requisitos alternativos em cumulativos."
+    ],
+    "source": "CF, art. 12, I, c."
+  },
+  {
+    "mode": "lei",
+    "q": "São cargos privativos de brasileiro nato, segundo o art. 12, § 3º:",
+    "options": [
+      "Prefeito e Vice-Prefeito.",
+      "Deputado Federal e Senador.",
+      "Ministro do STJ e Procurador-Geral da República.",
+      "Presidente do Senado Federal e Ministro de Estado da Defesa.",
+      "Oficial de guarda municipal e Ministro da Justiça."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Esses cargos não constam do rol.",
+      "A reserva refere-se às presidências das Casas, não a todos os parlamentares.",
+      "Não são cargos enumerados no dispositivo.",
+      "Correta. Incisos III e VII.",
+      "A reserva militar refere-se a oficiais das Forças Armadas; o ministro indicado é o da Defesa."
+    ],
+    "source": "CF, art. 12, § 3º."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da perda da nacionalidade após a EC 131/2023, assinale a alternativa correta.",
+    "options": [
+      "O pedido expresso perante autoridade brasileira competente pode ensejar perda, ressalvadas situações de apatridia.",
+      "A aquisição voluntária de outra nacionalidade sempre gera perda automática.",
+      "A renúncia impede definitivamente a reaquisição da nacionalidade originária.",
+      "O cancelamento da naturalização por fraude independe de sentença judicial.",
+      "A Constituição suprimiu toda possibilidade de perda."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 12, § 4º, II.",
+      "A emenda eliminou esse fundamento isolado.",
+      "O § 5º admite reaquisição nos termos legais.",
+      "O inciso I exige sentença judicial.",
+      "Permanecem duas hipóteses constitucionais."
+    ],
+    "source": "CF, art. 12, §§ 4º e 5º; EC 131/2023."
+  },
+  {
+    "mode": "lei",
+    "q": "Analise as assertivas sobre direitos políticos: I. O voto dos analfabetos é facultativo. II. Os analfabetos são inelegíveis. III. Os conscritos podem alistar-se durante o serviço militar obrigatório. Está correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "II também é verdadeira.",
+      "III é falsa e I é verdadeira.",
+      "Correta. §§ 1º, 2º e 4º do art. 14.",
+      "III contraria o § 2º.",
+      "A terceira assertiva é falsa."
+    ],
+    "source": "CF, art. 14, §§ 1º, 2º e 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "O princípio da anterioridade eleitoral previsto no art. 16 determina que a lei que alterar o processo eleitoral:",
+    "options": [
+      "Só entra em vigor após um ano.",
+      "Aplica-se imediatamente a qualquer eleição posterior.",
+      "Depende de aprovação do Tribunal Superior Eleitoral para vigorar.",
+      "Só pode ser publicada em ano sem eleições.",
+      "Entra em vigor na publicação, mas não se aplica à eleição que ocorra até um ano da vigência."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A vigência é imediata.",
+      "A aplicação à eleição dentro do período é vedada.",
+      "O artigo não exige essa aprovação.",
+      "Não há essa proibição de publicação.",
+      "Correta. Distingue vigência e aplicação."
+    ],
+    "source": "CF, art. 16."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma brasileira nata obtém a nacionalidade de outro país e mantém a brasileira, sem formular pedido de perda. Não existe outra hipótese do art. 12, § 4º. Qual consequência decorre da EC 131/2023?",
+    "options": [
+      "A mera aquisição da outra nacionalidade não provoca perda da brasileira.",
+      "A nacionalidade brasileira é automaticamente cancelada.",
+      "A pessoa passa necessariamente à condição de naturalizada.",
+      "O vínculo brasileiro depende de renúncia à outra nacionalidade.",
+      "A manutenção exige residência contínua no Brasil."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A aquisição isolada deixou de constituir fundamento de perda.",
+      "Não há perda automática nessa situação.",
+      "A nacionalidade originária não se converte por esse fato.",
+      "Não há essa condição constitucional geral.",
+      "O fato não impõe residência permanente."
+    ],
+    "source": "CF, art. 12, § 4º; EC 131/2023."
+  },
+  {
+    "mode": "caso",
+    "q": "Um cidadão de 19 anos, alfabetizado, reúne os demais requisitos eleitorais e pretende concorrer ao cargo de Prefeito. Considerando apenas a idade, qual conclusão?",
+    "options": [
+      "A idade mínima é de 18 anos para todos os cargos municipais.",
+      "Não atende ao requisito para Prefeito, embora supere a idade mínima de Vereador.",
+      "Atende porque o alistamento eleitoral já é obrigatório.",
+      "Atende se possuir autorização partidária especial.",
+      "Não atende sequer à idade mínima de Vereador."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Prefeito exige 21 anos.",
+      "Correta. Prefeito: 21; Vereador: 18.",
+      "Idade para votar e ser eleito são distintas.",
+      "Partido não altera requisito constitucional.",
+      "A idade mínima de Vereador é 18."
+    ],
+    "source": "CF, art. 14, § 3º, VI, c e d."
+  },
+  {
+    "mode": "caso",
+    "q": "Prefeito em primeiro mandato deseja candidatar-se a Governador. Invoca a regra de reeleição para permanecer no cargo até o pleito. Qual condição constitucional deve observar?",
+    "options": [
+      "Licenciar-se somente no dia da eleição.",
+      "Manter-se no cargo porque é primeiro mandato.",
+      "Renunciar ao mandato até seis meses antes do pleito.",
+      "Renunciar apenas depois da diplomação.",
+      "Obter autorização da Câmara para afastar o prazo constitucional."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O § 6º exige renúncia antecipada.",
+      "A disputa é por outro cargo.",
+      "Correta. Regra do art. 14, § 6º.",
+      "O termo é anterior à eleição.",
+      "A Câmara não pode dispensar requisito constitucional."
+    ],
+    "source": "CF, art. 14, §§ 5º e 6º."
+  },
+  {
+    "mode": "caso",
+    "q": "O irmão do Prefeito pretende disputar uma primeira eleição para Vereador no mesmo Município durante o mandato do irmão. Não possui mandato eletivo e não há outra circunstância excepcional. Qual regra deve ser considerada?",
+    "options": [
+      "A inelegibilidade reflexa só atinge parentes de primeiro grau.",
+      "O parentesco é irrelevante nas eleições legislativas.",
+      "A exceção de reeleição beneficia qualquer parente.",
+      "A inelegibilidade reflexa alcança parentes até segundo grau no território de jurisdição do titular, ressalvada a exceção constitucional não presente no caso.",
+      "O parentesco provoca perda da nacionalidade."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Irmãos são parentes de segundo grau.",
+      "O § 7º não estabelece essa exclusão geral.",
+      "Exige mandato eletivo e candidatura à reeleição.",
+      "Correta. A regra se aplica aos fatos narrados.",
+      "Nacionalidade não está em discussão."
+    ],
+    "source": "CF, art. 14, § 7º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa responde a processo criminal e foi presa cautelarmente, mas não há condenação transitada em julgado nem outra causa de restrição política. A autoridade pretende suspender direitos políticos exclusivamente pela prisão cautelar. Qual análise?",
+    "options": [
+      "A prisão cautelar equivale a condenação definitiva para o art. 15.",
+      "Toda acusação criminal suspende automaticamente os direitos.",
+      "A suspensão depende apenas de decisão administrativa do órgão custodiante.",
+      "A Constituição admite cassação por suspeita criminal.",
+      "A prisão cautelar, isoladamente, não satisfaz a hipótese de condenação definitiva do art. 15, III."
+    ],
+    "correct": 4,
+    "explanations": [
+      "São situações jurídicas distintas.",
+      "A acusação não basta.",
+      "A autoridade não pode ampliar a hipótese constitucional.",
+      "Cassação é vedada.",
+      "Correta. O inciso III exige trânsito em julgado e duração dos efeitos."
+    ],
+    "source": "CF, art. 15, III."
+  }
+]){const q=qa('const',"Nacionalidade e direitos políticos",item.q,item.options,item.correct,item.explanations);q.lessonId="const:2";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["const:6"]={
+  "id": "const:6",
+  "title": "Remédios constitucionais e tutela de direitos coletivos",
+  "subtitle": "CF, art. 5º, LXVIII a LXXIII · habeas corpus, habeas data, mandados e ação popular",
+  "minutes": 70,
+  "updated": "01/12/2026",
+  "objective": "Identificar o instrumento constitucional adequado a cada lesão ou ameaça a direito, distinguir requisitos, legitimados e efeitos e reconhecer as principais regras legais complementares.",
+  "chapters": [
+    {
+      "title": "1. Finalidade dos remédios constitucionais",
+      "paras": [
+        "Os remédios constitucionais são instrumentos destinados a proteger direitos diante de ilegalidades, abusos ou omissões. Seu cabimento depende da natureza do direito protegido e da situação que impede seu exercício. Não são instrumentos intercambiáveis: a liberdade de locomoção, os dados pessoais e a ausência de regulamentação demandam respostas diferentes.",
+        "O art. 5º assegura ainda o direito de petição e a obtenção de certidões para defesa de direitos ou esclarecimento de situações pessoais, sem pagamento de taxas. Essas garantias administrativas não se confundem com as ações judiciais constitucionais, embora possam anteceder sua utilização.",
+        "Na análise de um caso, identifique a lesão ou ameaça, a pessoa ou grupo titular, a autoridade ou responsável e a existência de procedimento específico. Um pedido de informação geral sobre despesas públicas não tem o mesmo objeto de um pedido de correção de cadastro pessoal."
+      ]
+    },
+    {
+      "title": "2. Habeas corpus: liberdade de locomoção",
+      "paras": [
+        "O habeas corpus protege a liberdade de ir, vir e permanecer diante de violência ou coação ilegal ou abusiva, atual ou iminente. É preventivo quando busca impedir ameaça concreta e liberatório ou repressivo quando pretende cessar restrição já existente. Não exige que a pessoa esteja presa para que a modalidade preventiva seja cabível.",
+        "O CPP, art. 654, permite impetração por qualquer pessoa, em benefício próprio ou alheio, e pelo Ministério Público. O paciente é quem sofre ou está ameaçado de sofrer a coação. O impetrante formula o pedido; a autoridade ou pessoa apontada como responsável pela coação ocupa posição distinta. A impetração não exige advogado e a ação é gratuita.",
+        "O habeas corpus não é meio genérico de contestar multa, perda patrimonial ou qualquer decisão administrativa. É necessário que a controvérsia envolva liberdade de locomoção. A vedação constitucional referente a punições disciplinares militares não elimina o controle judicial dos pressupostos de legalidade, nos limites reconhecidos pela jurisprudência."
+      ]
+    },
+    {
+      "title": "3. Habeas data: informações pessoais",
+      "paras": [
+        "O habeas data protege o conhecimento de informações sobre o próprio impetrante em registros de entidades governamentais ou de caráter público, bem como sua retificação. A Lei 9.507/1997 acrescenta a anotação de contestação ou explicação sobre dado verdadeiro, mas justificável e sujeito a pendência judicial ou amigável.",
+        "Não serve para obter indistintamente informações de outras pessoas ou documentos gerais de interesse público. Para informações públicas não pessoais, aplicam-se os instrumentos de acesso à informação e, conforme o caso, outras garantias judiciais. O objeto do habeas data deve estar relacionado à pessoa do impetrante.",
+        "A petição inicial deve demonstrar recusa administrativa ou ausência de decisão por mais de dez dias, no caso de acesso, ou mais de quinze dias, para retificação e anotação (art. 8º). Essa exigência não corresponde ao esgotamento de todos os recursos administrativos. A ação é gratuita, mas, diferentemente do habeas corpus, exige em regra representação por advogado."
+      ]
+    },
+    {
+      "title": "4. Mandado de segurança individual e coletivo",
+      "paras": [
+        "O mandado de segurança protege direito líquido e certo não tutelado por habeas corpus ou habeas data diante de ilegalidade ou abuso de poder praticado por autoridade pública ou agente no exercício de atribuições públicas. Direito líquido e certo é aquele cujos pressupostos fáticos podem ser demonstrados de plano, normalmente por documentos, sem necessidade de ampla produção posterior de provas.",
+        "A Lei 12.016/2009 estabelece prazo decadencial de 120 dias para impetração, contado da ciência do ato questionado. O instrumento pode ser preventivo diante de justo receio de violação ou repressivo contra ato já praticado. Não se confunde com ação de cobrança nem com substituto genérico de recurso judicial.",
+        "O mandado de segurança coletivo pode ser impetrado por partido com representação no Congresso Nacional ou por organização sindical, entidade de classe ou associação legalmente constituída e em funcionamento há pelo menos um ano, na defesa dos interesses pertinentes previstos na Constituição e na lei. A autorização especial dos integrantes é dispensada. A finalidade é proteger direitos da coletividade representada, não qualquer interesse individual desvinculado de sua atuação."
+      ]
+    },
+    {
+      "title": "5. Mandado de injunção: omissão normativa",
+      "paras": [
+        "O mandado de injunção é cabível quando a falta total ou parcial de norma regulamentadora impede o exercício de direitos e liberdades constitucionais ou de prerrogativas ligadas à nacionalidade, soberania e cidadania. Não basta discordar do conteúdo de uma norma existente: a insuficiência regulamentar deve inviabilizar o exercício do direito constitucional.",
+        "A Lei 13.300/2016 permite estabelecer prazo razoável para edição da norma e condições para exercício do direito caso a omissão não seja suprida. Pode ser dispensada a fixação de novo prazo quando o órgão já descumpriu prazo estabelecido em mandado de injunção anterior. A decisão normalmente tem eficácia entre as partes até a regulamentação, admitida extensão quando inerente ou indispensável ao exercício do direito.",
+        "O mandado de injunção coletivo pode ser promovido, nos limites legais, pelo Ministério Público, partido representado no Congresso, organização sindical, entidade de classe ou associação nas condições legais, e Defensoria Pública. A legitimidade coletiva é mais ampla que a lista constitucional do mandado de segurança coletivo."
+      ]
+    },
+    {
+      "title": "6. Ação popular e defesa do patrimônio coletivo",
+      "paras": [
+        "A ação popular permite ao cidadão buscar a invalidação de ato lesivo ao patrimônio público ou de entidade de que o Estado participe, à moralidade administrativa, ao meio ambiente ou ao patrimônio histórico e cultural. A lesividade não se resume a perda financeira mensurável. A titularidade do instrumento depende da condição de cidadão, comprovada conforme a Lei 4.717/1965.",
+        "A legitimidade do cidadão não se confunde com a de qualquer pessoa jurídica. O Ministério Público acompanha a ação e exerce atribuições legais específicas, inclusive possibilidade de prosseguimento em determinadas situações de abandono, mas não é o legitimado originário para ajuizar ação popular. A ação civil pública possui legitimados e disciplina próprios.",
+        "O autor da ação popular é isento de custas e ônus de sucumbência, salvo má-fé comprovada. A gratuidade constitucional não transforma a ação em instrumento para defender exclusivamente vantagem privada. Para escolher entre ação popular e mandado de segurança, observe se o objeto é anular ato lesivo aos bens e valores coletivos protegidos ou tutelar direito líquido e certo do impetrante."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais duas ações são expressamente gratuitas no art. 5º, LXXVII?",
+    "Qual prazo de silêncio administrativo para instruir habeas data de acesso?",
+    "Direito líquido e certo pressupõe ampla dilação probatória?",
+    "O mandado de injunção coletivo admite Defensoria Pública?",
+    "Quando o autor de ação popular perde a isenção constitucional?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — art. 5º",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "Código de Processo Penal — habeas corpus",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm"
+    },
+    {
+      "label": "Lei 12.016/2009 — mandado de segurança",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm"
+    },
+    {
+      "label": "Lei 9.507/1997 — habeas data",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9507.htm"
+    },
+    {
+      "label": "Lei 13.300/2016 — mandado de injunção",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm"
+    },
+    {
+      "label": "Lei 4.717/1965 — ação popular",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["const:6"]=[
+  [
+    "Qual diferença entre direito de petição e ação constitucional?",
+    "Petição é garantia de dirigir requerimentos ao poder público; ações constitucionais são instrumentos de tutela judicial."
+  ],
+  [
+    "Habeas corpus preventivo exige prisão atual?",
+    "Não, basta ameaça concreta à liberdade de locomoção por ilegalidade ou abuso."
+  ],
+  [
+    "Habeas data permite solicitar cadastro de outra pessoa indistintamente?",
+    "Não, protege informações relativas ao próprio impetrante."
+  ],
+  [
+    "Qual prazo do mandado de segurança repressivo?",
+    "120 dias da ciência do ato impugnado."
+  ],
+  [
+    "Qual situação autoriza mandado de injunção?",
+    "Omissão regulamentar total ou parcial que inviabilize exercício de direito, liberdade ou prerrogativa constitucional protegida."
+  ],
+  [
+    "Quem possui legitimidade originária para ação popular?",
+    "O cidadão, conforme CF e Lei 4.717/1965."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:6"]=[
+  "Habeas corpus e habeas data.",
+  "Mais de dez dias sem decisão; para retificação ou anotação, mais de quinze dias, art. 8º.",
+  "Não; os fatos devem ser comprováveis de plano.",
+  "Sim, nos limites do art. 12 da Lei 13.300/2016.",
+  "Quando comprovada má-fé."
+];
+LAW_NOTES["const:6"]=[
+  {
+    "id": "const-6-note-0",
+    "chapter": 0,
+    "article": "CF, art. 5º, XXXIV e LXVIII a LXXIII",
+    "title": "Instrumentos de proteção",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Cada instrumento possui objeto e requisitos próprios.",
+    "trap": "Petição administrativa não é ação judicial."
+  },
+  {
+    "id": "const-6-note-1",
+    "chapter": 1,
+    "article": "CF, art. 5º, LXVIII e LXXVII; CPP, art. 654",
+    "title": "Habeas corpus",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+    "comment": "Proteção da locomoção; impetração por qualquer pessoa.",
+    "trap": "Não é instrumento de revisão patrimonial genérica."
+  },
+  {
+    "id": "const-6-note-2",
+    "chapter": 2,
+    "article": "Lei 9.507/1997, arts. 7º e 8º",
+    "title": "Habeas data",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9507.htm",
+    "comment": "Dados próprios, correção e anotação; prova de recusa ou demora.",
+    "trap": "Não confundir informação geral e dado pessoal."
+  },
+  {
+    "id": "const-6-note-3",
+    "chapter": 3,
+    "article": "Lei 12.016/2009, arts. 1º, 21 e 23",
+    "title": "Mandado de segurança",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+    "comment": "Direito líquido e certo residual; prazo de 120 dias.",
+    "trap": "Representação coletiva não exige autorização especial."
+  },
+  {
+    "id": "const-6-note-4",
+    "chapter": 4,
+    "article": "Lei 13.300/2016, arts. 2º, 8º, 9º e 12",
+    "title": "Mandado de injunção",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm",
+    "comment": "Omissão normativa impeditiva; solução judicial nos limites legais.",
+    "trap": "Não é mero pedido de anulação de ato ilegal."
+  },
+  {
+    "id": "const-6-note-5",
+    "chapter": 5,
+    "article": "CF, art. 5º, LXXIII; Lei 4.717/1965",
+    "title": "Ação popular",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+    "comment": "Cidadão protege interesses coletivos indicados.",
+    "trap": "Isenção de custas ressalva má-fé."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 5º da Constituição, o habeas corpus é cabível quando alguém sofrer ou estiver ameaçado de sofrer:",
+    "options": [
+      "Restrição patrimonial de qualquer natureza.",
+      "Coação ilegal ou abusiva em sua liberdade de locomoção.",
+      "Recusa de acesso a qualquer informação pública.",
+      "Omissão regulamentar relativa a qualquer interesse privado.",
+      "Ato lesivo ao patrimônio histórico sem relação com locomoção."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O objeto não é patrimônio em geral.",
+      "Correta. Art. 5º, LXVIII.",
+      "A informação possui instrumentos próprios.",
+      "Omissão normativa remete ao mandado de injunção, se cabível.",
+      "A proteção coletiva pode ensejar ação popular."
+    ],
+    "source": "CF, art. 5º, LXVIII."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo a Lei 9.507/1997, a petição inicial de habeas data destinado ao acesso a informações deve ser instruída com prova:",
+    "options": [
+      "De esgotamento de todos os recursos administrativos.",
+      "De condenação prévia do responsável pelo banco de dados.",
+      "Da recusa ao acesso ou de mais de dez dias sem decisão administrativa.",
+      "De recusa judicial anterior.",
+      "De dano patrimonial quantificado."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A lei exige recusa ou demora, não esgotamento recursal.",
+      "Condenação não é requisito.",
+      "Correta. Art. 8º, parágrafo único, I.",
+      "O pedido prévio é administrativo.",
+      "Não se exige prejuízo financeiro."
+    ],
+    "source": "Lei 9.507/1997, art. 8º."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos da Lei 12.016/2009, o direito de requerer mandado de segurança extingue-se, em regra, após:",
+    "options": [
+      "15 dias da prática do ato, mesmo sem ciência.",
+      "30 dias da publicação de qualquer norma.",
+      "90 dias da decisão administrativa final.",
+      "120 dias da ciência pelo interessado do ato impugnado.",
+      "Cinco anos da ocorrência do dano."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é o prazo legal.",
+      "A ciência do ato é o termo previsto.",
+      "O prazo legal não é de 90 dias.",
+      "Correta. Art. 23.",
+      "Confunde com outros prazos jurídicos."
+    ],
+    "source": "Lei 12.016/2009, art. 23."
+  },
+  {
+    "mode": "lei",
+    "q": "A Lei 13.300/2016 estabelece legitimidade para mandado de injunção coletivo, nas condições nela previstas, inclusive de:",
+    "options": [
+      "Qualquer empresa privada em defesa de lucro próprio, sem pertinência coletiva.",
+      "Apenas pessoa física titular de direito político.",
+      "Somente autoridade responsável pela omissão.",
+      "Exclusivamente partido sem representação no Congresso.",
+      "Ministério Público e Defensoria Pública."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A lei indica legitimados específicos.",
+      "Existem legitimados coletivos.",
+      "O órgão omisso é impetrado, não legitimado por essa condição.",
+      "Partido deve possuir representação no Congresso.",
+      "Correta. Art. 12, I e IV."
+    ],
+    "source": "Lei 13.300/2016, art. 12."
+  },
+  {
+    "mode": "lei",
+    "q": "O autor de ação popular, nos termos do art. 5º, LXXIII, fica isento de custas e ônus de sucumbência:",
+    "options": [
+      "Salvo comprovada má-fé.",
+      "Mesmo quando comprovada má-fé, sem exceção.",
+      "Somente se demonstrar pobreza.",
+      "Apenas se for servidor público.",
+      "Exclusivamente quando obtiver procedência integral."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A exceção constitucional é a má-fé comprovada.",
+      "Contraria a ressalva expressa.",
+      "A garantia não depende desse requisito.",
+      "O vínculo funcional não é necessário.",
+      "A improcedência não afasta por si só a isenção."
+    ],
+    "source": "CF, art. 5º, LXXIII."
+  },
+  {
+    "mode": "caso",
+    "q": "Um cidadão recebe ameaça concreta de prisão manifestamente ilegal, sem que a restrição tenha começado. Pretende impedir a consumação da coação. Qual instrumento específico?",
+    "options": [
+      "Habeas corpus preventivo.",
+      "Habeas data.",
+      "Mandado de injunção.",
+      "Ação popular.",
+      "Mandado de segurança coletivo."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Protege a locomoção contra ameaça concreta.",
+      "Protege dados pessoais.",
+      "Trata de omissão regulamentar impeditiva.",
+      "Tutela bens e valores coletivos indicados.",
+      "Não é a via específica para liberdade de locomoção."
+    ],
+    "source": "CF, art. 5º, LXVIII."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa identifica informação incorreta sobre si em cadastro governamental. Seu pedido administrativo de retificação é expressamente negado. Pretende obter judicialmente a correção do dado. Qual instrumento se ajusta diretamente ao objeto?",
+    "options": [
+      "Habeas corpus repressivo.",
+      "Habeas data.",
+      "Mandado de injunção.",
+      "Ação popular.",
+      "Mandado de segurança coletivo."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não há restrição de locomoção.",
+      "Correta. A retificação de dados próprios e a recusa estão previstas na lei.",
+      "Não há omissão normativa impeditiva.",
+      "Não é pedido de anulação em defesa de valores coletivos.",
+      "Existe instrumento específico para o objeto."
+    ],
+    "source": "CF, art. 5º, LXXII; Lei 9.507/1997, art. 7º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um candidato possui documentação suficiente para demonstrar direito líquido e certo lesado por ato ilegal de autoridade administrativa, sem controvérsia sobre locomoção ou dados pessoais. Não é necessário produzir novas provas. Qual remédio é, em tese, adequado?",
+    "options": [
+      "Habeas data.",
+      "Mandado de injunção.",
+      "Mandado de segurança individual.",
+      "Ação popular necessariamente.",
+      "Habeas corpus."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não busca informação pessoal em cadastro.",
+      "Não se descreve ausência de regulamentação.",
+      "Correta. Direito líquido e certo residual e prova pré-constituída.",
+      "A demanda não busca necessariamente anular ato lesivo aos bens coletivos indicados.",
+      "Não há coação à locomoção."
+    ],
+    "source": "CF, art. 5º, LXIX; Lei 12.016/2009."
+  },
+  {
+    "mode": "caso",
+    "q": "A Constituição assegura determinada prerrogativa de cidadania cujo exercício está inviabilizado pela falta de regulamentação indispensável. O interessado busca condições para exercê-la, e não apenas a invalidação de ato concreto. Qual instrumento corresponde à situação?",
+    "options": [
+      "Habeas corpus.",
+      "Habeas data.",
+      "Ação popular.",
+      "Mandado de injunção.",
+      "Mandado de segurança obrigatoriamente, sem considerar a omissão."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não há coação à locomoção.",
+      "Não se trata de cadastro.",
+      "Não é o objeto específico de ação popular.",
+      "Correta. Omissão regulamentar impede exercício de prerrogativa constitucional.",
+      "O enunciado descreve o pressuposto do mandado de injunção."
+    ],
+    "source": "CF, art. 5º, LXXI; Lei 13.300/2016."
+  },
+  {
+    "mode": "caso",
+    "q": "Eleitor regularmente inscrito pretende anular ato municipal que causa lesão comprovada ao patrimônio histórico local. Busca defender esse valor coletivo, não obter benefício pessoal. Qual ação está expressamente assegurada ao cidadão?",
+    "options": [
+      "Mandado de segurança individual exclusivamente.",
+      "Habeas data.",
+      "Habeas corpus.",
+      "Mandado de injunção.",
+      "Ação popular."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O objeto narrado corresponde à tutela popular expressa.",
+      "Não há pedido de dados próprios.",
+      "Não envolve locomoção.",
+      "Não há omissão normativa descrita.",
+      "Correta. A Constituição protege patrimônio histórico e cultural por ação popular."
+    ],
+    "source": "CF, art. 5º, LXXIII; Lei 4.717/1965."
+  }
+]){const q=qa('const',"Remédios constitucionais e tutela de direitos coletivos",item.q,item.options,item.correct,item.explanations);q.lessonId="const:6";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
