@@ -8468,3 +8468,767 @@ LESSONS["adm:12"].chapters[4].paras.push("A proteção dos serviços e equipamen
 LESSONS["adm:13"].chapters[5].paras.push("Logradouros públicos, como ruas e praças, devem permanecer disponíveis conforme sua destinação e as normas locais de utilização. A proteção municipal abrange bens de uso comum, de uso especial e dominicais (art. 4º da Lei 13.022/2014). Em caso de ocupação irregular, dano ou conflito de uso, devem ser examinados a atribuição do agente, o título do particular e o procedimento legal; a proteção patrimonial não autoriza retirada arbitrária de pessoas ou bens.");
 LESSONS["adm:12"].sources.push({label:"Lei 13.022/2014 — proteção municipal",url:"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"});
 LESSONS["adm:13"].sources.push({label:"Lei 13.022/2014 — proteção municipal",url:"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"});
+
+/* V31 — Direito Constitucional: princípios e direitos fundamentais; CF consolidada e Tema 280. */
+LESSONS["const:0"]={
+  "id": "const:0",
+  "title": "Princípios fundamentais da República",
+  "subtitle": "CF, arts. 1º a 4º · fundamentos, soberania popular, Poderes, objetivos e relações internacionais",
+  "minutes": 50,
+  "updated": "01/12/2026",
+  "objective": "Distinguir os fundamentos e objetivos da República, compreender a organização do poder estatal e identificar os princípios constitucionais das relações internacionais.",
+  "chapters": [
+    {
+      "title": "1. Estado Democrático de Direito e forma federativa",
+      "paras": [
+        "O art. 1º da Constituição apresenta as características essenciais do Estado brasileiro. A forma republicana de governo pressupõe exercício temporário e responsável do poder político; a forma federativa de Estado distribui competências entre entes autônomos. Não se confundem essas classificações com o sistema presidencialista de governo.",
+        "A Federação brasileira compreende União, Estados, Distrito Federal e Municípios. A união entre esses entes é indissolúvel: a autonomia política, administrativa e financeira não significa soberania própria nem direito de separação. A soberania pertence à República Federativa do Brasil.",
+        "O Estado Democrático de Direito combina participação popular e submissão do poder às normas constitucionais. A legitimidade democrática não elimina os limites jurídicos da atuação estatal. Uma decisão aprovada pela maioria ainda precisa respeitar as competências constitucionais e os direitos fundamentais."
+      ]
+    },
+    {
+      "title": "2. Fundamentos da República",
+      "paras": [
+        "Os cinco fundamentos previstos no art. 1º são soberania, cidadania, dignidade da pessoa humana, valores sociais do trabalho e da livre iniciativa, e pluralismo político. Esses fundamentos orientam a interpretação da Constituição e a atuação das instituições públicas. Não representam uma lista de metas futuras, como ocorre no art. 3º.",
+        "A soberania expressa a independência do Estado brasileiro em suas relações externas e a autoridade jurídica no âmbito interno. A cidadania envolve participação na vida política e reconhecimento da condição de titular de direitos e deveres. A dignidade humana exige tratamento compatível com o valor inerente de cada pessoa, inclusive durante procedimentos de fiscalização ou custódia.",
+        "Os valores sociais do trabalho e da livre iniciativa reconhecem a importância constitucional de ambos na organização econômica e social. O pluralismo político protege a diversidade de posições e a participação democrática; não exige adesão a uma corrente política oficial. Um agente público não pode selecionar quem recebe proteção estatal com base em simpatia partidária."
+      ]
+    },
+    {
+      "title": "3. Soberania popular e separação dos Poderes",
+      "paras": [
+        "O parágrafo único do art. 1º estabelece que o poder tem origem no povo, que pode exercê-lo por representantes eleitos ou diretamente, conforme a Constituição. Plebiscito, referendo e iniciativa popular são instrumentos de participação direta previstos no art. 14. A democracia brasileira combina representação política e mecanismos de participação direta.",
+        "O art. 2º identifica Legislativo, Executivo e Judiciário como Poderes da União, independentes e harmônicos. A independência não representa isolamento absoluto: a Constituição estabelece mecanismos de controle recíproco e cooperação institucional. Cada Poder deve observar as competências que lhe foram atribuídas.",
+        "As funções típicas de legislar, administrar e julgar não impedem que os Poderes exerçam funções atípicas nas hipóteses constitucionais. Uma Câmara Municipal administra seus próprios serviços e pessoal, por exemplo. Essa atividade continua submetida aos princípios da Administração Pública. A organização municipal não inclui Poder Judiciário próprio."
+      ]
+    },
+    {
+      "title": "4. Objetivos fundamentais",
+      "paras": [
+        "O art. 3º estabelece quatro objetivos que orientam o desenvolvimento da República: construção de sociedade livre, justa e solidária; desenvolvimento nacional; superação da pobreza e da marginalização com redução das desigualdades sociais e regionais; e promoção do bem de todos sem discriminações.",
+        "A distinção entre erradicar e reduzir é relevante para a leitura do dispositivo: a Constituição pretende erradicar a pobreza e a marginalização, mas emprega o verbo reduzir em relação às desigualdades sociais e regionais. Não se deve trocar essas expressões ao identificar a redação constitucional em uma questão.",
+        "Esses objetivos orientam políticas públicas e a aplicação das normas, sem autorizar atuação fora das competências legais. Em uma ação de proteção de espaços públicos, assegurar tratamento não discriminatório à população é compatível com o art. 3º. A justificativa de uma política pública, porém, não dispensa o respeito aos direitos individuais."
+      ]
+    },
+    {
+      "title": "5. Princípios das relações internacionais",
+      "paras": [
+        "O art. 4º disciplina a atuação internacional brasileira. Seus princípios abrangem independência nacional, primazia dos direitos humanos, autodeterminação dos povos, não intervenção, igualdade entre Estados, defesa da paz, resolução pacífica de conflitos, rejeição ao terrorismo e ao racismo, cooperação internacional para o progresso humano e concessão de asilo político.",
+        "A não intervenção não se confunde com isolamento internacional, pois a Constituição também incentiva a cooperação. A autodeterminação diz respeito à possibilidade de os povos definirem seu próprio destino político. A igualdade entre Estados não significa que todos possuam a mesma dimensão territorial ou capacidade econômica.",
+        "O parágrafo único prevê a busca de integração econômica, política, social e cultural dos povos latino-americanos, visando à formação de uma comunidade de nações. Para distinguir os dispositivos em prova, observe sua finalidade: art. 1º identifica bases do Estado; art. 3º estabelece objetivos internos da República; art. 4º orienta relações internacionais."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a forma de Estado brasileira?",
+    "Qual a forma de governo?",
+    "Quais são os Poderes indicados no art. 2º?",
+    "Pluralismo político é fundamento ou objetivo?",
+    "Qual integração regional prevê o art. 4º, parágrafo único?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — Título I",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["const:0"]=[
+  [
+    "Qual a diferença entre autonomia dos entes federativos e soberania?",
+    "Os entes possuem autonomia constitucional; a soberania pertence à República Federativa do Brasil."
+  ],
+  [
+    "Quais são os cinco fundamentos do art. 1º?",
+    "Soberania, cidadania, dignidade humana, valores sociais do trabalho e da livre iniciativa, pluralismo político."
+  ],
+  [
+    "Como o povo exerce o poder?",
+    "Por representantes eleitos ou diretamente, nos termos constitucionais."
+  ],
+  [
+    "O art. 3º determina reduzir ou erradicar as desigualdades?",
+    "Reduzir desigualdades sociais e regionais; erradicar pobreza e marginalização."
+  ],
+  [
+    "A prevalência dos direitos humanos está em qual artigo?",
+    "Art. 4º, II, como princípio das relações internacionais."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:0"]=[
+  "Federação.",
+  "República.",
+  "Legislativo, Executivo e Judiciário, independentes e harmônicos.",
+  "Fundamento, art. 1º, V.",
+  "Integração econômica, política, social e cultural dos povos da América Latina."
+];
+LAW_NOTES["const:0"]=[
+  {
+    "id": "const-0-note-0",
+    "chapter": 0,
+    "article": "CF, arts. 1º e 18",
+    "title": "Federação",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Entes autônomos integram união indissolúvel.",
+    "trap": "Autonomia não é soberania."
+  },
+  {
+    "id": "const-0-note-1",
+    "chapter": 1,
+    "article": "CF, art. 1º",
+    "title": "Fundamentos",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Cinco fundamentos orientam o Estado Democrático de Direito.",
+    "trap": "Não confundir fundamentos e objetivos."
+  },
+  {
+    "id": "const-0-note-2",
+    "chapter": 2,
+    "article": "CF, arts. 1º, parágrafo único, e 2º",
+    "title": "Poder popular",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Representação e participação direta coexistem com separação dos Poderes.",
+    "trap": "Independência não elimina controle recíproco."
+  },
+  {
+    "id": "const-0-note-3",
+    "chapter": 3,
+    "article": "CF, art. 3º",
+    "title": "Objetivos",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "A República busca desenvolvimento, justiça social e combate à discriminação.",
+    "trap": "Erradicar pobreza; reduzir desigualdades."
+  },
+  {
+    "id": "const-0-note-4",
+    "chapter": 4,
+    "article": "CF, art. 4º",
+    "title": "Relações internacionais",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Dez princípios e integração latino-americana.",
+    "trap": "Asilo político é princípio internacional."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Com base nos arts. 1º e 3º da Constituição, analise: I. A cidadania constitui fundamento da República. II. Garantir o desenvolvimento nacional constitui objetivo fundamental. III. A defesa da paz constitui fundamento enumerado no art. 1º. Está correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também está correta.",
+      "Correta. I e II correspondem aos arts. 1º e 3º; III pertence ao art. 4º.",
+      "III está incorreta e I está correta.",
+      "III está incorreta e II está correta.",
+      "A defesa da paz integra os princípios internacionais."
+    ],
+    "source": "CF, arts. 1º, 3º e 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa que apresenta somente princípios constitucionais das relações internacionais do Brasil.",
+    "options": [
+      "Cidadania e dignidade da pessoa humana.",
+      "Pluralismo político e livre iniciativa.",
+      "Desenvolvimento nacional e redução das desigualdades.",
+      "Não intervenção e autodeterminação dos povos.",
+      "Legalidade e eficiência."
+    ],
+    "correct": 3,
+    "explanations": [
+      "São fundamentos do art. 1º.",
+      "São elementos dos fundamentos do art. 1º.",
+      "São objetivos do art. 3º.",
+      "Correta. Art. 4º, III e IV.",
+      "São princípios administrativos do art. 37."
+    ],
+    "source": "CF, art. 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o parágrafo único do art. 1º da Constituição, o poder emana:",
+    "options": [
+      "Do povo, que o exerce por representantes eleitos ou diretamente, nos termos constitucionais.",
+      "Exclusivamente do Presidente da República.",
+      "Dos Estados, que podem delegá-lo à União.",
+      "Do Congresso, sem possibilidade de exercício direto.",
+      "Do Poder Judiciário, por delegação popular."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Reconhece as duas modalidades de exercício popular.",
+      "O Presidente não é titular originário do poder.",
+      "A soberania popular não decorre dos Estados.",
+      "A Constituição admite participação direta.",
+      "O Judiciário não é fonte originária do poder."
+    ],
+    "source": "CF, art. 1º, parágrafo único."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 3º da Constituição estabelece como objetivo fundamental:",
+    "options": [
+      "Conceder asilo político.",
+      "Assegurar independência nacional nas relações internacionais.",
+      "Erradicar a pobreza e a marginalização e reduzir as desigualdades sociais e regionais.",
+      "Adotar o pluralismo político como forma de Estado.",
+      "Instituir a soberania de cada Município."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Asilo político integra o art. 4º.",
+      "Independência nacional pertence ao art. 4º.",
+      "Correta. Corresponde ao inciso III.",
+      "Pluralismo é fundamento; não é forma de Estado.",
+      "Municípios são autônomos, não soberanos."
+    ],
+    "source": "CF, art. 3º, III."
+  },
+  {
+    "mode": "lei",
+    "q": "O parágrafo único do art. 4º da Constituição estabelece a busca de integração econômica, política, social e cultural dos povos:",
+    "options": [
+      "Exclusivamente dos países do Mercosul.",
+      "Apenas dos países de língua portuguesa.",
+      "Somente da América do Norte.",
+      "De todos os Estados integrantes da ONU, indistintamente, nesse dispositivo.",
+      "Da América Latina, visando à formação de uma comunidade latino-americana de nações."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A redação abrange a América Latina, não apenas o bloco.",
+      "Não há critério linguístico nesse dispositivo.",
+      "A região mencionada é a América Latina.",
+      "O parágrafo possui delimitação regional específica.",
+      "Correta. É a finalidade regional estabelecida."
+    ],
+    "source": "CF, art. 4º, parágrafo único."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma lei municipal pretende declarar o Município soberano e independente da Federação brasileira. O prefeito justifica a medida pela autonomia municipal. Qual conclusão constitucional é adequada?",
+    "options": [
+      "A autonomia permite separação por lei municipal.",
+      "A soberania é compartilhada de forma independente por todos os Municípios.",
+      "A autonomia municipal não autoriza separação, pois a Federação é indissolúvel.",
+      "A lei é válida se aprovada pela maioria da Câmara.",
+      "A soberania municipal depende somente de consulta popular."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A união federativa é indissolúvel.",
+      "Autonomia não é soberania.",
+      "Correta. Arts. 1º e 18.",
+      "A aprovação local não supera a Constituição.",
+      "Consulta não autoriza secessão."
+    ],
+    "source": "CF, arts. 1º e 18."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma Câmara Municipal realiza concurso para contratar servidores de seu quadro administrativo. Um candidato afirma que apenas o Executivo pode exercer função administrativa. A afirmação é:",
+    "options": [
+      "Incorreta, pois o Legislativo também exerce função administrativa em sua organização interna.",
+      "Correta, porque administrar é função exclusiva do Executivo.",
+      "Correta, salvo autorização do Judiciário.",
+      "Incorreta, porque o Município possui Poder Judiciário próprio.",
+      "Correta sempre que houver contratação por concurso."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A função administrativa pode ser exercida por outros Poderes.",
+      "É função típica, não exclusiva.",
+      "Não existe essa condição geral.",
+      "O Município não possui Judiciário próprio.",
+      "O concurso não torna a função exclusiva."
+    ],
+    "source": "CF, arts. 2º e 37."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante atendimento em espaço público, um agente decide favorecer pessoas que compartilham suas convicções partidárias. Considerando os fundamentos e objetivos constitucionais, qual análise é adequada?",
+    "options": [
+      "A medida é legítima pelo pluralismo político.",
+      "O pluralismo político protege a diversidade e o objetivo de promover o bem de todos é incompatível com discriminação arbitrária.",
+      "A cidadania depende da filiação partidária do usuário.",
+      "A dignidade humana é restrita a eleitores.",
+      "O atendimento público é ato de preferência pessoal."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Pluralismo não legitima favorecimento.",
+      "Correta. Os arts. 1º e 3º orientam atuação não discriminatória.",
+      "Cidadania não exige filiação para acesso a serviços.",
+      "A dignidade não depende de condição eleitoral.",
+      "A atuação pública obedece a critérios legais."
+    ],
+    "source": "CF, arts. 1º, II, III e V, e 3º, IV."
+  },
+  {
+    "mode": "caso",
+    "q": "Um grupo propõe substituir os representantes eleitos por mecanismo de consulta direta sobre determinada matéria, observados os procedimentos constitucionais. Sobre participação popular, assinale a correta.",
+    "options": [
+      "A Constituição veda toda consulta direta.",
+      "O voto representativo é a única forma constitucional de exercício do poder.",
+      "O poder popular somente pode ser exercido pelo Legislativo.",
+      "A participação direta é admitida pela Constituição, nos limites e procedimentos próprios.",
+      "Qualquer consulta informal produz imediatamente efeito legislativo vinculante."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A Constituição prevê mecanismos diretos.",
+      "O art. 1º admite ambas as formas.",
+      "A titularidade é do povo.",
+      "Correta. Arts. 1º e 14.",
+      "O efeito depende do instrumento e das normas aplicáveis."
+    ],
+    "source": "CF, arts. 1º, parágrafo único, e 14."
+  },
+  {
+    "mode": "caso",
+    "q": "Em debate sobre cooperação internacional, um gestor afirma que a não intervenção exige que o Brasil recuse qualquer programa de colaboração com outros países. Qual conclusão se ajusta ao art. 4º?",
+    "options": [
+      "A não intervenção impede toda cooperação.",
+      "A cooperação é objetivo exclusivo da política interna.",
+      "A defesa da paz exige isolamento.",
+      "A autodeterminação elimina a possibilidade de tratados.",
+      "A não intervenção é compatível com a cooperação entre os povos para o progresso da humanidade."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O art. 4º também prevê cooperação.",
+      "É princípio das relações internacionais.",
+      "Paz não significa isolamento.",
+      "A autodeterminação não proíbe acordos legítimos.",
+      "Correta. Os princípios coexistem."
+    ],
+    "source": "CF, art. 4º, IV e IX."
+  }
+]){const q=qa('const',"Princípios fundamentais da República",item.q,item.options,item.correct,item.explanations);q.lessonId="const:0";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["const:1"]={
+  "id": "const:1",
+  "title": "Direitos e garantias fundamentais: liberdades, processo e direitos do preso",
+  "subtitle": "CF, arts. 5º e 6º · igualdade, legalidade, domicílio, sigilo, prisão e direitos sociais",
+  "minutes": 90,
+  "updated": "01/12/2026",
+  "objective": "Compreender os direitos individuais e coletivos exigidos no edital, distinguir garantias constitucionais e reconhecer limites legais da atuação estatal, especialmente em abordagens e custódia.",
+  "chapters": [
+    {
+      "title": "1. Titularidade, aplicação e limites dos direitos fundamentais",
+      "paras": [
+        "Os direitos fundamentais protegem a pessoa diante do poder estatal e orientam as relações jurídicas. O caput do art. 5º destaca vida, liberdade, igualdade, segurança e propriedade. Embora mencione brasileiros e estrangeiros residentes, a proteção de direitos compatíveis com a condição humana também alcança estrangeiros não residentes, conforme a interpretação constitucional.",
+        "Direitos e garantias não são conceitos rigorosamente idênticos. O direito identifica o bem ou a liberdade protegida; a garantia oferece instrumento ou condição para sua proteção. A liberdade de locomoção, por exemplo, é um direito, e o habeas corpus é uma garantia destinada a combater restrição ilegal dessa liberdade.",
+        "O § 1º determina aplicação imediata das normas definidoras de direitos e garantias fundamentais, sem significar que todas dispensem regulamentação. O § 2º reconhece direitos decorrentes de outras fontes constitucionais e de tratados. Pelo § 3º, tratados de direitos humanos aprovados em cada Casa do Congresso, em dois turnos e por três quintos dos membros, equivalem a emendas constitucionais."
+      ]
+    },
+    {
+      "title": "2. Legalidade, igualdade e proteção da dignidade",
+      "paras": [
+        "A legalidade do art. 5º, II, protege a liberdade individual contra imposições arbitrárias. O cidadão somente pode ser obrigado a agir ou deixar de agir quando houver fundamento legal. Isso não se confunde com a legalidade administrativa do art. 37, que limita a atuação do agente público às competências e condições estabelecidas pelo Direito.",
+        "A igualdade impede distinções arbitrárias e permite tratamentos diferenciados quando possuírem justificativa constitucional legítima. A igualdade formal exige aplicação não discriminatória da lei; a igualdade material considera desigualdades reais e admite medidas destinadas a reduzi-las. A Constituição reconhece igualdade de direitos e obrigações entre homens e mulheres, observadas suas próprias disposições.",
+        "O inciso III proíbe tortura e tratamento desumano ou degradante. Essa garantia permanece durante abordagem, prisão, transporte e custódia. A suspeita de crime ou a existência de condenação não retiram a dignidade da pessoa nem autorizam punição informal pelo agente público."
+      ]
+    },
+    {
+      "title": "3. Liberdades de expressão, crença, reunião e associação",
+      "paras": [
+        "A manifestação do pensamento é livre, com vedação ao anonimato. A Constituição assegura resposta proporcional à ofensa e indenização pelos danos pertinentes. A liberdade intelectual, artística, científica e de comunicação independe de censura ou licença. Essas garantias não impedem responsabilização posterior por abusos juridicamente caracterizados.",
+        "A liberdade religiosa protege consciência, crença e exercício de culto. O inciso VIII admite consequência sobre direitos quando alguém invoca crença ou convicção para escapar de obrigação legal imposta a todos e também recusa a prestação alternativa legal. A simples existência de determinada crença não justifica restrição de direitos.",
+        "Reuniões pacíficas, sem armas, em locais abertos ao público, não dependem de autorização, desde que respeitada reunião anteriormente convocada para o mesmo local e observado o aviso prévio à autoridade competente. Associações para fins lícitos independem de autorização estatal, vedado o caráter paramilitar. Suspensão compulsória de atividades exige decisão judicial; dissolução compulsória exige ainda trânsito em julgado."
+      ]
+    },
+    {
+      "title": "4. Intimidade, vida privada, domicílio e comunicações",
+      "paras": [
+        "A intimidade, a vida privada, a honra e a imagem são protegidas pelo inciso X. A violação pode gerar indenização por dano material ou moral. O inciso LXXIX inclui proteção de dados pessoais, também em ambientes digitais. Essas normas exigem cuidado na divulgação de imagens e dados de pessoas atendidas por agentes públicos.",
+        "O art. 5º, XI, protege o domicílio contra ingresso sem consentimento do morador. A Constituição admite exceções por flagrante delito, desastre ou necessidade de socorro, inclusive à noite, e ingresso por determinação judicial durante o dia. O Tema 280 do STF exige razões concretas, justificadas posteriormente, que indiquem flagrante no interior da residência para ingresso forçado sem mandado. Suspeita genérica não equivale a demonstração dessas razões.",
+        "O inciso XII protege a correspondência e as comunicações telegráficas, de dados e telefônicas. A ressalva expressa relativa à interceptação telefônica exige ordem judicial nas hipóteses legais para investigação criminal ou instrução processual penal. Não se deve tratar essa previsão como autorização geral para acessar comunicações privadas por decisão unilateral de um agente. Outros meios de obtenção de dados possuem requisitos jurídicos próprios."
+      ]
+    },
+    {
+      "title": "5. Propriedade, informação e acesso à Justiça",
+      "paras": [
+        "O direito de propriedade deve atender à função social. A desapropriação por necessidade ou utilidade pública ou interesse social segue procedimento legal e, em regra, indenização justa, prévia e em dinheiro, observadas as exceções constitucionais. A requisição de propriedade particular em perigo público iminente possui regime distinto: eventual indenização é posterior e depende de dano.",
+        "Os incisos XXXIII e XXXIV asseguram acesso a informações públicas, ressalvadas hipóteses legítimas de sigilo, e garantem petição aos Poderes Públicos e certidões para defesa de direitos ou esclarecimento de situações pessoais, sem pagamento de taxas. Não se deve confundir direito de informação com autorização para acessar dados pessoais protegidos de terceiros.",
+        "O inciso XXXV protege o acesso à Justiça diante de lesão ou ameaça a direito. A segurança jurídica também se expressa na proteção do direito adquirido, ato jurídico perfeito e coisa julgada. A existência de procedimento administrativo não exclui automaticamente a possibilidade de controle judicial."
+      ]
+    },
+    {
+      "title": "6. Garantias penais e processuais",
+      "paras": [
+        "A Constituição exige lei anterior para definir crime e cominar pena. A lei penal não retroage, salvo para beneficiar o réu. A pena não ultrapassa a pessoa do condenado, mas a obrigação de reparar dano e o perdimento patrimonial podem alcançar sucessores dentro do valor do patrimônio transferido, conforme a lei.",
+        "O devido processo legal protege liberdade e patrimônio contra restrições arbitrárias. Contraditório e ampla defesa alcançam processos judiciais e administrativos e os acusados em geral. O contraditório permite conhecer e responder aos elementos relevantes; a ampla defesa assegura os meios defensivos admitidos. A garantia não significa que toda providência urgente dependa de audiência prévia, mas a urgência não elimina o controle e as garantias cabíveis.",
+        "A Constituição veda provas obtidas ilicitamente, tribunais de exceção e julgamento por autoridade incompetente. A presunção de inocência impede considerar alguém culpado antes do trânsito em julgado da condenação penal, sem excluir prisões cautelares legalmente fundamentadas. O racismo e a ação de grupos armados contra a ordem constitucional são inafiançáveis e imprescritíveis; tortura, tráfico, terrorismo e crimes hediondos são inafiançáveis e insuscetíveis de graça ou anistia."
+      ]
+    },
+    {
+      "title": "7. Prisão e direitos da pessoa custodiada",
+      "paras": [
+        "O inciso LXI prevê prisão em flagrante ou por ordem escrita e fundamentada de autoridade judiciária competente, ressalvadas transgressão militar e crime propriamente militar definidos em lei. Essa regra não autoriza o agente a manter alguém preso por mera suspeita ou como forma de punição informal.",
+        "A prisão e o local de custódia devem ser comunicados imediatamente ao juiz competente e à família ou pessoa indicada pelo preso. O preso deve ser informado de seus direitos, inclusive silêncio, assistência de advogado e família, e identificação dos responsáveis por sua prisão ou interrogatório policial. A integridade física e moral permanece protegida pelo inciso XLIX.",
+        "A prisão ilegal deve ser relaxada pela autoridade judiciária. A liberdade provisória deve ser observada quando admitida pela lei, com ou sem fiança. Embora o texto do inciso LXVII mencione depositário infiel, o STF afastou essa prisão civil na Súmula Vinculante 25. Permanece admissível, nas condições legais, a prisão civil pelo inadimplemento voluntário e inescusável de obrigação alimentar."
+      ]
+    },
+    {
+      "title": "8. Direitos sociais e atuação do poder público",
+      "paras": [
+        "O art. 6º enumera direitos sociais relacionados à educação, saúde, alimentação, trabalho, moradia, transporte, lazer, segurança, previdência social, proteção à maternidade e à infância e assistência aos desamparados. A segurança aparece tanto como direito individual no art. 5º quanto como direito social no art. 6º.",
+        "Direitos sociais exigem políticas e serviços públicos capazes de promover condições dignas de vida. Sua efetivação depende das atribuições de cada ente, da legislação e dos mecanismos de financiamento. A previsão constitucional não transforma todo pedido individual em prestação imediata e ilimitada.",
+        "O parágrafo único do art. 6º prevê renda básica familiar para brasileiros em vulnerabilidade social, garantida em programa permanente de transferência de renda, com requisitos estabelecidos em lei e observância das normas fiscais e orçamentárias. A proteção dos equipamentos e serviços municipais contribui para a efetivação dos direitos sociais, dentro das atribuições da guarda."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual o quórum do art. 5º, § 3º, para tratado de direitos humanos equivaler a emenda?",
+    "Qual diferença entre suspensão e dissolução compulsória de associação?",
+    "Qual requisito da interceptação telefônica previsto no inciso XII?",
+    "O direito ao silêncio elimina o direito à assistência de advogado?",
+    "Quais crimes o art. 5º classifica como inafiançáveis e imprescritíveis?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — arts. 5º e 6º",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "STF — Tema 280: inviolabilidade do domicílio",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=280"
+    }
+  ]
+};
+CHAPTER_RECALL["const:1"]=[
+  [
+    "A aplicação imediata dos direitos fundamentais elimina toda necessidade de regulamentação?",
+    "Não. A aplicação imediata não torna todas as normas integralmente independentes de regulamentação."
+  ],
+  [
+    "Qual a diferença entre igualdade formal e material?",
+    "Formal: tratamento jurídico sem discriminação arbitrária; material: consideração das desigualdades reais para promover igualdade."
+  ],
+  [
+    "Reunião pacífica depende de autorização?",
+    "Não; exige aviso prévio, ausência de armas e respeito à reunião anteriormente convocada no local."
+  ],
+  [
+    "Em que hipóteses a Constituição permite ingresso sem consentimento à noite?",
+    "Flagrante delito, desastre ou prestação de socorro; flagrante exige fundadas razões conforme Tema 280."
+  ],
+  [
+    "A requisição de propriedade gera sempre indenização prévia?",
+    "Não. Em perigo público iminente, a indenização é posterior se houver dano."
+  ],
+  [
+    "Contraditório e ampla defesa alcançam processo administrativo?",
+    "Sim, art. 5º, LV."
+  ],
+  [
+    "Quais pessoas devem ser comunicadas imediatamente sobre a prisão?",
+    "Juiz competente e família do preso ou pessoa por ele indicada."
+  ],
+  [
+    "Segurança é direito social?",
+    "Sim, art. 6º, além da proteção individual do art. 5º."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:1"]=[
+  "Três quintos dos membros de cada Casa, em dois turnos.",
+  "Ambas dependem de decisão judicial; dissolução exige trânsito em julgado.",
+  "Ordem judicial, nas hipóteses legais para investigação criminal ou instrução processual penal.",
+  "Não. Ambos são garantias do preso.",
+  "Racismo e ação de grupos armados contra a ordem constitucional e o Estado Democrático."
+];
+LAW_NOTES["const:1"]=[
+  {
+    "id": "const-1-note-0",
+    "chapter": 0,
+    "article": "CF, art. 5º, caput e §§ 1º a 4º",
+    "title": "Aplicabilidade e proteção",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Direitos fundamentais têm aplicação imediata, com abertura a outras fontes.",
+    "trap": "Aplicação imediata não exclui regulamentação."
+  },
+  {
+    "id": "const-1-note-1",
+    "chapter": 1,
+    "article": "CF, art. 5º, I a III",
+    "title": "Igualdade e legalidade",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Restrições exigem fundamento jurídico; tortura e tratamento degradante são proibidos.",
+    "trap": "Dignidade permanece durante custódia."
+  },
+  {
+    "id": "const-1-note-2",
+    "chapter": 2,
+    "article": "CF, art. 5º, IV a IX e XVI a XXI",
+    "title": "Liberdades coletivas",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Reunião independe de autorização; associação lícita tem proteção constitucional.",
+    "trap": "Dissolução exige trânsito em julgado."
+  },
+  {
+    "id": "const-1-note-3",
+    "chapter": 3,
+    "article": "CF, art. 5º, X a XII e LXXIX; STF, Tema 280",
+    "title": "Domicílio e privacidade",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Ingresso forçado e comunicações privadas possuem requisitos constitucionais próprios.",
+    "trap": "Mandado judicial domiciliar: durante o dia; flagrante exige fundadas razões."
+  },
+  {
+    "id": "const-1-note-4",
+    "chapter": 4,
+    "article": "CF, art. 5º, XXII a XXV e XXXIII a XXXVI",
+    "title": "Propriedade e acesso",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Desapropriação e requisição possuem regimes distintos.",
+    "trap": "Requisição: indenização posterior se houver dano."
+  },
+  {
+    "id": "const-1-note-5",
+    "chapter": 5,
+    "article": "CF, art. 5º, XXXVII a XLVII e LIII a LVII",
+    "title": "Garantias processuais",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Legalidade penal, defesa e controle da prova protegem o acusado.",
+    "trap": "Presunção de inocência não exclui prisão cautelar legal."
+  },
+  {
+    "id": "const-1-note-6",
+    "chapter": 6,
+    "article": "CF, art. 5º, XLIX e LXI a LXVII; SV 25/STF",
+    "title": "Direitos do preso",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Comunicação imediata, silêncio, assistência e integridade.",
+    "trap": "Depositário infiel: prisão civil ilícita conforme SV 25."
+  },
+  {
+    "id": "const-1-note-7",
+    "chapter": 7,
+    "article": "CF, art. 6º",
+    "title": "Direitos sociais",
+    "source": "Constituição Federal — Planalto",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Direitos sociais orientam políticas públicas e proteção dos serviços.",
+    "trap": "Renda básica familiar segue requisitos legais."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 5º, § 3º, da Constituição, tratados internacionais sobre direitos humanos equivalem a emendas constitucionais quando aprovados:",
+    "options": [
+      "Em sessão conjunta do Congresso por maioria simples.",
+      "Por maioria absoluta do Senado em turno único.",
+      "Pelo Presidente da República, independentemente do Congresso.",
+      "Em cada Casa do Congresso, em dois turnos, por três quintos dos respectivos membros.",
+      "Por unanimidade da Câmara dos Deputados."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é o procedimento qualificado.",
+      "Exige ambas as Casas e dois turnos.",
+      "A aprovação legislativa qualificada é necessária.",
+      "Correta. É o procedimento constitucional.",
+      "Não há exigência de unanimidade, e o Senado também participa."
+    ],
+    "source": "CF, art. 5º, § 3º."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à liberdade de associação, assinale a alternativa compatível com o art. 5º da Constituição.",
+    "options": [
+      "A suspensão compulsória das atividades exige sempre trânsito em julgado.",
+      "A dissolução compulsória exige decisão judicial transitada em julgado.",
+      "A criação de associação lícita depende de licença administrativa.",
+      "A associação paramilitar é livre.",
+      "O cidadão pode ser obrigado a permanecer associado por decisão do dirigente."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O trânsito em julgado é exigido para dissolução, não para suspensão.",
+      "Correta. Inciso XIX.",
+      "A criação independe de autorização.",
+      "A Constituição veda caráter paramilitar.",
+      "Ninguém pode ser compelido a permanecer associado."
+    ],
+    "source": "CF, art. 5º, XVII a XX."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando as garantias penais do art. 5º, qual hipótese é expressamente inafiançável e imprescritível?",
+    "options": [
+      "Todo crime hediondo.",
+      "Tráfico ilícito de entorpecentes, necessariamente quanto à imprescritibilidade.",
+      "Prática de racismo.",
+      "Toda infração praticada por servidor público.",
+      "Qualquer crime culposo contra a vida."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O inciso XLIII não estabelece imprescritibilidade para todos os hediondos.",
+      "O tráfico é inafiançável e insuscetível de graça ou anistia; não é declarado imprescritível nesse inciso.",
+      "Correta. Inciso XLII.",
+      "O vínculo público não define essa classificação.",
+      "Não há essa regra geral."
+    ],
+    "source": "CF, art. 5º, XLII a XLIV."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 5º, LXII, determina que a prisão e o local onde o preso se encontra sejam comunicados imediatamente:",
+    "options": [
+      "Ao juiz competente e à família ou à pessoa indicada pelo preso.",
+      "Apenas ao chefe do Executivo.",
+      "Exclusivamente ao Ministério Público, após 48 horas.",
+      "Somente ao advogado, se constituído previamente.",
+      "À imprensa local, independentemente de consentimento."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. São os destinatários e o momento previstos.",
+      "Não corresponde à garantia constitucional.",
+      "A comunicação judicial e familiar é imediata.",
+      "Assistência de advogado é outra garantia e não substitui essa comunicação.",
+      "A divulgação pública não é exigida pelo inciso."
+    ],
+    "source": "CF, art. 5º, LXII."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 6º da Constituição, assinale a alternativa composta exclusivamente por direitos sociais expressamente enumerados em seu caput.",
+    "options": [
+      "Nacionalidade, voto e soberania.",
+      "Herança, propriedade e livre iniciativa.",
+      "Asilo político, cidadania e pluralismo.",
+      "Contraditório, ampla defesa e habeas corpus.",
+      "Transporte, lazer e previdência social."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Pertencem a outras categorias constitucionais.",
+      "Não integram essa lista do art. 6º.",
+      "Referem-se aos arts. 1º e 4º.",
+      "São garantias processuais e instrumento de proteção.",
+      "Correta. Os três direitos estão enumerados."
+    ],
+    "source": "CF, art. 6º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma reunião pacífica, sem armas, foi previamente comunicada à autoridade competente. Não existe outra reunião convocada para o mesmo local. O gestor exige licença adicional exclusivamente para autorizar a realização. Qual conclusão?",
+    "options": [
+      "A exigência é incompatível com o art. 5º, XVI, que dispensa autorização nas condições narradas.",
+      "O aviso prévio é equivalente a pedido de licença, sujeito a livre recusa.",
+      "A liberdade de reunião depende de autorização judicial.",
+      "Somente reuniões partidárias dispensam autorização.",
+      "A ausência de licença torna qualquer reunião criminosa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O aviso não é autorização prévia.",
+      "A Constituição distingue aviso e autorização.",
+      "Não há exigência judicial geral.",
+      "A garantia não se restringe a partidos.",
+      "Não decorre criminalização automática."
+    ],
+    "source": "CF, art. 5º, XVI."
+  },
+  {
+    "mode": "caso",
+    "q": "À noite, um agente pretende ingressar forçadamente em residência sem consentimento, mandado ou situação de socorro ou desastre. Aponta apenas suspeita genérica, sem elementos concretos de flagrante no imóvel. Qual análise é adequada?",
+    "options": [
+      "A suspeita genérica basta para afastar a inviolabilidade.",
+      "A situação não atende aos requisitos constitucionais e ao Tema 280 do STF.",
+      "Qualquer atuação de segurança permite ingresso sem fundamento individualizado.",
+      "O horário noturno torna desnecessária a justificação.",
+      "A propriedade privada não é protegida diante de interesse público alegado."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O STF exige fundadas razões indicativas de flagrante.",
+      "Correta. Não há justificativa constitucional suficiente nos fatos.",
+      "A atividade de segurança não elimina a garantia.",
+      "O horário não dispensa fundamento.",
+      "A mera alegação de interesse público não supera o inciso XI."
+    ],
+    "source": "CF, art. 5º, XI; STF, Tema 280."
+  },
+  {
+    "mode": "caso",
+    "q": "Em processo administrativo sancionador, a autoridade impede o interessado de conhecer os elementos utilizados para fundamentar a decisão e não oferece oportunidade de defesa. Alega que contraditório só existe em processo judicial. Qual avaliação?",
+    "options": [
+      "A alegação é correta em todo procedimento administrativo.",
+      "A defesa é garantia exclusiva do processo penal.",
+      "A alegação contraria o art. 5º, LV, que assegura contraditório e ampla defesa também no processo administrativo.",
+      "A autoridade pode dispensar defesa por mera conveniência.",
+      "A publicação da sanção sempre supre a defesa."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A Constituição inclui processos administrativos.",
+      "A garantia possui alcance mais amplo.",
+      "Correta. A defesa integra o processo sancionador.",
+      "Conveniência não elimina garantia constitucional.",
+      "Publicação não substitui oportunidade efetiva de defesa."
+    ],
+    "source": "CF, art. 5º, LIV e LV."
+  },
+  {
+    "mode": "caso",
+    "q": "Diante de perigo público iminente, a autoridade competente utiliza temporariamente bem particular. O uso causa dano comprovado ao proprietário. Qual é o regime constitucional específico da requisição?",
+    "options": [
+      "Transferência definitiva da propriedade, sem reparação.",
+      "Indenização necessariamente prévia, mesmo sem dano.",
+      "Expropriação automática por decisão do agente.",
+      "Indenização posterior quando houver dano.",
+      "Dispensa de indenização por se tratar de interesse público."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Requisição não equivale a transferência de domínio.",
+      "O inciso XXV prevê indenização ulterior condicionada ao dano.",
+      "Não é desapropriação.",
+      "Correta. O dano comprovado gera direito à indenização ulterior.",
+      "O interesse público não afasta essa garantia."
+    ],
+    "source": "CF, art. 5º, XXV."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa presa em flagrante afirma que prefere permanecer calada e pede assistência de advogado. O responsável pela custódia sustenta que o silêncio só será permitido após o interrogatório. Qual conclusão constitucional?",
+    "options": [
+      "O silêncio depende de autorização do agente.",
+      "A prisão em flagrante extingue a garantia.",
+      "O direito ao silêncio só existe após condenação.",
+      "A assistência de advogado elimina o direito ao silêncio.",
+      "O preso tem direito a ser informado do silêncio e à assistência de advogado, sem a condição apresentada."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Trata-se de garantia constitucional.",
+      "O flagrante não retira direitos.",
+      "A garantia protege o preso antes da condenação.",
+      "As garantias coexistem.",
+      "Correta. Inciso LXIII."
+    ],
+    "source": "CF, art. 5º, LXIII."
+  }
+]){const q=qa('const',"Direitos e garantias fundamentais: liberdades, processo e direitos do preso",item.q,item.options,item.correct,item.explanations);q.lessonId="const:1";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
