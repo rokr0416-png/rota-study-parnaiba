@@ -6168,3 +6168,777 @@ for(const item of [
     "source": "Doutrina administrativa: formas de extinção."
   }
 ]){const q=qa('adm',"Anulação, revogação, convalidação e extinção dos atos",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:3";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V28 — Poderes administrativos e agentes públicos; legislação, jurisprudência e doutrina identificadas. */
+LESSONS["adm:4"]={
+  "id": "adm:4",
+  "title": "Poderes administrativos, poder de polícia e abuso de poder",
+  "subtitle": "Hierarquia, disciplina, regulamentação, ciclo de polícia e limites da atuação pública",
+  "minutes": 75,
+  "updated": "01/12/2026",
+  "objective": "Distinguir os poderes administrativos, compreender o exercício regular do poder de polícia e identificar excesso de poder e desvio de finalidade em situações concretas.",
+  "chapters": [
+    {
+      "title": "1. Poderes administrativos e dever de atuação",
+      "paras": [
+        "Os poderes administrativos são instrumentos jurídicos atribuídos à Administração para cumprir suas funções. A autoridade não dispõe deles como privilégios pessoais: deve empregá-los para os fins previstos pelo ordenamento. Quando a lei exige determinada providência, a omissão injustificada também pode contrariar o dever funcional.",
+        "A doutrina identifica poderes hierárquico, disciplinar, regulamentar e de polícia, entre outras classificações. Vinculação e discricionariedade descrevem o grau de liberdade admitido pela norma na prática dos atos. Não existe uma autorização geral para agir segundo a conveniência pessoal do servidor.",
+        "Uma decisão pode reunir aspectos vinculados e discricionários. A competência e a finalidade devem permanecer dentro dos limites legais mesmo quando há escolha legítima quanto ao conteúdo da providência. As garantias constitucionais, a motivação e a proporcionalidade limitam o exercício de todos esses poderes."
+      ]
+    },
+    {
+      "title": "2. Poder hierárquico e poder disciplinar",
+      "paras": [
+        "O poder hierárquico organiza a distribuição de atribuições dentro da estrutura administrativa. Permite orientar e coordenar atividades, fiscalizar a atuação dos subordinados e revisar decisões nos limites da competência. A hierarquia pressupõe relação de subordinação; a vinculação de uma autarquia a uma secretaria supervisora não constitui, por si só, hierarquia irrestrita.",
+        "A delegação e a avocação possuem regras próprias. No regime federal, a delegação pode ocorrer inclusive sem hierarquia, enquanto a avocação exige órgão hierarquicamente inferior, situação excepcional, duração temporária e justificativa relevante (arts. 11 a 15 da Lei 9.784/1999). A ordem manifestamente ilegal não se torna legítima por ter sido emitida por superior.",
+        "O poder disciplinar permite apurar infrações e aplicar sanções a pessoas sujeitas a um vínculo especial com a Administração, como servidores e particulares vinculados por contrato, segundo o regime aplicável. Ele não se confunde com o poder hierárquico: uma empresa contratada pode sofrer sanções contratuais sem ocupar posição na hierarquia interna do órgão. A apuração deve assegurar as garantias processuais pertinentes."
+      ]
+    },
+    {
+      "title": "3. Poder regulamentar e limites normativos",
+      "paras": [
+        "O poder regulamentar permite ao chefe do Executivo expedir atos gerais destinados a viabilizar a execução das leis. O art. 84, IV, da Constituição atribui ao Presidente da República a expedição de decretos e regulamentos para sua fiel execução. Em sentido mais amplo, o poder normativo administrativo também se manifesta por resoluções, instruções e outros atos, conforme a competência de cada autoridade.",
+        "Regulamentos de execução detalham o modo de cumprir obrigações legalmente previstas. Não podem, sem fundamento legal, criar penalidades, restringir direitos ou substituir o legislador. Uma instrução interna de fiscalização deve respeitar a lei que define as infrações e as competências dos agentes.",
+        "A Constituição admite hipóteses delimitadas de decreto autônomo no art. 84, VI: organização e funcionamento da Administração Federal sem aumento de despesa nem criação ou extinção de órgãos, e extinção de funções ou cargos públicos vagos. Essa previsão não deve ser automaticamente transportada a qualquer autoridade municipal, cujo regime depende das normas constitucionais e locais."
+      ]
+    },
+    {
+      "title": "4. Conceito, ciclo e atributos do poder de polícia",
+      "paras": [
+        "O poder de polícia administrativa permite condicionar o exercício de direitos e atividades em benefício de interesses coletivos legalmente protegidos. O art. 78 do CTN apresenta sua definição e exige atuação do órgão competente dentro da lei, com respeito ao processo legal e sem abuso. Fiscalização sanitária, licenciamento de atividades e controle de trânsito são exemplos.",
+        "Na classificação doutrinária do ciclo de polícia, a ordem estabelece as condições gerais; o consentimento corresponde à autorização ou licença quando exigida; a fiscalização verifica o cumprimento das regras; e a sanção reage à infração constatada. Nem toda atividade passa necessariamente pelas quatro fases: uma proibição geral pode ser fiscalizada sem etapa prévia de consentimento.",
+        "Coercibilidade, discricionariedade e autoexecutoriedade são atributos frequentemente associados ao poder de polícia, mas não são universais. Licenças vinculadas exigem concessão quando satisfeitos os requisitos. Uma providência material executada diretamente requer autorização jurídica ou urgência legítima; a cobrança forçada de multa segue procedimento próprio."
+      ]
+    },
+    {
+      "title": "5. Delegação do poder de polícia e atuação das guardas",
+      "paras": [
+        "O STF, no Tema 532, reconheceu a possibilidade de delegação legal do poder de polícia a entidades de direito privado da Administração indireta quando o capital for majoritariamente público, a entidade prestar exclusivamente serviço público típico do Estado e atuar sem concorrência. A tese não autoriza delegar indiscriminadamente funções coercitivas a empresas privadas comuns.",
+        "A polícia administrativa incide sobre atividades, bens e direitos segundo a legislação administrativa. A polícia judiciária exerce atribuições ligadas à apuração de infrações penais, nos limites constitucionais. Essa distinção não se reduz à ideia de que uma atividade é sempre preventiva e a outra sempre repressiva: a fiscalização administrativa também pode reagir a infrações já cometidas.",
+        "A Lei 13.022/2014 atribui às guardas municipais proteção preventiva municipal, respeitadas as competências dos demais entes. O Tema 656 do STF admite ações de segurança urbana, inclusive policiamento ostensivo e comunitário, excluída a polícia judiciária e preservado o controle externo pelo Ministério Público. A fiscalização de trânsito exige as competências e condições legais aplicáveis; a função de guarda não autoriza automaticamente qualquer ato de polícia administrativa."
+      ]
+    },
+    {
+      "title": "6. Abuso de poder: excesso e desvio de finalidade",
+      "paras": [
+        "Excesso de poder ocorre quando o agente ultrapassa os limites de sua competência. Desvio de finalidade ocorre quando a competência é utilizada para alcançar fim diverso daquele estabelecido pela norma. Um agente sem atribuição legal que determina uma sanção exemplifica excesso; uma autoridade competente que emprega sanção para vingança pessoal exemplifica desvio.",
+        "Esses vícios podem justificar invalidação e, conforme os requisitos de cada regime, responsabilização civil, disciplinar ou penal. A Lei 13.869/2019 estabelece tipos específicos de abuso de autoridade e exige finalidade especial de prejudicar alguém, beneficiar a si ou a terceiro, ou agir por capricho ou satisfação pessoal. A divergência na interpretação da lei ou avaliação de fatos e provas, por si só, não configura esse crime.",
+        "Em uma atuação municipal, a existência de finalidade pública legítima não justifica qualquer intensidade de intervenção. O agente deve observar competência, adequação, necessidade, garantias individuais e os parâmetros legais de uso da força. A Lei 13.022/2014 inclui a proteção dos direitos fundamentais, a preservação da vida e o uso progressivo da força entre os princípios mínimos das guardas municipais."
+      ]
+    }
+  ],
+  "recall": [
+    "O que exige o exercício regular do poder de polícia pelo art. 78 do CTN?",
+    "Toda multa pode ser cobrada diretamente mediante apreensão de bens?",
+    "Qual a condição de avocação federal?",
+    "O Tema 656 autoriza polícia judiciária às guardas municipais?",
+    "Toda ilegalidade configura crime de abuso de autoridade?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "CTN — art. 78",
+      "url": "https://planalto.gov.br/ccivil_03/leis/l5172compilado.htm"
+    },
+    {
+      "label": "Lei 9.784/1999 — processo administrativo federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "label": "Lei 13.869/2019 — abuso de autoridade",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"
+    },
+    {
+      "label": "Lei 13.022/2014 — guardas municipais",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
+    },
+    {
+      "label": "STF — Tema 532",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532"
+    },
+    {
+      "label": "STF — Tema 656",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:4"]=[
+  [
+    "Por que o poder administrativo é também um dever?",
+    "Porque a competência deve servir aos fins legais e ser exercida quando a norma exigir."
+  ],
+  [
+    "O poder disciplinar depende sempre de hierarquia?",
+    "Não. Pode decorrer de vínculo especial, inclusive contratual, nos limites legais."
+  ],
+  [
+    "Qual a finalidade do regulamento de execução?",
+    "Detalhar a fiel execução da lei, sem inovar indevidamente no ordenamento."
+  ],
+  [
+    "Quais são as quatro fases do ciclo de polícia?",
+    "Ordem, consentimento, fiscalização e sanção."
+  ],
+  [
+    "O Tema 532 permite delegação irrestrita a empresa privada?",
+    "Não. Exige lei, entidade da indireta de direito privado, capital majoritariamente público, serviço típico exclusivo e regime não concorrencial."
+  ],
+  [
+    "Como distinguir excesso de poder e desvio de finalidade?",
+    "Excesso: ultrapassar competência; desvio: utilizar competência para fim incompatível com a norma."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:4"]=[
+  "Competência, limites legais, processo legal e ausência de abuso ou desvio.",
+  "Não. A cobrança forçada exige os instrumentos jurídicos próprios.",
+  "Excepcional, temporária, motivada e relativa a órgão hierarquicamente inferior.",
+  "Não. Admite segurança urbana ostensiva e comunitária, preservadas atribuições dos demais órgãos e controle externo do MP.",
+  "Não. É necessário preencher o tipo penal e a finalidade específica legal."
+];
+LAW_NOTES["adm:4"]=[
+  {
+    "id": "adm-4-note-0",
+    "chapter": 0,
+    "article": "CF, art. 37",
+    "title": "Dever funcional",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Poderes são instrumentos de realização da finalidade legal.",
+    "trap": "Discricionariedade não equivale a arbítrio."
+  },
+  {
+    "id": "adm-4-note-1",
+    "chapter": 1,
+    "article": "Lei 9.784/1999, arts. 11–15",
+    "title": "Hierarquia e competência",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Avocação e delegação seguem regras próprias no regime federal.",
+    "trap": "Delegação não exige sempre hierarquia."
+  },
+  {
+    "id": "adm-4-note-2",
+    "chapter": 2,
+    "article": "CF, art. 84, IV e VI",
+    "title": "Regulamentação",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Regulamento de execução e decreto autônomo possuem fundamentos distintos.",
+    "trap": "Não criar penalidade sem base legal."
+  },
+  {
+    "id": "adm-4-note-3",
+    "chapter": 3,
+    "article": "CTN, art. 78",
+    "title": "Polícia administrativa",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+    "comment": "O exercício regular respeita competência, lei e procedimento.",
+    "trap": "Nem toda medida é autoexecutória."
+  },
+  {
+    "id": "adm-4-note-4",
+    "chapter": 4,
+    "article": "STF, Temas 532 e 656",
+    "title": "Delegação e segurança urbana",
+    "source": "STF — jurisprudência",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656",
+    "comment": "A jurisprudência delimita a delegação e as competências das guardas.",
+    "trap": "Não confundir segurança urbana e polícia judiciária."
+  },
+  {
+    "id": "adm-4-note-5",
+    "chapter": 5,
+    "article": "Lei 13.869/2019, art. 1º",
+    "title": "Abuso de autoridade",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm",
+    "comment": "Responsabilidade penal exige tipo específico e finalidade especial.",
+    "trap": "Ilegalidade não significa crime automaticamente."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "À luz do art. 78 do CTN, considera-se regular o exercício do poder de polícia quando realizado:",
+    "options": [
+      "Por qualquer agente, desde que tenha intenção de proteger a coletividade.",
+      "Pelo órgão competente, dentro da lei e com observância do processo legal, sem abuso ou desvio quando discricionário.",
+      "Com dispensa permanente do processo legal.",
+      "Exclusivamente pelo Poder Judiciário.",
+      "Com liberdade para substituir a lei por regulamento."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A finalidade não supre competência.",
+      "Correta. Corresponde ao parágrafo único.",
+      "A observância do processo legal é exigida.",
+      "O poder de polícia é atividade administrativa.",
+      "O regulamento não substitui a lei."
+    ],
+    "source": "CTN, art. 78, parágrafo único."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o Tema 532 do STF, a delegação legal de poder de polícia a entidade de direito privado da Administração indireta exige, entre outras condições:",
+    "options": [
+      "Capital exclusivamente privado e concorrência livre.",
+      "Autorização por simples contrato, sem lei.",
+      "Atuação em qualquer atividade econômica competitiva.",
+      "Capital majoritariamente público e prestação exclusiva de serviço público próprio do Estado em regime não concorrencial.",
+      "Vinculação à polícia judiciária."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Contraria os requisitos da tese.",
+      "A delegação deve ocorrer por lei.",
+      "O regime deve ser não concorrencial.",
+      "Correta. Reúne as condições centrais fixadas pelo STF.",
+      "A tese trata de poder de polícia administrativa."
+    ],
+    "source": "STF, Tema 532."
+  },
+  {
+    "mode": "lei",
+    "q": "O decreto autônomo previsto no art. 84, VI, b, da Constituição pode dispor sobre:",
+    "options": [
+      "Extinção de funções ou cargos públicos quando vagos.",
+      "Criação de qualquer órgão federal.",
+      "Extinção de cargos ocupados sem procedimento.",
+      "Criação de crimes.",
+      "Instituição de tributos sem lei."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Hipótese expressa da alínea b.",
+      "A alínea a veda criação ou extinção de órgãos.",
+      "A hipótese expressa exige vacância.",
+      "Não é autorização penal.",
+      "Não autoriza afastar legalidade tributária."
+    ],
+    "source": "CF, art. 84, VI."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando a Lei 13.869/2019, a configuração dos crimes nela previstos:",
+    "options": [
+      "Prescinde de finalidade específica.",
+      "Decorre de toda divergência de interpretação jurídica.",
+      "Exige finalidade específica prevista no art. 1º, § 1º, além dos demais elementos do tipo.",
+      "Depende necessariamente de o agente ocupar cargo efetivo.",
+      "Confunde-se com qualquer irregularidade disciplinar."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A lei exige finalidade especial.",
+      "O § 2º afasta essa conclusão.",
+      "Correta. A finalidade especial integra o regime penal.",
+      "O conceito de agente é mais amplo.",
+      "As esferas possuem requisitos distintos."
+    ],
+    "source": "Lei 13.869/2019, arts. 1º e 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme a tese do Tema 656 do STF, as guardas municipais:",
+    "options": [
+      "Exercem exclusivamente vigilância patrimonial interna.",
+      "Podem exercer qualquer atividade de polícia judiciária.",
+      "Não estão sujeitas a controle externo da atividade policial.",
+      "Substituem integralmente os órgãos estaduais de segurança.",
+      "Podem exercer segurança urbana ostensiva e comunitária, observadas as atribuições dos demais órgãos e excluída polícia judiciária."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A tese admite atuação mais ampla.",
+      "Polícia judiciária foi expressamente excluída.",
+      "O controle externo cabe ao MP.",
+      "A tese preserva as competências dos demais órgãos.",
+      "Correta. Resume os limites fixados no Tema 656."
+    ],
+    "source": "STF, Tema 656."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autoridade competente utiliza a fiscalização de estabelecimento exclusivamente para retaliar seu proprietário por crítica pessoal, sem finalidade pública legítima. Qual vício caracteriza a conduta?",
+    "options": [
+      "Desvio de finalidade.",
+      "Desconcentração administrativa.",
+      "Delegação legítima.",
+      "Autotutela regular.",
+      "Caducidade."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A competência foi utilizada para fim indevido.",
+      "Não se trata de distribuição interna de tarefas.",
+      "O problema não é transferência de competência.",
+      "Não há revisão legítima de ato descrita.",
+      "Não existe norma superveniente incompatível."
+    ],
+    "source": "Lei 4.717/1965, art. 2º, e; doutrina administrativa."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma empresa contratada descumpre obrigação contratual e, após processo regular, sofre sanção prevista em lei e no contrato. A sanção não pressupõe que a empresa integre a hierarquia do órgão. O fundamento doutrinário é:",
+    "options": [
+      "Poder regulamentar.",
+      "Poder disciplinar decorrente de vínculo especial.",
+      "Poder constituinte.",
+      "Poder hierárquico entre entes políticos.",
+      "Poder legislativo exclusivo."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Regulamentação não explica a sanção individual.",
+      "Correta. Vínculo contratual pode justificar sanção disciplinar em sentido amplo.",
+      "Não se trata de criação constitucional.",
+      "A empresa não integra hierarquia administrativa.",
+      "A aplicação é administrativa."
+    ],
+    "source": "Doutrina administrativa — poder disciplinar."
+  },
+  {
+    "mode": "caso",
+    "q": "Um Município exige licença prevista em lei para atividade sujeita a controle administrativo. O interessado preenche todos os requisitos e a norma não admite margem de escolha. O consentimento será:",
+    "options": [
+      "Necessariamente discricionário por integrar poder de polícia.",
+      "Dispensável por escolha pessoal do agente.",
+      "Vinculado, pois a lei determina a solução.",
+      "Ato de polícia judiciária.",
+      "Sanção disciplinar."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Nem todo ato de polícia é discricionário.",
+      "A autoridade não pode afastar a exigência legal.",
+      "Correta. A licença é vinculada nas condições narradas.",
+      "Trata-se de controle administrativo.",
+      "Não é sanção."
+    ],
+    "source": "CTN, art. 78; doutrina do poder de polícia."
+  },
+  {
+    "mode": "caso",
+    "q": "Um fiscal lavra auto depois de verificar o descumprimento de norma de funcionamento. Antes da decisão sancionadora, o interessado apresenta defesa. No ciclo de polícia, a atividade de constatação corresponde à:",
+    "options": [
+      "Ordem.",
+      "Concessão de licença.",
+      "Sanção já definitiva.",
+      "Fiscalização.",
+      "Revogação por mérito."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A ordem estabelece condições gerais.",
+      "Licença corresponde ao consentimento.",
+      "O auto não equivale necessariamente à sanção definitiva.",
+      "Correta. A fiscalização verifica a observância das normas.",
+      "Não é retirada de ato válido."
+    ],
+    "source": "Doutrina — ciclo de polícia."
+  },
+  {
+    "mode": "caso",
+    "q": "Agente municipal determina medida reservada por lei exclusivamente a outra autoridade, embora alegue agir para proteger o interesse público. Qual problema deve ser identificado?",
+    "options": [
+      "A finalidade pública elimina qualquer vício.",
+      "A hierarquia legitima toda medida.",
+      "O ato é necessariamente válido por presunção absoluta.",
+      "A medida transforma-se automaticamente em regulamento.",
+      "Excesso de poder, por ultrapassar a competência."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Finalidade não substitui competência.",
+      "A hierarquia também está limitada pela lei.",
+      "A presunção é relativa.",
+      "Não se trata de edição normativa.",
+      "Correta. A autoridade excede suas atribuições."
+    ],
+    "source": "Lei 4.717/1965, art. 2º; CTN, art. 78."
+  }
+]){const q=qa('adm',"Poderes administrativos, poder de polícia e abuso de poder",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:4";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["adm:7"]={
+  "id": "adm:7",
+  "title": "Agentes públicos: espécies, vínculos e ingresso",
+  "subtitle": "Cargos, empregos, funções, concurso, contratação temporária e estabilidade",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as espécies de agentes públicos e seus vínculos com a Administração, identificar as regras constitucionais de ingresso e compreender direitos, deveres e limites da atuação funcional.",
+  "chapters": [
+    {
+      "title": "1. Conceito e espécies de agentes públicos",
+      "paras": [
+        "Agente público é expressão ampla que abrange pessoas físicas que exercem atribuições públicas, ainda que temporariamente ou sem remuneração, conforme o contexto jurídico. A classificação doutrinária usual inclui agentes políticos, servidores e empregados públicos, militares e particulares em colaboração com o poder público. As categorias podem variar conforme o autor e o objetivo da norma.",
+        "Agentes políticos exercem funções de direção política do Estado, como chefes do Executivo e parlamentares. Servidores estatutários ocupam cargos e se submetem ao regime jurídico instituído por lei; empregados públicos ocupam empregos sob regime trabalhista, com incidência das exigências constitucionais pertinentes. Militares têm regime constitucional próprio.",
+        "Particulares em colaboração podem exercer funções públicas sem vínculo profissional permanente, como jurados e mesários. Na Lei 13.869/2019, o conceito de agente público é amplo para fins penais, inclusive quanto a vínculos transitórios e não remunerados. Não se deve restringi-lo aos servidores efetivos."
+      ]
+    },
+    {
+      "title": "2. Cargo, emprego e função pública",
+      "paras": [
+        "Cargo público é uma unidade de atribuições criada por lei e ocupada sob o regime correspondente. O cargo efetivo exige, em regra, ingresso mediante concurso e pode conduzir à estabilidade nos termos constitucionais. Cargo em comissão possui regime de livre nomeação e exoneração, restrito às finalidades legalmente previstas.",
+        "Emprego público envolve vínculo contratual trabalhista com entidade pública. A contratação por regime celetista não elimina automaticamente a exigência de concurso. A Constituição distingue cargo e emprego tanto para ingresso quanto para determinadas garantias. O regime jurídico concreto deve ser identificado na norma aplicável.",
+        "Função pública é o conjunto de atribuições exercidas pelo agente. Pode haver função de confiança atribuída a servidor efetivo, bem como função exercida por contratado temporário, conforme a lei. Assim, exercer função pública não significa necessariamente ocupar cargo efetivo."
+      ]
+    },
+    {
+      "title": "3. Concurso público e cargos de confiança",
+      "paras": [
+        "O art. 37, II, da Constituição exige aprovação prévia em concurso de provas ou de provas e títulos para ingresso em cargo ou emprego público, ressalvadas as nomeações para cargos em comissão de livre nomeação e exoneração previstos em lei. O concurso deve observar a natureza e a complexidade da posição. A aprovação não se confunde com nomeação, posse ou exercício.",
+        "O prazo de validade do concurso pode ser de até dois anos, prorrogável uma vez por igual período (art. 37, III). Durante o prazo improrrogável indicado no edital, os aprovados têm prioridade sobre novos concursados para a mesma carreira, na forma do inciso IV. Os direitos de nomeação dependem da situação concreta e da jurisprudência aplicável.",
+        "As funções de confiança são exclusivas de servidores ocupantes de cargo efetivo. Cargos em comissão devem ser preenchidos por servidores de carreira nos casos e percentuais mínimos previstos em lei. Ambos destinam-se apenas a direção, chefia e assessoramento (art. 37, V). Não são instrumentos ordinários para preencher funções técnicas permanentes sem concurso."
+      ]
+    },
+    {
+      "title": "4. Contratação temporária e limites constitucionais",
+      "paras": [
+        "O art. 37, IX, autoriza que lei estabeleça hipóteses de contratação por tempo determinado para necessidade temporária de excepcional interesse público. Essa modalidade não substitui o concurso para atender indistintamente a demandas permanentes e ordinárias do Estado.",
+        "O STF, no Tema 612, exige previsão legal das situações excepcionais, prazo predeterminado, necessidade temporária, interesse público excepcional e indispensabilidade da contratação. Uma necessidade concreta extraordinária pode justificar a contratação; a simples falta de planejamento habitual não transforma automaticamente atividade permanente em necessidade excepcional.",
+        "Contratados temporários não adquirem, por esse vínculo, a estabilidade constitucional dos servidores efetivos. Seus direitos e deveres dependem da Constituição, da legislação aplicável e das condições contratuais. A contratação excepcional também não dispensa respeito à impessoalidade e à moralidade."
+      ]
+    },
+    {
+      "title": "5. Estabilidade, perda do cargo e responsabilidade funcional",
+      "paras": [
+        "O art. 41 prevê estabilidade após três anos de efetivo exercício para servidor nomeado para cargo efetivo em virtude de concurso, condicionada à avaliação especial de desempenho por comissão. A posse ou a aprovação no concurso, isoladamente, não produz estabilidade imediata. A garantia também não se estende automaticamente a qualquer agente público.",
+        "O servidor estável pode perder o cargo por sentença judicial transitada em julgado, processo administrativo com ampla defesa ou avaliação periódica de desempenho nos termos de lei complementar, assegurada ampla defesa. O art. 169, § 4º, ainda prevê hipótese específica de perda do cargo em ajuste de despesas com pessoal, obedecida a sequência e as condições constitucionais.",
+        "O agente responde por sua conduta nos termos dos regimes administrativo, civil e penal aplicáveis. A estabilidade não impede apuração disciplinar. A responsabilidade regressiva do agente causador de dano, no regime do art. 37, § 6º, depende de dolo ou culpa. Não se deve confundir a responsabilidade do Estado com a do servidor."
+      ]
+    },
+    {
+      "title": "6. Agentes das guardas municipais e atuação profissional",
+      "paras": [
+        "O Estatuto Geral das Guardas Municipais estabelece carreira única e plano de cargos e salários, conforme lei municipal (art. 9º). O art. 10 prevê requisitos básicos para investidura, como nacionalidade brasileira, gozo dos direitos políticos, quitação eleitoral e militar quando aplicável, ensino médio completo, idade mínima de 18 anos, aptidão e idoneidade moral. A lei municipal pode estabelecer requisitos adicionais compatíveis com o ordenamento.",
+        "O exercício das atribuições requer capacitação específica, com matriz curricular compatível, conforme art. 11 da Lei 13.022/2014. A função possui caráter civil. Não se confunde o servidor da guarda municipal com integrante de Polícia Militar, nem se presume identidade de regimes disciplinares.",
+        "Na prática, a competência decorre da função e da legislação, não da preferência individual do agente. Um guarda que recebe ordem de superior deve avaliar sua conformidade jurídica, respeitar as atribuições institucionais e atuar com profissionalismo. As regras de controle, corregedoria, ouvidoria e carreira serão aprofundadas no módulo específico do Estatuto."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual o prazo máximo de validade de concurso e sua prorrogação?",
+    "A que atribuições se destinam cargos em comissão e funções de confiança?",
+    "Estabilidade impede sanção disciplinar?",
+    "Qual idade mínima prevista na Lei 13.022/2014?",
+    "A condição de empregado público dispensa concurso?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — arts. 37 a 41",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "Lei 13.022/2014 — requisitos e carreira",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
+    },
+    {
+      "label": "Lei 13.869/2019 — conceito de agente público",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"
+    },
+    {
+      "label": "STF — Tema 612, contratação temporária",
+      "url": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=612"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:7"]=[
+  [
+    "Agente público precisa ser servidor efetivo?",
+    "Não. A expressão é ampla e abrange outros vínculos e colaborações."
+  ],
+  [
+    "Cargo e emprego público são equivalentes?",
+    "Não. Cargo possui regime legal próprio; emprego envolve vínculo trabalhista."
+  ],
+  [
+    "Quem pode exercer função de confiança?",
+    "Exclusivamente servidor ocupante de cargo efetivo."
+  ],
+  [
+    "Qual fundamento constitucional da contratação temporária?",
+    "Necessidade temporária de excepcional interesse público, nas hipóteses estabelecidas em lei."
+  ],
+  [
+    "Qual o prazo constitucional para estabilidade?",
+    "Três anos de efetivo exercício, com avaliação especial de desempenho, para concursado nomeado para cargo efetivo."
+  ],
+  [
+    "Qual é a escolaridade básica prevista no Estatuto das Guardas?",
+    "Ensino médio completo, art. 10, IV."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:7"]=[
+  "Até dois anos, prorrogável uma vez por igual período.",
+  "Direção, chefia e assessoramento.",
+  "Não. Admite perda do cargo nas hipóteses constitucionais, com garantias aplicáveis.",
+  "18 anos.",
+  "Não, em regra o art. 37, II, também exige concurso para emprego público."
+];
+LAW_NOTES["adm:7"]=[
+  {
+    "id": "adm-7-note-0",
+    "chapter": 0,
+    "article": "Lei 13.869/2019, art. 2º",
+    "title": "Agente público",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm",
+    "comment": "O conceito penal é amplo e alcança vínculos temporários.",
+    "trap": "Agente público não é sinônimo de servidor efetivo."
+  },
+  {
+    "id": "adm-7-note-1",
+    "chapter": 1,
+    "article": "CF, art. 37, II e V",
+    "title": "Vínculos",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Cargo, emprego e função possuem regimes distintos.",
+    "trap": "Função não implica cargo efetivo."
+  },
+  {
+    "id": "adm-7-note-2",
+    "chapter": 2,
+    "article": "CF, art. 37, II–V",
+    "title": "Ingresso e confiança",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Concurso é regra; funções de confiança reservam-se aos efetivos.",
+    "trap": "Cargos de confiança não suprem funções ordinárias."
+  },
+  {
+    "id": "adm-7-note-3",
+    "chapter": 3,
+    "article": "CF, art. 37, IX; STF, Tema 612",
+    "title": "Contratação temporária",
+    "source": "STF — jurisprudência",
+    "url": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=612",
+    "comment": "Excepcionalidade, prazo e necessidade temporária condicionam a contratação.",
+    "trap": "Não usar a exceção como substituto ordinário do concurso."
+  },
+  {
+    "id": "adm-7-note-4",
+    "chapter": 4,
+    "article": "CF, arts. 41 e 169",
+    "title": "Estabilidade",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Três anos e avaliação especial; perda nas hipóteses constitucionais.",
+    "trap": "Estabilidade não é imunidade disciplinar."
+  },
+  {
+    "id": "adm-7-note-5",
+    "chapter": 5,
+    "article": "Lei 13.022/2014, arts. 9º–11",
+    "title": "Carreira e ingresso",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Requisitos básicos e capacitação específica.",
+    "trap": "A guarda municipal tem caráter civil."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 37, V, da Constituição, as funções de confiança são exercidas:",
+    "options": [
+      "Por qualquer contratado particular.",
+      "Exclusivamente por servidores ocupantes de cargo efetivo.",
+      "Apenas por agentes políticos eleitos.",
+      "Por candidatos aprovados ainda não investidos.",
+      "Por servidores temporários, necessariamente."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A Constituição exige vínculo efetivo.",
+      "Correta. Regra expressa do inciso V.",
+      "Não é restrição a agentes políticos.",
+      "A aprovação não constitui ocupação de cargo efetivo.",
+      "Contratação temporária não satisfaz a exigência."
+    ],
+    "source": "CF, art. 37, V."
+  },
+  {
+    "mode": "lei",
+    "q": "O prazo de validade de concurso público previsto no art. 37, III, será:",
+    "options": [
+      "Sempre de quatro anos.",
+      "De dois anos, sem prorrogação possível.",
+      "De até dois anos, prorrogável uma vez por igual período.",
+      "Indeterminado até o preenchimento de todas as vagas.",
+      "De até cinco anos, com prorrogações sucessivas."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Quatro anos não é o prazo inicial constitucional.",
+      "A Constituição admite prorrogação.",
+      "Correta. Regra expressa do inciso III.",
+      "O concurso possui prazo definido.",
+      "Não corresponde ao limite constitucional."
+    ],
+    "source": "CF, art. 37, III."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 41 da Constituição estabelece estabilidade, observada a avaliação especial de desempenho, para:",
+    "options": [
+      "Todo empregado privado de concessionária.",
+      "Todo contratado temporário.",
+      "Qualquer ocupante de cargo em comissão.",
+      "Servidor nomeado para cargo efetivo em virtude de concurso, após três anos de efetivo exercício.",
+      "Qualquer pessoa aprovada em concurso, antes da nomeação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Concessão não cria cargo efetivo.",
+      "O vínculo temporário não confere essa estabilidade.",
+      "Cargo em comissão tem regime distinto.",
+      "Correta. Caput e § 4º.",
+      "A estabilidade exige exercício e avaliação."
+    ],
+    "source": "CF, art. 41, caput e § 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 10 da Lei 13.022/2014, constitui requisito básico de investidura em cargo público na guarda municipal:",
+    "options": [
+      "Idade mínima de 25 anos.",
+      "Curso superior obrigatório em qualquer Município.",
+      "Nacionalidade estrangeira exclusiva.",
+      "Aprovação em curso militar estadual.",
+      "Nível médio completo e idade mínima de 18 anos."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A idade mínima federal é 18 anos.",
+      "A lei prevê nível médio como requisito básico.",
+      "A lei prevê nacionalidade brasileira.",
+      "Não é requisito federal geral.",
+      "Correta. Incisos IV e V."
+    ],
+    "source": "Lei 13.022/2014, art. 10."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 37, II, da Constituição, a investidura em emprego público:",
+    "options": [
+      "Depende, em regra, de aprovação prévia em concurso público de provas ou de provas e títulos.",
+      "Dispensa concurso por se tratar de vínculo trabalhista.",
+      "É reservada a eleitos.",
+      "Ocorre necessariamente mediante cargo em comissão.",
+      "Confere estabilidade imediata do art. 41."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O inciso II abrange cargo e emprego.",
+      "O regime trabalhista não elimina a exigência constitucional.",
+      "Não há essa reserva.",
+      "Cargo em comissão não se confunde com emprego.",
+      "A estabilidade do art. 41 possui requisitos próprios."
+    ],
+    "source": "CF, art. 37, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma prefeitura cria cargos em comissão destinados exclusivamente à execução de tarefas técnicas rotineiras e permanentes, sem atribuições de direção, chefia ou assessoramento. Qual avaliação se ajusta ao art. 37, V?",
+    "options": [
+      "A medida contraria a destinação constitucional dos cargos em comissão.",
+      "A medida é válida apenas porque existe lei local.",
+      "Cargos em comissão devem substituir empregos públicos.",
+      "Qualquer atribuição técnica exige livre nomeação.",
+      "O regime comissionado torna a atividade política por definição."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A destinação constitucional é restrita.",
+      "Lei local também deve respeitar a Constituição.",
+      "Não existe essa finalidade.",
+      "Livre nomeação não é regra para tarefas ordinárias.",
+      "A natureza real das atribuições deve ser examinada."
+    ],
+    "source": "CF, art. 37, V."
+  },
+  {
+    "mode": "caso",
+    "q": "Um Município contrata pessoal por prazo determinado para atender rotineiramente a necessidades permanentes previsíveis, sem situação excepcional demonstrada. Considerando o Tema 612, qual conclusão é adequada?",
+    "options": [
+      "O prazo determinado basta para legitimar a contratação.",
+      "A excepcionalidade e a necessidade temporária são requisitos indispensáveis, não satisfeitos apenas pelo prazo.",
+      "A contratação temporária é sempre proibida.",
+      "A contratação produz estabilidade ao fim do prazo.",
+      "O concurso deixa de ser regra constitucional."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Prazo é apenas um dos requisitos.",
+      "Correta. O Tema 612 exige os demais pressupostos.",
+      "A Constituição admite hipóteses excepcionais.",
+      "Não produz estabilidade por si só.",
+      "O concurso permanece como regra."
+    ],
+    "source": "CF, art. 37, IX; STF, Tema 612."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa atua gratuitamente como mesária durante eleição. Afirma-se que, por não receber remuneração nem ocupar cargo efetivo, ela jamais exerce função pública. Qual conclusão é correta?",
+    "options": [
+      "A ausência de remuneração impede qualquer função pública.",
+      "A mesária é necessariamente empregada pública permanente.",
+      "A colaboração temporária pode constituir exercício de função pública, conforme o regime aplicável.",
+      "A função se converte em cargo efetivo após a eleição.",
+      "A mesária é agente político eleito."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O conceito amplo não exige remuneração.",
+      "Não existe esse vínculo permanente.",
+      "Correta. É exemplo de colaboração com o poder público.",
+      "Não há investidura efetiva automática.",
+      "Não foi eleita para mandato político."
+    ],
+    "source": "Doutrina — agentes públicos; Lei 13.869/2019, art. 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor municipal estável é acusado de infração funcional. A autoridade afirma que a estabilidade impede a instauração de procedimento disciplinar. A afirmação é:",
+    "options": [
+      "Correta, pois estabilidade elimina responsabilidade.",
+      "Correta, desde que o servidor tenha dez anos de serviço.",
+      "Correta para qualquer sanção administrativa.",
+      "Incorreta, pois a estabilidade não impede processo disciplinar com as garantias aplicáveis.",
+      "Incorreta somente se o servidor renunciar ao cargo."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A garantia não constitui imunidade.",
+      "O tempo de serviço não impede apuração.",
+      "O regime disciplinar permanece aplicável.",
+      "Correta. Art. 41, § 1º, II.",
+      "A apuração não depende de renúncia."
+    ],
+    "source": "CF, art. 41, § 1º, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma guarda municipal organiza sua capacitação específica conforme a Lei 13.022/2014. Um gestor sustenta que seus integrantes passam automaticamente a integrar a Polícia Militar estadual após o curso. Qual conclusão?",
+    "options": [
+      "A capacitação altera a natureza civil da instituição.",
+      "O curso transfere a competência institucional ao Estado.",
+      "A lei exige que guardas ingressem na carreira militar.",
+      "A matrícula em curso produz patente militar.",
+      "A guarda permanece instituição civil, com capacitação compatível com suas atribuições."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A natureza civil permanece.",
+      "A capacitação não muda o ente responsável.",
+      "Não há essa exigência federal.",
+      "Curso não constitui patente.",
+      "Correta. Arts. 2º e 11."
+    ],
+    "source": "Lei 13.022/2014, arts. 2º e 11."
+  }
+]){const q=qa('adm',"Agentes públicos: espécies, vínculos e ingresso",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:7";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
