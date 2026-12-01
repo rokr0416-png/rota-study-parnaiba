@@ -3,6 +3,7 @@
 const STORE_NAME='rota-study-state';
 const APP_VERSION=2;
 let db=null,state=null,view='today',modalTopic=null,subjectFilter='all',quiz=null,toastTimeout=null,activeLesson=null;
+let readerFocus=false,readerOwnFullscreen=false,readerFullscreenPending=false;
 const $=q=>document.querySelector(q);
 const escapeHtml=v=>String(v??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const todayKey=()=>new Date().toLocaleDateString('sv-SE');
@@ -20,6 +21,8 @@ function loadFallback(){try{return JSON.parse(localStorage.getItem(STORE_NAME)||
 function store(){try{localStorage.setItem(STORE_NAME,JSON.stringify(state))}catch(e){}if(!db)return;try{const tx=db.transaction('settings','readwrite');tx.objectStore('settings').put(state,STORE_NAME);}catch(e){}}
 function normalize(raw){const d=defaultState();if(!raw||typeof raw!=='object')return d;const s={...d,...raw};s.topicState=(raw.topicState&&typeof raw.topicState==='object')?raw.topicState:{};s.notes=(raw.notes&&typeof raw.notes==='object')?raw.notes:{};s.readingPositions=raw.readingPositions&&typeof raw.readingPositions==='object'&&!Array.isArray(raw.readingPositions)?raw.readingPositions:{};s.sessions=Array.isArray(raw.sessions)?raw.sessions.slice(-500):[];s.runs=Array.isArray(raw.runs)?raw.runs.slice(-200):[];s.doneTasks=(raw.doneTasks&&typeof raw.doneTasks==='object')?raw.doneTasks:{};s.dailyPlans=(raw.dailyPlans&&typeof raw.dailyPlans==='object'&&!Array.isArray(raw.dailyPlans))?raw.dailyPlans:{};s.reviews=(raw.reviews&&typeof raw.reviews==='object'&&!Array.isArray(raw.reviews))?raw.reviews:{};s.weak=Array.isArray(raw.weak)?raw.weak.filter(x=>getSubject(x)):[];s.days=Array.isArray(raw.days)?raw.days.filter(x=>Number.isInteger(x)&&x>=0&&x<=6):[1,2,3,4,5];s.minutes=Number.isFinite(+raw.minutes)?Math.max(20,Math.min(480,+raw.minutes)):120;s.font=Number.isFinite(+raw.font)?Math.max(13,Math.min(18,+raw.font)):15;s.theme=['dark','light'].includes(raw.theme)?raw.theme:'light';return s;}
 const ICONS={
+ expand:'<path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"/>',
+ collapse:'<path d="M3 8h5V3M21 8h-5V3M16 21v-5h5M8 21v-5H3"/>',
  home:'<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
  book:'<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>',
  check:'<path d="m20 6-11 11-5-5"/>',
@@ -125,9 +128,10 @@ function getTasks(){
 }
 function doneKey(t){return todayKey()+':'+t.id;}
 function notifications(){return ''}
-function render(){document.body.classList.toggle('light',state.theme==='light');document.documentElement.style.setProperty('--font-size',state.font+'px');
+function render(){if(view!=='lesson'&&readerFocus){readerFocus=false;readerExitNative();}document.body.classList.toggle('light',state.theme==='light');document.documentElement.style.setProperty('--font-size',state.font+'px');
 let name={today:'Seu plano de hoje',edital:'Cobertura do edital',lessons:'Biblioteca de aulas',questions:'Área de questões',progress:'Diagnóstico de evolução',settings:'Sua rotina de estudos',lesson:'Aula orientada'}[view]||'Rota Study';
 $('#app').innerHTML=`<div class="app-shell"><aside class="sidebar"><a class="brand" href="#inicio" data-action="navigate" data-view="today"><span class="logo">R<span class="logo-dot">.</span></span><span><b>rota study</b><small>PLATAFORMA DE ESTUDOS</small></span></a><span class="side-label">ESPAÇO DE ESTUDO</span><nav class="nav">${MENU.map(x=>navButton(x)).join('')}</nav><div class="side-bottom"><div class="track-tag"><span class="track-dot"></span><span class="track-copy"><strong>GCM Parnaíba</strong><small>IGEDUC · 2027</small></span></div><div class="footnote">Protótipo independente.<br>Seu progresso fica neste dispositivo.</div></div></aside><main class="main"><header class="topbar"><div class="topbar-desktop-title"><span class="eyebrow">${name}</span><span class="date">${cap(dateNice())}</span></div><div class="mobile-header"><span class="logo">R<span class="logo-dot">.</span></span><strong>rota study</strong></div><div class="top-actions"><span class="pill top-local">${icon('lock',13)} Armazenamento local</span><button class="top-quick" data-action="navigate" data-view="settings" title="Abrir ajustes" aria-label="Abrir ajustes">${icon('settings',17)}</button></div></header><div class="view">${view==='today'?renderToday():view==='edital'?renderEdital():view==='lessons'?renderLessons():view==='questions'?renderQuestions():view==='progress'?renderProgress():view==='lesson'?renderLesson():renderSettings()}<div class="footer-note">ROTA STUDY · Seu espaço de estudo · ${new Date().getFullYear()}<br>Conteúdo em expansão: aulas e treinos temáticos com referências; simulados mistos ainda demonstrativos. Consulte fontes oficiais.</div></div></main></div><nav class="mobile-nav" aria-label="Navegação principal">${MENU.filter(x=>x.id!=='settings').map(x=>navButton(x,true)).join('')}</nav>${modalTopic?renderTopicModal():''}`;
+ syncReaderFocus();
 }
 function renderToday(){
   const tasks=getTasks(),completed=tasks.filter(t=>state.doneTasks[doneKey(t)]).length,qavg=avgQuiz(),due=reviewDue();
@@ -216,6 +220,63 @@ function renderLawComparison(l,page){
  return '<section class="law-comparison"><h3>'+escapeHtml(t.title)+'</h3><div class="law-table-scroll" tabindex="0" role="region" aria-label="'+escapeHtml(t.title)+'"><table><thead><tr>'+t.headers.map(h=>'<th scope="col">'+escapeHtml(h)+'</th>').join('')+'</tr></thead><tbody>'+t.rows.map(r=>'<tr><th scope="row">'+escapeHtml(r[0])+'</th>'+r.slice(1).map(v=>'<td>'+escapeHtml(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div></section>';
 }
 
+
+function readerCanFullscreen(){return !!(document.fullscreenEnabled&&document.documentElement.requestFullscreen&&document.exitFullscreen);}
+function readerExitNative(){
+ if(readerOwnFullscreen&&document.fullscreenElement===document.documentElement){
+  readerOwnFullscreen=false;
+  try{Promise.resolve(document.exitFullscreen()).catch(()=>{});}catch(e){}
+ }
+}
+function syncReaderFocus(){
+ document.body.classList.toggle('reader-focus',readerFocus&&view==='lesson');
+ const button=$('#reader-fullscreen');
+ if(button){
+  button.hidden=!readerCanFullscreen();
+  const full=!!document.fullscreenElement;
+  button.innerHTML=icon(full?'collapse':'expand',16)+(full?' Sair da tela cheia':' Tela cheia');
+  button.setAttribute('aria-pressed',String(full));
+  button.disabled=readerFullscreenPending;
+ }
+}
+function setReaderFocus(on){
+ if(view!=='lesson')return;
+ const content=$('#reader-content'),before=content?.getBoundingClientRect?.().top;
+ readerFocus=!!on;
+ if(!readerFocus)readerExitNative();
+ syncReaderFocus();
+ // Keep the same paragraph and open law cards; do not redraw the reader.
+ if(Number.isFinite(before)&&before<0&&content){
+  const after=content.getBoundingClientRect().top;
+  window.scrollBy?.(0,after-before);
+ }
+ const button=$(readerFocus?'#reader-exit-focus':'#reader-enter-focus');
+ button?.focus?.({preventScroll:true});
+}
+async function toggleReaderFullscreen(){
+ if(view!=='lesson'||!readerFocus||!readerCanFullscreen()||readerFullscreenPending)return;
+ readerFullscreenPending=true;syncReaderFocus();
+ try{
+  if(document.fullscreenElement){await document.exitFullscreen();readerOwnFullscreen=false;}
+  else{
+   await document.documentElement.requestFullscreen();
+   readerOwnFullscreen=document.fullscreenElement===document.documentElement;
+   if(view!=='lesson'||!readerFocus)readerExitNative();
+  }
+ }catch(e){notify('Tela cheia indisponível neste navegador. O modo foco continua ativo.');}
+ finally{readerFullscreenPending=false;syncReaderFocus();}
+}
+document.addEventListener('fullscreenchange',()=>{
+ if(!document.fullscreenElement)readerOwnFullscreen=false;
+ syncReaderFocus();
+});
+document.addEventListener('keydown',e=>{
+ if(e.key==='Escape'&&view==='lesson'&&readerFocus&&!document.fullscreenElement&&!e.defaultPrevented){e.preventDefault();setReaderFocus(false);}
+});
+function renderReaderFocusBar(l,page,total){
+ return '<header class="reader-focus-bar"><div class="reader-focus-inner"><div class="reader-focus-title"><span class="kicker">MODO FOCO</span><strong>'+escapeHtml(l.title)+'</strong><span class="caption">Seção '+(page+1)+' de '+total+'</span></div><div class="reader-focus-actions"><button id="reader-fullscreen" class="btn ghost small" data-action="reader-fullscreen" aria-pressed="false" '+(readerCanFullscreen()?'':'hidden')+'>'+icon('expand',16)+' Tela cheia</button><button id="reader-exit-focus" class="btn secondary small" data-action="reader-focus-exit">'+icon('collapse',16)+' Sair do foco</button></div></div><div class="reader-focus-progress" role="progressbar" aria-label="Posição na aula" aria-valuemin="1" aria-valuemax="'+total+'" aria-valuenow="'+(page+1)+'"><span style="width:'+scorePct(page+1,total)+'%"></span></div></header>';
+}
+
 function renderLesson(){
  const l=lessonForTopic(activeLesson||'ctb:8');if(!l)return '<div class="alert">Aula ainda não disponível.</div>';
  const t=getTopic(l.id),stat=getStatus(l.id),page=readingPage(l),n=l.chapters.length,labels=[...l.chapters.map(c=>c.title),'Recordação ativa','Referências e fontes'],isTheory=page<n,isRecall=page===n;
@@ -224,7 +285,7 @@ function renderLesson(){
  const refs=READING_REFERENCES[l.id]||[];
  const chapter=isTheory?l.chapters[page]:null;
  const content=isTheory?'<div class="reader-chapter"><span class="kicker">CAPÍTULO '+(page+1)+' DE '+n+'</span><h2>'+escapeHtml(chapter.title.replace(/^\d+\.\s*/,''))+'</h2>'+chapter.paras.map(readingParagraph).join('')+renderLawComparison(l,page)+renderLawNotes(l,page)+'</div>':isRecall?'<div class="reader-chapter"><span class="kicker">RECORDAÇÃO ATIVA</span><h2>Responda sem consultar a teoria</h2><p>Explique cada resposta com suas próprias palavras antes de iniciar o treino.</p><ol class="reader-recall">'+l.recall.map(q=>'<li>'+escapeHtml(q)+'</li>').join('')+'</ol><p class="caption">Se tiver dificuldade, retorne ao capítulo correspondente.</p></div>':'<div class="reader-chapter"><span class="kicker">CONSULTA DENTRO DO APP</span><h2>Referências comentadas</h2><p>Os trechos literais estão identificados e separados dos comentários. As sínteses não substituem o texto integral da norma.</p>'+renderLawNotes(l)+refs.map(r=>'<details class="reader-reference"><summary>'+escapeHtml(r.label)+'</summary>'+r.paragraphs.map(i=>l.chapters[r.chapter]?.paras[i]).filter(Boolean).map(readingParagraph).join('')+'</details>').join('')+'<details class="reader-reference"><summary>Fontes oficiais · '+escapeHtml(l.updated)+'</summary><p class="caption">A consulta externa é opcional. Os links permitem conferir a redação oficial e eventuais alterações.</p>'+l.sources.map(src=>'<a class="reader-source-link" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(src.url)+'">'+escapeHtml(src.label)+' '+icon('arrow',14)+'</a>').join('')+'</details><p class="caption">Material original de estudo; questões inéditas, não oficiais da IGEDUC.</p></div>';
- return '<div class="lesson-page reader-page"><div class="lesson-back-links"><button class="btn ghost small" data-action="navigate" data-view="lessons">'+icon('back',15)+' Todas as aulas</button><button class="btn ghost small" data-action="back-to-topic" data-topic="'+escapeHtml(l.id)+'">Ver no edital '+icon('arrow',14)+'</button></div><div class="kicker" style="margin-top:20px">'+escapeHtml(getSubject(t?.subject)?.name||'Estudos')+'</div><h1 class="section-title">'+escapeHtml(l.title)+'</h1><p class="lead">'+escapeHtml(l.subtitle)+'</p><div class="lesson-metadata"><span>'+icon('clock',15)+' '+l.minutes+' min de referência</span><span>'+icon('quiz',15)+' '+count+' questões</span><span>'+escapeHtml(statuses[stat]||statuses[0])+'</span></div><div class="reader-layout"><aside class="panel flat reader-index"><div class="reader-index-heading"><h2>Nesta aula</h2><small class="caption">Seção '+(page+1)+' de '+labels.length+'</small></div><div class="progress-track"><div class="progress-fill" style="width:'+scorePct(page+1,labels.length)+'%"></div></div><nav aria-label="Seções da aula">'+nav+'</nav><p class="caption reader-save-note">'+icon('check',13)+' Posição salva neste dispositivo.</p></aside><main class="panel flat reader-content" id="reader-content" tabindex="-1"><div class="reader-mobile-select"><label for="reading-select">Ir para seção</label><select id="reading-select" data-action="reading-select">'+labels.map((label,i)=>'<option value="'+i+'" '+(i===page?'selected':'')+'>'+escapeHtml(label)+'</option>').join('')+'</select></div>'+(page===0?'<div class="reader-objective"><span class="kicker">OBJETIVO</span><p>'+readingText(l.objective)+'</p></div>':'')+content+'<div class="reader-controls"><button class="btn secondary" data-action="reading-page" data-page="'+(page-1)+'" '+(page===0?'disabled':'')+'>'+icon('back',14)+' Anterior</button><span class="caption">'+(page+1)+' / '+labels.length+'</span>'+(page<labels.length-1?'<button class="btn" data-action="reading-page" data-page="'+(page+1)+'">Continuar '+icon('arrow',14)+'</button>':'<button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button>')+'</div></main></div><section class="panel flat reader-finish"><div><h2>Fixe o conteúdo</h2><p class="caption">Registre a aula quando concluir a leitura ou faça o treino de '+count+' questões comentadas.</p></div><div class="practice-feature-actions"><button class="btn secondary" data-action="register-lesson" data-lesson="'+escapeHtml(l.id)+'">'+icon('check',14)+' Registrar estudo ('+l.minutes+' min)</button><button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button></div></section></div>';
+ return '<div class="lesson-page reader-page">'+renderReaderFocusBar(l,page,labels.length)+'<div class="reader-normal-header"><div class="lesson-back-links"><button class="btn ghost small" data-action="navigate" data-view="lessons">'+icon('back',15)+' Todas as aulas</button><button class="btn ghost small" data-action="back-to-topic" data-topic="'+escapeHtml(l.id)+'">Ver no edital '+icon('arrow',14)+'</button><button id="reader-enter-focus" class="btn secondary small reader-enter-focus" data-action="reader-focus-enter">'+icon('expand',16)+' Modo foco</button></div><div class="kicker" style="margin-top:20px">'+escapeHtml(getSubject(t?.subject)?.name||'Estudos')+'</div><h1 class="section-title">'+escapeHtml(l.title)+'</h1><p class="lead">'+escapeHtml(l.subtitle)+'</p><div class="lesson-metadata"><span>'+icon('clock',15)+' '+l.minutes+' min de referência</span><span>'+icon('quiz',15)+' '+count+' questões</span><span>'+escapeHtml(statuses[stat]||statuses[0])+'</span></div></div><div class="reader-layout"><aside class="panel flat reader-index"><div class="reader-index-heading"><h2>Nesta aula</h2><small class="caption">Seção '+(page+1)+' de '+labels.length+'</small></div><div class="progress-track"><div class="progress-fill" style="width:'+scorePct(page+1,labels.length)+'%"></div></div><nav aria-label="Seções da aula">'+nav+'</nav><p class="caption reader-save-note">'+icon('check',13)+' Posição salva neste dispositivo.</p></aside><section class="panel flat reader-content" id="reader-content" aria-label="Conteúdo da aula" tabindex="-1"><div class="reader-mobile-select"><label for="reading-select">Ir para seção</label><select id="reading-select" data-action="reading-select">'+labels.map((label,i)=>'<option value="'+i+'" '+(i===page?'selected':'')+'>'+escapeHtml(label)+'</option>').join('')+'</select></div>'+(page===0?'<div class="reader-objective"><span class="kicker">OBJETIVO</span><p>'+readingText(l.objective)+'</p></div>':'')+content+'<div class="reader-controls"><button class="btn secondary" data-action="reading-page" data-page="'+(page-1)+'" '+(page===0?'disabled':'')+'>'+icon('back',14)+' Anterior</button><span class="caption">'+(page+1)+' / '+labels.length+'</span>'+(page<labels.length-1?'<button class="btn" data-action="reading-page" data-page="'+(page+1)+'">Continuar '+icon('arrow',14)+'</button>':'<button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button>')+'</div></section></div><section class="panel flat reader-finish"><div><h2>Fixe o conteúdo</h2><p class="caption">Registre a aula quando concluir a leitura ou faça o treino de '+count+' questões comentadas.</p></div><div class="practice-feature-actions"><button class="btn secondary" data-action="register-lesson" data-lesson="'+escapeHtml(l.id)+'">'+icon('check',14)+' Registrar estudo ('+l.minutes+' min)</button><button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button></div></section></div>';
 }
 function setReadingPage(value){const l=lessonForTopic(activeLesson);if(!l||view!=='lesson')return;const n=Number(value);if(!Number.isInteger(n)||n<0||n>l.chapters.length+1)return;state.readingPositions=state.readingPositions||{};state.readingPositions[l.id]=n;store();render();const el=$('#reader-content');el?.focus?.({preventScroll:true});el?.scrollIntoView?.({block:'start',behavior:'auto'});}
 
@@ -281,6 +342,9 @@ function navigate(to){if(!MENU.find(m=>m.id===to))return;view=to;modalTopic=null
 document.addEventListener('click',e=>{const b=e.target.closest('[data-action]');if(!b)return;const act=b.dataset.action;if(act==='navigate'){e.preventDefault();navigate(b.dataset.view);}else if(act==='scroll-tasks')$('#daily')?.scrollIntoView({behavior:'smooth',block:'start'});
 else if(act==='open-topic'){modalTopic=b.dataset.topic;render();}
 else if(act==='open-lesson'){if(!lessonForTopic(b.dataset.lesson))return;activeLesson=b.dataset.lesson;modalTopic=null;quiz=null;view='lesson';render();window.scrollTo(0,0);}
+else if(act==='reader-focus-enter'){setReaderFocus(true);}
+else if(act==='reader-focus-exit'){setReaderFocus(false);}
+else if(act==='reader-fullscreen'){toggleReaderFullscreen();}
 else if(act==='reading-page'){setReadingPage(b.dataset.page);}
 else if(act==='lesson-quiz'){startLessonQuiz(b.dataset.lesson);}
 else if(act==='back-to-topic'){subjectFilter=getTopic(b.dataset.topic)?.subject||'all';view='edital';modalTopic=b.dataset.topic;render();window.scrollTo(0,0);}
