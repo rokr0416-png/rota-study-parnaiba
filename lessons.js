@@ -1383,3 +1383,766 @@ for(const item of [
     "source": "CTB, art. 80, § 3º."
   }
 ]){const q=qa('ctb',"Sinalização e engenharia de tráfego",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:2";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V22 — módulos de habilitação e infrações, conforme PADRAO_EDITORIAL.md. Conferência dos dispositivos em fonte oficial em 01/12/2026. */
+LESSONS["ctb:3"]={
+  "id": "ctb:3",
+  "title": "Habilitação, registro e licenciamento",
+  "subtitle": "CTB, arts. 120 a 159 · documentação, categorias, exames e alterações de 2025–2026",
+  "minutes": 70,
+  "updated": "01/12/2026",
+  "objective": "Distinguir registro, licenciamento e habilitação, compreender as exigências para sua obtenção e regularização e aplicar as regras atualizadas sobre categorias, exames e documentação na fiscalização de trânsito.",
+  "chapters": [
+    {
+      "title": "1. Registro do veículo e identificação",
+      "paras": [
+        "O registro é o procedimento que vincula um veículo ao seu proprietário e às informações que o identificam perante o Sistema Nacional de Trânsito. Nos termos do art. 120 do CTB, veículos automotores, articulados, reboques e semirreboques devem ser registrados junto ao órgão executivo de trânsito do Estado ou do Distrito Federal, no Município de residência ou domicílio do proprietário. Não se trata de uma atribuição geral da prefeitura.",
+        "O Certificado de Registro de Veículo (CRV) documenta o registro, enquanto o cadastro nacional no RENAVAM reúne informações sobre o veículo. O art. 125 prevê o fornecimento das características originais e dos elementos de identificação pelo fabricante, órgão alfandegário ou importador, conforme a origem do veículo. O órgão responsável comunica o registro ao RENAVAM.",
+        "Os veículos oficiais da administração direta, em regra, devem possuir identificação do órgão ou entidade nas portas para serem registrados, observadas as exceções do art. 120, § 1º, relativas aos veículos de representação e aos previstos no art. 116. Quando o veículo é irrecuperável ou destinado à desmontagem, o proprietário deve requerer a baixa do registro conforme o art. 126; não pode remontá-lo sobre o mesmo chassi para conservar o registro anterior."
+      ]
+    },
+    {
+      "title": "2. Transferência de propriedade e alterações cadastrais",
+      "paras": [
+        "O registro precisa acompanhar as mudanças relevantes do veículo. O art. 123 determina a expedição de novo CRV quando houver transferência de propriedade, mudança de Município de residência ou domicílio do proprietário, alteração de característica do veículo ou mudança de categoria. Essas hipóteses não se confundem com o licenciamento periódico.",
+        "Na transferência de propriedade, o comprador tem 30 dias para providenciar a expedição do novo certificado. Nas demais hipóteses do art. 123, caput, a providência deve ser imediata. Caso o proprietário mude apenas de endereço dentro do mesmo Município, deve comunicar o novo endereço em 30 dias e aguardar o próximo licenciamento para a alteração do certificado anual (§ 2º).",
+        "A Lei nº 15.153/2025 introduziu a possibilidade de transferência de propriedade integralmente eletrônica, observados os requisitos do art. 123, § 4º, incluindo a assinatura eletrônica qualificada ou avançada no contrato, nos termos legais e regulamentares. A possibilidade de realizar o procedimento digitalmente não elimina o dever de atualizar o registro nem o prazo legal."
+      ]
+    },
+    {
+      "title": "3. Licenciamento anual e porte de documentos",
+      "paras": [
+        "O licenciamento é a regularização periódica que permite ao veículo circular na via. O art. 130 exige licenciamento anual no órgão estadual ou distrital onde o veículo está registrado, com exceção dos veículos de uso bélico. Em caso de mudança de residência ou domicílio, o licenciamento de origem permanece válido durante o exercício.",
+        "O primeiro licenciamento ocorre simultaneamente ao registro. Para os seguintes, o art. 131 exige a quitação dos débitos vinculados ao veículo, abrangendo tributos, encargos e multas de trânsito e ambientais, independentemente de quem tenha praticado a infração. O certificado anual é vinculado ao CRV e pode ser emitido em formato físico e/ou digital, à escolha do proprietário.",
+        "O art. 131, §§ 4º e 5º, também disciplina campanhas de chamamento para reparo ou substituição (recall). Campanhas realizadas a partir de 1º de outubro de 2019 e não atendidas em um ano devem constar do certificado anual. Depois dessa inclusão, o licenciamento fica condicionado à comprovação do atendimento. O art. 133 dispensa o porte do certificado quando a fiscalização consegue verificar o licenciamento pelo sistema informatizado. Essa dispensa não autoriza circular com licenciamento irregular."
+      ]
+    },
+    {
+      "title": "4. Requisitos para habilitação e Permissão para Dirigir",
+      "paras": [
+        "A habilitação comprova que o candidato reúne as condições legais para conduzir determinado tipo de veículo. Conforme o art. 140, o candidato deve ser penalmente imputável, saber ler e escrever e possuir documento de identidade ou equivalente. Os dados do candidato são registrados no RENACH. O CONTRAN regulamenta o processo de habilitação e aprendizagem, bem como a autorização para conduzir ciclomotores (art. 141).",
+        "O candidato aprovado recebe a Permissão para Dirigir (PPD), válida por um ano. Ao final desse período, recebe a CNH definitiva se não tiver cometido infração grave ou gravíssima nem reincidido em infração média. A prática de uma única infração média, isoladamente, não impede a obtenção da CNH pelo art. 148, § 3º. Se deixar de atender à condição legal, deve reiniciar o processo de habilitação (§ 4º).",
+        "A Lei nº 15.428/2026 modificou o art. 159: a CNH pode ser emitida em formato físico ou digital, conforme escolha do candidato ou condutor. Deve conter fotografia, nome, CPF e demais requisitos do CONTRAN; possui fé pública e serve como documento de identidade em todo o país. A forma de emissão não substitui a necessidade de habilitação válida e compatível com o veículo."
+      ]
+    },
+    {
+      "title": "5. Categorias de habilitação",
+      "paras": [
+        "As categorias de habilitação são definidas pelas características do veículo e pela operação realizada (art. 143). A categoria A abrange veículos motorizados de duas ou três rodas. A categoria B, na regra geral, abrange veículos não compreendidos em A com peso bruto total de até 3.500 kg e até oito lugares de passageiros, sem contar o motorista.",
+        "A categoria C abrange os veículos da categoria B e os veículos motorizados de transporte de carga com peso bruto total superior a 3.500 kg. A categoria D abrange B e C e os veículos destinados ao transporte de passageiros com mais de oito lugares, excluído o motorista. A categoria E abrange combinações em que a unidade tratora se enquadra em B, C ou D e a unidade acoplada tem peso bruto total igual ou superior a 6.000 kg ou lotação superior a oito lugares. Combinações com mais de uma unidade tracionada também exigem E, independentemente do peso, conforme § 3º.",
+        "A Lei nº 15.503/2026 acrescentou uma exceção relevante no art. 143, § 2º-A: condutores de categoria B podem conduzir veículo elétrico ou híbrido de tração predominantemente elétrica com peso bruto total de até 4.250 kg, observados os critérios adicionais previstos em regulamentação do CONTRAN. A regra geral de 3.500 kg não foi substituída para todos os veículos.",
+        "Para obter a categoria C, exige-se pelo menos um ano de habilitação na categoria B e que o condutor não tenha cometido mais de uma infração gravíssima nos últimos 12 meses (art. 143, § 1º). Portanto, não se deve confundir esse critério com as condições da PPD."
+      ]
+    },
+    {
+      "title": "6. Exames, renovação e alterações legislativas recentes",
+      "paras": [
+        "O exame de aptidão física e mental possui periodicidade geral de dez anos para quem tem menos de 50 anos; cinco anos a partir dos 50 e antes dos 70; e três anos a partir dos 70. O perito pode reduzir o prazo nas situações previstas no art. 147, § 4º. A avaliação psicológica é exigida na primeira habilitação e também nas hipóteses legais relacionadas ao exercício de atividade remunerada ao volante.",
+        "Com a Lei nº 15.428/2026, os §§ 6º e 7º do art. 148 disciplinam os profissionais responsáveis pelos exames e a fixação dos respectivos preços públicos. Médicos e psicólogos devem atender às exigências de especialização e autorização previstas no dispositivo. A mesma lei alterou o art. 268-A, § 7º: o condutor inscrito no Registro Nacional Positivo de Condutores (RNPC) ao término da validade da CNH ou ACC tem renovação automática, dispensados os procedimentos do art. 147, exceto o exame de aptidão física e mental. Não se trata de dispensa geral de todos os requisitos legais.",
+        "O exame toxicológico com resultado negativo é exigido na obtenção e renovação da CNH das categorias C, D e E, conforme art. 148-A. Condutores dessas categorias com menos de 70 anos também se submetem ao exame periódico a cada dois anos e seis meses. A Lei nº 15.153/2025, com a promulgação da parte inicialmente vetada, estendeu a exigência de resultado negativo à primeira habilitação A e B (§ 10). Essa extensão não estabelece, por si só, exame periódico para todos os condutores A e B."
+      ]
+    },
+    {
+      "title": "7. Aplicação prática na fiscalização",
+      "paras": [
+        "Na abordagem de trânsito, é necessário distinguir três situações: ausência de habilitação, habilitação incompatível com a categoria exigida e CNH vencida há mais de 30 dias. São enquadramentos diferentes no art. 162, I, III e V. Todos são gravíssimos, mas as multas dos incisos I e III têm multiplicadores específicos de três e duas vezes, respectivamente.",
+        "Em relação ao veículo, a falta de porte do documento não é o mesmo que ausência de registro ou licenciamento. Se a regularidade puder ser verificada pelo sistema, o art. 133 permite dispensar o porte do certificado anual. A condução de veículo não registrado e devidamente licenciado é infração gravíssima do art. 230, V, com medida de remoção. O atraso na transferência de propriedade tem enquadramento próprio no art. 233.",
+        "Exemplo: um comprador de veículo convencional tem categoria B e permanece dirigindo após ultrapassar o prazo de transferência. A identificação da infração depende da situação cadastral do veículo; a habilitação correta não regulariza o registro. De modo inverso, o licenciamento em dia não autoriza uma pessoa sem habilitação compatível a dirigir. A análise do veículo e a do condutor devem ser independentes."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual é o prazo para providenciar novo CRV após compra?",
+    "Qual o prazo de validade da PPD?",
+    "O que mudou na exigência de exame toxicológico para A e B?",
+    "Qual exame permanece exigido na renovação automática do RNPC?",
+    "Quais débitos impedem o licenciamento segundo art. 131, § 2º?"
+  ],
+  "sources": [
+    {
+      "label": "Senado Federal — Código de Trânsito Brasileiro consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    },
+    {
+      "label": "Lei nº 15.153/2025 — transferência digital e exame toxicológico",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm"
+    },
+    {
+      "label": "Lei nº 15.428/2026 — exames, CNH e RNPC",
+      "url": "https://legis.senado.leg.br/norma/43366400/publicacao/43370368"
+    },
+    {
+      "label": "Lei nº 15.503/2026 — categoria B e veículos elétricos",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:3"]=[
+  [
+    "Qual órgão realiza o registro do veículo?",
+    "Órgão executivo estadual ou distrital, no Município de domicílio ou residência do proprietário."
+  ],
+  [
+    "Em quais casos se exige novo CRV?",
+    "Transferência de propriedade, mudança de Município, alteração de característica e mudança de categoria."
+  ],
+  [
+    "Quando se dispensa o porte do certificado anual?",
+    "Quando o sistema informatizado permite verificar a regularidade do licenciamento durante a fiscalização."
+  ],
+  [
+    "Uma única infração média impede a CNH definitiva após a PPD?",
+    "Não. O impedimento ocorre por infração grave, gravíssima ou reincidência em média."
+  ],
+  [
+    "Qual exceção de peso para categoria B foi criada em 2026?",
+    "Até 4.250 kg para elétricos ou híbridos de tração predominantemente elétrica, conforme critérios regulamentares."
+  ],
+  [
+    "Quais as faixas etárias gerais do exame de aptidão física e mental?",
+    "Menos de 50: dez anos; 50 a 69: cinco; 70 ou mais: três, ressalvada redução legal."
+  ],
+  [
+    "Qual a diferença entre dirigir sem habilitação e categoria incompatível?",
+    "Art. 162, I: multa tripla; inciso III: multa dupla. Ambas gravíssimas."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:3"]=[
+  "30 dias, conforme art. 123, § 1º.",
+  "Um ano.",
+  "Resultado negativo também é exigido na primeira habilitação, conforme art. 148-A, § 10.",
+  "Aptidão física e mental, conforme art. 268-A, § 7º, na redação de 2026.",
+  "Tributos, encargos e multas de trânsito e ambientais vinculados ao veículo."
+];
+LAW_NOTES["ctb:3"]=[
+  {
+    "id": "ctb-3-note-0",
+    "chapter": 0,
+    "article": "CTB · Arts. 120 e 126",
+    "title": "Registro e baixa",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Registro é de competência estadual/distrital; veículo irrecuperável ou destinado à desmontagem exige baixa.",
+    "trap": "Não confunda o Município do proprietário com o órgão responsável."
+  },
+  {
+    "id": "ctb-3-note-1",
+    "chapter": 1,
+    "article": "CTB · Art. 123",
+    "title": "Novo CRV",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Transferência: 30 dias; demais hipóteses do caput: providência imediata.",
+    "trap": "Mudança de endereço no mesmo Município tem regra própria."
+  },
+  {
+    "id": "ctb-3-note-2",
+    "chapter": 2,
+    "article": "CTB · Arts. 130 a 133",
+    "title": "Licenciamento e porte",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Licenciamento anual exige regularidade dos débitos. Consulta informatizada pode dispensar porte.",
+    "trap": "Dispensa de porte não significa dispensa de licenciamento."
+  },
+  {
+    "id": "ctb-3-note-3",
+    "chapter": 3,
+    "article": "CTB · Art. 148, §§ 2º a 4º",
+    "title": "Permissão para Dirigir",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "PPD de um ano; grave, gravíssima ou reincidência em média impede a CNH definitiva.",
+    "trap": "Uma média isolada não constitui reincidência."
+  },
+  {
+    "id": "ctb-3-note-4",
+    "chapter": 4,
+    "article": "CTB · Art. 143, § 2º-A",
+    "title": "Categoria B — exceção de 2026",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A hipótese legal de até 4.250 kg alcança elétricos e híbridos de tração predominantemente elétrica, sob critérios regulamentares.",
+    "trap": "O limite geral continua sendo 3.500 kg."
+  },
+  {
+    "id": "ctb-3-note-5",
+    "chapter": 5,
+    "article": "CTB · Arts. 147, 148-A e 268-A",
+    "title": "Exames e renovação",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A lei diferencia aptidão física e mental, avaliação psicológica e exame toxicológico.",
+    "trap": "A renovação automática do RNPC não dispensa aptidão física e mental."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 123 do CTB, considere: I. A alteração de característica do veículo exige novo certificado de registro. II. A transferência de propriedade impõe prazo de 30 dias para as providências do novo certificado. III. A mudança de endereço dentro do mesmo Município exige novo CRV imediato. Está correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também está correta.",
+      "I e II correspondem ao inciso III e ao § 1º; III contraria o § 2º.",
+      "III é falsa e I é verdadeira.",
+      "III confunde mudança de endereço com mudança de Município.",
+      "III é falsa: há comunicação em 30 dias e atualização no novo licenciamento."
+    ],
+    "source": "CTB, art. 123, I a IV e §§ 1º e 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da Permissão para Dirigir (PPD), assinale a alternativa correta segundo o art. 148 do CTB.",
+    "options": [
+      "A PPD vale dois anos e impede apenas a reincidência em infração grave.",
+      "A CNH definitiva será concedida se houver somente uma infração gravíssima.",
+      "Uma única infração média obriga a reiniciar o processo.",
+      "A PPD vale um ano, e a CNH definitiva depende da ausência de infração grave ou gravíssima e de reincidência em média.",
+      "A infração grave não interfere na obtenção da CNH definitiva, desde que a multa seja paga."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O prazo é de um ano e a regra não exige reincidência em grave.",
+      "Uma gravíssima impede a obtenção pelo § 3º.",
+      "O dispositivo exige reincidência em média.",
+      "Correta. São as condições dos §§ 2º e 3º.",
+      "Pagar a multa não afasta a condição legal da PPD."
+    ],
+    "source": "CTB, art. 148, §§ 2º a 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre as categorias de habilitação e a Lei nº 15.503/2026, assinale a alternativa correta.",
+    "options": [
+      "O limite geral da categoria B foi elevado para 4.250 kg para todos os veículos.",
+      "A categoria A passa a abranger automóveis elétricos.",
+      "A categoria B admite, na hipótese especial legal, veículo elétrico ou híbrido de tração predominantemente elétrica de até 4.250 kg, observados critérios regulamentares.",
+      "A categoria D exige lotação superior a oito lugares incluindo o motorista.",
+      "A categoria C exige dois anos prévios na categoria B."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A ampliação é específica, não geral.",
+      "A categoria A continua relacionada a veículos motorizados de duas ou três rodas.",
+      "Correta. A hipótese está no art. 143, § 2º-A.",
+      "A lotação exclui o motorista.",
+      "O § 1º exige ao menos um ano em B."
+    ],
+    "source": "CTB, art. 143 e § 2º-A; Lei nº 15.503/2026."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 148-A do CTB, com as alterações da Lei nº 15.153/2025, a exigência de resultado negativo no exame toxicológico:",
+    "options": [
+      "Abrange a obtenção e renovação de C, D e E, além da primeira habilitação A e B.",
+      "Abrange somente condutores C, D e E que exerçam atividade remunerada.",
+      "É periódica a cada dois anos e seis meses para todos os titulares A e B.",
+      "Foi substituída pela avaliação psicológica na primeira habilitação.",
+      "Aplica-se apenas à renovação da categoria E."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Reúne as hipóteses do caput e do § 10.",
+      "O caput não limita a exigência à atividade remunerada.",
+      "A extensão a A e B refere-se à primeira habilitação.",
+      "São avaliações distintas; a lei exige o toxicológico.",
+      "Também alcança C, D e, na primeira habilitação, A e B."
+    ],
+    "source": "CTB, art. 148-A, caput, §§ 2º e 10; Lei nº 15.153/2025."
+  },
+  {
+    "mode": "lei",
+    "q": "De acordo com a Lei nº 15.428/2026, o condutor inscrito no RNPC ao término da validade de sua habilitação terá renovação automática, ficando dispensado dos procedimentos do art. 147, exceto:",
+    "options": [
+      "Da prova de legislação de trânsito.",
+      "Da avaliação psicológica em todos os casos.",
+      "Do exame de direção veicular.",
+      "Do curso de reciclagem obrigatório para todos.",
+      "Dos exames de aptidão física e mental."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é a exceção expressa no art. 268-A, § 7º.",
+      "O dispositivo não estabelece esta exceção geral.",
+      "Não corresponde à ressalva legal.",
+      "A norma não exige reciclagem universal.",
+      "Correta. Aptidão física e mental é a ressalva do § 7º."
+    ],
+    "source": "CTB, art. 268-A, § 7º, redação da Lei nº 15.428/2026."
+  },
+  {
+    "mode": "caso",
+    "q": "Um comprador adquiriu um automóvel usado há 35 dias e ainda não adotou as providências para expedição do novo CRV. O vendedor afirma que o prazo será cumprido se o comprador realizar a transferência no próximo licenciamento. Qual conclusão é correta?",
+    "options": [
+      "A transferência só é obrigatória quando muda o Município.",
+      "Aguardar o próximo licenciamento é permitido em qualquer transferência.",
+      "O prazo foi ultrapassado: a transferência exige providências em 30 dias.",
+      "O prazo é de 60 dias, contado da próxima notificação.",
+      "O novo CRV é dispensado se o licenciamento estiver válido."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A transferência de propriedade é hipótese autônoma.",
+      "A espera do novo licenciamento se refere à mudança de endereço no mesmo Município.",
+      "Correta. Art. 123, § 1º, fixa 30 dias.",
+      "Não é esse o prazo do comprador.",
+      "Licenciamento e registro possuem funções distintas."
+    ],
+    "source": "CTB, art. 123, I e §§ 1º e 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma condutora em período de PPD cometeu uma infração média, sem outra média, grave ou gravíssima durante o ano. Preenchidos os demais requisitos, a conclusão sobre a CNH definitiva é:",
+    "options": [
+      "A única infração média não impede sua concessão.",
+      "A CNH não será concedida por existir qualquer pontuação.",
+      "A condutora deverá iniciar todo o processo por força do art. 148, § 4º.",
+      "A CNH só poderá ser concedida após novo ano sem infrações.",
+      "O pagamento da multa transforma a infração em leve."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O impedimento relativo às médias exige reincidência.",
+      "Não basta qualquer pontuação para impedir a CNH.",
+      "O § 4º depende do descumprimento do § 3º, que não ocorreu.",
+      "Não existe essa prorrogação automática por uma média isolada.",
+      "Pagamento não modifica a natureza."
+    ],
+    "source": "CTB, art. 148, §§ 2º a 4º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em fiscalização, um condutor não apresenta o certificado anual de licenciamento, mas o agente consulta o sistema oficial e confirma que o veículo está regularmente licenciado. Considerando especificamente o porte do documento, a solução legal é:",
+    "options": [
+      "Autuar por falta de licenciamento.",
+      "Reter o veículo obrigatoriamente até apresentação do certificado físico.",
+      "Exigir exclusivamente o CRV em papel.",
+      "Reconhecer a dispensa de porte nessa situação.",
+      "Dispensar também a necessidade de registro e licenciamento futuro."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A consulta demonstrou a regularidade do licenciamento.",
+      "O art. 133 dispensa o porte quando a consulta é possível.",
+      "O CRV não substitui o fundamento da dispensa.",
+      "Correta. Aplica-se o parágrafo único do art. 133.",
+      "A dispensa alcança o porte, não a regularidade."
+    ],
+    "source": "CTB, art. 133, parágrafo único."
+  },
+  {
+    "mode": "caso",
+    "q": "Um motorista de categoria B conduz um caminhão convencional de carga, sem reboque, com peso bruto total de 4.800 kg. A CNH está válida. A categoria mínima compatível com o veículo, considerando os fatos narrados, é:",
+    "options": [
+      "A.",
+      "C.",
+      "B, pois está sem reboque.",
+      "D, independentemente da lotação.",
+      "E, pois supera 3.500 kg."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A abrange veículos motorizados de duas ou três rodas.",
+      "Correta. C abrange veículo de carga com PBT superior a 3.500 kg.",
+      "O peso excede o limite geral de B e a exceção elétrica não se aplica.",
+      "D se destina também ao transporte de passageiros com mais de oito lugares.",
+      "E depende das condições da combinação de veículos."
+    ],
+    "source": "CTB, art. 143, II a V e § 2º-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Um condutor com 70 anos completos renova a CNH. Não há indicação médica de redução do prazo nem outra hipótese especial. Qual periodicidade geral do exame de aptidão física e mental se aplica?",
+    "options": [
+      "Dez anos.",
+      "Cinco anos até completar 71.",
+      "Dois anos e seis meses.",
+      "Quatro anos.",
+      "Três anos."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Dez anos é a regra para menores de 50.",
+      "A faixa de cinco anos termina antes dos 70.",
+      "Esse é o intervalo de outra obrigação, o toxicológico periódico em certas categorias.",
+      "Não corresponde às faixas do art. 147.",
+      "Correta. A partir dos 70 anos, a regra é três anos."
+    ],
+    "source": "CTB, art. 147, § 2º, III."
+  }
+]){const q=qa('ctb',"Habilitação, registro e licenciamento",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:3";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["ctb:4"]={
+  "id": "ctb:4",
+  "title": "Infrações e enquadramentos",
+  "subtitle": "CTB, arts. 161 a 253 e 257 a 259 · natureza, responsabilidade e aplicação prática",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Compreender a estrutura das infrações de trânsito, identificar a natureza e os efeitos de cada enquadramento, distinguir os responsáveis e aplicar os dispositivos mais relevantes em situações de fiscalização.",
+  "chapters": [
+    {
+      "title": "1. Conceito de infração e estrutura dos enquadramentos",
+      "paras": [
+        "A infração de trânsito decorre do descumprimento do CTB ou da legislação complementar, nos termos do art. 161. Para identificar uma infração, é necessário relacionar o fato observado à conduta descrita no dispositivo aplicável. A simples impressão de que o comportamento foi perigoso não substitui a identificação dos elementos exigidos pela norma.",
+        "Cada enquadramento pode prever a natureza da infração, a penalidade e a medida administrativa correspondente. A natureza indica o grau de gravidade definido pelo legislador. A penalidade representa a consequência administrativa sancionadora, enquanto a medida administrativa procura atender à segurança, à regularização ou às providências previstas na lei. Elas não são sinônimos.",
+        "Uma mesma situação pode envolver responsabilidade administrativa e penal, mas cada esfera depende de seus requisitos próprios. Por exemplo, a infração por dirigir sem habilitação não se confunde automaticamente com o crime do art. 309, que exige, entre outros elementos, perigo de dano. A classificação de uma infração como gravíssima tampouco significa que ela constitua crime."
+      ]
+    },
+    {
+      "title": "2. Classificação, multas e pontuação",
+      "paras": [
+        "O art. 258 estabelece quatro categorias de infração punida com multa. A gravíssima tem valor-base de R$ 293,47; a grave, R$ 195,23; a média, R$ 130,16; e a leve, R$ 88,38. Esses valores podem ser agravados pelo multiplicador previsto no enquadramento específico, conforme § 2º.",
+        "O art. 259 estabelece, como regra geral, sete pontos para infrações gravíssimas, cinco para graves, quatro para médias e três para leves. O multiplicador da multa não multiplica automaticamente os pontos. Além disso, existem hipóteses expressas em que a pontuação não é atribuída, como as infrações que possuem suspensão específica do direito de dirigir (art. 259, § 4º, III).",
+        "Entre as demais exceções à pontuação estão determinados enquadramentos relacionados à regularização do veículo, como os arts. 232 e 233, previstos no art. 259, § 4º, II. Isso não impede a aplicação das penalidades e medidas administrativas pertinentes. Assim, a ausência de pontos não torna uma infração inexistente."
+      ]
+    },
+    {
+      "title": "3. Responsabilidade do condutor, proprietário e transportador",
+      "paras": [
+        "O art. 257 distingue os sujeitos responsáveis conforme a obrigação descumprida. O proprietário responde pelas condições e formalidades exigidas para a circulação do veículo, pela conservação e pela habilitação legal e compatível de quem o conduz, quando exigida (§ 2º). O condutor responde pelos atos praticados na direção (§ 3º). Havendo responsabilidade solidária, cada um responde pela falta que lhe é atribuída.",
+        "Quando o infrator não é imediatamente identificado, o principal condutor ou o proprietário pode identificá-lo em 30 dias contados da notificação da autuação. Encerrado o prazo sem apresentação, será considerado responsável o principal condutor ou, na ausência deste, o proprietário (art. 257, § 7º). A responsabilidade pelo ato praticado e a responsabilidade pelo pagamento da multa são aspectos que devem ser distinguidos.",
+        "No transporte de carga, o embarcador responde pelo excesso de peso quando é o único remetente e o peso declarado é inferior ao aferido, nas condições do § 4º. O transportador responde pelo excesso nos eixos ou quando cargas de mais de um embarcador ultrapassam o peso bruto total (§ 5º). Se o peso declarado ultrapassa o limite legal de peso bruto total, embarcador e transportador respondem solidariamente (§ 6º)."
+      ]
+    },
+    {
+      "title": "4. Infrações relacionadas ao condutor e à segurança",
+      "paras": [
+        "O art. 162 trata das irregularidades de habilitação. Dirigir sem possuir CNH, PPD ou ACC é gravíssimo, com multa de três vezes; dirigir com categoria incompatível é gravíssimo, com multa de duas vezes. CNH vencida há mais de 30 dias também constitui infração gravíssima, sem o multiplicador dos incisos anteriores. A retenção até apresentação de condutor habilitado é prevista nessas hipóteses.",
+        "Deixar de usar o cinto de segurança (condutor ou passageiro) é infração grave do art. 167, com multa e retenção até colocação do cinto. Transportar crianças em desacordo com as normas especiais de segurança é infração gravíssima do art. 168, com multa e retenção até regularização. Dirigir sem atenção ou sem os cuidados indispensáveis à segurança, por sua vez, constitui infração leve do art. 169.",
+        "O art. 252 prevê várias condutas de natureza média, incluindo dirigir utilizando fones nos ouvidos conectados a aparelhagem sonora ou telefone celular. No entanto, segurar ou manusear telefone celular ao dirigir caracteriza a hipótese gravíssima do parágrafo único. Para escolher o enquadramento, é indispensável verificar a conduta concreta, e não apenas a presença do aparelho."
+      ]
+    },
+    {
+      "title": "5. Infrações de circulação, velocidade e sinalização",
+      "paras": [
+        "O excesso de velocidade é classificado pelo percentual acima do limite regulamentado, conforme art. 218. Excesso de até 20% é infração média; acima de 20% até 50%, grave; acima de 50%, gravíssima, com multa de três vezes e suspensão específica do direito de dirigir. O cálculo deve usar a velocidade considerada para a autuação, não confundir os limites das faixas nem ignorar a regulamentação do instrumento.",
+        "Exemplo: em uma via com limite de 60 km/h, uma velocidade considerada de 90 km/h representa excesso de exatamente 50%. A infração é grave, não gravíssima, porque a terceira faixa exige excesso superior a 50%. Se a velocidade considerada for 96 km/h, o excesso será de 60% e o enquadramento passará ao inciso III.",
+        "Avançar o sinal vermelho ou a parada obrigatória é gravíssimo (art. 208), ressalvada a conversão livre à direita autorizada por sinalização, prevista no art. 44-A. Executar conversão em local proibido pela sinalização é grave (art. 207). No estacionamento, o art. 181 possui várias hipóteses com naturezas diferentes: estacionar a menos de cinco metros do alinhamento da via transversal, por exemplo, é grave, enquanto a distância do meio-fio entre 50 centímetros e um metro é leve."
+      ]
+    },
+    {
+      "title": "6. Infrações relacionadas ao veículo e ao registro",
+      "paras": [
+        "A condução de veículo com irregularidades de identificação ou licenciamento possui enquadramentos específicos no art. 230. A ausência de uma das placas, a falta de condições de legibilidade e visibilidade da placa e a condução de veículo não registrado e devidamente licenciado estão entre as hipóteses gravíssimas previstas nos incisos IV, VI e V. Não se trata de simples falta de porte documental.",
+        "O atraso na regularização do registro nas hipóteses do art. 233 constitui infração média, com multa e remoção do veículo. Essa classificação é diferente da prevista no art. 230, V. O art. 259, § 4º, II, excepciona o art. 233 da atribuição de pontos. Para estudar as consequências, observe também as regras gerais de aplicação das medidas administrativas, que serão desenvolvidas na aula seguinte.",
+        "Não confunda a previsão antiga de apreensão do veículo como penalidade, ainda presente na redação de alguns dispositivos, com a medida de remoção. A apreensão como penalidade geral foi revogada do art. 256, IV, pela Lei nº 13.281/2016. A remoção continua prevista como medida administrativa, sujeita ao art. 271 e às exceções aplicáveis."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais valores-base das multas gravíssima, grave, média e leve?",
+    "O multiplicador da multa multiplica os pontos?",
+    "Qual prazo para identificar condutor não identificado de imediato?",
+    "Qual a classificação de excesso acima de 50%?",
+    "O art. 233 gera pontos?"
+  ],
+  "sources": [
+    {
+      "label": "Senado Federal — Código de Trânsito Brasileiro consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:4"]=[
+  [
+    "Quais elementos devem ser distinguidos no enquadramento?",
+    "Conduta, natureza, penalidade e medida administrativa."
+  ],
+  [
+    "Quais pontos correspondem às quatro naturezas?",
+    "Gravíssima 7, grave 5, média 4, leve 3, ressalvadas exceções."
+  ],
+  [
+    "Quem responde pelas infrações cometidas na direção?",
+    "O condutor, conforme art. 257, § 3º."
+  ],
+  [
+    "Qual a natureza de dirigir segurando ou manuseando celular?",
+    "Gravíssima, conforme art. 252, parágrafo único."
+  ],
+  [
+    "Excesso de exatamente 50% é de qual natureza?",
+    "Grave, conforme art. 218, II."
+  ],
+  [
+    "A remoção é uma penalidade de apreensão?",
+    "Não. Remoção é medida administrativa; apreensão foi revogada como penalidade geral."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:4"]=[
+  "R$ 293,47; R$ 195,23; R$ 130,16; R$ 88,38.",
+  "Não. A pontuação segue o art. 259 e suas exceções.",
+  "30 dias da notificação da autuação.",
+  "Gravíssima, multa tripla e suspensão específica.",
+  "Não, por força do art. 259, § 4º, II, sem prejuízo das demais consequências."
+];
+LAW_NOTES["ctb:4"]=[
+  {
+    "id": "ctb-4-note-0",
+    "chapter": 0,
+    "article": "CTB · Art. 161",
+    "title": "Conceito de infração",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A infração decorre de descumprimento do CTB ou legislação complementar, com as consequências legais correspondentes.",
+    "trap": "Gravíssima não significa automaticamente crime."
+  },
+  {
+    "id": "ctb-4-note-1",
+    "chapter": 1,
+    "article": "CTB · Arts. 258 e 259",
+    "title": "Multa e pontos",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Natureza define o valor-base e a pontuação geral, com multiplicadores e exceções específicos.",
+    "trap": "Multiplicador da multa não equivale a multiplicador de pontos."
+  },
+  {
+    "id": "ctb-4-note-2",
+    "chapter": 2,
+    "article": "CTB · Art. 257",
+    "title": "Responsabilidade",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Condutor responde pelos atos ao dirigir; proprietário responde pelas condições e regularização do veículo.",
+    "trap": "O prazo de indicação conta da notificação da autuação."
+  },
+  {
+    "id": "ctb-4-note-3",
+    "chapter": 3,
+    "article": "CTB · Arts. 167, 168 e 252",
+    "title": "Segurança na condução",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Cinto: grave; transporte infantil irregular: gravíssima; segurar/manusear celular: gravíssima.",
+    "trap": "A hipótese especial de celular não se confunde com a infração média genérica."
+  },
+  {
+    "id": "ctb-4-note-4",
+    "chapter": 4,
+    "article": "CTB · Art. 218",
+    "title": "Excesso de velocidade",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Até 20%: média; mais de 20% até 50%: grave; acima de 50%: gravíssima.",
+    "trap": "Exatamente 50% pertence à segunda faixa."
+  },
+  {
+    "id": "ctb-4-note-5",
+    "chapter": 5,
+    "article": "CTB · Arts. 230, 233 e 259",
+    "title": "Registro e licenciamento",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "O art. 233 é infração média e possui exceção de pontuação.",
+    "trap": "Não confunda atraso de transferência com condução de veículo não licenciado."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considerando os arts. 258 e 259 do CTB, assinale a alternativa que associa corretamente natureza, valor-base da multa e pontuação geral.",
+    "options": [
+      "Grave — R$ 293,47 — 5 pontos.",
+      "Média — R$ 130,16 — 4 pontos.",
+      "Leve — R$ 88,38 — 4 pontos.",
+      "Gravíssima — R$ 195,23 — 7 pontos.",
+      "Grave — R$ 195,23 — 7 pontos."
+    ],
+    "correct": 1,
+    "explanations": [
+      "R$ 293,47 é o valor-base gravíssimo.",
+      "Correta. É a combinação legal da natureza média.",
+      "Leve corresponde a três pontos.",
+      "R$ 195,23 é a multa-base grave.",
+      "Grave corresponde a cinco pontos."
+    ],
+    "source": "CTB, arts. 258 e 259."
+  },
+  {
+    "mode": "lei",
+    "q": "Examine as assertivas: I. O condutor responde pelas infrações decorrentes de atos praticados na direção. II. O proprietário responde pela regularização prévia e pelas condições exigidas para a circulação do veículo. III. A solidariedade impede a individualização das faltas atribuídas aos responsáveis. Está correto o que se afirma em:",
+    "options": [
+      "II, apenas.",
+      "I e III, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "I também é verdadeira.",
+      "III é falsa e II verdadeira.",
+      "Correta. I e II refletem os §§ 2º e 3º; III contraria o § 1º.",
+      "III é falsa e I verdadeira.",
+      "A solidariedade não elimina a individualização da falta."
+    ],
+    "source": "CTB, art. 257, §§ 1º a 3º."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à atribuição de pontos ao condutor identificado, o art. 259, § 4º, prevê exceção expressa para:",
+    "options": [
+      "Toda infração de natureza leve.",
+      "Toda infração que prevê medida administrativa.",
+      "Toda infração cometida fora do Município de registro.",
+      "Infrações puníveis especificamente com suspensão do direito de dirigir.",
+      "Infrações de velocidade de qualquer percentual."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A natureza leve por si só não afasta pontos.",
+      "Medidas administrativas não constituem exceção geral.",
+      "A localização não estabelece essa dispensa.",
+      "Correta. A hipótese consta do inciso III.",
+      "Somente a faixa de velocidade com suspensão específica enquadra-se nessa exceção."
+    ],
+    "source": "CTB, art. 259, § 4º, III."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa correta sobre o art. 218 do CTB.",
+    "options": [
+      "Excesso de até 20% é leve.",
+      "Excesso superior a 20% até 50% é gravíssimo.",
+      "Excesso de exatamente 50% sujeita-se à multa tripla.",
+      "Excesso acima de 50% é grave e não implica suspensão.",
+      "Excesso superior a 50% é gravíssimo, com multa tripla e suspensão do direito de dirigir."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A primeira faixa é média.",
+      "A segunda faixa é grave.",
+      "O inciso III exige mais de 50%.",
+      "O inciso III prevê gravíssima e suspensão.",
+      "Correta. Corresponde ao inciso III."
+    ],
+    "source": "CTB, art. 218, I a III."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a responsabilidade pelo excesso de peso da carga, assinale a alternativa compatível com o art. 257 do CTB.",
+    "options": [
+      "Embarcador e transportador respondem solidariamente pelo excesso de peso bruto total quando o peso declarado é superior ao limite legal.",
+      "O transportador nunca responde pelo excesso nos eixos.",
+      "O embarcador responde exclusivamente por toda carga de múltiplos remetentes.",
+      "O proprietário sempre exclui a responsabilidade do condutor e dos agentes de carga.",
+      "A solidariedade depende unicamente do número de eixos do veículo."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. É a situação descrita no § 6º.",
+      "O § 5º inclui o excesso nos eixos.",
+      "A regra do § 5º inclui o transportador na hipótese de múltiplos embarcadores.",
+      "O artigo diferencia sujeitos e admite solidariedade.",
+      "O § 6º considera o peso bruto total declarado acima do limite."
+    ],
+    "source": "CTB, art. 257, §§ 4º a 6º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em via com limite regulamentado de 80 km/h, a velocidade considerada para autuação de um veículo é de 120 km/h. O agente propõe o enquadramento gravíssimo por excesso superior a 50%. Qual análise deve prevalecer?",
+    "options": [
+      "Gravíssima, porque 40 km/h de excesso ultrapassam qualquer tolerância.",
+      "Grave, pois o excesso corresponde exatamente a 50%.",
+      "Média, porque se considera apenas o valor absoluto do excesso.",
+      "Gravíssima com multa simples, sem suspensão.",
+      "Leve, porque a velocidade considerada é inferior a 150 km/h."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A classificação utiliza percentual, não apenas diferença absoluta.",
+      "Correta. (120 − 80)/80 = 50%; art. 218, II.",
+      "A diferença absoluta não é o critério e o percentual excede 20%.",
+      "Não se alcançou a faixa do inciso III.",
+      "Não existe essa referência de 150 km/h."
+    ],
+    "source": "CTB, art. 218, II e III."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante fiscalização, observa-se que um motorista dirige segurando e manuseando telefone celular. Ele alega que dirigir com apenas uma mão é infração média. Qual é o enquadramento pertinente?",
+    "options": [
+      "Leve pelo art. 169, necessariamente.",
+      "Média pelo art. 252, V, sem qualquer exceção.",
+      "Gravíssima pelo parágrafo único do art. 252.",
+      "Grave pelo art. 167.",
+      "Não há infração se o aparelho estiver desconectado da internet."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Existe enquadramento específico para a conduta.",
+      "O parágrafo único agrava a hipótese de celular.",
+      "Correta. Segurar ou manusear celular ao dirigir é gravíssimo.",
+      "O art. 167 trata do cinto de segurança.",
+      "Conexão à internet não é requisito."
+    ],
+    "source": "CTB, art. 252, V e parágrafo único."
+  },
+  {
+    "mode": "caso",
+    "q": "Um veículo está regularmente licenciado, mas o comprador deixou de atualizar o registro após o prazo de transferência. O agente identifica a hipótese do art. 233. Em relação à natureza e aos pontos, a consequência legal é:",
+    "options": [
+      "Gravíssima, sete pontos.",
+      "Grave, cinco pontos.",
+      "Leve, três pontos.",
+      "Média, sem atribuição de pontos, sem prejuízo das consequências legais.",
+      "Média, quatro pontos obrigatórios em qualquer situação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A natureza do art. 233 é média.",
+      "Não corresponde à natureza legal.",
+      "Não se trata de infração leve.",
+      "Correta. Art. 233 e exceção do art. 259, § 4º, II.",
+      "O art. 233 está expressamente excepcionado da pontuação."
+    ],
+    "source": "CTB, arts. 233 e 259, § 4º, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Um condutor transporta uma criança sem observar as normas especiais de segurança. O passageiro adulto ao lado também está sem cinto. Comparando as duas condutas descritas nos arts. 167 e 168, assinale a alternativa correta.",
+    "options": [
+      "Ambas são médias.",
+      "Ambas são gravíssimas.",
+      "A falta de cinto é gravíssima e a irregularidade do transporte infantil é grave.",
+      "A irregularidade infantil é leve se o veículo estiver em baixa velocidade.",
+      "A falta de cinto é grave e a irregularidade do transporte infantil é gravíssima."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Nenhuma das duas é média.",
+      "O art. 167 é grave.",
+      "A ordem das naturezas foi invertida.",
+      "A baixa velocidade não altera a natureza do art. 168.",
+      "Correta. São as naturezas previstas nos respectivos artigos."
+    ],
+    "source": "CTB, arts. 167 e 168."
+  },
+  {
+    "mode": "caso",
+    "q": "A autuação por infração praticada na direção foi registrada sem identificação imediata do motorista. O veículo possui principal condutor cadastrado. Decorridos 30 dias da notificação da autuação, ninguém identificou o infrator. Qual regra se aplica?",
+    "options": [
+      "Considera-se responsável o principal condutor, ou, se inexistente, o proprietário.",
+      "Considera-se responsável sempre o proprietário, mesmo havendo principal condutor.",
+      "A autuação é automaticamente arquivada.",
+      "O prazo conta apenas da notificação da penalidade.",
+      "O agente deve presumir responsável o último passageiro."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. É a ordem do art. 257, § 7º.",
+      "A lei dá precedência ao principal condutor nessa hipótese.",
+      "A ausência de indicação não determina arquivamento automático.",
+      "O prazo parte da notificação da autuação.",
+      "Não existe esse critério."
+    ],
+    "source": "CTB, art. 257, § 7º."
+  }
+]){const q=qa('ctb',"Infrações e enquadramentos",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:4";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
