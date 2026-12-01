@@ -2146,3 +2146,743 @@ for(const item of [
     "source": "CTB, art. 257, § 7º."
   }
 ]){const q=qa('ctb',"Infrações e enquadramentos",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:4";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V23 — penalidades, medidas e autuação; sínteses autorais do CTB consolidado. */
+LESSONS["ctb:5"]={
+  "id": "ctb:5",
+  "title": "Medidas administrativas e penalidades",
+  "subtitle": "CTB, arts. 256 a 279-A · advertência, suspensão, cassação, retenção e remoção",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as penalidades das medidas administrativas, compreender os critérios de suspensão e cassação da habilitação e identificar as providências cabíveis diante de irregularidades constatadas na fiscalização.",
+  "chapters": [
+    {
+      "title": "1. Natureza e finalidade das penalidades",
+      "paras": [
+        "As penalidades de trânsito são consequências jurídicas aplicadas pela autoridade competente em razão de uma infração. O art. 256 do CTB prevê advertência por escrito, multa, suspensão do direito de dirigir, cassação da CNH, cassação da Permissão para Dirigir e frequência obrigatória em curso de reciclagem. A apreensão do veículo, anteriormente prevista no inciso IV, deixou de integrar esse conjunto em 2016.",
+        "A multa tem natureza sancionadora e não se confunde com despesas de remoção ou estadia em depósito. Da mesma forma, a suspensão do direito de dirigir afeta a possibilidade de conduzir veículos durante determinado período, enquanto o recolhimento de um documento é uma medida administrativa. A identificação do instituto correto é importante para compreender seus efeitos e o procedimento exigido.",
+        "Quando duas ou mais infrações são praticadas simultaneamente, as penalidades correspondentes são aplicadas cumulativamente, conforme o art. 266. A existência de uma medida administrativa destinada a resolver a irregularidade não elimina, por si só, a penalidade. Por exemplo, colocar o cinto de segurança após a abordagem regulariza a situação imediata, mas não desfaz a infração já constatada."
+      ]
+    },
+    {
+      "title": "2. Advertência por escrito e multa",
+      "paras": [
+        "A advertência por escrito é uma penalidade, e não uma orientação informal do agente. De acordo com o art. 267, deve ser aplicada à infração leve ou média punível com multa quando o infrator não tiver cometido outra infração nos 12 meses anteriores. A redação atual estabelece uma obrigação, e não uma escolha baseada apenas na conveniência da autoridade.",
+        "Para reconhecer a hipótese de advertência, é necessário verificar tanto a natureza da nova infração quanto o histórico do infrator. Uma infração grave não admite essa conversão pela regra do art. 267, mesmo que o condutor não possua registros anteriores. Uma infração leve ou média também não atende ao requisito se houver outra infração no período de 12 meses.",
+        "A multa segue a natureza e o valor previstos na lei, com eventual multiplicador específico. O pagamento não significa automaticamente reconhecimento da infração para todos os efeitos: o CTB disciplina separadamente o pagamento ordinário e o pagamento com desconto condicionado ao reconhecimento e à renúncia à defesa e ao recurso. Esses procedimentos serão desenvolvidos na aula seguinte."
+      ]
+    },
+    {
+      "title": "3. Suspensão do direito de dirigir",
+      "paras": [
+        "A suspensão pode decorrer do acúmulo de pontos ou de uma infração que preveja essa penalidade especificamente. No primeiro caso, o art. 261 considera a pontuação em um período de 12 meses: 20 pontos quando houver duas ou mais gravíssimas na pontuação, 30 quando houver uma gravíssima e 40 quando não houver nenhuma. Não basta contar as infrações; é necessário verificar a natureza e os pontos efetivamente computados.",
+        "Para o condutor que exerce atividade remunerada ao veículo, o limite por pontos é de 40, independentemente da natureza das infrações. O art. 261, §§ 5º a 7º, também permite curso preventivo de reciclagem ao atingir 30 pontos em 12 meses. A conclusão do curso elimina os pontos para a contagem subsequente, e uma nova opção não pode ocorrer dentro de 12 meses.",
+        "A suspensão por pontos dura de seis meses a um ano; na reincidência em 12 meses, de oito meses a dois anos. Na suspensão específica, a regra geral é de dois a oito meses, salvo quando o próprio dispositivo estabelece prazo; na reincidência, de oito a 18 meses, respeitada a hipótese de cassação do art. 263, II. A suspensão específica tramita simultaneamente ao processo de multa perante o órgão competente, nos termos do art. 261, § 10.",
+        "Exemplo: um condutor não profissional acumula 30 pontos em 12 meses, incluindo uma infração gravíssima efetivamente computada. Atingiu o limite legal para suspensão por pontos. Já a infração com suspensão específica, como o excesso de velocidade superior a 50%, possui fundamento próprio e não depende de alcançar determinado total de pontos. O retorno ao direito de dirigir exige cumprimento da penalidade e do curso de reciclagem."
+      ]
+    },
+    {
+      "title": "4. Cassação da habilitação e reciclagem",
+      "paras": [
+        "A cassação é diferente da suspensão porque retira o documento de habilitação, exigindo posterior reabilitação. O art. 263 prevê cassação quando o infrator conduz veículo durante a suspensão, quando reincide em 12 meses nas infrações expressamente enumeradas no inciso II ou quando é condenado judicialmente por delito de trânsito, observado o art. 160.",
+        "O inciso II inclui o art. 162, III, e os arts. 163, 164, 165, 173, 174 e 175. A lista deve ser estudada como previsão específica: nem toda reincidência em infração gravíssima acarreta cassação. Após dois anos da cassação da CNH, é possível requerer reabilitação mediante os exames exigidos. O simples decurso desse prazo não devolve automaticamente a habilitação.",
+        "O art. 265 exige decisão fundamentada e processo administrativo com amplo direito de defesa para suspensão e cassação. O curso de reciclagem também é obrigatório nas situações do art. 268, incluindo suspensão, contribuição para sinistro grave, condenação judicial por delito de trânsito e constatação de risco à segurança do trânsito. Nos casos dos incisos III, IV e V, exige-se ainda avaliação psicológica."
+      ]
+    },
+    {
+      "title": "5. Medidas administrativas e retenção do veículo",
+      "paras": [
+        "As medidas administrativas do art. 269 têm finalidade prioritária de proteção à vida e à integridade física. Incluem retenção, remoção, recolhimento de documentos, transbordo de excesso de carga, testes e exames previstos na lei e recolhimento de animais soltos nas vias. Seu caráter é complementar às penalidades. Para documentos digitais, as medidas de recolhimento dos incisos III a VI são registradas no RENACH ou RENAVAM, conforme o caso e a regulamentação.",
+        "A retenção ocorre nas hipóteses expressas do CTB. Se a falha for resolvida no local, o veículo deve ser liberado após a regularização. Se não puder ser corrigida imediatamente, mas o veículo oferecer segurança e houver condutor habilitado, o art. 270, § 2º, prevê a liberação com recolhimento do certificado anual, recibo e prazo razoável de até 30 dias para regularizar. A falta de condutor habilitado implica remoção a depósito.",
+        "O art. 270, § 5º, permite ao agente não efetuar a retenção imediata de transporte coletivo com passageiros ou veículo com produto perigoso ou perecível, desde que haja condições de segurança. Se a regularização não ocorrer no prazo concedido, cabe restrição administrativa no RENAVAM e recolhimento do veículo a depósito, nos termos dos §§ 6º e 7º."
+      ]
+    },
+    {
+      "title": "6. Remoção, liberação e despesas de depósito",
+      "paras": [
+        "A remoção consiste no deslocamento do veículo para depósito indicado pelo órgão competente, nos casos previstos no CTB. O art. 271, § 9º, impede a remoção se a irregularidade for resolvida no local. Quando isso não for possível, mas a circulação for segura e houver condutor habilitado, o § 9º-A estabelece liberação condicionada à regularização em até 15 dias, com recolhimento do certificado anual e recibo.",
+        "Essa possibilidade de liberação não se aplica às infrações dos arts. 230, V, e 231, VIII, conforme o § 9º-B. Portanto, o prazo de até 15 dias do art. 271 não deve ser confundido com o prazo de até 30 dias do art. 270, nem utilizado para afastar automaticamente a remoção de veículo não devidamente licenciado.",
+        "A restituição de veículo removido depende das condições do art. 271, incluindo pagamento dos encargos legalmente exigíveis e reparo de componentes obrigatórios defeituosos. Se o reparo não puder ser feito no depósito, a autoridade pode liberar o veículo para transporte até o local de reparação, com prazo de reapresentação. As despesas de estada observam o período efetivo e o limite legal de seis meses.",
+        "Além das hipóteses de infração, o art. 279-A prevê remoção de veículo abandonado ou sinistrado, conforme regulamentação, mesmo sem infração de trânsito. Para veículo sinistrado, a lei exige que não haja responsável no local. Assim, a remoção também pode atender à organização e à segurança da via."
+      ]
+    }
+  ],
+  "recall": [
+    "A apreensão do veículo ainda é penalidade geral do art. 256?",
+    "Medida administrativa elimina a multa?",
+    "Quem exerce atividade remunerada pode fazer curso preventivo em qual pontuação?",
+    "Quais infrações não admitem a liberação do art. 271, § 9º-A?",
+    "Suspensão e cassação exigem qual garantia processual?"
+  ],
+  "sources": [
+    {
+      "label": "Senado Federal — Código de Trânsito Brasileiro consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:5"]=[
+  [
+    "Quais são as penalidades do art. 256?",
+    "Advertência escrita, multa, suspensão, cassação da CNH, cassação da PPD e curso obrigatório de reciclagem."
+  ],
+  [
+    "Quais os requisitos da advertência por escrito?",
+    "Infração leve ou média punível com multa e nenhuma outra infração nos últimos 12 meses."
+  ],
+  [
+    "Quais são os limites de pontos da suspensão?",
+    "20 com duas ou mais gravíssimas computadas; 30 com uma; 40 sem gravíssimas. Para atividade remunerada, 40 independentemente da natureza."
+  ],
+  [
+    "Quando se pode requerer reabilitação após cassação da CNH?",
+    "Após dois anos, com realização dos exames necessários."
+  ],
+  [
+    "Qual é o prazo máximo do art. 270, § 2º?",
+    "30 dias, quando a falha não puder ser sanada no local e a liberação segura for cabível."
+  ],
+  [
+    "Qual é o prazo máximo de regularização do art. 271, § 9º-A?",
+    "15 dias, observadas as condições e exceções legais."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:5"]=[
+  "Não. Foi revogada em 2016. A remoção é medida administrativa.",
+  "Não. Tem caráter complementar à penalidade.",
+  "30 pontos em 12 meses, conforme regulamentação.",
+  "Art. 230, V, e art. 231, VIII.",
+  "Decisão fundamentada da autoridade competente, em processo administrativo com ampla defesa."
+];
+LAW_NOTES["ctb:5"]=[
+  {
+    "id": "ctb-5-note-0",
+    "chapter": 0,
+    "article": "CTB · Arts. 256 e 266",
+    "title": "Penalidades",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "As sanções previstas na lei são cumulativas quando houver infrações simultâneas.",
+    "trap": "Apreensão foi revogada; remoção não é penalidade."
+  },
+  {
+    "id": "ctb-5-note-1",
+    "chapter": 1,
+    "article": "CTB · Art. 267",
+    "title": "Advertência por escrito",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "É obrigatória quando atendidos os requisitos legais de natureza e histórico.",
+    "trap": "Não basta ausência de reincidência na mesma infração."
+  },
+  {
+    "id": "ctb-5-note-2",
+    "chapter": 2,
+    "article": "CTB · Art. 261",
+    "title": "Suspensão",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Limites de pontos variam pela quantidade de gravíssimas computadas e pela atividade remunerada.",
+    "trap": "Suspensão específica não depende de pontuação."
+  },
+  {
+    "id": "ctb-5-note-3",
+    "chapter": 3,
+    "article": "CTB · Arts. 263, 265 e 268",
+    "title": "Cassação e reciclagem",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Cassação e suspensão exigem decisão fundamentada e ampla defesa.",
+    "trap": "Dois anos permitem requerer reabilitação, não retorno automático."
+  },
+  {
+    "id": "ctb-5-note-4",
+    "chapter": 4,
+    "article": "CTB · Arts. 269 e 270",
+    "title": "Retenção",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Regularização no local autoriza liberação; quando cabível, prazo de até 30 dias para sanar falha.",
+    "trap": "A segurança do veículo e a habilitação do condutor condicionam a liberação."
+  },
+  {
+    "id": "ctb-5-note-5",
+    "chapter": 5,
+    "article": "CTB · Arts. 271 e 279-A",
+    "title": "Remoção",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A regra de liberação com prazo de até 15 dias tem exceções expressas.",
+    "trap": "Art. 230, V, e art. 231, VIII, estão excluídos do § 9º-A."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considerando os arts. 256 e 269 do CTB, assinale a opção composta, respectivamente, por uma penalidade e uma medida administrativa.",
+    "options": [
+      "Retenção e suspensão.",
+      "Remoção e multa.",
+      "Cassação da CNH e transbordo de excesso de carga.",
+      "Recolhimento do certificado anual e advertência.",
+      "Apreensão do veículo e cassação da PPD."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Retenção é medida; suspensão é penalidade, na ordem inversa.",
+      "Remoção é medida; multa é penalidade.",
+      "Correta: cassação integra o art. 256 e transbordo integra o art. 269.",
+      "Recolhimento é medida e advertência é penalidade.",
+      "Apreensão foi revogada como penalidade geral; cassação da PPD é penalidade."
+    ],
+    "source": "CTB, arts. 256 e 269."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a advertência por escrito prevista no art. 267, analise: I. Aplica-se a infração leve ou média punível com multa. II. Exige que o infrator não tenha cometido outra infração nos últimos 12 meses. III. Preenchidos os requisitos, sua aplicação depende exclusivamente de juízo discricionário de conveniência. Está correto o que se afirma em:",
+    "options": [
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 0,
+    "explanations": [
+      "I e II refletem as condições legais; III contraria a obrigatoriedade.",
+      "III é falsa e II é verdadeira.",
+      "III é falsa e I é verdadeira.",
+      "A redação vigente estabelece obrigação, não mera conveniência.",
+      "III é falsa."
+    ],
+    "source": "CTB, art. 267."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à suspensão do direito de dirigir por pontuação, o art. 261 estabelece, para condutor que não exerce atividade remunerada ao veículo, os limites de 20, 30 e 40 pontos, respectivamente, quando constarem na pontuação:",
+    "options": [
+      "Nenhuma, uma e duas ou mais gravíssimas.",
+      "Uma, duas e nenhuma gravíssima.",
+      "Duas ou mais graves, uma grave e nenhuma grave.",
+      "Duas ou mais gravíssimas, uma gravíssima e nenhuma gravíssima.",
+      "Uma gravíssima, nenhuma gravíssima e duas gravíssimas."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Inverte os limites de 20 e 40.",
+      "Uma gravíssima corresponde a 30, não 20.",
+      "O critério é quantidade de gravíssimas, não graves.",
+      "Correta. É a sequência das alíneas a, b e c.",
+      "A ordem não corresponde ao inciso I."
+    ],
+    "source": "CTB, art. 261, I."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa correta acerca da cassação do documento de habilitação.",
+    "options": [
+      "Toda infração gravíssima gera cassação imediata.",
+      "A reabilitação pode ser requerida após dois anos da cassação, com os exames necessários.",
+      "A cassação se encerra automaticamente após o pagamento da multa.",
+      "A cassação dispensa processo administrativo.",
+      "A condução durante suspensão nunca gera cassação."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A cassação depende das hipóteses do art. 263.",
+      "Correta. É a previsão do § 2º.",
+      "Pagamento não restabelece habilitação cassada.",
+      "O art. 265 garante processo e ampla defesa.",
+      "O inciso I do art. 263 prevê justamente essa hipótese."
+    ],
+    "source": "CTB, arts. 263 e 265."
+  },
+  {
+    "mode": "lei",
+    "q": "Em relação à liberação condicionada do veículo prevista no art. 271, § 9º-A, assinale a exceção expressamente prevista no § 9º-B.",
+    "options": [
+      "Infração do art. 169.",
+      "Infração do art. 167.",
+      "Infração do art. 181, I.",
+      "Infração do art. 252, parágrafo único.",
+      "Infração do art. 230, V."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O § 9º-B não enumera o art. 169.",
+      "O dispositivo não enumera o art. 167.",
+      "Não é hipótese expressa do § 9º-B.",
+      "O § 9º-B não enumera esse artigo.",
+      "Correta. O § 9º-B exclui o art. 230, V, e o art. 231, VIII."
+    ],
+    "source": "CTB, art. 271, §§ 9º-A e 9º-B."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma condutora comete infração média punível com multa. O prontuário confirma que não praticou nenhuma outra infração nos 12 meses anteriores. Qual penalidade deve ser aplicada, conforme o CTB?",
+    "options": [
+      "Advertência por escrito.",
+      "Multa obrigatoriamente, porque a natureza é média.",
+      "Suspensão por um mês.",
+      "Curso obrigatório de reciclagem.",
+      "Apreensão do veículo."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Estão preenchidos os requisitos do art. 267.",
+      "A regra vigente determina advertência nessa situação.",
+      "Não há fundamento para suspensão nesse fato.",
+      "O art. 267 não prevê curso como consequência.",
+      "Apreensão foi revogada como penalidade geral."
+    ],
+    "source": "CTB, art. 267."
+  },
+  {
+    "mode": "caso",
+    "q": "Um motorista que exerce atividade remunerada ao veículo alcança 30 pontos em 12 meses, incluindo duas infrações gravíssimas computadas. Não há penalidade específica de suspensão em curso. Qual conclusão é correta quanto à suspensão por pontos?",
+    "options": [
+      "O limite é 20 e o curso preventivo é proibido.",
+      "O limite é 30 por existir uma gravíssima.",
+      "O limite é 40; pode optar pelo curso preventivo nas condições regulamentares.",
+      "A atividade remunerada exclui qualquer suspensão.",
+      "A pontuação deve ser automaticamente zerada sem curso."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O art. 261, § 5º, fixa limite especial de 40.",
+      "O limite não varia pela natureza nessa hipótese.",
+      "Correta. O § 5º permite curso preventivo ao atingir 30 pontos.",
+      "O condutor continua sujeito à suspensão.",
+      "A eliminação de pontos pressupõe conclusão do curso, conforme § 6º."
+    ],
+    "source": "CTB, art. 261, §§ 5º e 6º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em fiscalização, constata-se irregularidade para a qual o CTB prevê retenção. Não é possível corrigi-la no local, mas o veículo oferece condições de segurança e há condutor regularmente habilitado. Sem outra restrição aplicável, qual prazo máximo pode ser assinalado para regularização pelo art. 270, § 2º?",
+    "options": [
+      "Cinco dias.",
+      "Dez dias.",
+      "Quinze dias.",
+      "Trinta dias.",
+      "Sessenta dias."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é o limite do art. 270.",
+      "Não corresponde à previsão legal.",
+      "Quinze dias é o limite do art. 271, § 9º-A, não desta hipótese.",
+      "Correta. O prazo deve ser razoável, até 30 dias.",
+      "Excede o limite legal."
+    ],
+    "source": "CTB, art. 270, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante uma abordagem relativa a infração que prevê retenção, o motorista corrige integralmente a falha no local. O agente afirma que manterá o veículo retido apenas para reforçar a punição. Qual providência se ajusta ao CTB?",
+    "options": [
+      "Manter retenção por 24 horas.",
+      "Remover o veículo obrigatoriamente.",
+      "Liberar somente após julgamento de recurso.",
+      "Cancelar automaticamente a infração.",
+      "Liberar o veículo após regularização, sem prejuízo da penalidade cabível."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há prazo punitivo dessa natureza.",
+      "A regularização afasta a necessidade dessa retenção.",
+      "Liberação não depende do julgamento do recurso.",
+      "A regularização não desfaz necessariamente a infração já praticada.",
+      "Correta. Arts. 269, § 2º, e 270, § 1º."
+    ],
+    "source": "CTB, arts. 269 e 270."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma infração sujeita a remoção não pode ser sanada no local, mas o veículo é seguro e está sendo conduzido por pessoa habilitada. Não se trata das exceções do art. 271, § 9º-B. Qual alternativa reproduz a providência do § 9º-A?",
+    "options": [
+      "Remoção obrigatória sem analisar as condições.",
+      "Liberação condicionada, com recibo e prazo razoável de até 15 dias para regularizar.",
+      "Liberação definitiva sem qualquer providência.",
+      "Prazo obrigatório de 30 dias.",
+      "Cassação imediata da habilitação."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A regra permite liberação nas condições descritas.",
+      "Correta. O § 9º-A prevê recolhimento do certificado, recibo e prazo de até 15 dias.",
+      "A liberação é condicionada à regularização.",
+      "O limite de 30 dias é de outra hipótese, no art. 270.",
+      "Não há fundamento para cassação."
+    ],
+    "source": "CTB, art. 271, § 9º-A."
+  }
+]){const q=qa('ctb',"Medidas administrativas e penalidades",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:5";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["ctb:6"]={
+  "id": "ctb:6",
+  "title": "Fiscalização, autuação e processo administrativo",
+  "subtitle": "CTB, arts. 257 e 280 a 284 · agente, auto de infração, notificações e defesa",
+  "minutes": 60,
+  "updated": "01/12/2026",
+  "objective": "Compreender a atuação do agente de trânsito, identificar os requisitos do auto de infração e acompanhar as etapas administrativas desde a constatação da infração até a imposição e a notificação da penalidade.",
+  "chapters": [
+    {
+      "title": "1. Competência para fiscalizar e autuar",
+      "paras": [
+        "A fiscalização de trânsito consiste na verificação do cumprimento das normas e na adoção das providências legalmente previstas. Para atuar, a autoridade ou o agente deve observar as atribuições do órgão ao qual está vinculado e a circunscrição sobre a via. Como estudado no Sistema Nacional de Trânsito, a competência também depende do tipo de infração e da eventual delegação formal.",
+        "O art. 280, § 4º, estabelece que o agente competente para lavrar o auto de infração pode ser servidor civil estatutário ou celetista, ou policial militar designado pela autoridade de trânsito com jurisdição sobre a via, no âmbito da competência. O vínculo funcional não dispensa a designação e o respeito às competências legais. A condição de guarda municipal, por si só, não torna todo servidor uma autoridade de trânsito.",
+        "O agente constata e documenta a infração; a autoridade competente analisa a consistência do auto e aplica a penalidade cabível. Essa divisão de funções explica por que uma autuação ainda pode ser arquivada após análise. A atuação imediata do agente e o julgamento administrativo posterior são momentos distintos."
+      ]
+    },
+    {
+      "title": "2. Auto de infração e meios de comprovação",
+      "paras": [
+        "O Auto de Infração de Trânsito (AIT) registra os elementos necessários para identificar a conduta e permitir sua análise administrativa. Pelo art. 280, devem constar a tipificação, local, data e hora, identificação do veículo, prontuário do condutor quando possível, identificação do órgão e da autoridade, agente ou equipamento comprobatório, além da assinatura do infrator quando possível.",
+        "A comprovação pode decorrer da declaração da autoridade ou do agente, de aparelho eletrônico, equipamento audiovisual, reações químicas ou outro meio tecnológico previamente regulamentado pelo CONTRAN. Não existe exigência geral de fotografia para toda infração: a forma de prova deve corresponder às condições legais do enquadramento.",
+        "Quando não for possível autuar em flagrante, o agente registra a ocorrência e os dados exigidos no próprio auto, para análise da autoridade, nos termos do art. 280, § 3º. A impossibilidade de abordar o condutor ou colher assinatura não invalida automaticamente a autuação. A assinatura, quando possível, vale como notificação do cometimento da infração, observadas as exigências próprias da notificação de autuação."
+      ]
+    },
+    {
+      "title": "3. Análise de consistência e notificação da autuação",
+      "paras": [
+        "Após a lavratura, a autoridade competente analisa a regularidade e a consistência do AIT. O art. 281, § 1º, determina arquivamento e insubsistência do registro quando o auto for inconsistente ou irregular, ou quando a notificação da autuação não for expedida dentro do prazo máximo de 30 dias. A análise de consistência protege tanto a legalidade da atuação administrativa quanto o direito de defesa.",
+        "Para a autuação ordinária de multa, a expedição da notificação deve ser considerada a partir da infração. O prazo diz respeito à expedição, e não necessariamente ao recebimento pelo destinatário. Nos processos de suspensão e cassação, o art. 281, § 2º, estabelece termo inicial próprio: a instauração do processo destinado à aplicação dessas penalidades.",
+        "A notificação da autuação informa a ocorrência registrada e abre a oportunidade de defesa prévia. O art. 281-A exige prazo de pelo menos 30 dias para sua apresentação, contado da expedição da notificação. Quando o AIT valer como notificação, também deve conter o prazo de defesa. Assim, existem dois prazos distintos: o máximo para expedir a notificação e o mínimo concedido para defender-se."
+      ]
+    },
+    {
+      "title": "4. Defesa prévia e identificação do condutor",
+      "paras": [
+        "A defesa prévia permite contestar a autuação antes da imposição da penalidade. Podem ser discutidos, por exemplo, a competência do órgão, a identificação do veículo, o enquadramento e a regularidade dos elementos comprobatórios. A defesa deve ser apreciada no procedimento aplicável, e não confundida com o recurso contra penalidade já imposta.",
+        "Quando o infrator não é identificado imediatamente, o art. 257, § 7º, permite ao principal condutor ou proprietário indicá-lo dentro de 30 dias da notificação da autuação. Na ausência de indicação dentro do prazo, considera-se responsável o principal condutor ou, se inexistente, o proprietário. A identificação de condutor não equivale, por si só, à apresentação de defesa prévia.",
+        "Exemplo: um proprietário recebe notificação por infração cometida por outra pessoa ao dirigir o veículo. Ele pode apresentar a identificação do real condutor conforme o procedimento regulamentar. Se também entender que a autuação é irregular, poderá exercer a defesa no prazo correspondente. Os dois instrumentos possuem finalidades diferentes."
+      ]
+    },
+    {
+      "title": "5. Imposição da penalidade e prazos de notificação",
+      "paras": [
+        "Quando a defesa prévia é indeferida ou não é apresentada no prazo, a autoridade aplica a penalidade cabível e expede a notificação da penalidade (art. 282). Essa comunicação informa a decisão e permite a interposição de recurso. O prazo de recurso indicado na notificação não pode ser inferior a 30 dias contados da notificação da penalidade.",
+        "O art. 282, § 6º, fixa prazo de expedição de 180 dias ou, havendo interposição de defesa prévia, 360 dias. Para advertência e multa, a contagem parte da data da infração, observada a regra especial do § 6º-A para autuação não realizada em flagrante, em que se conta do conhecimento da infração pelo órgão responsável, na forma regulamentada. Para as demais penalidades, considera-se a conclusão do processo administrativo da penalidade que lhes der causa.",
+        "O descumprimento desses prazos acarreta decadência do direito de aplicar a penalidade, conforme o § 7º. Não confunda essa consequência com o arquivamento do auto por falta de expedição da notificação de autuação em 30 dias. Embora ambos protejam a regularidade do processo, referem-se a etapas e prazos diferentes."
+      ]
+    },
+    {
+      "title": "6. Notificações eletrônicas e pagamento da multa",
+      "paras": [
+        "A notificação pode ocorrer por remessa postal ou meio tecnológico hábil que assegure ciência da penalidade. A devolução por endereço desatualizado do proprietário ou recusa de recebimento não torna a notificação inválida, conforme o art. 282, § 1º. O art. 282-A exige a oferta da opção de notificação eletrônica e a manutenção dos dados cadastrais atualizados.",
+        "Na modalidade eletrônica do art. 282-A, § 2º, considera-se realizada a notificação 30 dias após a inclusão da informação no sistema e o envio da mensagem correspondente. Essa regra de ciência não substitui os prazos de expedição. Em multa imposta ao condutor, o proprietário recebe a notificação para pagamento, ressalvada a exceção do art. 259, § 1º, nos termos do art. 282, § 3º.",
+        "O art. 284 permite pagamento até o vencimento por 80% do valor da multa, ou seja, desconto de 20%. O pagamento por 60% do valor exige, entre as condições do § 1º, adesão ao sistema eletrônico antes do envio da notificação da autuação, reconhecimento da infração e opção por não apresentar defesa prévia nem recurso. O desconto maior não deve ser confundido com o pagamento ordinário, que não implica renúncia ao questionamento administrativo."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais dados básicos devem constar do AIT?",
+    "Qual é o prazo mínimo de defesa prévia?",
+    "Qual consequência do descumprimento dos prazos do art. 282, § 6º?",
+    "Endereço desatualizado invalida a notificação devolvida?",
+    "Qual é o prazo mínimo para recurso contra a penalidade?"
+  ],
+  "sources": [
+    {
+      "label": "Senado Federal — Código de Trânsito Brasileiro consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:6"]=[
+  [
+    "Quem analisa a consistência do AIT e aplica penalidade?",
+    "A autoridade de trânsito competente, conforme art. 281."
+  ],
+  [
+    "A assinatura do infrator é requisito obrigatório em qualquer situação?",
+    "Não. O art. 280, VI, exige assinatura sempre que possível."
+  ],
+  [
+    "Qual o prazo máximo para expedir notificação de autuação?",
+    "30 dias, observado o termo inicial próprio de suspensão e cassação."
+  ],
+  [
+    "Identificação do condutor é a mesma coisa que defesa prévia?",
+    "Não. A indicação identifica o responsável pela condução; a defesa contesta a autuação."
+  ],
+  [
+    "Quais os prazos máximos para expedir notificação de penalidade?",
+    "180 dias sem defesa prévia; 360 dias quando interposta defesa, conforme art. 282, § 6º."
+  ],
+  [
+    "O que diferencia os descontos de 20% e 40%?",
+    "O de 20% é pagamento ordinário até o vencimento; o de 40% depende das condições do art. 284, § 1º, incluindo reconhecimento e renúncia à defesa e recurso."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:6"]=[
+  "Tipificação, local, data, hora, identificação do veículo, condutor quando possível, identificação do órgão e agente, autoridade ou equipamento, e assinatura quando possível.",
+  "30 dias desde a expedição da notificação de autuação.",
+  "Decadência do direito de aplicar a penalidade.",
+  "Não. O art. 282, § 1º, considera válida nessa situação.",
+  "30 dias contados da notificação da penalidade."
+];
+LAW_NOTES["ctb:6"]=[
+  {
+    "id": "ctb-6-note-0",
+    "chapter": 0,
+    "article": "CTB · Art. 280, § 4º",
+    "title": "Agente da autoridade",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A atuação exige competência, designação e circunscrição.",
+    "trap": "Não confunda agente autuador com autoridade julgadora."
+  },
+  {
+    "id": "ctb-6-note-1",
+    "chapter": 1,
+    "article": "CTB · Art. 280",
+    "title": "Auto de infração",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "O AIT identifica a infração e seus elementos; a comprovação admite diferentes meios legais.",
+    "trap": "A assinatura do infrator é exigida quando possível, não em todos os casos."
+  },
+  {
+    "id": "ctb-6-note-2",
+    "chapter": 2,
+    "article": "CTB · Arts. 281 e 281-A",
+    "title": "Arquivamento e defesa",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Notificação da autuação em até 30 dias; defesa prévia em pelo menos 30 dias.",
+    "trap": "Prazo máximo de expedição e prazo mínimo de defesa são diferentes."
+  },
+  {
+    "id": "ctb-6-note-3",
+    "chapter": 3,
+    "article": "CTB · Art. 257, § 7º",
+    "title": "Identificação do condutor",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A indicação cabe em 30 dias da notificação de autuação.",
+    "trap": "Indicação não substitui a defesa."
+  },
+  {
+    "id": "ctb-6-note-4",
+    "chapter": 4,
+    "article": "CTB · Art. 282",
+    "title": "Notificação da penalidade",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "Os prazos de 180 e 360 dias observam os termos iniciais legais.",
+    "trap": "Descumprimento causa decadência do direito de aplicar a penalidade."
+  },
+  {
+    "id": "ctb-6-note-5",
+    "chapter": 5,
+    "article": "CTB · Arts. 282-A e 284",
+    "title": "Notificação e pagamento",
+    "source": "Senado Federal — CTB consolidado",
+    "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+    "comment": "A notificação eletrônica e os descontos seguem condições legais próprias.",
+    "trap": "O pagamento com desconto de 40% exige reconhecimento e renúncia ao questionamento."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 280 do CTB, a lavratura do auto de infração exige, entre outros dados:",
+    "options": [
+      "Identificação do veículo, tipificação, local, data e hora, sendo a assinatura do infrator exigida quando possível.",
+      "Fotografia obrigatória em todos os casos, independentemente do meio de prova.",
+      "Assinatura do infrator em qualquer situação, sob pena de nulidade automática.",
+      "Identificação exclusiva do proprietário, dispensada a tipificação.",
+      "Autorização prévia da JARI para cada autuação."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Corresponde aos requisitos do art. 280.",
+      "O § 2º admite outros meios de comprovação.",
+      "O inciso VI contém a ressalva de possibilidade.",
+      "Tipificação é exigida pelo inciso I.",
+      "A JARI julga recursos, não autoriza cada AIT."
+    ],
+    "source": "CTB, art. 280."
+  },
+  {
+    "mode": "lei",
+    "q": "Analise as proposições sobre autuação e defesa prévia: I. O auto inconsistente ou irregular deve ser arquivado. II. A falta de expedição da notificação da autuação no prazo máximo de 30 dias implica arquivamento. III. O prazo de defesa prévia pode ser fixado em 15 dias. Está correto o que se afirma em:",
+    "options": [
+      "III, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "III contraria o art. 281-A.",
+      "III é falsa e I verdadeira.",
+      "Correta. I e II refletem art. 281; III viola o mínimo de 30 dias.",
+      "III é falsa e II verdadeira.",
+      "III é falsa."
+    ],
+    "source": "CTB, arts. 281 e 281-A."
+  },
+  {
+    "mode": "lei",
+    "q": "O prazo máximo para expedição da notificação da penalidade, conforme o art. 282, § 6º, é, em regra, de:",
+    "options": [
+      "30 dias, ainda que haja defesa prévia.",
+      "180 dias ou 360 dias quando houver interposição de defesa prévia, observados os termos iniciais legais.",
+      "60 dias ou 90 dias, conforme a natureza da infração.",
+      "360 dias em qualquer hipótese.",
+      "30 dias para advertência e cinco anos para multa."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Confunde a notificação da autuação com a da penalidade.",
+      "Correta. São os prazos estabelecidos no § 6º.",
+      "Esses prazos não constam do dispositivo.",
+      "O prazo ampliado depende de defesa prévia.",
+      "Não corresponde à regra do § 6º."
+    ],
+    "source": "CTB, art. 282, §§ 6º e 6º-A."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre notificações no processo de trânsito, assinale a alternativa correta.",
+    "options": [
+      "O proprietário pode evitar a validade da notificação recusando seu recebimento.",
+      "A atualização do cadastro é facultativa para quem adere ao meio eletrônico.",
+      "A notificação de penalidade deve conceder exatamente dez dias para recurso.",
+      "A devolução por endereço desatualizado do proprietário ou recusa de recebimento não invalida a notificação.",
+      "O CTB admite exclusivamente remessa postal."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O § 1º considera válida a notificação recusada.",
+      "O art. 282-A, § 1º, exige atualização cadastral.",
+      "O art. 282, § 4º, prevê mínimo de 30 dias.",
+      "Correta. É a regra expressa do art. 282, § 1º.",
+      "São admitidos meios tecnológicos hábeis."
+    ],
+    "source": "CTB, arts. 282 e 282-A."
+  },
+  {
+    "mode": "lei",
+    "q": "O pagamento da multa por 60% de seu valor, nos termos do art. 284, § 1º, exige, entre outras condições:",
+    "options": [
+      "A apresentação obrigatória de recurso à JARI.",
+      "A existência de duas infrações gravíssimas.",
+      "O pagamento após o vencimento, independentemente de adesão eletrônica.",
+      "O reconhecimento da infração, sem renúncia ao recurso.",
+      "A adesão ao sistema eletrônico antes do envio da notificação da autuação, reconhecimento da infração e opção por não apresentar defesa nem recurso."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A hipótese exige opção por não recorrer.",
+      "A quantidade de gravíssimas não é requisito.",
+      "O prazo e a adesão são condições legais.",
+      "A renúncia à defesa e ao recurso integra a hipótese.",
+      "Correta. Reúne as condições do § 1º."
+    ],
+    "source": "CTB, art. 284, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um agente devidamente designado constata infração de estacionamento, registra todos os dados exigidos, mas não localiza o condutor. Alega-se que o auto deve ser arquivado exclusivamente por ausência de assinatura do infrator. Qual conclusão é correta?",
+    "options": [
+      "A assinatura é indispensável em qualquer situação.",
+      "A ausência de assinatura, por si só, não invalida o auto quando sua obtenção não é possível.",
+      "A infração de estacionamento somente pode ser constatada por radar.",
+      "A JARI deve assinar em nome do condutor.",
+      "Somente a Polícia Judiciária pode lavrar auto sem assinatura."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O art. 280, VI, ressalva a possibilidade de obtenção.",
+      "Correta. A assinatura é prevista sempre que possível.",
+      "Não há essa exigência geral de prova por radar.",
+      "A JARI não substitui assinatura do infrator.",
+      "O CTB admite lavratura pelo agente competente."
+    ],
+    "source": "CTB, art. 280, II a VI e § 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma infração ordinária de multa foi constatada em flagrante. O órgão expediu a notificação de autuação 35 dias depois da ocorrência, sem hipótese especial aplicável. Qual consequência decorre do art. 281?",
+    "options": [
+      "A notificação é válida se recebida em até 60 dias.",
+      "O prazo pode ser automaticamente dobrado.",
+      "A autoridade deve arquivar o auto e julgar insubsistente seu registro.",
+      "A multa deve ser substituída por suspensão.",
+      "Somente o recurso judicial pode reconhecer o atraso."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O prazo diz respeito à expedição, que ocorreu fora de 30 dias.",
+      "Não existe duplicação automática desse prazo.",
+      "Correta. Art. 281, § 1º, II.",
+      "O atraso não autoriza substituir a penalidade.",
+      "O arquivamento é obrigação da autoridade administrativa."
+    ],
+    "source": "CTB, art. 281, § 1º, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Em procedimento de multa decorrente de autuação em flagrante, o interessado apresentou defesa prévia regularmente. A penalidade foi notificada, mediante expedição, 250 dias após a infração. Considerando apenas o prazo do art. 282, § 6º, qual avaliação é correta?",
+    "options": [
+      "Houve decadência, pois o limite é sempre 180 dias.",
+      "Houve decadência, pois o limite é 30 dias.",
+      "O prazo legal é de 360 dias e, nesse aspecto, a expedição ocorreu a tempo.",
+      "A defesa prévia elimina qualquer limite temporal.",
+      "O prazo passa a ser cinco anos."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Havendo defesa prévia, aplica-se o prazo de 360 dias.",
+      "Trinta dias refere-se a outra etapa do processo.",
+      "Correta. 250 dias estão dentro do prazo ampliado de 360.",
+      "O prazo continua existindo.",
+      "O art. 282, § 6º, estabelece limite específico."
+    ],
+    "source": "CTB, art. 282, § 6º, I."
+  },
+  {
+    "mode": "caso",
+    "q": "Um proprietário deixa de atualizar seu endereço perante o órgão de trânsito e a notificação de penalidade retorna por esse motivo. Sem outra irregularidade no procedimento, qual efeito estabelece o CTB?",
+    "options": [
+      "Nulidade automática de todo o processo.",
+      "Conversão da multa em advertência.",
+      "Obrigatoriedade de excluir os pontos, ainda que legalmente atribuíveis.",
+      "Validade da notificação devolvida por desatualização cadastral.",
+      "Arquivamento por inexistência de infração."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A lei prevê validade nessa hipótese.",
+      "A advertência depende dos requisitos do art. 267.",
+      "A desatualização não afasta automaticamente a pontuação.",
+      "Correta. Art. 282, § 1º.",
+      "O fato cadastral não elimina a infração."
+    ],
+    "source": "CTB, art. 282, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa deseja pagar a multa até o vencimento, mas pretende manter seu direito de recorrer. Não opta pelo reconhecimento da infração nem pela renúncia ao recurso. Qual desconto ordinário se ajusta ao art. 284, caput?",
+    "options": [
+      "Pagamento de 80% do valor da multa, sem a renúncia exigida para o desconto especial.",
+      "Pagamento de 60% do valor sem nenhuma condição.",
+      "Pagamento de 50% em qualquer caso.",
+      "Pagamento de 100%, pois recorrer impede qualquer desconto.",
+      "Isenção integral até julgamento do recurso."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O caput permite pagar 80% até o vencimento.",
+      "O desconto de 40% depende das condições do § 1º.",
+      "Não há previsão geral desse percentual.",
+      "O pagamento ordinário com desconto é permitido.",
+      "O recurso não cria isenção integral automática."
+    ],
+    "source": "CTB, art. 284, caput e § 1º."
+  }
+]){const q=qa('ctb',"Fiscalização, autuação e processo administrativo",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:6";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
