@@ -7692,3 +7692,779 @@ for(const item of [
     "source": "Doutrina sobre uso privativo; CC, arts. 98 a 103."
   }
 ]){const q=qa('adm',"Bens públicos: classificação, proteção e utilização",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:13";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V30 — Responsabilidade civil e Estatuto das Guardas Municipais. Fontes oficiais conferidas em 01/12/2026. */
+LESSONS["adm:15"]={
+  "id": "adm:15",
+  "title": "Responsabilidade civil do Estado e dos agentes públicos",
+  "subtitle": "CF, art. 37, § 6º · risco administrativo, nexo causal, omissões, excludentes e regresso",
+  "minutes": 75,
+  "updated": "01/12/2026",
+  "objective": "Distinguir responsabilidade objetiva e subjetiva, reconhecer os pressupostos do dever de indenizar e aplicar as regras constitucionais à atuação dos agentes de segurança.",
+  "chapters": [
+    {
+      "title": "1. Fundamento constitucional e pressupostos da reparação",
+      "paras": [
+        "A responsabilidade civil do Estado é o dever de reparar danos juridicamente imputáveis à atuação estatal. Não se confunde com a responsabilidade penal ou disciplinar de um servidor: cada esfera tem seus próprios pressupostos. O art. 37, § 6º, da Constituição prevê responsabilidade das pessoas jurídicas de direito público e das pessoas jurídicas de direito privado que prestem serviços públicos pelos danos causados a terceiros por agentes nessa qualidade.",
+        "No regime objetivo, a vítima não precisa demonstrar dolo ou culpa do agente para obter indenização da pessoa jurídica. Deve-se identificar a atuação estatal, o dano indenizável e o vínculo causal entre ambos, observadas as regras probatórias aplicáveis. Uma viatura oficial que causa dano durante serviço exemplifica situação em que a apuração civil não depende necessariamente da demonstração de uma infração disciplinar do motorista.",
+        "O requisito de atuação nessa qualidade significa que deve existir vínculo entre a conduta e o exercício da função pública. Um servidor que causa dano em atividade estritamente particular, sem relação com o cargo, não atrai automaticamente o regime do art. 37, § 6º. A análise considera as circunstâncias concretas e não apenas o horário de trabalho ou a existência de vínculo funcional."
+      ]
+    },
+    {
+      "title": "2. Risco administrativo, excludentes e atenuantes",
+      "paras": [
+        "A teoria do risco administrativo fundamenta a responsabilidade objetiva em regra aplicável à atuação estatal. Ela não transforma o Estado em segurador universal de todos os prejuízos ocorridos no território. O dever de reparar depende da imputação causal do dano ao serviço ou à atividade pública.",
+        "A conduta exclusiva da vítima ou de terceiro e acontecimentos inevitáveis podem afastar a responsabilidade quando efetivamente rompem o nexo causal. A simples alegação de força maior não basta se uma falha imputável à Administração também contribuiu para o resultado. É preciso examinar o papel causal de cada circunstância.",
+        "Quando a vítima contribui culposamente para o próprio dano, sem excluir o nexo com a atividade estatal, pode ocorrer redução proporcional da indenização, conforme as circunstâncias e o art. 945 do Código Civil. A teoria do risco integral, excepcional e vinculada a regimes específicos, não é a regra geral do art. 37, § 6º."
+      ]
+    },
+    {
+      "title": "3. Omissão estatal e dever específico de proteção",
+      "paras": [
+        "A responsabilidade por omissão não deve ser resolvida por uma fórmula absoluta. Em omissões genéricas, a análise frequentemente exige demonstração de falha do serviço: ausência, funcionamento tardio ou inadequado de providência juridicamente exigível. A ocorrência de dano, sozinha, não demonstra que o Estado tinha dever e possibilidade de evitá-lo.",
+        "Quando existe dever específico de proteção, o regime pode ser objetivo. No Tema 592, o STF reconheceu a responsabilidade do Estado pela morte de detento quando descumprido o dever específico de proteção constitucional. A custódia estatal impõe obrigação diferenciada de preservar a integridade da pessoa sob sua guarda.",
+        "Em situações concretas, identifique a obrigação legal de agir, a possibilidade de atuação e a relação causal. Uma ameaça genérica à segurança coletiva é diferente de uma pessoa que está sob custódia direta do poder público. A responsabilidade por omissão não é necessariamente subjetiva em todos os casos."
+      ]
+    },
+    {
+      "title": "4. Prestadoras de serviço público e terceiros",
+      "paras": [
+        "O art. 37, § 6º, abrange tanto pessoas jurídicas públicas quanto pessoas jurídicas privadas prestadoras de serviços públicos. A personalidade de direito privado da concessionária não afasta esse regime em relação aos danos decorrentes da prestação. É necessário distinguir essa situação da atuação econômica privada de uma empresa estatal em regime próprio.",
+        "O Tema 130 do STF esclarece que a responsabilidade objetiva das prestadoras privadas também alcança terceiros que não utilizam o serviço. Um pedestre atingido por veículo de empresa delegatária durante a prestação, por exemplo, não precisa ser passageiro para estar abrangido pelo regime constitucional.",
+        "A delegação da execução não torna a concessionária imune à reparação. A definição da pessoa jurídica responsável e de eventual responsabilidade do ente titular depende do regime jurídico e dos fatos, não de uma presunção genérica de solidariedade em todos os contratos."
+      ]
+    },
+    {
+      "title": "5. Ação indenizatória e direito de regresso",
+      "paras": [
+        "É essencial separar a relação entre vítima e pessoa jurídica daquela entre a pessoa jurídica e o agente causador do dano. Na primeira, aplica-se em regra a responsabilidade objetiva constitucional; na segunda, o direito de regresso depende de dolo ou culpa do responsável. A condenação do ente público não prova automaticamente responsabilidade pessoal do servidor.",
+        "O Tema 940 do STF estabelece que a ação por danos causados pelo agente público no exercício dessa qualidade deve ser dirigida ao Estado ou à pessoa jurídica privada prestadora de serviço público. O agente não é parte legítima nessa ação indenizatória, preservado o direito regressivo da pessoa jurídica contra ele quando houver dolo ou culpa.",
+        "Exemplo: uma atuação funcional causa dano e o Município é condenado a indenizar a vítima. Para buscar ressarcimento contra o servidor, é necessário apurar a conduta individual e a existência de dolo ou culpa, com respeito às garantias processuais. O regime protege a vítima sem converter o servidor em responsável objetivo perante a Administração."
+      ]
+    },
+    {
+      "title": "6. Responsabilidade decorrente das atividades de segurança",
+      "paras": [
+        "A atuação de segurança pública pode gerar responsabilidade civil mesmo quando o agente desempenha atribuição legítima. A licitude da operação não elimina, por si só, a necessidade de examinar danos individualizados e seu nexo com a atividade pública. Também não se presume responsabilidade pessoal penal a partir de uma indenização civil.",
+        "No Tema 1237, o STF aplicou o risco administrativo a mortes e lesões decorrentes de operações de segurança pública. Cabe ao ente federativo demonstrar eventuais excludentes, e a perícia inconclusiva sobre a origem de disparo não basta, isoladamente, para afastar a responsabilidade civil. A tese trata de responsabilidade civil, não de presunção de autoria penal.",
+        "Para a Guarda Municipal, preservar a vida, documentar ocorrências com fidelidade, prestar assistência e observar os limites legais da intervenção são deveres associados à proteção do cidadão. Na análise de uma questão, separe dano, nexo, responsabilidade institucional e eventual culpa do agente."
+      ]
+    }
+  ],
+  "recall": [
+    "O direito de regresso depende de qual elemento subjetivo?",
+    "Culpa exclusiva da vítima e culpa concorrente produzem necessariamente o mesmo efeito?",
+    "Qual o fundamento da tese do Tema 592?",
+    "A responsabilidade civil objetiva é risco integral?",
+    "Indenização paga pelo Estado implica condenação criminal do agente?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "Código Civil — arts. 43, 186, 927 e 945",
+      "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm"
+    },
+    {
+      "label": "STF — Tema 130: Prestadoras de serviços públicos",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130"
+    },
+    {
+      "label": "STF — Tema 592: Dever específico de proteção",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=592"
+    },
+    {
+      "label": "STF — Tema 940: Ação indenizatória e regresso",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940"
+    },
+    {
+      "label": "STF — Tema 1237: Operações de segurança pública",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1237"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:15"]=[
+  [
+    "Quais são os pressupostos básicos da responsabilidade objetiva?",
+    "Atuação imputável ao agente nessa qualidade, dano indenizável e nexo causal."
+  ],
+  [
+    "Qual teoria rege em regra o art. 37, § 6º?",
+    "Risco administrativo, que admite excludentes e atenuantes conforme o nexo causal."
+  ],
+  [
+    "Toda omissão estatal tem responsabilidade subjetiva?",
+    "Não. Deve-se examinar o dever de agir e o regime aplicável, inclusive o dever específico de proteção."
+  ],
+  [
+    "Terceiro não usuário de serviço concedido pode ser indenizado sob o regime objetivo?",
+    "Sim, conforme Tema 130/STF."
+  ],
+  [
+    "Contra quem a vítima deve dirigir a ação do Tema 940?",
+    "Estado ou pessoa jurídica de direito privado prestadora do serviço público."
+  ],
+  [
+    "Perícia inconclusiva sobre origem de disparo afasta sozinha a responsabilidade do Estado?",
+    "Não, conforme Tema 1237/STF."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:15"]=[
+  "Dolo ou culpa do agente.",
+  "Não. A primeira pode romper o nexo; a segunda pode atenuar a indenização.",
+  "Descumprimento do dever específico de proteção da pessoa custodiada.",
+  "Não, a regra é risco administrativo.",
+  "Não; as esferas possuem requisitos próprios."
+];
+LAW_NOTES["adm:15"]=[
+  {
+    "id": "adm-15-note-0",
+    "chapter": 0,
+    "article": "CF, art. 37, § 6º",
+    "title": "Regime constitucional",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "A pessoa jurídica responde objetivamente nos termos constitucionais.",
+    "trap": "Objetividade não dispensa dano e nexo."
+  },
+  {
+    "id": "adm-15-note-1",
+    "chapter": 1,
+    "article": "CC, art. 945",
+    "title": "Atenuação",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+    "comment": "Contribuição causal da vítima pode reduzir a reparação.",
+    "trap": "Não confundir concorrência com causa exclusiva."
+  },
+  {
+    "id": "adm-15-note-2",
+    "chapter": 2,
+    "article": "STF, Tema 592",
+    "title": "Dever de proteção",
+    "source": "STF — jurisprudência",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=592",
+    "comment": "A custódia impõe dever específico de proteção.",
+    "trap": "Não generalizar o regime de toda omissão."
+  },
+  {
+    "id": "adm-15-note-3",
+    "chapter": 3,
+    "article": "STF, Tema 130",
+    "title": "Terceiros não usuários",
+    "source": "STF — jurisprudência",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130",
+    "comment": "Regime objetivo alcança terceiros não usuários de serviço prestado por entidade privada.",
+    "trap": "Usuário não é requisito necessário."
+  },
+  {
+    "id": "adm-15-note-4",
+    "chapter": 4,
+    "article": "STF, Tema 940",
+    "title": "Regresso",
+    "source": "STF — jurisprudência",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940",
+    "comment": "A vítima demanda a pessoa jurídica; regresso exige dolo ou culpa.",
+    "trap": "Não confundir responsabilidade do agente e do Estado."
+  },
+  {
+    "id": "adm-15-note-5",
+    "chapter": 5,
+    "article": "STF, Tema 1237",
+    "title": "Operações de segurança",
+    "source": "STF — jurisprudência",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1237",
+    "comment": "Excludentes devem ser demonstradas pelo ente federativo; perícia inconclusiva não basta.",
+    "trap": "Responsabilidade civil não equivale a autoria penal."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "À luz do art. 37, § 6º, da Constituição, assinale a alternativa que distingue corretamente a responsabilidade da pessoa jurídica e o direito de regresso.",
+    "options": [
+      "A responsabilidade da pessoa jurídica exige sempre dolo do agente.",
+      "A pessoa jurídica responde no regime objetivo, enquanto o regresso contra o responsável exige dolo ou culpa.",
+      "A vítima deve necessariamente demandar apenas o agente.",
+      "O regresso independe de culpa ou dolo.",
+      "Somente pessoas jurídicas de direito público estão abrangidas."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A responsabilidade objetiva não exige prova de dolo.",
+      "Correta. O dispositivo separa os dois regimes.",
+      "O Tema 940 direciona a ação contra a pessoa jurídica.",
+      "O regresso exige elemento subjetivo.",
+      "Prestadoras privadas também estão abrangidas."
+    ],
+    "source": "CF, art. 37, § 6º."
+  },
+  {
+    "mode": "lei",
+    "q": "A responsabilidade objetiva prevista constitucionalmente alcança, segundo o Tema 130 do STF, danos causados por entidade privada prestadora de serviço público:",
+    "options": [
+      "Apenas a usuários com contrato escrito.",
+      "Somente a seus empregados.",
+      "Também a terceiros não usuários, observados os pressupostos da responsabilidade.",
+      "Somente se provado dolo do dirigente.",
+      "Apenas em serviços gratuitos."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Contrato direto não é requisito.",
+      "A tese não se limita a empregados.",
+      "Correta. A condição de não usuário não exclui o regime.",
+      "Não se exige prova de dolo para o regime objetivo.",
+      "A remuneração não determina a incidência da tese."
+    ],
+    "source": "STF, Tema 130."
+  },
+  {
+    "mode": "lei",
+    "q": "O Tema 940 do STF estabelece que, por dano causado por agente nessa qualidade, a ação indenizatória da vítima deve ser ajuizada:",
+    "options": [
+      "Sempre contra o agente e o Estado em litisconsórcio necessário.",
+      "Somente contra o agente público.",
+      "Contra o superior hierárquico, independentemente da conduta.",
+      "Contra a pessoa jurídica estatal ou privada prestadora de serviço público, assegurado o regresso quando cabível.",
+      "Exclusivamente contra o Ministério Público."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A tese afasta legitimidade do agente nessa demanda.",
+      "Não é a orientação fixada.",
+      "A chefia não define legitimidade.",
+      "Correta. Resume o Tema 940.",
+      "O MP não é o responsável indenizatório por essa razão."
+    ],
+    "source": "STF, Tema 940."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 945 do Código Civil, quando a vítima concorre culposamente para o evento danoso:",
+    "options": [
+      "A indenização é necessariamente integral.",
+      "O dano deixa de existir juridicamente.",
+      "O agente passa a responder objetivamente em regresso.",
+      "A indenização é sempre excluída.",
+      "A indenização deve considerar a gravidade da culpa da vítima em confronto com a do autor do dano."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A contribuição pode repercutir no valor.",
+      "O dano pode persistir.",
+      "Não muda o regime regressivo.",
+      "Concorrência não equivale a causa exclusiva.",
+      "Correta. É a disciplina do art. 945."
+    ],
+    "source": "CC, art. 945."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o Tema 592 do STF, a responsabilidade estatal pela morte de detento está relacionada:",
+    "options": [
+      "À inobservância do dever específico de proteção previsto constitucionalmente.",
+      "À exigência de condenação penal prévia de agente penitenciário.",
+      "À ausência de qualquer relação causal.",
+      "À regra de que toda omissão é necessariamente subjetiva.",
+      "Exclusivamente ao contrato firmado com a família."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O STF vincula a responsabilidade ao dever específico.",
+      "A tese não exige condenação penal.",
+      "A imputação jurídica permanece necessária.",
+      "A tese não autoriza generalização.",
+      "O dever de proteção é constitucional."
+    ],
+    "source": "STF, Tema 592; CF, art. 5º, XLIX."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante o serviço, motorista de viatura municipal causa dano a veículo de particular. Demonstrado o nexo com a atividade pública e ausente excludente, o Município sustenta que só indenizará se a vítima comprovar culpa pessoal do motorista. A alegação:",
+    "options": [
+      "Contraria o regime objetivo da responsabilidade da pessoa jurídica.",
+      "É correta, pois toda responsabilidade estatal é subjetiva.",
+      "É correta porque o motorista é servidor municipal.",
+      "É correta se não houve crime.",
+      "Transforma o dano em responsabilidade exclusivamente disciplinar."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O regime objetivo dispensa prova de culpa do agente pela vítima.",
+      "O art. 37, § 6º, prevê responsabilidade objetiva.",
+      "O vínculo municipal não altera a regra.",
+      "A reparação não depende necessariamente de crime.",
+      "As esferas são distintas."
+    ],
+    "source": "CF, art. 37, § 6º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em ação indenizatória, comprova-se que a vítima e o agente estatal contribuíram causalmente para o dano. Não se demonstra causa exclusiva da vítima. Qual conclusão é adequada?",
+    "options": [
+      "O nexo com a Administração está necessariamente rompido.",
+      "Pode haver atenuação da indenização conforme a contribuição causal da vítima.",
+      "O risco administrativo exige sempre indenização integral.",
+      "A responsabilidade regressiva torna-se objetiva.",
+      "O juiz deve desconsiderar os fatos relativos à vítima."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A contribuição não exclui necessariamente o nexo.",
+      "Correta. A concorrência pode reduzir a reparação.",
+      "O risco administrativo admite atenuantes.",
+      "Regresso exige dolo ou culpa.",
+      "A análise causal considera essas circunstâncias."
+    ],
+    "source": "CC, art. 945; teoria do risco administrativo."
+  },
+  {
+    "mode": "caso",
+    "q": "Um pedestre que não utilizava serviço de transporte coletivo é atingido por veículo de concessionária durante a prestação. A empresa alega que a responsabilidade objetiva só beneficia passageiros. Qual avaliação?",
+    "options": [
+      "A alegação é correta por ausência de tarifa paga.",
+      "A responsabilidade exige contrato de transporte com a vítima.",
+      "A alegação contraria o Tema 130, que abrange também não usuários.",
+      "O pedestre deve demonstrar dolo do motorista necessariamente.",
+      "A personalidade privada elimina o regime constitucional."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Pagamento não é requisito da tese.",
+      "Não se exige relação contratual direta.",
+      "Correta. O regime também alcança terceiros não usuários.",
+      "A responsabilidade da entidade é objetiva.",
+      "A prestação pública atrai o art. 37, § 6º."
+    ],
+    "source": "STF, Tema 130."
+  },
+  {
+    "mode": "caso",
+    "q": "Município indeniza vítima por dano funcional. Em seguida, pretende cobrar do agente o valor apenas porque houve condenação da pessoa jurídica, sem apurar sua conduta individual. A cobrança regressiva:",
+    "options": [
+      "É automaticamente objetiva.",
+      "Dispensa contraditório por se tratar de servidor.",
+      "É necessária em qualquer hipótese, inclusive sem culpa.",
+      "Exige apuração de dolo ou culpa do responsável.",
+      "É proibida pela Constituição em todas as situações."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O regresso é subjetivo.",
+      "As garantias processuais permanecem.",
+      "Sem dolo ou culpa não se preenche o pressuposto constitucional.",
+      "Correta. O elemento subjetivo deve ser demonstrado.",
+      "O direito regressivo é expressamente assegurado."
+    ],
+    "source": "CF, art. 37, § 6º; STF, Tema 940."
+  },
+  {
+    "mode": "caso",
+    "q": "Pessoa é ferida em operação de segurança pública. A perícia não esclarece a origem do disparo e o ente federativo sustenta que esse único fato afasta sua responsabilidade. Conforme o Tema 1237:",
+    "options": [
+      "A perícia inconclusiva sempre exclui a responsabilidade.",
+      "A responsabilidade estatal é necessariamente risco integral.",
+      "A vítima deve primeiro obter condenação penal do agente.",
+      "O resultado pericial determina, por si só, a autoria criminal.",
+      "A perícia inconclusiva, isoladamente, não basta para afastar a responsabilidade civil, cabendo ao ente demonstrar excludentes."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A tese rejeita essa conclusão automática.",
+      "O STF aplica risco administrativo.",
+      "Não há essa condição na tese.",
+      "Responsabilidade civil não presume autoria penal.",
+      "Correta. A tese distingue indício e excludente demonstrada."
+    ],
+    "source": "STF, Tema 1237."
+  }
+]){const q=qa('adm',"Responsabilidade civil do Estado e dos agentes públicos",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:15";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["adm:6"]={
+  "id": "adm:6",
+  "title": "Estatuto Geral das Guardas Municipais — Lei nº 13.022/2014",
+  "subtitle": "Princípios, competências, organização, investidura, controle e prerrogativas",
+  "minutes": 90,
+  "updated": "01/12/2026",
+  "objective": "Dominar as disposições da Lei 13.022/2014, distinguir competências e limites institucionais, reconhecer requisitos de ingresso e compreender os mecanismos de controle e as prerrogativas da carreira.",
+  "chapters": [
+    {
+      "title": "1. Natureza institucional e princípios mínimos",
+      "paras": [
+        "O Estatuto estabelece normas gerais para as guardas municipais e regulamenta o art. 144, § 8º, da Constituição. São instituições civis, uniformizadas, com possibilidade de armamento conforme legislação, incumbidas da proteção preventiva municipal. Essa natureza civil permanece mesmo quando exercem atribuições de segurança pública.",
+        "O art. 3º reúne cinco princípios mínimos: defesa dos direitos fundamentais, da cidadania e das liberdades; proteção da vida e redução de danos e sofrimento; patrulhamento preventivo; desenvolvimento social da comunidade; e uso progressivo da força. A atuação profissional deve conciliar proteção da coletividade e respeito aos direitos das pessoas envolvidas.",
+        "A ADPF 995 reconhece que guardas legalmente instituídas integram o sistema de segurança pública. No Tema 656, o STF reconheceu a constitucionalidade da segurança urbana ostensiva e comunitária no âmbito municipal, sem atribuir polícia judiciária às guardas e preservando as competências dos demais órgãos e o controle externo pelo Ministério Público."
+      ]
+    },
+    {
+      "title": "2. Competências gerais e específicas: arts. 4º e 5º",
+      "paras": [
+        "O art. 4º atribui proteção aos bens, serviços, logradouros e instalações municipais. Essa proteção alcança as três classes de bens públicos: de uso comum, de uso especial e dominicais. Não se limita à vigilância interna de prédios. A prevenção no território municipal também protege a população que utiliza esses espaços e serviços.",
+        "Os incisos I a VI do art. 5º tratam de proteção patrimonial, prevenção e repressão de condutas lesivas aos bens e serviços, proteção sistêmica dos usuários, cooperação com órgãos de segurança, pacificação de conflitos e competências de trânsito conferidas nos termos do CTB ou mediante convênios previstos em lei. A atuação em trânsito não decorre de autorização irrestrita baseada apenas no cargo.",
+        "Os incisos VII a XII incluem preservação patrimonial e ambiental, cooperação com a defesa civil, diálogo comunitário, parcerias com outros entes, articulação com políticas sociais e integração com a polícia administrativa municipal. Os incisos XIII a XVIII tratam de emergências, encaminhamento do autor de flagrante ao delegado e preservação do local, estudos de impacto na segurança, prevenção primária da violência, apoio a eventos e proteção de autoridades e ações preventivas de segurança escolar.",
+        "Em atendimento emergencial ou flagrante, a guarda deve cooperar com o órgão constitucionalmente competente que compareça, apoiando a continuidade da ocorrência. Encaminhar autor de flagrante e preservar o local do crime quando necessário e possível não equivale a assumir investigação de polícia judiciária."
+      ]
+    },
+    {
+      "title": "3. Criação, efetivo e carreira",
+      "paras": [
+        "O Município pode instituir guarda por lei, subordinada ao chefe do Executivo municipal (art. 6º). O Estatuto prevê servidores integrantes de carreira única e plano de cargos e salários, conforme disciplina municipal. A lei federal estabelece normas gerais, mas não define todos os detalhes funcionais de cada Município.",
+        "O art. 7º estabelece limites populacionais de efetivo: até 50 mil habitantes, 0,4%; acima de 50 mil e abaixo de 500 mil, 0,3%, resguardado o patamar do inciso I; acima de 500 mil, 0,2%, resguardado o patamar do inciso II. Observe a redação literal das faixas: o artigo não resolve expressamente a situação de exatamente 500 mil habitantes. Os patamares de transição evitam a redução automática do limite pela simples mudança de faixa.",
+        "Se o IBGE apontar redução populacional, o parágrafo único assegura preservação do efetivo existente, com ajuste segundo a lei municipal. Municípios limítrofes podem compartilhar reciprocamente serviços por consórcio público (art. 8º). Não se trata de autorização para ignorar o território e as competências institucionais."
+      ]
+    },
+    {
+      "title": "4. Investidura e capacitação",
+      "paras": [
+        "O art. 10 exige nacionalidade brasileira, gozo dos direitos políticos, quitação eleitoral e militar quando aplicável, escolaridade de nível médio completo, idade mínima de 18 anos, aptidão física, mental e psicológica e idoneidade moral comprovada pelos meios legais. Outros requisitos podem ser estabelecidos em lei municipal, observadas as limitações constitucionais.",
+        "A investidura em cargo efetivo observa o concurso público. A previsão de requisitos básicos federais não significa que todos os editais sejam idênticos. É necessário distinguir os requisitos gerais do Estatuto daqueles especificamente exigidos pela legislação local e pelo edital.",
+        "Os arts. 11 e 12 disciplinam capacitação compatível com as atribuições. O Município pode criar órgão formador ou cooperar por convênio ou consórcio. O Estado pode manter formação centralizada em parceria com Municípios, com participação destes no conselho gestor, mas a estrutura referida não pode ser a mesma destinada à formação de forças militares."
+      ]
+    },
+    {
+      "title": "5. Controle interno, externo e código de conduta",
+      "paras": [
+        "O art. 13 estabelece órgãos permanentes e autônomos de acompanhamento das guardas. A corregedoria exerce controle interno disciplinar e é exigida para efetivo superior a 50 servidores e para toda guarda que utilize arma de fogo. Assim, uma guarda com 50 servidores desarmada não se enquadra automaticamente nessa obrigatoriedade pelo número, mas uma guarda armada com efetivo menor se enquadra.",
+        "A ouvidoria exerce controle externo previsto no Estatuto, independentemente do efetivo e da direção da guarda. Recebe e encaminha manifestações da população, propõe soluções e fornece resposta aos interessados. Esse controle não se confunde com o controle externo da atividade policial pelo Ministério Público, fundamentado na Constituição e reconhecido no Tema 656.",
+        "O Executivo pode criar colegiado de controle social para acompanhar recursos e metas da segurança municipal. Corregedores e ouvidores possuem mandato; sua perda deve ser deliberada pela maioria absoluta da Câmara, por razão específica e relevante prevista em lei municipal. O art. 14 exige código de conduta próprio e impede submissão das guardas a regulamentos disciplinares militares."
+      ]
+    },
+    {
+      "title": "6. Prerrogativas, vedações e representatividade",
+      "paras": [
+        "O art. 15 reserva os cargos em comissão aos integrantes efetivos da carreira. Nos primeiros quatro anos de funcionamento admite direção por profissional externo, preferencialmente com experiência ou formação em segurança ou defesa social, nas condições legais. A lei municipal estabelece percentual mínimo feminino nos níveis da carreira, e a progressão funcional deve ser assegurada.",
+        "O art. 16 prevê porte de arma de fogo conforme legislação específica, sujeito a suspensão por restrição médica, decisão judicial ou medida justificada do dirigente. O art. 17 prevê número telefônico 153 e faixa exclusiva de frequência de rádio. O art. 18 assegura cela separada dos demais presos quando o guarda estiver preso antes de condenação definitiva.",
+        "O art. 19 proíbe denominações idênticas às militares em postos, graduações, títulos, uniformes, distintivos e condecorações. O art. 20 reconhece representatividade nos conselhos indicados. A padronização de uniformes e equipamentos privilegia o azul-marinho (art. 21), sem imposição absoluta dessa cor. O art. 22 protege denominações tradicionalmente utilizadas, como Guarda Civil Municipal, e fixou prazo de adaptação de dois anos contado da publicação da lei."
+      ]
+    }
+  ],
+  "recall": [
+    "Ouvidoria depende de efetivo mínimo?",
+    "Quem delibera a perda do mandato de corregedor ou ouvidor?",
+    "Polícia judiciária é atribuição da guarda pelo Tema 656?",
+    "Qual o telefone previsto no art. 17?",
+    "A cor azul-marinho é absolutamente obrigatória?"
+  ],
+  "sources": [
+    {
+      "label": "Lei 13.022/2014 — Estatuto Geral das Guardas Municipais",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
+    },
+    {
+      "label": "Constituição Federal, arts. 129 e 144",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "STF — ADPF 995",
+      "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=995"
+    },
+    {
+      "label": "STF — Tema 656",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:6"]=[
+  [
+    "Qual a natureza jurídica institucional da guarda municipal?",
+    "Instituição de caráter civil, incumbida de proteção preventiva municipal."
+  ],
+  [
+    "Quais categorias de bens estão abrangidas pelo art. 4º?",
+    "Uso comum, uso especial e dominicais."
+  ],
+  [
+    "Qual instrumento permite compartilhamento entre Municípios limítrofes?",
+    "Consórcio público, art. 8º."
+  ],
+  [
+    "Quais são os requisitos mínimos de idade e escolaridade?",
+    "18 anos e ensino médio completo."
+  ],
+  [
+    "Quando a corregedoria é obrigatória?",
+    "Efetivo superior a 50 ou uso de arma de fogo, independentemente do efetivo."
+  ],
+  [
+    "Qual a regra dos cargos em comissão e a exceção temporal da direção?",
+    "Membros efetivos; direção por profissional externo admitida nos primeiros quatro anos, nas condições legais."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:6"]=[
+  "Não, é exigida independentemente da quantidade de servidores.",
+  "Maioria absoluta da Câmara Municipal, por razão relevante e específica prevista em lei municipal.",
+  "Não; a tese admite segurança urbana ostensiva e comunitária, excluindo polícia judiciária.",
+  "153.",
+  "Não; o Estatuto estabelece preferência."
+];
+LAW_NOTES["adm:6"]=[
+  {
+    "id": "adm-6-note-0",
+    "chapter": 0,
+    "article": "Lei 13.022/2014, arts. 1º a 3º",
+    "title": "Natureza e princípios",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Instituição civil e proteção preventiva sob princípios mínimos.",
+    "trap": "Integração à segurança pública não altera natureza civil."
+  },
+  {
+    "id": "adm-6-note-1",
+    "chapter": 1,
+    "article": "Lei 13.022/2014, arts. 4º e 5º",
+    "title": "Competências",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Proteção municipal, prevenção, integração, emergências e competências conferidas.",
+    "trap": "Flagrante não equivale a polícia judiciária."
+  },
+  {
+    "id": "adm-6-note-2",
+    "chapter": 2,
+    "article": "Lei 13.022/2014, arts. 6º a 9º",
+    "title": "Organização",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Criação por lei municipal, limites de efetivo e carreira única.",
+    "trap": "A redução populacional não elimina automaticamente o efetivo existente."
+  },
+  {
+    "id": "adm-6-note-3",
+    "chapter": 3,
+    "article": "Lei 13.022/2014, arts. 10 a 12",
+    "title": "Ingresso e formação",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Requisitos básicos e capacitação específica.",
+    "trap": "Formação centralizada do art. 12 não se confunde com formação militar."
+  },
+  {
+    "id": "adm-6-note-4",
+    "chapter": 4,
+    "article": "Lei 13.022/2014, arts. 13 e 14",
+    "title": "Controle",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Corregedoria conforme efetivo ou uso de arma; ouvidoria para todas.",
+    "trap": "Controle externo da ouvidoria não exclui controle do MP."
+  },
+  {
+    "id": "adm-6-note-5",
+    "chapter": 5,
+    "article": "Lei 13.022/2014, arts. 15 a 23",
+    "title": "Prerrogativas e vedações",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "comment": "Carreira, prerrogativas legais e identidade civil.",
+    "trap": "A preferência pelo azul-marinho não é obrigatoriedade absoluta."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 3º da Lei 13.022/2014, constitui princípio mínimo de atuação das guardas municipais:",
+    "options": [
+      "Subordinação disciplinar às forças militares.",
+      "Exclusividade da investigação criminal.",
+      "Uso progressivo da força e preservação da vida.",
+      "Prioridade absoluta da arrecadação municipal.",
+      "Supressão das liberdades públicas."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A natureza institucional é civil.",
+      "Polícia judiciária não integra a competência.",
+      "Correta. Incisos II e V.",
+      "Arrecadação não é princípio listado.",
+      "O inciso I protege direitos e liberdades."
+    ],
+    "source": "Lei 13.022/2014, art. 3º."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 7º da Lei 13.022/2014, o percentual previsto para o limite de efetivo em Município com até 50 mil habitantes é:",
+    "options": [
+      "0,4% da população.",
+      "0,3% da população.",
+      "0,2% da população.",
+      "4% da população.",
+      "1% da população."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Inciso I.",
+      "É a faixa intermediária, nas condições legais.",
+      "É a faixa superior, nas condições legais.",
+      "O percentual é quatro décimos por cento.",
+      "Não é o limite do inciso I."
+    ],
+    "source": "Lei 13.022/2014, art. 7º, I."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 13, a corregedoria é obrigatória:",
+    "options": [
+      "Somente quando o efetivo ultrapassar 100 servidores.",
+      "Em todas as guardas com exatamente 50 servidores, exclusivamente.",
+      "Somente em guardas que não utilizem arma de fogo.",
+      "Nas guardas com efetivo superior a 50 servidores e em todas as que utilizem arma de fogo.",
+      "Apenas por decisão judicial."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O limite legal é superior a 50.",
+      "A lei inclui uso de arma independentemente do número.",
+      "O uso de arma é hipótese de obrigatoriedade.",
+      "Correta. São as duas hipóteses do inciso I.",
+      "Não depende de ordem judicial."
+    ],
+    "source": "Lei 13.022/2014, art. 13, I."
+  },
+  {
+    "mode": "lei",
+    "q": "A perda do mandato dos corregedores e ouvidores, nos termos do art. 13, § 2º, será decidida:",
+    "options": [
+      "Pelo chefe da guarda, sem motivação.",
+      "Pela maioria absoluta da Câmara Municipal, fundada em razão relevante e específica prevista em lei municipal.",
+      "Pelo CONTRAN.",
+      "Pela maioria simples dos integrantes da guarda.",
+      "Por decisão exclusiva do governador."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A lei prevê competência da Câmara e motivo específico.",
+      "Correta. Regra expressa.",
+      "Não é atribuição de trânsito.",
+      "O efetivo não delibera a perda do mandato.",
+      "A instituição é municipal."
+    ],
+    "source": "Lei 13.022/2014, art. 13, § 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando as prerrogativas e vedações da Lei 13.022/2014, assinale a correta.",
+    "options": [
+      "A cor azul-marinho é obrigatória sem exceção.",
+      "O regulamento disciplinar militar é obrigatório.",
+      "A guarda pode utilizar denominações idênticas aos postos militares.",
+      "O número telefônico previsto é 190.",
+      "O guarda preso antes de condenação definitiva tem assegurado recolhimento isolado dos demais presos."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O art. 21 estabelece preferência.",
+      "O art. 14 veda regulamento militar.",
+      "O art. 19 veda identidade de denominações.",
+      "O art. 17 prevê 153.",
+      "Correta. Art. 18."
+    ],
+    "source": "Lei 13.022/2014, arts. 14 e 17 a 21."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma guarda municipal desarmada, com 35 integrantes, pretende deixar de instituir ouvidoria porque não ultrapassa 50 servidores. A justificativa:",
+    "options": [
+      "É incorreta, pois a ouvidoria é prevista independentemente do efetivo.",
+      "É correta, pois o limite se aplica a todos os órgãos de controle.",
+      "É correta porque a guarda não utiliza arma.",
+      "É correta se houver corregedoria estadual.",
+      "É válida quando o prefeito receber reclamações pessoalmente."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 13, II.",
+      "O limite diz respeito à corregedoria, em uma das hipóteses.",
+      "Armamento não é condição da ouvidoria.",
+      "Controle estadual não substitui a ouvidoria prevista.",
+      "A lei exige independência em relação à direção da guarda."
+    ],
+    "source": "Lei 13.022/2014, art. 13."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma guarda com 40 servidores utiliza arma de fogo. O Município argumenta que a corregedoria só seria obrigatória ao alcançar 51 servidores. Qual conclusão?",
+    "options": [
+      "A justificativa é válida, porque apenas o efetivo importa.",
+      "A corregedoria é obrigatória nessa guarda, independentemente do efetivo.",
+      "A corregedoria pode ser substituída pela JARI.",
+      "A ouvidoria é dispensada por existir armamento.",
+      "O Estatuto não prevê controle interno."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O uso de arma também determina obrigatoriedade.",
+      "Correta. Inciso I do art. 13.",
+      "A JARI julga recursos de trânsito.",
+      "A ouvidoria é exigida em todas.",
+      "A corregedoria exerce controle interno."
+    ],
+    "source": "Lei 13.022/2014, art. 13, I e II."
+  },
+  {
+    "mode": "caso",
+    "q": "Em ocorrência de flagrante, a guarda municipal encaminha o autor ao delegado e apoia a continuidade do atendimento após a chegada do órgão competente. Um gestor afirma que isso lhe transfere a presidência da investigação criminal. À luz do Estatuto e do Tema 656:",
+    "options": [
+      "O encaminhamento transfere toda competência investigativa.",
+      "A guarda está proibida de atender emergências.",
+      "O encaminhamento e a cooperação são previstos, mas não atribuem polícia judiciária à guarda.",
+      "A chegada de outro órgão exige abandono imediato da ocorrência.",
+      "A guarda só pode proteger patrimônio fechado."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não há transferência automática.",
+      "O art. 5º prevê atendimento emergencial.",
+      "Correta. A competência legal deve ser respeitada.",
+      "O parágrafo único exige apoio à continuidade.",
+      "A proteção é mais ampla."
+    ],
+    "source": "Lei 13.022/2014, art. 5º, XIII e XIV; STF, Tema 656."
+  },
+  {
+    "mode": "caso",
+    "q": "Dois Municípios vizinhos pretendem compartilhar reciprocamente os serviços de suas guardas municipais. Qual instrumento é expressamente previsto no art. 8º?",
+    "options": [
+      "Sentença penal.",
+      "Autorização verbal dos comandantes.",
+      "Delegação permanente à Polícia Judiciária.",
+      "Consórcio público entre Municípios limítrofes.",
+      "Contrato individual de trabalho com todos os guardas."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é o instrumento previsto.",
+      "A lei exige consórcio público.",
+      "Não corresponde à finalidade do artigo.",
+      "Correta. Art. 8º.",
+      "O compartilhamento institucional não exige essa solução."
+    ],
+    "source": "Lei 13.022/2014, art. 8º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma guarda funciona há seis anos. A Administração deseja nomear para cargo em comissão da guarda pessoa sem vínculo efetivo com a carreira, alegando a exceção dos primeiros quatro anos de funcionamento. Considerando somente a regra do art. 15:",
+    "options": [
+      "A exceção pode ser aplicada indefinidamente.",
+      "Todos os cargos em comissão são reservados a pessoas externas.",
+      "A exceção começa após o quarto ano.",
+      "O vínculo efetivo é exigido somente em cargos operacionais.",
+      "A exceção temporal invocada não se aplica; a regra reserva cargos em comissão aos membros efetivos da carreira."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A exceção possui período delimitado.",
+      "O caput estabelece o contrário.",
+      "O período são os primeiros quatro anos.",
+      "A regra refere-se a cargos em comissão.",
+      "Correta. A guarda já superou o período previsto."
+    ],
+    "source": "Lei 13.022/2014, art. 15."
+  }
+]){const q=qa('adm',"Estatuto Geral das Guardas Municipais — Lei nº 13.022/2014",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:6";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["adm:0"].chapters[1].paras.push("A supremacia do interesse público, na formulação doutrinária tradicional, explica prerrogativas legalmente atribuídas à Administração para realizar fins coletivos, mas não significa prevalência automática sobre qualquer direito individual. A indisponibilidade do interesse público indica que o gestor não é proprietário dos interesses e bens sob sua administração: deve agir nos limites das competências e finalidades legais. Renunciar a crédito público ou dispor de patrimônio, por exemplo, exige fundamento jurídico; não pode decorrer de mera vontade pessoal.");
+LESSONS["adm:12"].chapters[4].paras.push("A proteção dos serviços e equipamentos municipais contribui para a continuidade do atendimento. Danos a uma escola, posto de saúde ou instalação de transporte podem comprometer a prestação aos usuários. A Guarda Municipal deve atuar conforme suas atribuições preventivas e de cooperação, previstas nos arts. 4º e 5º da Lei 13.022/2014, sem assumir automaticamente a gestão do serviço ou a competência sancionadora de outro órgão.");
+LESSONS["adm:13"].chapters[5].paras.push("Logradouros públicos, como ruas e praças, devem permanecer disponíveis conforme sua destinação e as normas locais de utilização. A proteção municipal abrange bens de uso comum, de uso especial e dominicais (art. 4º da Lei 13.022/2014). Em caso de ocupação irregular, dano ou conflito de uso, devem ser examinados a atribuição do agente, o título do particular e o procedimento legal; a proteção patrimonial não autoriza retirada arbitrária de pessoas ou bens.");
+LESSONS["adm:12"].sources.push({label:"Lei 13.022/2014 — proteção municipal",url:"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"});
+LESSONS["adm:13"].sources.push({label:"Lei 13.022/2014 — proteção municipal",url:"https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"});
