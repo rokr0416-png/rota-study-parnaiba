@@ -4646,3 +4646,762 @@ for(const item of [
     "source": "CTB, art. 115, § 1º."
   }
 ]){const q=qa('ctb',"Classificação, segurança e identificação dos veículos",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:16";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V26 — Direito Administrativo, conforme PADRAO_EDITORIAL.md. Sínteses autorais e distinções doutrinárias. */
+LESSONS["adm:0"]={
+  "id": "adm:0",
+  "title": "Administração Pública e princípios administrativos",
+  "subtitle": "Função administrativa, art. 37 da Constituição, motivação, proporcionalidade e autotutela",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Compreender a função administrativa do Estado, distinguir os princípios constitucionais e reconhecer sua aplicação no exercício das atribuições públicas.",
+  "chapters": [
+    {
+      "title": "1. Estado, governo e Administração Pública",
+      "paras": [
+        "O Estado é a organização política e jurídica que exerce poder sobre um território e sua população. O governo estabelece as diretrizes políticas e realiza escolhas de direção do Estado. A Administração Pública reúne os meios institucionais e humanos empregados para concretizar essas decisões, executar as leis e prestar serviços à sociedade. São conceitos relacionados, mas não equivalentes.",
+        "Em sentido subjetivo, orgânico ou formal, Administração Pública designa quem desempenha a função administrativa: órgãos, entidades e agentes. Em sentido objetivo, material ou funcional, corresponde à atividade desempenhada, como fiscalização, prestação de serviços públicos e gestão de bens. Uma secretaria municipal exemplifica o primeiro sentido; a fiscalização de estabelecimentos, o segundo.",
+        "A função administrativa é típica do Executivo, mas não exclusiva dele. Quando uma Câmara Municipal realiza concurso para seu quadro de servidores ou um tribunal organiza a contratação de serviços, exercem atividade administrativa. A distinção importa porque os princípios do art. 37 da Constituição alcançam a administração dos três Poderes e dos diferentes entes federativos."
+      ]
+    },
+    {
+      "title": "2. Legalidade e finalidade pública",
+      "paras": [
+        "A legalidade vincula a atuação administrativa ao ordenamento jurídico. O particular, em regra, pode fazer aquilo que não lhe é proibido; o agente público somente pode exercer suas atribuições dentro das competências e condições juridicamente estabelecidas. A ausência de proibição expressa não autoriza um servidor a criar, por conta própria, uma sanção ou uma exigência ao cidadão.",
+        "A finalidade é o resultado de interesse público que a norma pretende alcançar. Mesmo quando uma autoridade possui competência para escolher entre alternativas legítimas, não pode usar essa margem de escolha para objetivos pessoais. Por exemplo, uma remoção funcional feita exclusivamente para perseguir servidor pode caracterizar desvio de finalidade, ainda que a autoridade possua competência para remover.",
+        "O interesse público não é autorização genérica para afastar direitos fundamentais. O agente deve observar tanto a competência quanto as garantias dos administrados. O regime administrativo combina prerrogativas necessárias ao desempenho das funções públicas com restrições destinadas a impedir arbitrariedades."
+      ]
+    },
+    {
+      "title": "3. Impessoalidade e moralidade",
+      "paras": [
+        "A impessoalidade exige que as decisões sejam orientadas por critérios objetivos, sem favoritismos ou perseguições. Ela está relacionada à igualdade de tratamento e à finalidade da atividade administrativa. Isso não impede distinções justificadas por critérios legais, como prioridades de atendimento destinadas a pessoas em condições específicas.",
+        "Outra dimensão da impessoalidade está na imputação dos atos à instituição pública, e não à pessoa que exerce temporariamente o cargo. O art. 37, § 1º, da Constituição permite publicidade institucional educativa, informativa ou de orientação social, mas veda elementos que caracterizem promoção pessoal de autoridades ou servidores.",
+        "A moralidade administrativa exige probidade, lealdade institucional, boa-fé e padrões éticos juridicamente relevantes. Um procedimento pode aparentar regularidade formal e ainda contrariar a moralidade se for estruturado para beneficiar indevidamente alguém. Isso não significa que toda violação da moralidade seja automaticamente ato de improbidade: a responsabilização depende dos requisitos da legislação pertinente."
+      ]
+    },
+    {
+      "title": "4. Publicidade e eficiência",
+      "paras": [
+        "A publicidade permite conhecer e controlar a atuação administrativa. A divulgação de atos, decisões e informações públicas favorece a fiscalização pelos cidadãos e pelos órgãos de controle. Não se trata, entretanto, de transparência irrestrita: a Constituição admite hipóteses legítimas de sigilo, como a proteção da intimidade e as informações imprescindíveis à segurança da sociedade e do Estado.",
+        "A publicação oficial também pode constituir condição para a produção de efeitos externos de determinados atos, conforme o regime aplicável. É importante distinguir a validade de uma decisão da sua eficácia. Uma decisão pode ter sido regularmente formada e ainda depender de publicação ou notificação para produzir determinados efeitos.",
+        "A eficiência busca qualidade, produtividade e emprego responsável dos recursos públicos. Reduzir etapas desnecessárias, organizar escalas e melhorar o atendimento são exemplos de gestão eficiente. A rapidez, porém, não autoriza suprimir exigências legais, garantias de defesa ou critérios de segurança. Os princípios constitucionais devem ser observados em conjunto."
+      ]
+    },
+    {
+      "title": "5. Motivação, razoabilidade e proporcionalidade",
+      "paras": [
+        "Motivar uma decisão significa expor as circunstâncias de fato e as razões jurídicas que a justificam. O art. 50 da Lei nº 9.784/1999 enumera situações em que essa fundamentação é exigida no processo administrativo federal, como imposição de sanções e decisões que afetem direitos ou julguem recursos. A motivação permite que o interessado compreenda e conteste a decisão.",
+        "A razoabilidade exige coerência entre a atuação administrativa e as circunstâncias do caso. A proporcionalidade orienta a escolha dos meios utilizados: devem ser aptos ao fim pretendido, necessários diante das alternativas legítimas e equilibrados em relação aos interesses envolvidos. Uma providência excessiva não se torna válida apenas porque busca um objetivo legítimo.",
+        "Em uma situação de fiscalização, pode existir mais de uma medida juridicamente possível. O agente deve considerar os requisitos previstos na legislação específica e a intensidade da intervenção necessária. A proporcionalidade não permite deixar de aplicar uma consequência obrigatória estabelecida pela lei, nem criar uma penalidade que não esteja prevista."
+      ]
+    },
+    {
+      "title": "6. Autotutela, segurança jurídica e garantias processuais",
+      "paras": [
+        "A autotutela permite à Administração controlar seus próprios atos. A Súmula 473 do STF distingue a invalidação de atos ilegais da revogação de atos válidos por razões de conveniência e oportunidade. A revogação deve respeitar direitos adquiridos e ambas as hipóteses permanecem sujeitas ao controle judicial.",
+        "No âmbito federal, o art. 53 da Lei nº 9.784/1999 estabelece o dever de anular atos ilegais e admite a revogação por mérito administrativo. O art. 54 prevê, como regra, cinco anos para anular atos que produzam efeitos favoráveis ao destinatário, ressalvada a má-fé comprovada. Esse prazo pertence ao regime da lei federal e não deve ser apresentado como prazo universal de qualquer processo municipal.",
+        "O devido processo legal, o contraditório e a ampla defesa protegem o administrado, especialmente em processos capazes de impor sanções ou desfazer situações com efeitos concretos. A segurança jurídica também limita mudanças arbitrárias de orientação. No processo administrativo federal, o art. 2º da Lei nº 9.784/1999 reúne esses valores com a finalidade, a motivação, a proporcionalidade e os demais princípios."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais são os cinco princípios expressos no caput do art. 37?",
+    "Os princípios alcançam a função administrativa do Legislativo?",
+    "O art. 37, § 1º, permite promoção pessoal na publicidade oficial?",
+    "Qual é a regra federal de decadência para anular ato favorável?",
+    "O controle judicial é afastado pela autotutela?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — art. 37",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "label": "Lei 9.784/1999 — processo administrativo federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "label": "STF — Súmula 473",
+      "url": "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:0"]=[
+  [
+    "Qual diferença entre Administração em sentido subjetivo e objetivo?",
+    "Subjetivo identifica órgãos, entidades e agentes; objetivo identifica as atividades administrativas."
+  ],
+  [
+    "Por que legalidade não autoriza criar sanções sem base normativa?",
+    "A atuação pública está limitada às competências e condições estabelecidas pelo ordenamento."
+  ],
+  [
+    "Quais dimensões da impessoalidade aparecem na aula?",
+    "Tratamento objetivo, finalidade pública e vedação da apropriação pessoal da atividade institucional."
+  ],
+  [
+    "Publicidade e eficiência são princípios absolutos?",
+    "Não. A publicidade admite sigilo legítimo e a eficiência deve respeitar as demais exigências jurídicas."
+  ],
+  [
+    "O que diferencia motivação de finalidade?",
+    "Motivação expõe fundamentos fáticos e jurídicos; finalidade é o resultado público pretendido pela norma."
+  ],
+  [
+    "Qual diferença entre anular e revogar?",
+    "Anular por ilegalidade; revogar ato válido por mérito administrativo, respeitados os limites."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:0"]=[
+  "Legalidade, impessoalidade, moralidade, publicidade e eficiência.",
+  "Sim, alcançam a administração de todos os Poderes e entes federativos.",
+  "Não. A publicidade deve ter caráter educativo, informativo ou de orientação social, sem promoção pessoal.",
+  "Cinco anos, salvo má-fé comprovada, conforme art. 54 da Lei 9.784/1999.",
+  "Não, conforme Súmula 473 do STF."
+];
+LAW_NOTES["adm:0"]=[
+  {
+    "id": "adm-0-note-0",
+    "chapter": 0,
+    "article": "CF, art. 37, caput",
+    "title": "Abrangência dos princípios",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "comment": "Aplicam-se à administração direta e indireta dos Poderes e entes federativos.",
+    "trap": "A função administrativa não é exclusiva do Executivo."
+  },
+  {
+    "id": "adm-0-note-1",
+    "chapter": 1,
+    "article": "Lei 9.784/1999, art. 2º",
+    "title": "Legalidade e finalidade",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "O agente exerce competência conforme o Direito e os fins públicos estabelecidos.",
+    "trap": "A lei rege diretamente a Administração Federal."
+  },
+  {
+    "id": "adm-0-note-2",
+    "chapter": 2,
+    "article": "CF, art. 37, § 1º",
+    "title": "Publicidade institucional",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "comment": "A comunicação institucional deve atender ao interesse público, sem promoção pessoal.",
+    "trap": "Impessoalidade não significa ausência de identificação funcional do agente."
+  },
+  {
+    "id": "adm-0-note-3",
+    "chapter": 3,
+    "article": "CF, arts. 5º e 37",
+    "title": "Publicidade e eficiência",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "comment": "Transparência e qualidade coexistem com direitos fundamentais e limites legais.",
+    "trap": "Eficiência não justifica ilegalidade."
+  },
+  {
+    "id": "adm-0-note-4",
+    "chapter": 4,
+    "article": "Lei 9.784/1999, arts. 2º e 50",
+    "title": "Motivação e proporcionalidade",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Fundamentação expõe fatos e direito; meios devem ser adequados ao fim.",
+    "trap": "Motivação não se confunde com motivo nem finalidade."
+  },
+  {
+    "id": "adm-0-note-5",
+    "chapter": 5,
+    "article": "Lei 9.784/1999, arts. 53 e 54; Súmula 473/STF",
+    "title": "Autotutela",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "Invalidar ilegalidade e revogar ato válido são operações distintas.",
+    "trap": "Não aplicar automaticamente prazo federal a todos os Municípios."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considerando o caput do art. 37 da Constituição, assinale a alternativa correta acerca da incidência dos princípios administrativos.",
+    "options": [
+      "Limitam-se à Administração direta do Executivo federal.",
+      "Alcançam a Administração direta e indireta de qualquer dos Poderes da União, dos Estados, do DF e dos Municípios.",
+      "Incidem sobre o Judiciário somente no exercício jurisdicional.",
+      "Não vinculam entidades estatais de direito privado.",
+      "Dependem de reprodução em lei municipal para alcançar a prefeitura."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O alcance é mais amplo.",
+      "Correta. A Constituição abrange os Poderes e entes indicados.",
+      "O dispositivo refere-se à atividade administrativa.",
+      "A Administração indireta também está abrangida.",
+      "A regra constitucional vincula diretamente o Município."
+    ],
+    "source": "CF, art. 37, caput."
+  },
+  {
+    "mode": "lei",
+    "q": "A publicidade dos atos, programas, obras, serviços e campanhas dos órgãos públicos, nos termos do art. 37, § 1º, deve:",
+    "options": [
+      "Ser necessariamente acompanhada do nome e da imagem do governante.",
+      "Limitar-se à divulgação de despesas já aprovadas.",
+      "Ter caráter educativo, informativo ou de orientação social, sem elementos de promoção pessoal.",
+      "Ser vedada durante toda a gestão.",
+      "Priorizar a identificação do partido político responsável."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A promoção pessoal é vedada.",
+      "A norma contempla vários tipos de comunicação.",
+      "Correta. É o conteúdo do § 1º.",
+      "A Constituição não impõe proibição total.",
+      "Não se destina à promoção político-partidária."
+    ],
+    "source": "CF, art. 37, § 1º."
+  },
+  {
+    "mode": "lei",
+    "q": "No regime da Lei nº 9.784/1999, a motivação com indicação dos fundamentos de fato e de direito é exigida, entre outras hipóteses, quando o ato:",
+    "options": [
+      "Consistir apenas em deslocamento interno sem decisão.",
+      "Tratar de matéria estritamente privada do servidor.",
+      "Não produzir qualquer efeito jurídico e não integrar decisão.",
+      "Decidir recurso administrativo.",
+      "For praticado exclusivamente por particular sem delegação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A hipótese não corresponde ao rol apresentado.",
+      "Não é decisão administrativa por esse fato.",
+      "Não corresponde à hipótese expressa.",
+      "Correta. Art. 50, V.",
+      "A norma trata de atos administrativos."
+    ],
+    "source": "Lei 9.784/1999, art. 50, V."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo a Lei nº 9.784/1999, no processo administrativo federal, o direito de anular atos favoráveis aos destinatários decai, em regra, em:",
+    "options": [
+      "Dois anos, sem exceção.",
+      "Três anos, mesmo com má-fé.",
+      "Dez anos, a contar da ciência do interessado.",
+      "Prazo indeterminado em qualquer caso.",
+      "Cinco anos, salvo comprovada má-fé."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é o prazo do art. 54.",
+      "Prazo incorreto; há ressalva de má-fé.",
+      "O prazo legal não é decenal.",
+      "A segurança jurídica estabelece limite.",
+      "Correta. Art. 54, caput."
+    ],
+    "source": "Lei 9.784/1999, art. 54."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme a Súmula 473 do STF e o art. 53 da Lei nº 9.784/1999, qual distinção está correta?",
+    "options": [
+      "Anulação decorre de ilegalidade; revogação, de conveniência ou oportunidade, respeitados os limites legais.",
+      "Revogação é sanção disciplinar aplicada ao autor do ato.",
+      "Anulação e revogação dependem sempre de decisão judicial prévia.",
+      "A autotutela exclui o controle jurisdicional.",
+      "A Administração pode revogar qualquer ato ilegal para evitar sua anulação."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Distingue legalidade de mérito.",
+      "Revogação recai sobre o ato, não constitui punição pessoal.",
+      "A Administração pode exercer autotutela.",
+      "A súmula ressalva apreciação judicial.",
+      "A ilegalidade deve ser enfrentada por invalidação, observados seus limites."
+    ],
+    "source": "Súmula 473/STF; Lei 9.784/1999, art. 53."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autoridade municipal determina prioridade em atendimentos de pessoas que apoiaram sua campanha eleitoral, apesar de inexistir critério legal que justifique a distinção. Qual princípio é diretamente contrariado pela seleção dos beneficiários?",
+    "options": [
+      "Impessoalidade.",
+      "Continuidade, exclusivamente.",
+      "Especialidade, exclusivamente.",
+      "Autotutela.",
+      "Presunção de legitimidade."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Há favorecimento pessoal sem critério objetivo.",
+      "O problema central não é interrupção de serviço.",
+      "Especialidade refere-se às finalidades institucionais.",
+      "Não se trata de revisão dos próprios atos.",
+      "A presunção não autoriza favoritismo."
+    ],
+    "source": "CF, art. 37, caput."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma autoridade federal nega pedido de administrado por decisão que contém apenas a palavra 'indeferido', sem indicar fatos ou fundamento jurídico. Qual vício está diretamente relacionado à insuficiência dessa justificativa?",
+    "options": [
+      "Ausência de personalidade jurídica.",
+      "Ausência de motivação.",
+      "Descentralização indevida.",
+      "Falta de revogação.",
+      "Violação exclusiva da continuidade."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A personalidade do órgão não explica a deficiência.",
+      "Correta. A negativa de direito ou interesse exige motivação no art. 50, I.",
+      "Não houve transferência de atividade.",
+      "Revogar não é requisito para decidir.",
+      "O defeito indicado é de fundamentação."
+    ],
+    "source": "Lei 9.784/1999, art. 50, I."
+  },
+  {
+    "mode": "caso",
+    "q": "Para reduzir o tempo de tramitação de procedimento sancionador, um gestor decide suprimir a oportunidade de defesa prevista em lei. Afirma que a eficiência permite dispensá-la. Qual conclusão?",
+    "options": [
+      "A eficiência sempre prevalece sobre a legalidade.",
+      "A defesa pode ser suprimida por ordem verbal.",
+      "Eficiência deve coexistir com legalidade, contraditório e ampla defesa.",
+      "O gestor pode excluir qualquer garantia se houver economia.",
+      "A decisão torna-se válida pela publicação."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Os princípios não autorizam essa supressão.",
+      "Ordem verbal não afasta garantias legais.",
+      "Correta. Eficiência não justifica violação do devido processo.",
+      "Economia não elimina direitos.",
+      "Publicidade não sana esse vício."
+    ],
+    "source": "CF, arts. 5º, LIV e LV, e 37."
+  },
+  {
+    "mode": "caso",
+    "q": "Um diretor de órgão competente utiliza procedimento formalmente previsto para transferir servidor exclusivamente em retaliação a crítica legítima. Qual aspecto deve ser examinado de forma prioritária?",
+    "options": [
+      "Personalidade jurídica da entidade.",
+      "Publicidade do orçamento.",
+      "Critério de capital votante.",
+      "Desvio de finalidade, porque a competência foi usada para objetivo pessoal.",
+      "Classificação da atividade como descentralizada."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não corresponde ao problema narrado.",
+      "O fato não trata de orçamento.",
+      "Capital votante refere-se a sociedades.",
+      "Correta. A finalidade legal foi desviada para retaliação.",
+      "A estrutura não determina a licitude dessa finalidade."
+    ],
+    "source": "CF, art. 37; Lei 9.784/1999, art. 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um órgão federal escolhe medida mais restritiva do que o necessário, embora exista alternativa lícita igualmente eficaz e menos onerosa ao administrado. Qual princípio está diretamente relacionado à inadequação?",
+    "options": [
+      "Especialidade.",
+      "Hierarquia.",
+      "Publicidade.",
+      "Presunção de legitimidade.",
+      "Proporcionalidade."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é a questão de finalidade institucional de entidade.",
+      "Não se discute subordinação.",
+      "Não se discute divulgação.",
+      "A presunção é relativa e não justifica excesso.",
+      "Correta. A necessidade e a adequação entre meios e fins integram proporcionalidade."
+    ],
+    "source": "Lei 9.784/1999, art. 2º, parágrafo único, VI."
+  }
+]){const q=qa('adm',"Administração Pública e princípios administrativos",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:0";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["adm:1"]={
+  "id": "adm:1",
+  "title": "Organização administrativa: Administração direta e indireta",
+  "subtitle": "Órgãos, entidades, descentralização, autarquias, fundações e empresas estatais",
+  "minutes": 65,
+  "updated": "01/12/2026",
+  "objective": "Distinguir os mecanismos de organização administrativa, reconhecer as entidades da Administração indireta e identificar as consequências de sua personalidade jurídica e de seu regime legal.",
+  "chapters": [
+    {
+      "title": "1. Órgãos, entidades e Administração direta",
+      "paras": [
+        "A organização administrativa distribui responsabilidades para que o Estado execute suas funções. A Administração direta é formada pelos órgãos integrados às pessoas políticas: União, Estados, Distrito Federal e Municípios. Ministérios e secretarias exemplificam órgãos que não constituem, por si mesmos, pessoas jurídicas distintas do ente ao qual pertencem.",
+        "A Lei nº 9.784/1999, art. 1º, § 2º, diferencia órgão, entidade e autoridade no âmbito federal. O órgão é uma unidade de atuação; a entidade possui personalidade jurídica; a autoridade é o agente dotado de poder de decisão. Órgãos podem possuir autonomia administrativa e competências próprias sem adquirir personalidade jurídica.",
+        "Quando uma secretaria municipal celebra validamente contrato em nome do Município, as obrigações são atribuídas à pessoa jurídica municipal, observadas as competências legais. A secretaria não se transforma em entidade independente apenas por possuir orçamento, estrutura ou direção própria."
+      ]
+    },
+    {
+      "title": "2. Centralização, desconcentração e descentralização",
+      "paras": [
+        "Centralização ocorre quando a própria pessoa política executa uma atividade por seus órgãos. A desconcentração distribui competências internamente, dentro de uma mesma pessoa jurídica. A criação de departamentos subordinados a uma secretaria, por exemplo, reorganiza o exercício de atribuições sem transferi-las a uma nova entidade.",
+        "Na descentralização, a atividade é atribuída a outra pessoa jurídica. Pode envolver a instituição de entidades da Administração indireta ou a delegação da execução de serviços a particulares, nas formas legais. Uma autarquia municipal criada para gerir determinado serviço é exemplo de descentralização administrativa; a concessão de serviço público a uma empresa privada também descentraliza a execução, sem tornar a concessionária integrante da Administração indireta.",
+        "O Decreto-Lei nº 200/1967 disciplina a organização federal e prevê diretrizes de descentralização em seu art. 10. A terminologia empregada no dispositivo abrange também distribuição interna de tarefas. Nas classificações doutrinárias usuais de concurso, a desconcentração distingue-se da descentralização pela permanência ou não da mesma personalidade jurídica."
+      ]
+    },
+    {
+      "title": "3. Autarquias e entidades de regime especial",
+      "paras": [
+        "A autarquia é uma entidade com personalidade jurídica de direito público, patrimônio e atribuições próprias. Sua criação ocorre diretamente por lei específica, conforme o art. 37, XIX, da Constituição. Ela realiza atividades administrativas atribuídas pelo ente instituidor, sem se transformar em pessoa política autônoma.",
+        "O art. 5º, I, do Decreto-Lei nº 200/1967 define a autarquia como serviço autônomo instituído por lei para atividades típicas da Administração. Sua autonomia administrativa não equivale à independência: deve observar a finalidade legal, os controles aplicáveis e a supervisão finalística do ente competente.",
+        "Agências reguladoras constituídas como autarquias de regime especial integram a Administração indireta. O regime especial pode conferir garantias institucionais específicas para sua atuação, conforme a lei de cada entidade. Não se deve confundir agência reguladora com empresa estatal, nem a denominação de um órgão com sua natureza jurídica."
+      ]
+    },
+    {
+      "title": "4. Fundações públicas",
+      "paras": [
+        "As fundações públicas são instituídas para finalidades de interesse coletivo, geralmente relacionadas a atividades sociais, científicas, culturais, educacionais ou de pesquisa. Sua natureza jurídica deve ser identificada no regime de instituição: existem fundações públicas de direito público e de direito privado.",
+        "O art. 37, XIX, prevê autorização legislativa específica para instituição de fundação e reserva à lei complementar a definição de suas áreas de atuação. Na classificação jurídica consolidada, fundações públicas de direito público, também chamadas autárquicas, são equiparadas às autarquias quanto ao regime de criação e a outros aspectos; fundações estatais de direito privado dependem de autorização e atos constitutivos.",
+        "O patrimônio destinado à finalidade institucional diferencia a estrutura fundacional de uma empresa organizada para atividade empresarial. Mesmo quando revestida de personalidade de direito privado, a fundação pública permanece sujeita aos controles e às exigências públicas correspondentes ao seu regime."
+      ]
+    },
+    {
+      "title": "5. Empresas públicas e sociedades de economia mista",
+      "paras": [
+        "A empresa pública e a sociedade de economia mista são pessoas jurídicas de direito privado cuja instituição depende de autorização legal. Podem desempenhar atividades econômicas ou prestar serviços públicos nos termos de sua finalidade e da legislação aplicável. Ambas integram a Administração indireta, embora não possuam o mesmo regime jurídico das autarquias.",
+        "A Lei nº 13.303/2016, art. 3º, caracteriza a empresa pública pelo capital integralmente público, admitida a participação das entidades previstas em seu parágrafo único. A forma societária não está necessariamente limitada à sociedade anônima. O capital público pode estar distribuído entre diferentes entes ou entidades nas condições legais.",
+        "A sociedade de economia mista deve adotar a forma de sociedade anônima, e a maioria das ações com direito a voto deve pertencer ao poder público ou entidade da Administração indireta, conforme art. 4º. A presença de capital privado é compatível com sua natureza. O critério legal de controle incide sobre o capital votante, não necessariamente sobre a maioria do capital total.",
+        "A personalidade privada das estatais não elimina os princípios do art. 37 nem a exigência constitucional de concurso para ingresso em empregos públicos, ressalvadas as hipóteses legais pertinentes. Seus empregados, em regra, são regidos pela legislação trabalhista, o que não os equipara automaticamente a servidores estatutários titulares de cargos efetivos."
+      ]
+    },
+    {
+      "title": "6. Vinculação, supervisão e controles administrativos",
+      "paras": [
+        "Entre órgãos da mesma estrutura pode existir hierarquia, com poderes de orientação, coordenação e revisão nos limites legais. Entre a Administração direta e uma entidade da indireta, a relação típica é de vinculação e controle finalístico, também chamado tutela administrativa. Esse controle decorre da lei e verifica o cumprimento da finalidade institucional; não equivale a subordinação hierárquica irrestrita.",
+        "A personalidade jurídica própria atribui à entidade direitos, deveres e patrimônio próprios. Isso não exclui fiscalização contábil, financeira e operacional, controles internos e externos ou o dever de observar as normas aplicáveis. Autonomia administrativa não é soberania nem autorização para atuar fora de sua finalidade.",
+        "Na resolução de casos concretos, identifique primeiro se existe uma nova pessoa jurídica. Depois, verifique sua natureza, modo de instituição e finalidade. A criação de um departamento interno caracteriza desconcentração; a criação de uma autarquia por lei específica caracteriza descentralização. A contratação de um particular para executar atividade não o converte em órgão nem em entidade estatal."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais entidades compõem a Administração indireta na classificação clássica?",
+    "Concessionária privada integra Administração indireta?",
+    "Empresa estatal é criada diretamente pela lei autorizadora?",
+    "Sociedade de economia mista deve assumir qual forma?",
+    "Qual princípio impede que a entidade descentralizada abandone suas finalidades legais?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — art. 37",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "label": "Lei 9.784/1999 — processo administrativo federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm"
+    },
+    {
+      "label": "Decreto-Lei 200/1967 — Administração Federal",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm"
+    },
+    {
+      "label": "Lei 13.303/2016 — empresas estatais",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["adm:1"]=[
+  [
+    "Qual diferença básica entre órgão e entidade?",
+    "Entidade possui personalidade jurídica própria; órgão é unidade de atuação sem personalidade jurídica própria."
+  ],
+  [
+    "Desconcentração cria outra pessoa jurídica?",
+    "Não. Distribui competências internamente."
+  ],
+  [
+    "Como se cria uma autarquia?",
+    "Diretamente por lei específica, conforme art. 37, XIX."
+  ],
+  [
+    "Toda fundação pública possui natureza de direito privado?",
+    "Não. Pode possuir natureza pública autárquica ou privada, conforme o regime."
+  ],
+  [
+    "Qual diferença de capital e forma entre empresa pública e sociedade de economia mista?",
+    "Empresa pública: capital integralmente público e forma admitida em lei; sociedade de economia mista: S.A. e controle da maioria das ações votantes pelo poder público."
+  ],
+  [
+    "Vinculação é hierarquia?",
+    "Não. Controle finalístico entre pessoas distintas depende de previsão legal."
+  ]
+];
+FINAL_RECALL_ANSWERS["adm:1"]=[
+  "Autarquias, fundações públicas, empresas públicas e sociedades de economia mista.",
+  "Não; executa serviço delegado, sem se tornar entidade estatal.",
+  "Em regra, a lei específica autoriza sua instituição, completada pelos atos constitutivos.",
+  "Sociedade anônima.",
+  "Especialidade, associada ao controle finalístico e à legalidade."
+];
+LAW_NOTES["adm:1"]=[
+  {
+    "id": "adm-1-note-0",
+    "chapter": 0,
+    "article": "Lei 9.784/1999, art. 1º, § 2º",
+    "title": "Órgão e entidade",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+    "comment": "A distinção depende da personalidade jurídica.",
+    "trap": "Autonomia administrativa não equivale a personalidade."
+  },
+  {
+    "id": "adm-1-note-1",
+    "chapter": 1,
+    "article": "Decreto-Lei 200/1967, arts. 4º e 10",
+    "title": "Organização federal",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+    "comment": "A descentralização federal está disciplinada no decreto-lei; a doutrina distingue distribuição interna e transferência entre pessoas.",
+    "trap": "Não confundir os usos terminológicos."
+  },
+  {
+    "id": "adm-1-note-2",
+    "chapter": 2,
+    "article": "CF, art. 37, XIX",
+    "title": "Autarquias",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "comment": "Criação diretamente por lei específica.",
+    "trap": "Distinguir criação de autorização de instituição."
+  },
+  {
+    "id": "adm-1-note-3",
+    "chapter": 3,
+    "article": "CF, art. 37, XIX",
+    "title": "Fundações",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+    "comment": "Autorização legislativa e áreas definidas por lei complementar; distinguir fundação autárquica.",
+    "trap": "A natureza jurídica depende do regime de instituição."
+  },
+  {
+    "id": "adm-1-note-4",
+    "chapter": 4,
+    "article": "Lei 13.303/2016, arts. 3º e 4º",
+    "title": "Empresas estatais",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+    "comment": "Capital e forma societária distinguem as entidades.",
+    "trap": "Maioria votante não equivale necessariamente à maioria do capital total."
+  },
+  {
+    "id": "adm-1-note-5",
+    "chapter": 5,
+    "article": "Decreto-Lei 200/1967, art. 4º, parágrafo único",
+    "title": "Vinculação",
+    "source": "Planalto — legislação federal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+    "comment": "A entidade da indireta vincula-se ao setor correspondente à sua atividade.",
+    "trap": "Não há hierarquia genérica entre pessoas jurídicas distintas."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "De acordo com o art. 37, XIX, da Constituição, assinale a alternativa correta.",
+    "options": [
+      "Autarquia e empresa pública são criadas diretamente por decreto.",
+      "Todas as entidades indiretas surgem por simples registro civil.",
+      "A autarquia é criada por lei específica; a instituição de empresa pública e sociedade de economia mista é autorizada por lei específica.",
+      "Sociedade de economia mista pode ser instituída sem autorização legislativa.",
+      "Lei complementar deve criar diretamente cada empresa estatal."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Decreto não substitui lei específica.",
+      "A exigência constitucional é distinta.",
+      "Correta. A Constituição diferencia criação e autorização.",
+      "Há exigência de autorização legal.",
+      "Não é essa a reserva de lei complementar."
+    ],
+    "source": "CF, art. 37, XIX."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos dos arts. 3º e 4º da Lei nº 13.303/2016, é característica específica da sociedade de economia mista:",
+    "options": [
+      "Forma de sociedade anônima e maioria das ações com direito a voto sob controle público nos termos legais.",
+      "Personalidade jurídica necessariamente de direito público.",
+      "Capital exclusivamente privado.",
+      "Proibição de participação privada.",
+      "Criação direta pela lei, sem atos constitutivos."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 4º.",
+      "A personalidade é privada.",
+      "O controle votante é público.",
+      "A participação privada é compatível.",
+      "A lei autoriza sua instituição."
+    ],
+    "source": "Lei 13.303/2016, art. 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo a classificação prevista no art. 4º do Decreto-Lei nº 200/1967, integram a Administração Federal indireta:",
+    "options": [
+      "Ministérios e secretarias integrantes da Presidência.",
+      "Exclusivamente autarquias.",
+      "Ministérios e empresas privadas concessionárias.",
+      "Autarquias, empresas públicas, sociedades de economia mista e fundações públicas.",
+      "Somente sociedades de economia mista e órgãos autônomos."
+    ],
+    "correct": 3,
+    "explanations": [
+      "São estruturas da direta.",
+      "O rol inclui outras categorias.",
+      "Concessionária privada não se torna entidade estatal.",
+      "Correta. Art. 4º, II.",
+      "A lista está incompleta e inclui órgão."
+    ],
+    "source": "Decreto-Lei 200/1967, art. 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Para os fins da Lei nº 9.784/1999, entidade é:",
+    "options": [
+      "Qualquer unidade administrativa, ainda que sem personalidade.",
+      "Unidade de atuação dotada de personalidade jurídica.",
+      "Exclusivamente agente com poder de decisão.",
+      "Órgão integrante apenas da Administração direta.",
+      "A autoridade máxima de qualquer secretaria."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A definição de órgão não exige personalidade.",
+      "Correta. Art. 1º, § 2º, II.",
+      "Corresponde à definição de autoridade.",
+      "Entidade distingue-se de órgão.",
+      "Não é a definição legal."
+    ],
+    "source": "Lei 9.784/1999, art. 1º, § 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da empresa pública, o art. 3º da Lei nº 13.303/2016 estabelece, entre seus elementos:",
+    "options": [
+      "Personalidade de direito público e capital exclusivamente estrangeiro.",
+      "Forma obrigatória de associação civil.",
+      "Maioria necessariamente privada das ações votantes.",
+      "Ausência de patrimônio próprio.",
+      "Personalidade de direito privado, patrimônio próprio e capital integralmente público, nas condições legais."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A personalidade é privada e o capital público.",
+      "A lei não exige associação.",
+      "Não admite capital privado nessa categoria.",
+      "Possui patrimônio próprio.",
+      "Correta. Art. 3º e parágrafo único."
+    ],
+    "source": "Lei 13.303/2016, art. 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "A prefeitura distribui as atribuições de uma secretaria entre três departamentos, todos integrantes da mesma pessoa jurídica municipal. A operação representa:",
+    "options": [
+      "Desconcentração administrativa.",
+      "Criação de autarquia.",
+      "Delegação a particular.",
+      "Instituição de sociedade de economia mista.",
+      "Descentralização por criação de entidade."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Distribuição interna de competências.",
+      "Não foi criada pessoa jurídica.",
+      "Não há particular delegado.",
+      "Não existe empresa instituída.",
+      "A personalidade permanece a mesma."
+    ],
+    "source": "Classificação doutrinária; Lei 9.784/1999, art. 1º, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um Município cria por lei específica entidade de direito público, com patrimônio próprio, destinada à execução de atividade administrativa típica. Qual é a classificação mais adequada?",
+    "options": [
+      "Secretaria municipal.",
+      "Sociedade de economia mista.",
+      "Autarquia.",
+      "Empresa pública.",
+      "Concessionária privada."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Secretaria é órgão sem personalidade própria.",
+      "Possui personalidade privada e forma S.A.",
+      "Correta. Elementos de autarquia.",
+      "Possui personalidade privada.",
+      "Não é a entidade pública descrita."
+    ],
+    "source": "CF, art. 37, XIX; Decreto-Lei 200/1967, art. 5º, I."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma concessionária privada recebe delegação para executar serviço público municipal. O prefeito afirma que, por esse contrato, ela passa a integrar a Administração indireta. Qual conclusão?",
+    "options": [
+      "A contratação sempre cria autarquia.",
+      "A delegação da execução não transforma a concessionária em entidade integrante da Administração indireta.",
+      "A concessionária torna-se órgão da prefeitura.",
+      "A concessionária torna-se automaticamente fundação pública.",
+      "A empresa passa a possuir natureza de direito público."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Concessão não cria autarquia.",
+      "Correta. Delegação não altera por si a natureza institucional.",
+      "É pessoa jurídica distinta.",
+      "Não se constitui fundação por concessão.",
+      "A natureza não muda automaticamente."
+    ],
+    "source": "Classificação doutrinária; CF, art. 175."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma empresa estatal constituída como S.A. admite investidores privados e mantém a maioria das ações votantes sob controle do Município. Considerando os demais requisitos legais, sua natureza é:",
+    "options": [
+      "Autarquia especial.",
+      "Órgão desconcentrado.",
+      "Fundação de direito público.",
+      "Sociedade de economia mista.",
+      "Empresa pública de capital integralmente público."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A natureza jurídica descrita é societária privada.",
+      "Não é órgão interno.",
+      "Não corresponde à estrutura fundacional.",
+      "Correta. Atende aos critérios do art. 4º.",
+      "A presença de capital privado afasta a empresa pública."
+    ],
+    "source": "Lei 13.303/2016, arts. 3º e 4º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma secretaria supervisora exige que autarquia vinculada cumpra as finalidades previstas em sua lei de criação, nos limites do controle legal. Essa relação caracteriza:",
+    "options": [
+      "Subordinação hierárquica irrestrita entre pessoas jurídicas.",
+      "Soberania da autarquia.",
+      "Ausência de qualquer controle público.",
+      "Criação de novo ente federativo.",
+      "Vinculação e controle finalístico."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A vinculação não equivale a hierarquia genérica.",
+      "Autarquia não possui soberania.",
+      "Há controle nos limites legais.",
+      "Autarquia não é ente político.",
+      "Correta. A supervisão verifica cumprimento dos fins institucionais."
+    ],
+    "source": "Decreto-Lei 200/1967, art. 4º, parágrafo único; doutrina administrativa."
+  }
+]){const q=qa('adm',"Organização administrativa: Administração direta e indireta",item.q,item.options,item.correct,item.explanations);q.lessonId="adm:1";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
