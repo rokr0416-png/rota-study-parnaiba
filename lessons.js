@@ -108,3 +108,296 @@ for (const item of LESSON_QUESTIONS) {
   q.lessonId='ctb:8';q.mode=item.mode;q.source=item.source;
   QUIZ_BANK.push(q);
 }
+
+/* V6 — SNT, estrutura e competências. Mantém IDs e questões anteriores. */
+LESSONS['ctb:0']={
+  "id": "ctb:0",
+  "title": "Sistema Nacional de Trânsito e repartição de competências",
+  "subtitle": "CTB, arts. 5º a 25 · foco na fiscalização municipal e nas alterações da Lei nº 14.599/2023",
+  "minutes": 55,
+  "updated": "01/12/2026",
+  "objective": "Distinguir órgãos normativos, executivos e recursais; resolver conflitos de competência; aplicar a repartição atual de atribuições de fiscalização sem confundir competência privativa, concorrente e delegada.",
+  "chapters": [
+    {
+      "title": "1. Como raciocinar sobre o SNT",
+      "paras": [
+        "O SNT articula instituições das quatro esferas federativas. Não é um órgão único. Seu funcionamento engloba planejamento, educação, engenharia, formação de condutores, registro de veículos, fiscalização, sanções e recursos. Os arts. 5º e 6º definem suas atividades e objetivos; o art. 7º identifica os integrantes.",
+        "Separe quatro perguntas: quem estabelece a regra nacional, quem executa a atividade, qual a circunscrição do órgão e quem aprecia o recurso? Uma decisão errada em qualquer etapa pode levar a um enquadramento incorreto.",
+        "Os principais integrantes são CONTRAN; CETRAN e CONTRANDIFE; órgãos executivos de trânsito e executivos rodoviários dos entes federativos; PRF; Polícias Militares estaduais e distrital; JARI. O art. 7º-A também prevê convênio específico envolvendo autoridade portuária. Não confunda o rol do art. 7º com todo agente habilitado a fiscalizar."
+      ]
+    },
+    {
+      "title": "2. CONTRAN, órgão executivo federal e câmaras temáticas",
+      "paras": [
+        "O CONTRAN exerce função normativa e consultiva superior e coordena o Sistema. O art. 12 atribui-lhe regulamentação dos procedimentos, diretrizes para os conselhos e JARI, uniformização e solução de conflitos no plano federal, estadual e distrital.",
+        "O órgão máximo executivo de trânsito da União (SENATRAN) executa e supervisiona as diretrizes, mantém registros nacionais, como RENACH, RENAVAM e RENAINF, e presta suporte ao CONTRAN (art. 19). Não confunda quem organiza um registro com quem regulamenta o procedimento.",
+        "As câmaras temáticas são instâncias técnicas de assessoramento do CONTRAN (art. 13); oferecem estudos e subsídios, não substituem o colegiado. O art. 10, § 6º, estabelece maioria absoluta para votação e aprovação do CONTRAN.",
+        "Regulamentação ordinária: a consulta pública do art. 12, § 1º, tem duração mínima de 30 dias. Em urgência e relevante interesse público, o presidente pode editar deliberação ad referendum. Ela perde eficácia se não aprovada em 120 dias, preservados os efeitos produzidos; não pode ser reeditada (art. 12, §§ 3º e 4º)."
+      ]
+    },
+    {
+      "title": "3. CETRAN, CONTRANDIFE e JARI",
+      "paras": [
+        "Os conselhos estaduais e distrital desempenham atribuições normativas, consultivas e julgadoras dentro de suas competências. O CETRAN articula os órgãos do Sistema no Estado, dirime conflitos de competência e circunscrição municipais e examina recursos previstos no art. 14, V.",
+        "Os membros desses conselhos são nomeados pelos respectivos governadores; exige-se experiência reconhecida em trânsito. O mandato dura dois anos, com possibilidade de recondução (art. 15).",
+        "A JARI é colegiada e funciona junto ao órgão executivo de trânsito ou rodoviário que aplica a penalidade. Tem regimento próprio, suporte administrativo e financeiro desse órgão e julga os recursos contra as penalidades impostas. Pode requisitar informações complementares e comunicar problemas repetidos nas autuações (arts. 16 e 17).",
+        "Em uma multa municipal, não confunda defesa da autuação perante a autoridade competente, recurso à JARI e recurso ao CETRAN. Nos casos julgados pelo conselho conforme art. 14, V, encerra-se a via recursal administrativa. Recursos relativos a órgãos da União possuem disciplina própria no art. 289."
+      ]
+    },
+    {
+      "title": "4. Órgãos executivos, rodoviários e polícia",
+      "paras": [
+        "Órgãos executivos rodoviários atuam nas vias sob sua circunscrição: planejam a operação, mantêm sinalização, fiscalizam e exercem as competências listadas no art. 21. A PRF atua nas rodovias e estradas federais, conforme art. 20; não se limita à segurança pública, pois também possui atribuições de trânsito.",
+        "Órgãos executivos estaduais e do DF desempenham atribuições relacionadas à habilitação e aos veículos automotores, nos termos do art. 22. A fiscalização estadual não pode ser compreendida apenas pela antiga divisão entre infrações de documentação e infrações de circulação.",
+        "A Polícia Militar realiza fiscalização quando e conforme convênio, na qualidade de agente do órgão executivo de trânsito ou rodoviário (art. 23, III). A atuação concreta de guardas municipais na fiscalização deve observar atribuições legais, designação e circunscrição; o art. 24 não converte individualmente cada guarda em autoridade de trânsito."
+      ]
+    },
+    {
+      "title": "5. Competências privativas e concorrentes: atenção à redação de 2023",
+      "paras": [
+        "O art. 24-A estabelece fiscalização, autuação, medidas e penalidades concorrentes entre órgãos executivos estaduais, distrital e municipais, ressalvando as listas privativas dos arts. 22, § 2º, e 24, § 4º. Isso rompe com a memorização simplificada de que toda infração de circulação seria exclusivamente municipal.",
+        "Lista estadual/DF: arts. 165-D, 233, 240, 241, 242, 243 e art. 330, § 5º. Memorize os números pela leitura da versão consolidada, especialmente a distinção entre 165 e 165-D.",
+        "Lista municipal: arts. 95, 181, 182, 183, 218, 219, art. 231, V e X, e arts. 245, 246 e 279-A. Exemplo: estacionamento irregular (art. 181) e excesso de velocidade (art. 218) estão nessa lista. Não trate toda hipótese do art. 231 como privativa municipal: somente os incisos indicados.",
+        "As listas privativas podem ser objeto de delegação por convênio (art. 24-A, parágrafo único, e art. 25). A palavra privativa, neste contexto, não equivale a indelegável. Identifique se o caso menciona convênio e sua abrangência."
+      ]
+    },
+    {
+      "title": "6. O Município: integração, limites e exemplos",
+      "paras": [
+        "O art. 24 prevê atribuições de planejamento de tráfego, sinalização, educação, estacionamento rotativo, fiscalização e aplicação de penalidades. Seu § 2º condiciona o exercício das competências à integração municipal ao SNT, inclusive por meio direto da prefeitura.",
+        "Nas edificações privadas de uso coletivo, como estacionamento de shopping, a extensão prevista no inciso VI do art. 24 limita-se a infrações relativas a vagas reservadas (art. 24, § 3º). Não transforme essa previsão em autorização irrestrita para fiscalizar todas as infrações de trânsito nesses espaços.",
+        "Quando a infração prevê suspensão específica do direito de dirigir, o órgão municipal competente pode aplicar essa penalidade nos termos do art. 24, XXII. Distinga essa hipótese da suspensão decorrente de pontuação, disciplinada pelo art. 22, § 1º.",
+        "O art. 25 permite delegação de atividades por convênio. Se não houver órgão executivo de trânsito próprio, a prefeitura pode firmá-lo diretamente com integrante do SNT, inclusive em consórcio com outro ente federativo. Isso não dispensa as demais exigências legais de integração e competência."
+      ]
+    },
+    {
+      "title": "7. Técnica de resolução e erros recorrentes",
+      "paras": [
+        "Leia primeiro o verbo do comando: normatizar, expedir, julgar, fiscalizar, aplicar ou coordenar. Depois identifique a esfera e o artigo. Verifique se existe exceção, delegação ou limite territorial.",
+        "Exemplo: em via municipal, um agente competente identifica estacionamento irregular. A competência municipal é privativa pelo art. 24, § 4º, sem prejuízo de delegação formal. Se o proprietário recorrer da penalidade municipal, o julgamento inicial do recurso compete à JARI vinculada ao órgão, não ao CONTRAN.",
+        "Outro exemplo: diante de irregularidade enquadrada no art. 233, não conclua pela competência municipal com base apenas na localização do veículo. O art. 22, § 2º, reserva essa fiscalização ao órgão estadual/DF, salvo delegação válida. Atenção a enunciados que trocam local da ocorrência por titularidade da competência."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais são as funções distintas de CONTRAN, SENATRAN, CETRAN e JARI?",
+    "Qual é o prazo mínimo da consulta pública e o prazo para aprovação da deliberação urgente?",
+    "Quais dispositivos compõem as listas privativas estadual e municipal?",
+    "Qual limite o art. 24, § 3º, impõe em estacionamento privado de uso coletivo?",
+    "Como funciona a delegação por convênio?",
+    "Quem julga o recurso de uma penalidade municipal e quem aprecia o recurso seguinte?"
+  ],
+  "sources": [
+    {
+      "label": "Código de Trânsito Brasileiro — texto consolidado, arts. 5º a 25",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    },
+    {
+      "label": "Lei nº 14.599/2023 — atualização da repartição de competências",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14599.htm"
+    }
+  ]
+};
+const SNT_QUESTIONS=[
+  {
+    "mode": "lei",
+    "q": "Considerando a distinção entre as funções do Conselho Nacional de Trânsito e do órgão máximo executivo de trânsito da União, assinale a alternativa que atribui corretamente as duas competências, nessa ordem.",
+    "options": [
+      "Estabelecer diretrizes do regimento das JARI; organizar e manter o RENACH.",
+      "Organizar e manter o RENAVAM; estabelecer diretrizes do regimento das JARI.",
+      "Julgar todos os recursos contra multas municipais; indicar os membros de todos os CETRAN.",
+      "Expedir diretamente a CNH em todos os Estados; dirimir conflitos entre municípios no âmbito estadual.",
+      "Nomear os governadores para os CETRAN; criar, com exclusividade, todas as escolas municipais de trânsito."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta: art. 12, VI, e art. 19, VIII.",
+      "A ordem foi invertida: RENAVAM é atribuição executiva federal (art. 19, IX).",
+      "JARI e instâncias recursais previstas no CTB julgam recursos; nomeação dos conselhos é estadual/distrital.",
+      "A expedição documental envolve delegação; conflitos municipais cabem ao CETRAN/CONTRANDIFE.",
+      "Não são competências previstas para os órgãos indicados."
+    ],
+    "source": "CTB, arts. 12, 14, 15 e 19."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o CONTRAN, examine: I. O quórum de votação e aprovação é de maioria absoluta. II. A consulta pública ordinária para as normas do art. 12, I, deve durar pelo menos 30 dias. III. A deliberação urgente não aprovada em 120 dias perde eficácia, preservados seus efeitos, mas pode ser reeditada. Está correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I, II e III.",
+      "III, apenas."
+    ],
+    "correct": 2,
+    "explanations": [
+      "I é correta, mas II também.",
+      "III é falsa, pois é vedada a reedição.",
+      "Correta. I e II reproduzem requisitos legais; III erra na possibilidade de reedição.",
+      "III contém erro sobre reedição.",
+      "III é falsa."
+    ],
+    "source": "CTB, art. 10, § 6º, e art. 12, §§ 1º, 3º e 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "A Lei nº 14.599/2023 acrescentou o art. 24-A ao CTB. Qual alternativa expressa corretamente a relação entre a fiscalização concorrente e as competências privativas?",
+    "options": [
+      "A fiscalização tornou-se exclusivamente estadual, inclusive quanto aos arts. 181 e 218.",
+      "As listas privativas foram revogadas, não subsistindo restrições materiais.",
+      "Municípios fiscalizam qualquer infração sem necessidade de integração ao SNT.",
+      "A competência privativa dos órgãos estaduais não admite delegação em hipótese alguma.",
+      "A concorrência observa as ressalvas do art. 22, § 2º, e art. 24, § 4º; as competências privativas podem ser delegadas por convênio."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Os arts. 181 e 218 integram a lista municipal.",
+      "O próprio art. 24-A ressalva expressamente as duas listas.",
+      "A integração continua exigida pelo art. 24, § 2º.",
+      "O parágrafo único do art. 24-A admite delegação.",
+      "Correta: é a estrutura expressa do art. 24-A."
+    ],
+    "source": "CTB, arts. 22, § 2º, 24, §§ 2º e 4º, 24-A e 25."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa formada exclusivamente por dispositivos cuja fiscalização é privativa do órgão executivo municipal, ressalvada a delegação legalmente prevista.",
+    "options": [
+      "Arts. 181, 233 e 240.",
+      "Arts. 181, 218 e 219.",
+      "Arts. 165-D, 182 e 245.",
+      "Arts. 241, 242 e 279-A.",
+      "Arts. 243, 95 e 183."
+    ],
+    "correct": 1,
+    "explanations": [
+      "233 e 240 constam da lista estadual/DF.",
+      "Correta: os três estão no art. 24, § 4º.",
+      "165-D é privativo estadual/DF.",
+      "241 e 242 são da lista estadual/DF.",
+      "243 é da lista estadual/DF."
+    ],
+    "source": "CTB, arts. 22, § 2º, e 24, § 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Acerca dos órgãos julgadores de recursos do SNT, analise as proposições: I. A JARI funciona junto a órgão executivo de trânsito ou rodoviário. II. A JARI pode solicitar informações complementares para analisar recursos. III. Os membros do CETRAN possuem mandato de dois anos, sendo vedada qualquer recondução. A sequência correta é:",
+    "options": [
+      "F – V – V.",
+      "V – F – V.",
+      "F – F – V.",
+      "V – V – F.",
+      "V – V – V."
+    ],
+    "correct": 3,
+    "explanations": [
+      "I é verdadeira e III é falsa.",
+      "II é verdadeira e III é falsa.",
+      "I e II são verdadeiras; III é falsa.",
+      "Correta: arts. 16, 17, II, e 15, § 3º; admite-se recondução.",
+      "III erra ao vedar recondução."
+    ],
+    "source": "CTB, arts. 15, 16 e 17."
+  },
+  {
+    "mode": "caso",
+    "q": "Em estacionamento privado de uso coletivo de um centro comercial, um agente municipal regularmente habilitado constata veículo ocupando, sem credencial exigida, vaga reservada a pessoa idosa. Considerando especificamente a competência do art. 24, VI e § 3º, qual conclusão é correta?",
+    "options": [
+      "O local privado afasta a competência de qualquer órgão de trânsito.",
+      "O órgão municipal pode fiscalizar toda e qualquer infração nesse estacionamento, sem restrição material.",
+      "A competência municipal para esse tipo de local abrange infrações relativas ao uso de vagas reservadas, como a descrita.",
+      "A fiscalização de vagas reservadas é privativa do órgão máximo executivo da União.",
+      "O agente deve remeter o caso ao CETRAN para que ele lavre o auto de infração."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A natureza privada de uso coletivo não elimina a previsão legal.",
+      "O § 3º limita a extensão das atribuições do inciso VI.",
+      "Correta: o caso incide no limite relativo a vagas reservadas.",
+      "A lei não reserva essa atribuição à União.",
+      "CETRAN exerce funções de conselho, não lavra a autuação municipal."
+    ],
+    "source": "CTB, art. 24, VI e § 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um órgão municipal integrado ao SNT, sem convênio de delegação aplicável, pretende autuar infração expressamente enquadrada no art. 233 do CTB. O fato ocorreu em via urbana municipal. O gestor sustenta que o art. 24-A autoriza a autuação em qualquer situação. Qual análise deve prevalecer?",
+    "options": [
+      "O argumento procede, pois a circunscrição territorial elimina as exceções do art. 22.",
+      "O argumento procede, pois toda infração do CTB se tornou concorrente.",
+      "O argumento não procede porque nenhum município pode aplicar multas de trânsito.",
+      "O argumento procede apenas se a JARI municipal autorizar previamente a fiscalização.",
+      "O argumento não procede: o art. 233 integra a lista privativa estadual/DF e não há delegação aplicável no caso."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A circunscrição não afasta a lista privativa.",
+      "O art. 24-A expressamente preserva as exceções.",
+      "Os municípios possuem atribuições de fiscalização e sanção.",
+      "JARI julga recursos, não cria competência de fiscalização.",
+      "Correta: art. 22, § 2º, combinado com art. 24-A."
+    ],
+    "source": "CTB, arts. 22, § 2º, 24 e 24-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Após imposição de penalidade por órgão executivo municipal, a JARI competente julgou o recurso do infrator improcedente. O interessado apresenta novo recurso cabível e tempestivo. Qual encaminhamento corresponde à estrutura legal?",
+    "options": [
+      "Encaminhar ao CETRAN, competente para julgar recurso contra decisão da JARI nessa hipótese.",
+      "Encaminhar diretamente ao presidente do CONTRAN, pois toda segunda instância é federal.",
+      "Encaminhar à mesma autoridade que lavrou o auto, que constitui instância colegiada superior à JARI.",
+      "Encaminhar à PRF, por ser órgão de trânsito de alcance nacional.",
+      "Encaminhar ao órgão legislativo municipal, que deve revisar a penalidade."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta: art. 14, V, a, e art. 289, II.",
+      "Não há regra de segunda instância federal universal.",
+      "O agente autuador não constitui instância superior à JARI.",
+      "A PRF não julga recurso de multas municipais nessa função.",
+      "Não cabe revisão recursal administrativa legislativa."
+    ],
+    "source": "CTB, arts. 14, V, a, 16 e 289, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma cidade não possui órgão executivo de trânsito próprio. A prefeitura pretende celebrar convênio diretamente com órgão integrante do SNT e organizar a prestação de atividades de trânsito em conformidade com a lei. A assessoria alega que somente um órgão executivo municipal próprio pode assinar tal convênio. A afirmação é:",
+    "options": [
+      "Correta, porque o art. 25 proíbe convênios envolvendo prefeituras.",
+      "Incorreta, pois o art. 25, § 2º, permite convênio direto pela prefeitura nessa hipótese, inclusive consórcio com outro ente federativo.",
+      "Correta, exceto se o prefeito for simultaneamente membro da JARI.",
+      "Incorreta, porque qualquer prefeitura pode delegar informalmente atribuições a particular.",
+      "Correta, pois convênios de trânsito são restritos à União e aos Estados."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O § 2º prevê precisamente a atuação da prefeitura.",
+      "Correta. Permanecem as exigências legais aplicáveis à integração e competência.",
+      "A condição inventada não consta do dispositivo.",
+      "A lei prevê convênio e requisitos, não delegação informal irrestrita.",
+      "Municípios podem participar nos termos do art. 25."
+    ],
+    "source": "CTB, arts. 24, § 2º, e 25, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Dois órgãos executivos municipais divergem sobre a circunscrição de uma via situada na divisa entre seus municípios, ambos no mesmo Estado. O conflito exige delimitação administrativa de competência no âmbito municipal. Qual órgão tem atribuição expressa para dirimir esse conflito?",
+    "options": [
+      "JARI de um dos municípios, por funcionar junto ao órgão executivo.",
+      "PRF, por exercer patrulhamento ostensivo.",
+      "Órgão máximo executivo de trânsito da União, por manter o RENAVAM.",
+      "CETRAN, conforme a competência prevista no art. 14, IX.",
+      "Câmara temática do CONTRAN, que julga originariamente conflitos municipais."
+    ],
+    "correct": 3,
+    "explanations": [
+      "JARI julga recursos contra penalidades, não tem essa atribuição expressa.",
+      "A PRF possui competências próprias nas vias federais.",
+      "Manter registro nacional não atribui essa competência específica.",
+      "Correta: o art. 14, IX, trata de conflitos municipais.",
+      "Câmaras temáticas prestam assessoramento técnico."
+    ],
+    "source": "CTB, art. 14, IX; arts. 13, 16 e 20."
+  }
+];
+for(const item of SNT_QUESTIONS){const q=qa('ctb','SNT e competências',item.q,item.options,item.correct,item.explanations);q.lessonId='ctb:0';q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
