@@ -401,3 +401,137 @@ const SNT_QUESTIONS=[
   }
 ];
 for(const item of SNT_QUESTIONS){const q=qa('ctb','SNT e competências',item.q,item.options,item.correct,item.explanations);q.lessonId='ctb:0';q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V9 — trechos normativos selecionados, conferidos em fonte oficial em 01/12/2026. Sínteses são identificadas separadamente. */
+const LAW_NOTES={
+  "ctb:8": [
+    {
+      "id": "ctb165",
+      "chapter": 0,
+      "article": "CTB · Art. 165, caput",
+      "title": "Direção sob influência",
+      "excerpt": "Dirigir sob a influência de álcool ou de qualquer outra substância psicoativa que determine dependência:",
+      "source": "ANTT — CTB consolidado",
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997",
+      "comment": "O núcleo é dirigir sob influência, não simplesmente recusar um procedimento. A infração é gravíssima, com multa de dez vezes e suspensão por 12 meses; a multa dobra se houver reincidência em até 12 meses.",
+      "trap": "Não confunda a classificação administrativa com a pena do art. 306."
+    },
+    {
+      "id": "ctb165a",
+      "chapter": 0,
+      "article": "CTB · Art. 165-A, caput",
+      "title": "Recusa à fiscalização",
+      "excerpt": "Recusar-se a ser submetido a teste, exame clínico, perícia ou outro procedimento",
+      "partial": true,
+      "source": "Senado Federal — CTB consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+      "comment": "O trecho integra o tipo administrativo da recusa a procedimento apto a certificar influência de álcool ou outra substância psicoativa, nos termos do art. 277. A penalidade também é multa de dez vezes e suspensão por 12 meses, com multa dobrada na reincidência em até 12 meses.",
+      "trap": "A recusa sozinha não demonstra a alteração psicomotora exigida pelo crime."
+    },
+    {
+      "id": "ctb306",
+      "chapter": 0,
+      "article": "CTB · Art. 306, caput",
+      "title": "Crime de trânsito",
+      "excerpt": "Conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa que determine dependência:",
+      "source": "Planalto — Lei nº 12.760/2012",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12760.htm",
+      "comment": "O crime exige a alteração psicomotora nos termos da lei. Pena: detenção de seis meses a três anos, multa e suspensão ou proibição de obter permissão ou habilitação.",
+      "trap": "A esfera penal e a administrativa podem coexistir."
+    },
+    {
+      "id": "ctb277",
+      "chapter": 1,
+      "article": "CTB · Art. 277, § 2º",
+      "title": "Pluralidade de meios de prova",
+      "excerpt": "A infração prevista no art. 165 também poderá ser caracterizada mediante imagem, vídeo",
+      "partial": true,
+      "source": "Câmara dos Deputados — Lei nº 12.760/2012",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12760-20-dezembro-2012-774812-publicacaooriginal-138431-pl.html",
+      "comment": "O parágrafo também contempla sinais de alteração psicomotora e outros meios admitidos em direito. A regulamentação vigente disciplina a utilização dos procedimentos e das provas suplementares.",
+      "trap": "O etilômetro não é o único meio de prova."
+    },
+    {
+      "id": "res7",
+      "chapter": 2,
+      "article": "Resolução CONTRAN 1.031/2026 · Art. 7º, § 1º",
+      "title": "Constatação por sinais",
+      "excerpt": "pelo menos dois sinais que, em conjunto, comprovem a situação do condutor.",
+      "partial": true,
+      "source": "ANTT — Resolução CONTRAN nº 1.031/2026",
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+      "comment": "Os sinais precisam ser descritos no auto ou em termo específico. Conforme o art. 8º, a recusa sem os dois sinais conduz ao art. 165-A; com os sinais exigidos, aplica-se o art. 165, sem prejuízo do art. 306 quando configurado.",
+      "trap": "Não basta contar dois sinais sem avaliar se o conjunto comprova a alteração."
+    },
+    {
+      "id": "res4",
+      "chapter": 2,
+      "article": "Resolução CONTRAN 1.031/2026 · Arts. 4º, 8º e 9º",
+      "title": "Triagem e limiares do etilômetro",
+      "excerpt": null,
+      "source": "ANTT — Resolução CONTRAN nº 1.031/2026",
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+      "comment": "O pré-teste tem função de triagem e não fundamenta autuação isoladamente. A norma estabelece medição realizada de 0,05 mg/L ou mais para a infração e de 0,34 mg/L ou mais para o crime por etilômetro. A margem metrológica é descontada conforme a tabela do Anexo I; o CTB indica 0,3 mg/L de ar alveolar como concentração legal do art. 306, § 1º, I.",
+      "trap": "Distingua medição realizada, valor considerado e concentração do art. 306; não converta diretamente as unidades de sangue e ar alveolar."
+    }
+  ],
+  "ctb:0": [
+    {
+      "id": "ctb22",
+      "chapter": 4,
+      "article": "CTB · Art. 22, § 2º",
+      "title": "Competências reservadas aos Estados e DF",
+      "excerpt": null,
+      "source": "Senado Federal — CTB consolidado",
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+      "comment": "A lista contém os arts. 165-D, 233, 240, 241, 242, 243 e o § 5º do art. 330. A distribuição também precisa respeitar eventual delegação por convênio.",
+      "trap": "A infração do art. 165-D não se confunde com a do art. 165."
+    },
+    {
+      "id": "ctb24a",
+      "chapter": 4,
+      "article": "CTB · Art. 24-A, caput",
+      "title": "Competência concorrente",
+      "excerpt": "Compete concorrentemente aos órgãos e entidades executivos de trânsito dos Estados, do Distrito Federal e dos Municípios",
+      "partial": true,
+      "source": "Planalto — CTB consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "comment": "A regra concorrente abrange fiscalização, autuação, medidas e penalidades, com as reservas previstas no art. 22, § 2º, e no art. 24, § 4º.",
+      "trap": "A antiga divisão simplista entre circulação municipal e documentação estadual não explica toda a repartição atual."
+    },
+    {
+      "id": "ctb24p4",
+      "chapter": 4,
+      "article": "CTB · Art. 24, § 4º",
+      "title": "Competências reservadas aos Municípios",
+      "excerpt": null,
+      "source": "Câmara dos Deputados — Lei nº 14.599/2023",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14599-19-junho-2023-794340-normaatualizada-pl.html",
+      "comment": "Lista: arts. 95, 181, 182, 183, 218, 219; art. 231, V e X; arts. 245, 246 e 279-A. A competência é exercida no âmbito da circunscrição do órgão municipal, observadas as demais regras.",
+      "trap": "Não inclua todos os incisos do art. 231 na lista municipal."
+    },
+    {
+      "id": "ctb24aconv",
+      "chapter": 4,
+      "article": "CTB · Art. 24-A, parágrafo único",
+      "title": "Delegação das atribuições privativas",
+      "excerpt": "podem ser delegadas por meio do convênio de que trata o art. 25 deste Código.",
+      "partial": true,
+      "source": "Câmara dos Deputados — Lei nº 14.599/2023",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14599-19-junho-2023-794340-normaatualizada-pl.html",
+      "comment": "O sujeito da regra são as competências privativas estadual/distrital e municipal indicadas no art. 24-A. A possibilidade de delegar não dispensa a formalização do convênio.",
+      "trap": "Competência privativa não significa necessariamente competência indelegável."
+    },
+    {
+      "id": "ctb24p3",
+      "chapter": 5,
+      "article": "CTB · Art. 24, § 3º",
+      "title": "Estacionamentos privados de uso coletivo",
+      "excerpt": null,
+      "source": "Planalto — CTB consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "comment": "Para edificações privadas de uso coletivo, a extensão das atribuições do inciso VI do art. 24 é restrita às infrações de uso de vagas reservadas em estacionamento.",
+      "trap": "Não presuma competência municipal irrestrita dentro de shopping ou supermercado."
+    }
+  ]
+};
