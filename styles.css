@@ -184,3 +184,34 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,
 .reader-finish p{margin:6px 0 0;line-height:1.55}
 @media(max-width:1050px){.reader-layout{grid-template-columns:minmax(0,1fr)}.reader-index{display:none}.reader-mobile-select{display:flex;flex-direction:column;gap:7px;margin-bottom:24px}.reader-mobile-select label{font-size:.75rem;font-weight:700;color:var(--muted)}.reader-mobile-select select{width:100%;background:var(--panel-2);color:var(--text);border:1px solid var(--line2);border-radius:8px;padding:11px 10px;font-size:.85rem}.reader-finish{flex-direction:column;align-items:stretch}}
 @media(max-width:520px){.reader-content{padding:20px 17px}.reader-chapter p{font-size:1rem;line-height:1.8}.reader-chapter h2{font-size:1.4rem}.reader-controls .btn{font-size:.78rem;padding:10px}.reader-controls .caption{white-space:nowrap}.reader-note{padding:13px}.reader-finish .practice-feature-actions .btn{flex:1 1 150px}}
+
+/* V9 — lei seca e comentários no próprio leitor */
+.law-study{border-top:1px solid var(--line);margin-top:30px;padding-top:20px}
+.law-study-head h3,.law-comparison h3{font-size:1rem;line-height:1.4;margin:0 0 6px;font-weight:750}
+.law-study-head p{margin:0 0 12px}
+.law-card{border:1px solid var(--line2);border-radius:10px;background:var(--panel);margin:10px 0;overflow:hidden}
+.law-card summary{padding:14px 16px;cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.law-card summary::-webkit-details-marker{display:none}
+.law-card summary::after{content:'+';font-size:1.2rem;color:var(--muted);flex-shrink:0}
+.law-card[open] summary::after{content:'−'}
+.law-card[open] summary{border-bottom:1px solid var(--line)}
+.law-card-title{display:flex;flex-direction:column;gap:5px;text-align:left;min-width:0}
+.law-art{font-size:.72rem;color:var(--muted);line-height:1.4}
+.law-card-title strong{font-size:.96rem;line-height:1.4}
+.law-card-body{padding:15px 16px}
+.law-caption{font-size:.66rem!important;font-weight:800;letter-spacing:.065em;color:var(--muted)!important;line-height:1.5!important;display:block}
+.law-original{background:var(--panel-2);border-left:3px solid var(--line2);border-radius:5px;padding:14px 15px;margin-bottom:18px}
+.law-original blockquote{font-size:1rem;line-height:1.75;margin:8px 0 0;color:var(--text);font-family:Georgia,serif}
+.law-explanation p,.law-exam p{font-size:.97rem;line-height:1.68;margin:6px 0 0}
+.law-explanation{margin:12px 0 17px}
+.law-exam{padding:12px 14px;border-left:3px solid var(--accent);background:var(--glow);border-radius:5px}
+.law-source{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;justify-content:space-between;font-size:.7rem;color:var(--muted);margin-top:16px}
+.law-source a{display:inline-flex;gap:5px;align-items:center;text-decoration:underline;text-underline-offset:3px}
+.law-comparison{margin:26px 0}
+.law-table-scroll{overflow:auto;border:1px solid var(--line2);border-radius:9px}
+.law-table-scroll table{border-collapse:collapse;width:100%;font-size:.82rem;line-height:1.5;text-align:left}
+.law-table-scroll th,.law-table-scroll td{padding:11px 10px;vertical-align:top;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.law-table-scroll thead th{background:var(--panel-2);color:var(--muted);font-size:.72rem}
+.law-table-scroll tbody th{font-weight:700;min-width:76px}
+.law-table-scroll tr:last-child td,.law-table-scroll tbody tr:last-child th{border-bottom:0}
+@media(max-width:520px){.law-card summary,.law-card-body{padding:12px}.law-table-scroll table{font-size:.74rem}.law-table-scroll th,.law-table-scroll td{padding:8px 7px}.law-original{padding:12px}.law-original blockquote{font-size:.95rem}.law-source a{overflow-wrap:anywhere;max-width:100%}}
