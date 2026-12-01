@@ -1,4 +1,4 @@
-const CACHE='rota-study-v21-ctb-lessons-1';
+const CACHE='rota-study-v22-ctb-licenciamento-infracoes-1';
 const ASSETS=['./','./index.html','./styles.css','./app.js','./data.js','./lessons.js','./icon.svg','./manifest.webmanifest'];
 self.addEventListener('install', event => {
  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
