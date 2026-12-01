@@ -1,54 +1,79 @@
 /* ROTA STUDY — módulo didático original, referência normativa conferida em 01/12/2026.
  * Não são questões oficiais IGEDUC; são inéditas construídas em padrão A–E.
  * Não modificar IDs de tópicos já existentes: o progresso dos estudantes depende deles.
+ * Padrão editorial obrigatório: consultar PADRAO_EDITORIAL.md antes de criar ou revisar aulas.
  */
 const LESSONS={
- 'ctb:8':{
-   id:'ctb:8',
-   title:'Lei Seca: infração, recusa e crime de trânsito',
-   subtitle:'CTB, arts. 165, 165-A, 277 e 306 · Resolução CONTRAN nº 1.031/2026',
-   minutes:45,
-   updated:'01/12/2026',
-   objective:'Ao terminar, diferencie a autuação por influência de álcool ou drogas, a recusa ao procedimento de fiscalização e a configuração do crime; identifique as consequências e os meios de prova válidos.',
-   chapters:[
-    {title:'1. Os três enquadramentos que não devem ser confundidos',paras:[
-      'O art. 165 do CTB descreve a infração administrativa de dirigir sob influência de álcool ou de outra substância psicoativa que determine dependência. A infração é gravíssima; as penalidades são multa multiplicada por dez e suspensão do direito de dirigir por 12 meses. O parágrafo único do art. 165 dobra a multa na reincidência em até 12 meses.',
-      'O art. 165-A prevê a infração administrativa de recusar teste, exame clínico, perícia ou procedimento apto a certificar a influência de álcool ou outra substância psicoativa, na forma do art. 277. Também é gravíssima, com multa multiplicada por dez e suspensão do direito de dirigir por 12 meses. Recusa, isoladamente, não equivale automaticamente à prova de crime.',
-      'O art. 306 tipifica crime de conduzir veículo automotor com capacidade psicomotora alterada em razão de álcool ou outra substância psicoativa. A pena é detenção de seis meses a três anos, multa e suspensão ou proibição de obter permissão ou habilitação. Uma ocorrência pode produzir consequência administrativa e penal, desde que presentes os pressupostos de cada uma.'
-    ]},
-    {title:'2. O papel do art. 277 e da prova',paras:[
-      'O art. 277 permite submeter a procedimentos de fiscalização o condutor envolvido em sinistro ou abordado na fiscalização. Seu § 2º admite imagem, vídeo, sinais de alteração da capacidade psicomotora e outros meios de prova admitidos em direito para caracterizar a infração do art. 165. O § 3º remete à sanção do art. 165-A pela recusa.',
-      'O art. 306, § 1º, prevê a concentração igual ou superior a 6 decigramas de álcool por litro de sangue ou 0,3 miligrama por litro de ar alveolar, ou sinais de alteração psicomotora conforme o Contran. O § 2º admite vários meios probatórios, como teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo e prova testemunhal, respeitado o direito à contraprova.',
-      'Atenção à unidade: mg/L no etilômetro não é a mesma unidade de dg/L no sangue. Há tolerância metrológica a descontar, de modo que o valor medido não é simplesmente o valor considerado no auto. Não simplifique a análise de limiares sem examinar a tabela regulamentar.'
-    ]},
-    {title:'3. O que mudou com a Resolução CONTRAN nº 1.031/2026',paras:[
-      'A Resolução nº 1.031/2026 revogou a antiga Resolução nº 432/2013. Nos procedimentos de fiscalização atualmente regulamentados, o pré-teste de alcoolemia é instrumento indicativo de triagem, sem capacidade, por si só, de caracterizar a infração ou fundamentar a autuação.',
-      'Para constatação por sinais, a Resolução nº 1.031/2026 exige pelo menos dois sinais que, em conjunto, comprovem a alteração psicomotora; eles devem ser descritos no auto de infração ou em termo específico que o acompanhe. A norma prevê a autuação pelo art. 165-A na recusa sem esses dois sinais e, estando presentes ao menos dois sinais, pelo art. 165, sem prejuízo do art. 306 se caracterizado.',
-      'A regulamentação prioriza testes apropriados à substância pesquisada. Etilômetro serve à verificação do álcool, não à detecção de outras substâncias psicoativas. O agente não deve presumir intoxicação por drogas a partir de resultado de etilômetro.'
-    ]},
-    {title:'4. Procedimento na abordagem e consequências',paras:[
-      'A fiscalização pode ocorrer mesmo sem sinais prévios de alteração da capacidade psicomotora. Havendo resultado válido, devem ser registrados os dados e elementos probatórios previstos na regulamentação. Quando o caso configurar crime, os elementos devem acompanhar o encaminhamento à Polícia Judiciária.',
-      'Nos termos da Resolução nº 1.031/2026, o veículo é retido até apresentação de condutor habilitado e apto, sujeito à fiscalização. Se isso não ocorrer, pode haver recolhimento ao depósito conforme a norma. O art. 12 da resolução determina que o agente de trânsito não promova o recolhimento físico do documento de habilitação em decorrência dessas infrações, aplicando-se o procedimento próprio de suspensão.',
-      'Distinga cuidadosamente: infração administrativa exige seu suporte probatório e procedimento; crime exige os elementos do tipo penal. A aplicação da sanção administrativa não elimina, por si, a investigação penal, nem a ausência de etilômetro exclui toda possibilidade de prova.'
-    ]},
-    {title:'5. Quadro de decisão em questões da banca',paras:[
-      'Se há direção sob influência demonstrada por prova admitida: analise o art. 165. Se há recusa regularmente caracterizada sem dois sinais de alteração psicomotora: analise o art. 165-A. Se há capacidade psicomotora alterada com elementos de comprovação do art. 306 e da regulamentação: avalie também a esfera penal.',
-      'Nos enunciados, sublinhe: (1) o que foi oferecido ao condutor; (2) houve recusa? (3) quantos sinais foram registrados e quais? (4) foi realizado teste válido ou apenas pré-teste? (5) o enunciado fala de sanção administrativa ou de crime? Esses cinco filtros evitam erros por leitura apressada.'
-    ]}
-   ],
-   recall:[
-      'Explique, sem consulta, a diferença entre o núcleo dos arts. 165, 165-A e 306.',
-      'Quais penalidades administrativas são comuns aos arts. 165 e 165-A?',
-      'A recusa, sem outros elementos, basta para afirmar a prática do crime do art. 306?',
-      'Qual é a quantidade mínima de sinais para constatação pela Resolução nº 1.031/2026?',
-      'Qual resolução antiga foi revogada em agosto de 2026?'
-   ],
-   sources:[
-      {label:'CTB compilado — Lei nº 9.503/1997',url:'https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997'},
-      {label:'CONTRAN — Resolução nº 1.031/2026',url:'https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026'},
-      {label:'Edital IGEDUC nº 001/2026 — Anexo II',url:'https://www.igeduc.org.br/informacoes/190'}
-   ]
- }
+  "ctb:8": {
+    "id": "ctb:8",
+    "title": "Lei Seca: infração, recusa e crime de trânsito",
+    "subtitle": "CTB, arts. 165, 165-A, 277 e 306 · Resolução CONTRAN nº 1.031/2026",
+    "minutes": 45,
+    "updated": "01/12/2026",
+    "objective": "Distinguir as infrações administrativas dos arts. 165 e 165-A do CTB do crime previsto no art. 306, compreender as penalidades e reconhecer os meios de prova utilizados na fiscalização de álcool e outras substâncias psicoativas.",
+    "chapters": [
+      {
+        "title": "1. Infrações administrativas e crime de trânsito",
+        "paras": [
+          "O art. 165 estabelece a infração administrativa de dirigir sob influência de álcool ou de outra substância psicoativa que determine dependência. Trata-se de infração gravíssima, com multa multiplicada por dez e suspensão do direito de dirigir por 12 meses. Em caso de reincidência em até 12 meses, a multa é aplicada em dobro, conforme o parágrafo único.",
+          "O art. 165-A trata da recusa do condutor em se submeter a teste, exame clínico, perícia ou outro procedimento destinado a verificar a influência de álcool ou de substância psicoativa, nos termos do art. 277. Também é infração gravíssima, sujeita à multa de dez vezes e à suspensão do direito de dirigir por 12 meses. A recusa, por si só, não comprova a prática de crime.",
+          "O art. 306 prevê o crime de conduzir veículo automotor com capacidade psicomotora alterada em razão da influência de álcool ou de outra substância psicoativa. A pena é de detenção de seis meses a três anos, multa e suspensão ou proibição de obter permissão ou habilitação para dirigir. Uma mesma ocorrência pode gerar consequências administrativas e penais, desde que estejam presentes os requisitos de cada esfera."
+        ]
+      },
+      {
+        "title": "2. Procedimentos de fiscalização e meios de prova",
+        "paras": [
+          "Nos termos do art. 277, o condutor envolvido em sinistro ou abordado em fiscalização pode ser submetido a procedimentos destinados a verificar a influência de álcool ou de outras substâncias psicoativas. O § 2º permite utilizar imagens, vídeos, sinais de alteração da capacidade psicomotora e outros meios de prova admitidos em direito para caracterizar a infração do art. 165. O § 3º prevê a aplicação da penalidade do art. 165-A em caso de recusa.",
+          "Para a caracterização do crime, o art. 306, § 1º, prevê concentração igual ou superior a 6 decigramas de álcool por litro de sangue ou 0,3 miligrama por litro de ar alveolar, ou sinais de alteração da capacidade psicomotora conforme regulamentação do CONTRAN. O § 2º admite teste de alcoolemia ou toxicológico, exame clínico, perícia, vídeo e prova testemunhal, entre outros meios, respeitado o direito à contraprova.",
+          "Atenção à unidade: o etilômetro utiliza miligramas por litro de ar alveolar (mg/L), enquanto o exame de sangue utiliza decigramas por litro (dg/L). Além disso, a margem de erro regulamentar do instrumento deve ser considerada. Por isso, o valor medido pode ser diferente do valor considerado no auto de infração. A tabela regulamentar deve ser consultada para aplicar os limites corretamente."
+        ]
+      },
+      {
+        "title": "3. Regulamentação da fiscalização de álcool e outras substâncias",
+        "paras": [
+          "A Resolução CONTRAN nº 1.031/2026 revogou a Resolução nº 432/2013. Na regulamentação abordada nesta aula, o pré-teste de alcoolemia serve apenas como instrumento de triagem. Seu resultado, isoladamente, não é suficiente para caracterizar a infração ou fundamentar a autuação.",
+          "Quando a constatação ocorre por sinais, a Resolução nº 1.031/2026 exige pelo menos dois sinais que, em conjunto, comprovem a alteração da capacidade psicomotora. Eles devem ser registrados no auto de infração ou em termo específico que o acompanhe. Na recusa sem esses dois sinais, aplica-se o art. 165-A; quando estão presentes ao menos dois sinais, aplica-se o art. 165, sem prejuízo da apuração do crime do art. 306, se caracterizado.",
+          "Os procedimentos de fiscalização devem ser adequados à substância investigada. O etilômetro é utilizado para verificar álcool e não permite identificar outras substâncias psicoativas. Seu resultado não deve ser interpretado como prova de intoxicação por drogas."
+        ]
+      },
+      {
+        "title": "4. Abordagem, autuação e medidas administrativas",
+        "paras": [
+          "A fiscalização pode ser realizada mesmo que o condutor não apresente sinais prévios de alteração da capacidade psicomotora. Quando houver resultado válido, o agente deve registrar os dados e as provas exigidos pela regulamentação. Se estiver caracterizado o crime, os elementos de prova devem acompanhar o encaminhamento à Polícia Judiciária.",
+          "Conforme a Resolução nº 1.031/2026, o veículo permanece retido até que seja apresentado condutor habilitado e apto, sujeito à fiscalização. Caso não seja apresentado condutor nessas condições, o veículo poderá ser recolhido ao depósito. O art. 12 determina que não haja recolhimento físico do documento de habilitação em razão dessas infrações, devendo ser observado o procedimento de suspensão.",
+          "A infração administrativa e o crime possuem requisitos próprios de comprovação. A aplicação de uma penalidade administrativa não impede, por si só, a investigação criminal. Da mesma forma, a ausência de teste com etilômetro não exclui a possibilidade de comprovar a conduta por outros meios de prova admitidos."
+        ]
+      },
+      {
+        "title": "5. Aplicação prática dos arts. 165, 165-A e 306",
+        "paras": [
+          "Quando houver prova admitida de que o condutor dirigia sob influência de álcool ou outra substância psicoativa, deve-se analisar o art. 165. Se houver recusa regularmente caracterizada, sem dois sinais de alteração psicomotora, analisa-se o art. 165-A. Se forem comprovados os elementos exigidos pelo art. 306 e pela regulamentação, deve-se considerar também a responsabilização penal.",
+          "Nas questões de concurso, identifique o procedimento oferecido ao condutor, se houve recusa, quais sinais foram registrados, se existe resultado válido ou apenas pré-teste e se o enunciado trata de infração administrativa ou de crime. Esses elementos permitem distinguir situações semelhantes e aplicar o dispositivo adequado."
+        ]
+      }
+    ],
+    "recall": [
+      "Explique, sem consulta, a diferença entre o núcleo dos arts. 165, 165-A e 306.",
+      "Quais penalidades administrativas são comuns aos arts. 165 e 165-A?",
+      "A recusa, sem outros elementos, basta para afirmar a prática do crime do art. 306?",
+      "Qual é a quantidade mínima de sinais para constatação pela Resolução nº 1.031/2026?",
+      "Qual resolução antiga foi revogada em agosto de 2026?"
+    ],
+    "sources": [
+      {
+        "label": "CTB compilado — Lei nº 9.503/1997",
+        "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997"
+      },
+      {
+        "label": "CONTRAN — Resolução nº 1.031/2026",
+        "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026"
+      },
+      {
+        "label": "Edital IGEDUC nº 001/2026 — Anexo II",
+        "url": "https://www.igeduc.org.br/informacoes/190"
+      }
+    ]
+  }
 };
 
 const LESSON_QUESTIONS=[
@@ -116,66 +141,66 @@ LESSONS['ctb:0']={
   "subtitle": "CTB, arts. 5º a 25 · foco na fiscalização municipal e nas alterações da Lei nº 14.599/2023",
   "minutes": 55,
   "updated": "01/12/2026",
-  "objective": "Distinguir órgãos normativos, executivos e recursais; resolver conflitos de competência; aplicar a repartição atual de atribuições de fiscalização sem confundir competência privativa, concorrente e delegada.",
+  "objective": "Entender como o Sistema Nacional de Trânsito está organizado, identificar as funções de cada órgão e distinguir as competências de fiscalização dos Estados, do Distrito Federal e dos Municípios, incluindo as situações em que podem ser delegadas.",
   "chapters": [
     {
-      "title": "1. Como raciocinar sobre o SNT",
+      "title": "1. Conceito, finalidade e composição do SNT",
       "paras": [
-        "O SNT articula instituições das quatro esferas federativas. Não é um órgão único. Seu funcionamento engloba planejamento, educação, engenharia, formação de condutores, registro de veículos, fiscalização, sanções e recursos. Os arts. 5º e 6º definem suas atividades e objetivos; o art. 7º identifica os integrantes.",
-        "Separe quatro perguntas: quem estabelece a regra nacional, quem executa a atividade, qual a circunscrição do órgão e quem aprecia o recurso? Uma decisão errada em qualquer etapa pode levar a um enquadramento incorreto.",
-        "Os principais integrantes são CONTRAN; CETRAN e CONTRANDIFE; órgãos executivos de trânsito e executivos rodoviários dos entes federativos; PRF; Polícias Militares estaduais e distrital; JARI. O art. 7º-A também prevê convênio específico envolvendo autoridade portuária. Não confunda o rol do art. 7º com todo agente habilitado a fiscalizar."
+        "O Sistema Nacional de Trânsito (SNT) é o conjunto de órgãos e entidades da União, dos Estados, do Distrito Federal e dos Municípios que atuam na organização do trânsito brasileiro. Suas atividades incluem planejamento, educação, engenharia, formação de condutores, registro de veículos, fiscalização, aplicação de penalidades e julgamento de recursos. Os arts. 5º e 6º do CTB tratam das atividades e dos objetivos do Sistema, enquanto o art. 7º apresenta seus integrantes.",
+        "Para entender a organização do SNT, é necessário distinguir a função de cada órgão. Alguns estabelecem normas, outros executam as atividades de trânsito e outros julgam recursos. Além disso, cada órgão atua dentro de sua circunscrição, ou seja, da área sob sua responsabilidade. Essas diferenças ajudam a identificar a autoridade competente em cada situação.",
+        "Integram o SNT o CONTRAN, os CETRAN e o CONTRANDIFE, os órgãos executivos de trânsito e rodoviários dos entes federativos, a Polícia Rodoviária Federal (PRF), as Polícias Militares dos Estados e do Distrito Federal e as Juntas Administrativas de Recursos de Infrações (JARI). O art. 7º-A também prevê convênio envolvendo a autoridade portuária. É importante distinguir os órgãos que integram o Sistema dos agentes autorizados a exercer atividades de fiscalização."
       ]
     },
     {
-      "title": "2. CONTRAN, órgão executivo federal e câmaras temáticas",
+      "title": "2. CONTRAN, SENATRAN e câmaras temáticas",
       "paras": [
-        "O CONTRAN exerce função normativa e consultiva superior e coordena o Sistema. O art. 12 atribui-lhe regulamentação dos procedimentos, diretrizes para os conselhos e JARI, uniformização e solução de conflitos no plano federal, estadual e distrital.",
-        "O órgão máximo executivo de trânsito da União (SENATRAN) executa e supervisiona as diretrizes, mantém registros nacionais, como RENACH, RENAVAM e RENAINF, e presta suporte ao CONTRAN (art. 19). Não confunda quem organiza um registro com quem regulamenta o procedimento.",
-        "As câmaras temáticas são instâncias técnicas de assessoramento do CONTRAN (art. 13); oferecem estudos e subsídios, não substituem o colegiado. O art. 10, § 6º, estabelece maioria absoluta para votação e aprovação do CONTRAN.",
-        "Regulamentação ordinária: a consulta pública do art. 12, § 1º, tem duração mínima de 30 dias. Em urgência e relevante interesse público, o presidente pode editar deliberação ad referendum. Ela perde eficácia se não aprovada em 120 dias, preservados os efeitos produzidos; não pode ser reeditada (art. 12, §§ 3º e 4º)."
+        "O Conselho Nacional de Trânsito (CONTRAN) é o órgão máximo normativo e consultivo do SNT e coordena o Sistema. Entre as atribuições previstas no art. 12 estão a regulamentação dos procedimentos de trânsito, a definição de diretrizes para os conselhos e as JARI, a uniformização das normas e a solução de conflitos nos âmbitos previstos na lei.",
+        "A Secretaria Nacional de Trânsito (SENATRAN) é o órgão máximo executivo de trânsito da União. De acordo com o art. 19, executa e supervisiona as diretrizes estabelecidas, mantém registros nacionais como o RENACH, o RENAVAM e o RENAINF e presta suporte ao CONTRAN. A diferença central é que o CONTRAN estabelece normas, enquanto a SENATRAN atua na execução e na supervisão.",
+        "As câmaras temáticas são órgãos de assessoramento técnico do CONTRAN, previstos no art. 13. Elas elaboram estudos e fornecem subsídios para as decisões do Conselho, mas não substituem o colegiado. Conforme o art. 10, § 6º, o quórum de votação e aprovação do CONTRAN é de maioria absoluta.",
+        "Na elaboração das normas sujeitas à consulta pública do art. 12, § 1º, o prazo mínimo é de 30 dias. Em situação de urgência e relevante interesse público, o presidente do CONTRAN pode editar deliberação ad referendum, isto é, sujeita à aprovação posterior do Conselho. Se não for aprovada em até 120 dias, perde a eficácia, preservados os efeitos já produzidos. Sua reedição é vedada (art. 12, §§ 3º e 4º)."
       ]
     },
     {
-      "title": "3. CETRAN, CONTRANDIFE e JARI",
+      "title": "3. CETRAN, CONTRANDIFE e julgamento de recursos pela JARI",
       "paras": [
-        "Os conselhos estaduais e distrital desempenham atribuições normativas, consultivas e julgadoras dentro de suas competências. O CETRAN articula os órgãos do Sistema no Estado, dirime conflitos de competência e circunscrição municipais e examina recursos previstos no art. 14, V.",
-        "Os membros desses conselhos são nomeados pelos respectivos governadores; exige-se experiência reconhecida em trânsito. O mandato dura dois anos, com possibilidade de recondução (art. 15).",
-        "A JARI é colegiada e funciona junto ao órgão executivo de trânsito ou rodoviário que aplica a penalidade. Tem regimento próprio, suporte administrativo e financeiro desse órgão e julga os recursos contra as penalidades impostas. Pode requisitar informações complementares e comunicar problemas repetidos nas autuações (arts. 16 e 17).",
-        "Em uma multa municipal, não confunda defesa da autuação perante a autoridade competente, recurso à JARI e recurso ao CETRAN. Nos casos julgados pelo conselho conforme art. 14, V, encerra-se a via recursal administrativa. Recursos relativos a órgãos da União possuem disciplina própria no art. 289."
+        "Os Conselhos Estaduais de Trânsito (CETRAN) e o Conselho de Trânsito do Distrito Federal (CONTRANDIFE) exercem funções normativas, consultivas e julgadoras dentro de suas competências. O CETRAN articula os órgãos do Sistema no Estado, resolve conflitos de competência e circunscrição entre Municípios e julga os recursos previstos no art. 14, V.",
+        "Os integrantes desses conselhos são nomeados pelos respectivos governadores e devem possuir experiência reconhecida na área de trânsito. O mandato é de dois anos, sendo permitida a recondução, conforme o art. 15.",
+        "A Junta Administrativa de Recursos de Infrações (JARI) é um órgão colegiado que funciona junto ao órgão executivo de trânsito ou rodoviário responsável pela aplicação da penalidade. Tem regimento próprio e recebe suporte administrativo e financeiro desse órgão. Sua principal função é julgar recursos contra penalidades, podendo solicitar informações complementares e comunicar problemas recorrentes nas autuações (arts. 16 e 17).",
+        "Em uma multa aplicada por órgão municipal, a defesa da autuação é apresentada à autoridade competente. Após a aplicação da penalidade, o recurso é julgado pela JARI e, quando cabível, o recurso seguinte é apreciado pelo CETRAN. Nos casos do art. 14, V, a decisão do Conselho encerra a via recursal administrativa. Penalidades aplicadas por órgãos da União seguem as regras específicas do art. 289."
       ]
     },
     {
-      "title": "4. Órgãos executivos, rodoviários e polícia",
+      "title": "4. Competências dos órgãos executivos, rodoviários e policiais",
       "paras": [
-        "Órgãos executivos rodoviários atuam nas vias sob sua circunscrição: planejam a operação, mantêm sinalização, fiscalizam e exercem as competências listadas no art. 21. A PRF atua nas rodovias e estradas federais, conforme art. 20; não se limita à segurança pública, pois também possui atribuições de trânsito.",
-        "Órgãos executivos estaduais e do DF desempenham atribuições relacionadas à habilitação e aos veículos automotores, nos termos do art. 22. A fiscalização estadual não pode ser compreendida apenas pela antiga divisão entre infrações de documentação e infrações de circulação.",
-        "A Polícia Militar realiza fiscalização quando e conforme convênio, na qualidade de agente do órgão executivo de trânsito ou rodoviário (art. 23, III). A atuação concreta de guardas municipais na fiscalização deve observar atribuições legais, designação e circunscrição; o art. 24 não converte individualmente cada guarda em autoridade de trânsito."
+        "Os órgãos executivos rodoviários atuam nas vias sob sua circunscrição. São responsáveis pelo planejamento da operação, pela sinalização, pela fiscalização e pelas demais atividades previstas no art. 21. A PRF atua nas rodovias e estradas federais e também exerce competências de trânsito estabelecidas no art. 20.",
+        "Os órgãos executivos de trânsito dos Estados e do Distrito Federal desempenham atividades relacionadas à habilitação de condutores e aos veículos automotores, conforme o art. 22. Suas atribuições de fiscalização devem ser estudadas considerando a atual divisão de competências do CTB, e não apenas a antiga distinção entre infrações de documentação e de circulação.",
+        "A Polícia Militar exerce fiscalização de trânsito quando houver convênio e nos limites estabelecidos por ele, atuando como agente do órgão executivo de trânsito ou rodoviário (art. 23, III). A atuação das guardas municipais deve respeitar as atribuições legais, a designação e a circunscrição aplicáveis. O art. 24 não torna automaticamente cada guarda municipal uma autoridade de trânsito."
       ]
     },
     {
-      "title": "5. Competências privativas e concorrentes: atenção à redação de 2023",
+      "title": "5. Competências privativas, concorrentes e delegadas",
       "paras": [
-        "O art. 24-A estabelece fiscalização, autuação, medidas e penalidades concorrentes entre órgãos executivos estaduais, distrital e municipais, ressalvando as listas privativas dos arts. 22, § 2º, e 24, § 4º. Isso rompe com a memorização simplificada de que toda infração de circulação seria exclusivamente municipal.",
-        "Lista estadual/DF: arts. 165-D, 233, 240, 241, 242, 243 e art. 330, § 5º. Memorize os números pela leitura da versão consolidada, especialmente a distinção entre 165 e 165-D.",
-        "Lista municipal: arts. 95, 181, 182, 183, 218, 219, art. 231, V e X, e arts. 245, 246 e 279-A. Exemplo: estacionamento irregular (art. 181) e excesso de velocidade (art. 218) estão nessa lista. Não trate toda hipótese do art. 231 como privativa municipal: somente os incisos indicados.",
-        "As listas privativas podem ser objeto de delegação por convênio (art. 24-A, parágrafo único, e art. 25). A palavra privativa, neste contexto, não equivale a indelegável. Identifique se o caso menciona convênio e sua abrangência."
+        "O art. 24-A estabelece competência concorrente entre os órgãos executivos estaduais, distrital e municipais para fiscalizar, autuar, aplicar medidas administrativas e penalidades. Entretanto, há exceções: as competências privativas previstas no art. 22, § 2º, e no art. 24, § 4º. Com a alteração de 2023, não é correto afirmar que toda infração de circulação é exclusivamente municipal.",
+        "Os dispositivos de fiscalização privativa dos Estados e do Distrito Federal são os arts. 165-D, 233, 240, 241, 242, 243 e o art. 330, § 5º. Observe especialmente a diferença entre os arts. 165 e 165-D, pois são dispositivos distintos.",
+        "A lista de fiscalização privativa municipal compreende os arts. 95, 181, 182, 183, 218, 219, o art. 231, incisos V e X, e os arts. 245, 246 e 279-A. Estacionamento irregular (art. 181) e excesso de velocidade (art. 218) são exemplos de infrações dessa lista. No art. 231, a competência privativa municipal alcança apenas os dois incisos expressamente indicados.",
+        "As competências privativas podem ser delegadas por convênio, conforme o parágrafo único do art. 24-A e o art. 25. Nesse contexto, competência privativa não significa competência indelegável. Para identificar quem pode fiscalizar uma infração, considere também a existência e os limites de eventual convênio."
       ]
     },
     {
-      "title": "6. O Município: integração, limites e exemplos",
+      "title": "6. Competências municipais e integração ao SNT",
       "paras": [
-        "O art. 24 prevê atribuições de planejamento de tráfego, sinalização, educação, estacionamento rotativo, fiscalização e aplicação de penalidades. Seu § 2º condiciona o exercício das competências à integração municipal ao SNT, inclusive por meio direto da prefeitura.",
-        "Nas edificações privadas de uso coletivo, como estacionamento de shopping, a extensão prevista no inciso VI do art. 24 limita-se a infrações relativas a vagas reservadas (art. 24, § 3º). Não transforme essa previsão em autorização irrestrita para fiscalizar todas as infrações de trânsito nesses espaços.",
-        "Quando a infração prevê suspensão específica do direito de dirigir, o órgão municipal competente pode aplicar essa penalidade nos termos do art. 24, XXII. Distinga essa hipótese da suspensão decorrente de pontuação, disciplinada pelo art. 22, § 1º.",
-        "O art. 25 permite delegação de atividades por convênio. Se não houver órgão executivo de trânsito próprio, a prefeitura pode firmá-lo diretamente com integrante do SNT, inclusive em consórcio com outro ente federativo. Isso não dispensa as demais exigências legais de integração e competência."
+        "O art. 24 atribui aos órgãos executivos municipais atividades como planejamento do tráfego, sinalização, educação para o trânsito, estacionamento rotativo, fiscalização e aplicação de penalidades. Para exercer essas competências, o Município deve estar integrado ao SNT, inclusive quando a integração ocorrer diretamente por meio da prefeitura, conforme o § 2º.",
+        "Nas edificações privadas de uso coletivo, como estacionamentos de centros comerciais, a extensão da competência prevista no inciso VI do art. 24 alcança apenas infrações relacionadas ao uso de vagas reservadas (art. 24, § 3º). Essa regra não representa autorização irrestrita para fiscalizar todas as infrações nesses locais.",
+        "Quando uma infração prevê especificamente a suspensão do direito de dirigir, o órgão municipal competente pode aplicar essa penalidade nos termos do art. 24, XXII. Essa hipótese é diferente da suspensão decorrente do acúmulo de pontos, disciplinada pelo art. 22, § 1º.",
+        "O art. 25 permite que atividades sejam delegadas por convênio. Se o Município não tiver órgão executivo de trânsito próprio, a prefeitura pode celebrar convênio diretamente com outro integrante do SNT, inclusive mediante consórcio com outro ente federativo. Permanecem aplicáveis as exigências legais de integração e competência."
       ]
     },
     {
-      "title": "7. Técnica de resolução e erros recorrentes",
+      "title": "7. Aplicação prática das competências de trânsito",
       "paras": [
-        "Leia primeiro o verbo do comando: normatizar, expedir, julgar, fiscalizar, aplicar ou coordenar. Depois identifique a esfera e o artigo. Verifique se existe exceção, delegação ou limite territorial.",
-        "Exemplo: em via municipal, um agente competente identifica estacionamento irregular. A competência municipal é privativa pelo art. 24, § 4º, sem prejuízo de delegação formal. Se o proprietário recorrer da penalidade municipal, o julgamento inicial do recurso compete à JARI vinculada ao órgão, não ao CONTRAN.",
-        "Outro exemplo: diante de irregularidade enquadrada no art. 233, não conclua pela competência municipal com base apenas na localização do veículo. O art. 22, § 2º, reserva essa fiscalização ao órgão estadual/DF, salvo delegação válida. Atenção a enunciados que trocam local da ocorrência por titularidade da competência."
+        "Nas questões de concurso, observe primeiro qual atividade está sendo exercida: regulamentar, expedir documentos, fiscalizar, aplicar penalidades, julgar recursos ou coordenar o Sistema. Em seguida, identifique o órgão competente, sua esfera de atuação e as possíveis exceções, como a delegação por convênio.",
+        "Exemplo: um agente competente constata estacionamento irregular em via municipal. A fiscalização dessa infração é de competência privativa municipal, conforme o art. 24, § 4º, ressalvada a delegação formal. Caso o proprietário recorra da penalidade aplicada pelo Município, o recurso inicial será julgado pela JARI vinculada ao órgão responsável, e não pelo CONTRAN.",
+        "Outro exemplo: uma infração do art. 233 ocorre em via municipal. A localização da ocorrência não torna a fiscalização uma competência municipal. Pelo art. 22, § 2º, a atribuição é privativa do órgão estadual ou distrital, salvo delegação válida. O local da infração e a titularidade da competência são aspectos distintos."
       ]
     }
   ],
@@ -555,14 +580,14 @@ const CHAPTER_RECALL={
       "Não. Cada esfera exige seus próprios pressupostos."
     ],
     [
-      "Quais elementos do enunciado devem ser identificados?",
+      "Quais elementos ajudam a distinguir a infração administrativa do crime?",
       "Procedimento oferecido, recusa, sinais, validade do teste e natureza administrativa ou penal."
     ]
   ],
   "ctb:0": [
     [
-      "Quais quatro perguntas orientam a análise do SNT?",
-      "Quem estabelece a regra, quem executa, qual a circunscrição e quem aprecia o recurso."
+      "Quais aspectos permitem identificar o órgão de trânsito competente?",
+      "Quem estabelece as regras, quem executa as atividades, qual é a circunscrição e quem julga os recursos."
     ],
     [
       "Diferencie CONTRAN, SENATRAN e câmaras temáticas.",
@@ -585,7 +610,7 @@ const CHAPTER_RECALL={
       "A extensão prevista no art. 24, § 3º, restringe-se a infrações de uso de vagas reservadas."
     ],
     [
-      "Art. 233 em via municipal: competência necessariamente municipal?",
+      "A fiscalização do art. 233 é municipal apenas porque a infração ocorreu em via municipal?",
       "Não. Atribuição reservada ao órgão estadual/DF, ressalvada delegação válida."
     ]
   ]
