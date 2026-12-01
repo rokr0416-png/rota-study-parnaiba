@@ -3628,3 +3628,1021 @@ for(const item of [
     "source": "CTB, art. 308, § 1º."
   }
 ]){const q=qa('ctb',"Crimes de trânsito: disposições gerais e crimes em espécie",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:21";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V25 — complementos do Anexo II, página 28; CTB consolidado consultado em 01/12/2026. */
+LESSONS["ctb:9"]={
+  "id": "ctb:9",
+  "title": "Fundamentos do CTB, cidadania e educação para o trânsito",
+  "subtitle": "CTB, arts. 1º a 4º e 72 a 79 · direito ao trânsito seguro e prevenção",
+  "minutes": 50,
+  "updated": "01/12/2026",
+  "objective": "Compreender a abrangência do CTB, a responsabilidade dos órgãos de trânsito e os instrumentos de participação cidadã e educação previstos na legislação.",
+  "chapters": [
+    {
+      "title": "1. Abrangência e conceito de trânsito",
+      "paras": [
+        "O Código de Trânsito Brasileiro disciplina a utilização das vias terrestres abertas à circulação no território nacional. Sua aplicação não se restringe à condução de automóveis: alcança também o deslocamento de pedestres, a circulação de animais e as operações realizadas com veículos parados ou estacionados. O conceito do art. 1º, § 1º, inclui circulação, parada, estacionamento, carga e descarga.",
+        "O art. 3º estende as disposições do Código aos veículos em geral, aos proprietários e condutores de veículos nacionais ou estrangeiros e às demais pessoas nele mencionadas. Assim, a origem estrangeira de um veículo não o coloca fora das normas brasileiras enquanto estiver em circulação no país.",
+        "O art. 4º remete ao Anexo I para a definição dos termos utilizados no Código. Essa referência evita que expressões semelhantes sejam interpretadas apenas pelo uso cotidiano. Parada e estacionamento, por exemplo, possuem significados jurídicos distintos, relevantes para o enquadramento de infrações."
+      ]
+    },
+    {
+      "title": "2. Vias terrestres e limites de competência",
+      "paras": [
+        "As ruas, avenidas, caminhos, passagens, estradas e rodovias são exemplos de vias terrestres abrangidas pelo art. 2º. A regulamentação de seu uso compete ao órgão responsável pela respectiva circunscrição, considerando as condições locais e especiais. O simples fato de uma rodovia atravessar um Município não torna todas as atribuições relativas a ela municipais.",
+        "O parágrafo único do art. 2º inclui praias abertas à circulação pública, vias internas de condomínios constituídos por unidades autônomas e estacionamentos ou vias de estabelecimentos privados de uso coletivo. A natureza privada da propriedade não basta para excluir o CTB quando a situação se enquadra nessas hipóteses.",
+        "É necessário separar a abrangência da lei da competência para fiscalizar. Embora o CTB alcance um estacionamento privado de uso coletivo, o art. 24, § 3º, limita a atuação municipal prevista no inciso VI quanto às infrações em vagas reservadas. A aplicação do Código ao local não significa autorização irrestrita de qualquer agente."
+      ]
+    },
+    {
+      "title": "3. Trânsito seguro e responsabilidade dos órgãos públicos",
+      "paras": [
+        "O trânsito seguro constitui um direito de todas as pessoas. Os integrantes do Sistema Nacional de Trânsito têm o dever de adotar providências para assegurá-lo, dentro de suas atribuições. Essa orientação do art. 1º, § 2º, abrange tanto a prevenção de sinistros quanto a manutenção da infraestrutura e a organização do fluxo.",
+        "O § 3º prevê responsabilidade objetiva dos órgãos e entidades do SNT, dentro de suas competências, por danos resultantes de ações, omissões ou erros na execução e manutenção dos serviços, projetos e programas ligados ao trânsito seguro. Responsabilidade objetiva significa que a demonstração de culpa do agente não é requisito desse regime. Ainda é necessário analisar o dano, o nexo causal e as circunstâncias que possam afastar a responsabilidade.",
+        "Exemplo: uma falha comprovada na manutenção de sinalização causa dano a um usuário. A análise deve identificar o órgão responsável, o prejuízo e a relação entre a falha e o dano. O § 5º estabelece como prioridade a defesa da vida, abrangendo saúde e meio ambiente; melhorar a fluidez não justifica sacrificar a segurança."
+      ]
+    },
+    {
+      "title": "4. Participação do cidadão e dever de resposta",
+      "paras": [
+        "Os arts. 72 e 73 reconhecem a participação dos cidadãos e entidades civis na organização do trânsito. É possível solicitar por escrito sinalização, fiscalização ou equipamentos de segurança, além de sugerir mudanças em normas e outros assuntos abrangidos pelo Código.",
+        "O órgão deve analisar a solicitação e responder por escrito, explicando se é possível atendê-la e justificando a decisão. Quando pertinente, deve informar quando a providência será realizada. O direito de pedir e receber resposta não implica direito automático à instalação de qualquer equipamento escolhido pelo solicitante.",
+        "Um grupo de moradores pode, por exemplo, pedir fiscalização perto de uma escola. O órgão responsável deve avaliar a demanda considerando as condições da via e os critérios técnicos. As campanhas também devem esclarecer as atribuições dos integrantes do SNT e os procedimentos para apresentar essas solicitações."
+      ]
+    },
+    {
+      "title": "5. Educação, campanhas e prevenção de sinistros",
+      "paras": [
+        "A educação para o trânsito é direito de todos e dever prioritário dos integrantes do SNT, segundo o art. 74. Cada órgão ou entidade deve possuir coordenação educacional. Os órgãos executivos de trânsito devem promover Escolas Públicas de Trânsito em sua estrutura ou por convênio, conforme padrões do CONTRAN.",
+        "O CONTRAN define anualmente temas e calendários de campanhas nacionais. Os órgãos do SNT também promovem campanhas adequadas às condições locais. O art. 75 estabelece caráter permanente dessas ações e prevê divulgação gratuita pelos serviços públicos de radiodifusão indicados no dispositivo. Períodos de férias, feriados prolongados e a Semana Nacional de Trânsito merecem atenção especial, sem limitar as atividades ao calendário anual.",
+        "O art. 76 prevê cooperação entre os sistemas de trânsito e educação desde a pré-escola até o ensino superior. A formação inclui currículo interdisciplinar, capacitação de professores, levantamento de dados e planos de redução de sinistros. O Ministério da Saúde, mediante proposta do CONTRAN, coordena campanhas nacionais de primeiros socorros, com ações permanentes pelo SUS (art. 77). A publicidade comercial de produtos automobilísticos, nas hipóteses legais, deve incluir mensagem educativa (arts. 77-A a 77-E). Os arts. 78 e 79 tratam de programas interministeriais e convênios com órgãos educacionais."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais interesses integram a prioridade de defesa da vida?",
+    "Em que documento estão as definições do CTB?",
+    "Cada integrante do SNT deve possuir qual estrutura educacional?",
+    "Como os órgãos executivos promovem Escolas Públicas de Trânsito?",
+    "Quem promove a campanha nacional sobre primeiros socorros?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Código de Trânsito Brasileiro consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:9"]=[
+  [
+    "O trânsito se limita à circulação de veículos?",
+    "Não. O art. 1º inclui pessoas, veículos e animais, além de parada, estacionamento, carga e descarga."
+  ],
+  [
+    "Estacionamento privado de uso coletivo está abrangido pelo CTB?",
+    "Sim, art. 2º, parágrafo único; a competência de fiscalização possui limites próprios."
+  ],
+  [
+    "Qual é o regime de responsabilidade do art. 1º, § 3º?",
+    "Responsabilidade objetiva dos integrantes do SNT no âmbito de suas competências."
+  ],
+  [
+    "O órgão deve atender automaticamente uma solicitação do cidadão?",
+    "Não. Deve analisar e responder por escrito, justificando e informando quando pertinente."
+  ],
+  [
+    "Quem define temas e cronogramas das campanhas nacionais?",
+    "CONTRAN, anualmente; campanhas têm caráter permanente."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:9"]=[
+  "A saúde e o meio ambiente, conforme art. 1º, § 5º.",
+  "No Anexo I, conforme art. 4º.",
+  "Coordenação educacional.",
+  "Na própria estrutura ou por convênio, conforme padrões do CONTRAN.",
+  "Ministério da Saúde, mediante proposta do CONTRAN, com ações permanentes pelo SUS."
+];
+LAW_NOTES["ctb:9"]=[
+  {
+    "id": "ctb-9-note-0",
+    "chapter": 0,
+    "article": "CTB · Arts. 1º, 3º e 4º",
+    "title": "Abrangência",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "O Código abrange os diversos usuários e atividades, e suas definições constam do Anexo I.",
+    "trap": "Não limitar trânsito à circulação de veículos."
+  },
+  {
+    "id": "ctb-9-note-1",
+    "chapter": 1,
+    "article": "CTB · Art. 2º",
+    "title": "Vias terrestres",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Áreas privadas de uso coletivo e vias internas de condomínios previstos na lei também são abrangidas.",
+    "trap": "Abrangência não equivale à competência irrestrita."
+  },
+  {
+    "id": "ctb-9-note-2",
+    "chapter": 2,
+    "article": "CTB · Art. 1º, §§ 2º, 3º e 5º",
+    "title": "Segurança e responsabilidade",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Direito universal, dever dos órgãos e responsabilidade objetiva dentro de suas atribuições.",
+    "trap": "Responsabilidade objetiva não dispensa análise de dano e nexo."
+  },
+  {
+    "id": "ctb-9-note-3",
+    "chapter": 3,
+    "article": "CTB · Arts. 72 e 73",
+    "title": "Cidadania",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Solicitação escrita e resposta fundamentada são instrumentos de participação.",
+    "trap": "Não há garantia automática de atendimento."
+  },
+  {
+    "id": "ctb-9-note-4",
+    "chapter": 4,
+    "article": "CTB · Arts. 74 a 79",
+    "title": "Educação",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Coordenação educacional obrigatória, campanhas permanentes e cooperação institucional.",
+    "trap": "Não confundir campanha nacional com atividade exclusiva do CONTRAN."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Com base nos arts. 1º a 4º do CTB, analise: I. O trânsito inclui operações de carga e descarga. II. O direito ao trânsito seguro é assegurado a todos. III. O conceito de trânsito exclui animais conduzidos em grupos. Está correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é verdadeira.",
+      "Correta. I e II correspondem ao art. 1º, §§ 1º e 2º; III é falsa.",
+      "III contraria o conceito legal e I é verdadeira.",
+      "III é falsa e II é verdadeira.",
+      "O conceito inclui animais."
+    ],
+    "source": "CTB, art. 1º, §§ 1º e 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 2º, parágrafo único, qual local é considerado via terrestre para efeitos do CTB?",
+    "options": [
+      "Somente rodovia federal pavimentada.",
+      "Qualquer residência privada sem acesso à circulação.",
+      "Apenas avenidas sob administração municipal.",
+      "Estacionamento de estabelecimento privado de uso coletivo.",
+      "Qualquer área rural isolada, independentemente de sua destinação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O alcance é mais amplo.",
+      "Residência isolada não está nessa previsão.",
+      "Não se limita a avenidas municipais.",
+      "Correta. Está expressamente abrangido.",
+      "A localização rural, isoladamente, não define a aplicação."
+    ],
+    "source": "CTB, art. 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "O regime de responsabilidade dos órgãos e entidades do SNT, previsto no art. 1º, § 3º, é:",
+    "options": [
+      "Objetivo, por danos decorrentes de ação, omissão ou erro nos serviços e programas de trânsito seguro, dentro da competência respectiva.",
+      "Subjetivo, exigindo dolo do dirigente.",
+      "Limitado a prejuízos causados por infrações penais.",
+      "Inexistente em caso de omissão.",
+      "Exclusivamente atribuído ao CONTRAN."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Corresponde ao regime expresso.",
+      "A norma estabelece responsabilidade objetiva.",
+      "Não há essa limitação.",
+      "Omissão está incluída.",
+      "A responsabilidade alcança integrantes do SNT dentro de sua competência."
+    ],
+    "source": "CTB, art. 1º, § 3º."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da educação para o trânsito, assinale a alternativa compatível com o art. 74.",
+    "options": [
+      "É atividade facultativa dos órgãos.",
+      "Compete exclusivamente aos Municípios.",
+      "Exige coordenação educacional em cada integrante do SNT.",
+      "Substitui todas as atividades de fiscalização.",
+      "Apenas órgãos federais podem promover escolas de trânsito."
+    ],
+    "correct": 2,
+    "explanations": [
+      "É dever prioritário.",
+      "O dever abrange o SNT.",
+      "Correta. § 1º.",
+      "As atividades coexistem.",
+      "Órgãos executivos devem promovê-las na estrutura ou mediante convênio."
+    ],
+    "source": "CTB, art. 74."
+  },
+  {
+    "mode": "lei",
+    "q": "Em relação às campanhas nacionais de trânsito, é correto afirmar que:",
+    "options": [
+      "O CETRAN fixa o calendário nacional.",
+      "As campanhas são temporárias e restritas à Semana Nacional de Trânsito.",
+      "Órgãos locais não podem desenvolver outras campanhas.",
+      "A divulgação gratuita por serviços públicos é proibida.",
+      "O CONTRAN estabelece anualmente temas e cronogramas, e as campanhas têm caráter permanente."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A competência é do CONTRAN.",
+      "O caráter é permanente.",
+      "O § 1º prevê campanhas locais.",
+      "O § 2º prevê divulgação gratuita nos serviços indicados.",
+      "Correta. Caput e §§ 1º e 2º."
+    ],
+    "source": "CTB, art. 75."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma entidade de moradores solicita por escrito sinalização em via próxima a uma escola. O órgão competente sustenta que pode ignorar o pedido porque a decisão técnica lhe pertence. Qual análise é adequada?",
+    "options": [
+      "O órgão deve instalar imediatamente qualquer sinal solicitado.",
+      "A entidade não pode formular solicitações.",
+      "O órgão deve analisar e responder por escrito, justificando a possibilidade de atendimento.",
+      "Só cabe pedido perante o Poder Judiciário.",
+      "O órgão deve responder apenas oralmente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O direito à solicitação não garante instalação automática.",
+      "Art. 72 inclui entidades civis.",
+      "Correta. Art. 73 estabelece análise e resposta escrita.",
+      "A lei permite solicitação administrativa.",
+      "A resposta deve ser escrita."
+    ],
+    "source": "CTB, arts. 72 e 73."
+  },
+  {
+    "mode": "caso",
+    "q": "Um veículo estrangeiro encontra-se em circulação regular em território brasileiro. Seu condutor afirma que o CTB só se aplica a veículos registrados no Brasil. A alegação é:",
+    "options": [
+      "Incorreta, pois o art. 3º também alcança veículos e condutores estrangeiros.",
+      "Correta, independentemente de acordo internacional.",
+      "Correta se o veículo for particular.",
+      "Correta nas vias municipais.",
+      "Incorreta somente quando houver sinistro com vítima."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. O art. 3º contempla veículos nacionais e estrangeiros.",
+      "A origem não exclui a legislação brasileira.",
+      "A categoria não cria exceção geral.",
+      "A regra não se limita a vias federais.",
+      "Não é necessário sinistro."
+    ],
+    "source": "CTB, art. 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em campanha educativa, um órgão executivo municipal pretende promover escola pública de trânsito em cooperação com outra entidade. Alega-se que a escola deve funcionar exclusivamente dentro de sua sede. O CTB:",
+    "options": [
+      "Proíbe escolas de trânsito municipais.",
+      "Admite funcionamento mediante convênio, nos padrões do CONTRAN.",
+      "Exige autorização da JARI.",
+      "Determina que toda escola pertença ao Ministério da Saúde.",
+      "Dispensa a observância dos padrões nacionais."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O art. 74, § 2º, exige promoção pelos órgãos executivos.",
+      "Correta. A lei admite estrutura própria ou convênio.",
+      "A JARI não possui essa atribuição.",
+      "Não é a previsão do artigo.",
+      "Devem ser observados os padrões do CONTRAN."
+    ],
+    "source": "CTB, art. 74, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "O projeto de uma via prioriza fluidez, mas elimina medida indispensável à segurança dos pedestres. A justificativa é que a velocidade do fluxo tem prioridade absoluta sobre a proteção da vida. Qual conclusão é compatível com o art. 1º?",
+    "options": [
+      "A fluidez prevalece sempre.",
+      "A prioridade depende unicamente da arrecadação.",
+      "A segurança é dever apenas do motorista.",
+      "A defesa da vida, incluindo saúde e meio ambiente, deve receber prioridade.",
+      "A segurança só é exigível em rodovias."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O § 5º estabelece outra prioridade.",
+      "Arrecadação não é o critério.",
+      "O § 2º impõe dever aos integrantes do SNT.",
+      "Correta. Art. 1º, § 5º.",
+      "O direito é geral."
+    ],
+    "source": "CTB, art. 1º, §§ 2º e 5º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma cidade organiza ações educativas apenas durante uma semana anual e afirma que a lei proíbe campanhas locais em outros períodos. Qual avaliação é correta?",
+    "options": [
+      "A lei limita campanhas à semana nacional.",
+      "O calendário nacional é elaborado pela JARI.",
+      "Educação deve ocorrer apenas na formação de condutores.",
+      "Campanhas locais dependem de infração prévia dos participantes.",
+      "As campanhas são permanentes e podem incluir ações adaptadas às peculiaridades locais."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O art. 75 prevê permanência.",
+      "A competência nacional é do CONTRAN.",
+      "A educação é direito de todos.",
+      "Não existe tal condição.",
+      "Correta. §§ 1º e 2º."
+    ],
+    "source": "CTB, arts. 74 e 75."
+  }
+]){const q=qa('ctb',"Fundamentos do CTB, cidadania e educação para o trânsito",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:9";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["ctb:13"]={
+  "id": "ctb:13",
+  "title": "Pedestres, ciclistas e proteção dos usuários vulneráveis",
+  "subtitle": "CTB, arts. 29, 58, 59 e 68 a 71 · circulação, travessia e preferência",
+  "minutes": 50,
+  "updated": "01/12/2026",
+  "objective": "Identificar as regras de circulação e travessia dos pedestres, compreender as condições de circulação de bicicletas e aplicar os deveres de proteção dos usuários vulneráveis.",
+  "chapters": [
+    {
+      "title": "1. Circulação de pedestres nas vias urbanas e rurais",
+      "paras": [
+        "O art. 68 assegura aos pedestres o uso dos passeios e passagens apropriadas nas cidades e dos acostamentos nas vias rurais. A autoridade competente pode permitir outro uso de parte da calçada, desde que não prejudique o deslocamento dos pedestres. A proteção do espaço de circulação é uma condição de acessibilidade e segurança.",
+        "Se a calçada urbana não existir ou não puder ser utilizada, o pedestre pode circular pelo bordo da pista, em fila única e com prioridade sobre veículos, ressalvadas proibições e situações inseguras. O § 2º não determina expressamente que o deslocamento urbano nessa hipótese seja contrário ao fluxo de veículos.",
+        "Nas vias rurais sem acostamento utilizável, a regra do § 3º também prevê circulação pelo bordo da pista, em fila única, porém em sentido contrário ao deslocamento dos veículos. Quando uma obra bloquear a calçada, o órgão responsável deve assegurar sinalização e proteção para a circulação de pedestres, conforme § 6º."
+      ]
+    },
+    {
+      "title": "2. Travessia e prioridade de passagem",
+      "paras": [
+        "Ao atravessar a pista, o pedestre precisa considerar visibilidade, distância e velocidade dos veículos. Se houver faixa ou passagem destinada a pedestres a até 50 metros, deve utilizá-la (art. 69). Na ausência de faixa ou passagem, a travessia deve ocorrer perpendicularmente ao eixo da via, respeitadas as condições de segurança.",
+        "Nos locais sinalizados, o pedestre deve obedecer ao foco semafórico próprio. Onde houver controle por semáforo ou agente, mas não houver foco de pedestres, deve aguardar a interrupção do fluxo de veículos. Próximo a cruzamentos sem faixa, a travessia deve ocorrer na continuação da calçada, sem iniciar o percurso quando houver risco de obstrução.",
+        "Os pedestres que atravessam na faixa têm prioridade, observadas as regras do controle semafórico. Se o semáforo liberar veículos enquanto um pedestre ainda termina a travessia, ele mantém a preferência (art. 70, parágrafo único). O órgão com circunscrição deve conservar faixas e passagens em condições adequadas de visibilidade, higiene, segurança e sinalização (art. 71)."
+      ]
+    },
+    {
+      "title": "3. Regras de circulação das bicicletas",
+      "paras": [
+        "O art. 58 estabelece, nas vias urbanas e rurais de pista dupla, o uso dos bordos da pista quando não houver ciclovia, ciclofaixa ou acostamento, ou quando esses espaços não forem utilizáveis. Nessa hipótese, o ciclista segue o sentido regulamentado para a via e possui preferência sobre veículos automotores.",
+        "A circulação de bicicletas no sentido contrário ao fluxo pode ser autorizada pela autoridade competente quando o trecho possuir ciclofaixa. A circulação sobre passeios, por sua vez, depende de autorização e sinalização adequada (art. 59). Essas condições não permitem que o ciclista escolha livremente a contramão ou a calçada.",
+        "O ciclista desmontado, empurrando a bicicleta, é equiparado ao pedestre em direitos e deveres (art. 68, § 1º). Por isso, uma pessoa conduzindo a bicicleta a pé em uma travessia está submetida à condição jurídica de pedestre, diferentemente de quem permanece montado e pedalando."
+      ]
+    },
+    {
+      "title": "4. Deveres dos motoristas e infrações de proteção",
+      "paras": [
+        "A regra do art. 29, § 2º, distribui o dever de proteção conforme a vulnerabilidade dos usuários: os veículos de maior porte devem proteger os menores, os motorizados devem proteger os não motorizados e todos devem proteger os pedestres. Essa prioridade não elimina o dever de atenção dos demais usuários.",
+        "Ao passar ou ultrapassar uma bicicleta, o motorista deve manter distância lateral de pelo menos 1,50 m. A falta dessa distância configura infração média do art. 201. Deixar de reduzir a velocidade de modo compatível com a segurança ao ultrapassar ciclista constitui infração gravíssima, conforme art. 220, XIII. São condutas diferentes: distância e velocidade precisam ser avaliadas separadamente.",
+        "Exemplo: uma faixa estreita impede ultrapassagem com distância lateral segura. A simples redução de velocidade não substitui o espaço mínimo previsto na lei. O condutor deve aguardar uma oportunidade segura, em vez de realizar uma manobra que coloque o ciclista em risco. A fiscalização deve observar a conduta efetivamente constatada e o dispositivo aplicável."
+      ]
+    }
+  ],
+  "recall": [
+    "O art. 68, § 2º, exige sentido contrário na pista urbana?",
+    "Pedestre ainda na travessia perde preferência quando abre o sinal dos veículos?",
+    "Quando bicicleta pode circular em passeio?",
+    "Quais naturezas dos arts. 201 e 220, XIII?",
+    "Quem deve proteger usuários mais vulneráveis?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Código de Trânsito Brasileiro consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:13"]=[
+  [
+    "Como circula o pedestre em via rural sem acostamento utilizável?",
+    "Pelo bordo, em fila única, no sentido contrário ao fluxo, ressalvados proibição e risco."
+  ],
+  [
+    "Qual a distância que torna obrigatório o uso de faixa ou passagem existente?",
+    "Até 50 metros do pedestre, conforme art. 69."
+  ],
+  [
+    "Quando o ciclista é equiparado ao pedestre?",
+    "Quando desmontado e empurrando a bicicleta."
+  ],
+  [
+    "Qual a distância lateral mínima ao passar ou ultrapassar bicicleta?",
+    "1,50 m, art. 201."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:13"]=[
+  "Não expressamente. A exigência de sentido contrário está na regra rural do § 3º.",
+  "Não, conforme art. 70, parágrafo único.",
+  "Com autorização e sinalização do órgão competente.",
+  "Média (distância) e gravíssima (redução de velocidade ao ultrapassar ciclista).",
+  "Maiores em relação aos menores, motorizados em relação aos não motorizados e todos em relação aos pedestres."
+];
+LAW_NOTES["ctb:13"]=[
+  {
+    "id": "ctb-13-note-0",
+    "chapter": 0,
+    "article": "CTB · Art. 68",
+    "title": "Circulação de pedestres",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Regras urbanas e rurais distinguem a circulação sem infraestrutura utilizável.",
+    "trap": "O sentido contrário é explicitado para as vias rurais."
+  },
+  {
+    "id": "ctb-13-note-1",
+    "chapter": 1,
+    "article": "CTB · Arts. 69 a 71",
+    "title": "Travessia",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Usar passagem existente a até 50 m e respeitar a prioridade na conclusão da travessia.",
+    "trap": "O verde dos veículos não retira a preferência de quem ainda atravessa."
+  },
+  {
+    "id": "ctb-13-note-2",
+    "chapter": 2,
+    "article": "CTB · Arts. 58, 59 e 68, § 1º",
+    "title": "Bicicletas",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Circulação no bordo nas hipóteses legais; passeio condicionado; ciclista desmontado equiparado ao pedestre.",
+    "trap": "Contramão exige autorização e ciclofaixa."
+  },
+  {
+    "id": "ctb-13-note-3",
+    "chapter": 3,
+    "article": "CTB · Arts. 29, § 2º, 201 e 220, XIII",
+    "title": "Proteção",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Distância lateral e redução de velocidade são deveres distintos.",
+    "trap": "Não confundir média com gravíssima."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 68 do CTB, assinale a alternativa correta.",
+    "options": [
+      "O ciclista desmontado tem menos direitos que o pedestre.",
+      "Na ausência de passeio, pedestre urbano deve obrigatoriamente andar no centro da pista.",
+      "Em via rural sem acostamento utilizável, a circulação ocorre pelo bordo, em fila única e em sentido contrário ao fluxo, ressalvadas as exceções legais.",
+      "É proibido o uso de qualquer parte da calçada para outros fins.",
+      "A obstrução da calçada elimina o dever de proteção do órgão competente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O § 1º estabelece equiparação.",
+      "O § 2º determina bordo da pista.",
+      "Correta. § 3º.",
+      "Pode haver autorização sem prejudicar o fluxo.",
+      "O § 6º exige proteção e sinalização."
+    ],
+    "source": "CTB, art. 68."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 69 exige que o pedestre utilize faixa ou passagem existente quando estiver a uma distância de até:",
+    "options": [
+      "50 metros.",
+      "10 metros.",
+      "20 metros.",
+      "100 metros.",
+      "200 metros."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. É o limite expresso.",
+      "Não é o limite legal.",
+      "Não corresponde ao art. 69.",
+      "Excede o limite indicado.",
+      "Excede o limite indicado."
+    ],
+    "source": "CTB, art. 69."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a circulação de bicicletas, analise: I. O art. 58 admite o bordo da pista nas condições previstas. II. A contramão pode ser autorizada se o trecho possuir ciclofaixa. III. A circulação em passeio é livre, dispensando sinalização. Está correto:",
+    "options": [
+      "III, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I, II e III."
+    ],
+    "correct": 3,
+    "explanations": [
+      "III contraria o art. 59.",
+      "III é falsa; II é verdadeira.",
+      "III é falsa; I é verdadeira.",
+      "Correta. I e II refletem o art. 58; III é falsa.",
+      "A circulação em passeio exige autorização e sinalização."
+    ],
+    "source": "CTB, arts. 58 e 59."
+  },
+  {
+    "mode": "lei",
+    "q": "Deixar de manter a distância lateral de 1,50 m ao passar ou ultrapassar bicicleta é infração de natureza:",
+    "options": [
+      "Grave.",
+      "Média.",
+      "Gravíssima.",
+      "Leve.",
+      "Não prevista no CTB."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não é a classificação do art. 201.",
+      "Correta. Art. 201.",
+      "Gravíssima é a hipótese distinta do art. 220, XIII.",
+      "A lei classifica como média.",
+      "Existe dispositivo específico."
+    ],
+    "source": "CTB, art. 201."
+  },
+  {
+    "mode": "lei",
+    "q": "O dever de proteção previsto no art. 29, § 2º, estabelece que:",
+    "options": [
+      "Pedestres são responsáveis pela segurança de todos os veículos.",
+      "Veículos menores devem proteger os maiores.",
+      "A obrigação alcança exclusivamente veículos automotores.",
+      "Ciclistas não estão abrangidos pela proteção.",
+      "Veículos maiores protegem menores, motorizados protegem não motorizados e todos protegem pedestres."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Inverte a regra de proteção.",
+      "Inverte a relação legal.",
+      "O dispositivo também protege pedestres e não motorizados.",
+      "Ciclistas são usuários protegidos.",
+      "Correta. Resume as relações previstas."
+    ],
+    "source": "CTB, art. 29, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa atravessa na faixa, obedecendo à sinalização. Antes que termine o percurso, o semáforo libera os veículos. O motorista deve:",
+    "options": [
+      "Aguardar a conclusão da travessia, pois o pedestre mantém preferência.",
+      "Avançar imediatamente porque o sinal está verde.",
+      "Buzinar e avançar lentamente sobre a faixa.",
+      "Exigir que o pedestre retorne à calçada inicial.",
+      "Considerar a preferência extinta automaticamente."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 70, parágrafo único.",
+      "O verde não retira a preferência da travessia em curso.",
+      "Não pode colocar o pedestre em risco.",
+      "A lei protege a conclusão da travessia.",
+      "A mudança do sinal não extingue essa preferência."
+    ],
+    "source": "CTB, art. 70."
+  },
+  {
+    "mode": "caso",
+    "q": "Um ciclista desmonta e empurra a bicicleta pela faixa de pedestres. Um agente afirma que ele continua sujeito exclusivamente às regras de circulação de bicicleta montada. Qual análise?",
+    "options": [
+      "Correta, porque a bicicleta não deixou de existir.",
+      "Correta apenas em faixa urbana.",
+      "Incorreta, pois o ciclista desmontado que empurra a bicicleta é equiparado ao pedestre.",
+      "Incorreta somente quando houver autorização individual.",
+      "Correta se a bicicleta tiver marcha."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A condição jurídica muda pela regra expressa.",
+      "A equiparação não depende disso.",
+      "Correta. Art. 68, § 1º.",
+      "Não exige autorização individual.",
+      "O equipamento não altera a regra."
+    ],
+    "source": "CTB, art. 68, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em via urbana sem ciclovia ou acostamento utilizável, um ciclista decide circular na contramão sem ciclofaixa, alegando ter preferência sobre automotores. Qual conclusão?",
+    "options": [
+      "A preferência autoriza qualquer sentido.",
+      "Deve observar o sentido regulamentado; contrafluxo depende da autorização e ciclofaixa previstas na lei.",
+      "A circulação de bicicleta em via urbana é sempre proibida.",
+      "É obrigado a circular na calçada.",
+      "Pode circular no centro da via sem considerar as condições."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Preferência não dispensa regras de sentido.",
+      "Correta. Art. 58 e parágrafo único.",
+      "A lei prevê circulação pelo bordo nas condições indicadas.",
+      "Passeio exige autorização e sinalização.",
+      "O caput disciplina o local de circulação."
+    ],
+    "source": "CTB, arts. 58 e 59."
+  },
+  {
+    "mode": "caso",
+    "q": "Motorista ultrapassa ciclista mantendo 1,60 m de distância lateral, mas não reduz a velocidade de forma compatível com a segurança. Considerando apenas essa falta de redução, o enquadramento é:",
+    "options": [
+      "Art. 201, infração média, mesmo com distância adequada.",
+      "Art. 169, exclusivamente, sem hipótese específica.",
+      "Não há infração, pois a distância foi respeitada.",
+      "Art. 220, XIII, infração gravíssima.",
+      "Infração leve por excesso de velocidade."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O art. 201 trata da distância, respeitada no caso.",
+      "Há dispositivo específico.",
+      "Os deveres são independentes.",
+      "Correta. Art. 220, XIII.",
+      "A natureza prevista é gravíssima."
+    ],
+    "source": "CTB, arts. 201 e 220, XIII."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma obra bloqueia completamente a passagem de pedestres em rua urbana. O órgão com circunscrição afirma que não precisa providenciar proteção, pois a calçada está temporariamente indisponível. Qual solução é prevista?",
+    "options": [
+      "O pedestre perde seu direito de circulação.",
+      "Somente a JARI pode decidir o caso.",
+      "A obra dispensa qualquer providência.",
+      "O pedestre deve caminhar pelo centro da pista.",
+      "O órgão deve assegurar sinalização e proteção para circulação de pedestres."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A indisponibilidade não afasta o direito.",
+      "A JARI não desempenha essa função.",
+      "O § 6º determina proteção.",
+      "Não é a orientação legal.",
+      "Correta. Art. 68, § 6º."
+    ],
+    "source": "CTB, art. 68, § 6º."
+  }
+]){const q=qa('ctb',"Pedestres, ciclistas e proteção dos usuários vulneráveis",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:13";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["ctb:16"]={
+  "id": "ctb:16",
+  "title": "Classificação, segurança e identificação dos veículos",
+  "subtitle": "CTB, arts. 96 a 117 · espécies, categorias, equipamentos e identificação",
+  "minutes": 55,
+  "updated": "01/12/2026",
+  "objective": "Distinguir os critérios legais de classificação dos veículos, identificar os principais requisitos de segurança e compreender as regras de identificação interna e externa.",
+  "chapters": [
+    {
+      "title": "1. Classificação quanto à tração, espécie e categoria",
+      "paras": [
+        "O art. 96 organiza os veículos segundo três critérios independentes. Quanto à tração, distingue automotores, veículos de propulsão humana, de tração animal e reboques ou semirreboques. Quanto à espécie, considera sua finalidade ou configuração: passageiros, carga, misto, competição, tração, especial e coleção.",
+        "A categoria do veículo indica sua destinação jurídica: oficial, representação diplomática ou consular e organismos internacionais acreditados, particular, aluguel ou aprendizagem. Essa classificação é diferente das categorias A a E de habilitação do condutor.",
+        "Um automóvel particular pode ser classificado simultaneamente como automotor quanto à tração, de passageiros quanto à espécie e particular quanto à categoria. O art. 96 admite determinados tipos em mais de uma espécie, conforme sua configuração. A Lei nº 14.599/2023 atualizou a classificação e revogou a alínea relativa à tração elétrica como grupo independente."
+      ]
+    },
+    {
+      "title": "2. Características, peso, dimensões e transporte de carga",
+      "paras": [
+        "O CONTRAN estabelece as especificações e requisitos essenciais para registro, licenciamento e circulação (art. 97). Alterar características de fábrica exige prévia autorização da autoridade competente (art. 98). A modificação deve ser regularizada conforme sua natureza e as exigências técnicas aplicáveis.",
+        "Os arts. 99 e 100 limitam peso e dimensões, inclusive lotação, peso por eixo e capacidade de tração. A verificação de excesso de peso pode ocorrer por pesagem ou documento fiscal, conforme regulamentação. Na pesagem, a autuação considera os limites acrescidos das tolerâncias regulamentares; não cabe inventar percentuais sem consultar a norma específica.",
+        "O art. 101 permite autorização especial de trânsito para veículos de carga ou combinações fora dos limites de peso e dimensões do CONTRAN, observadas condições de segurança, percurso e prazo. A autorização não elimina responsabilidade por danos à via ou a terceiros. O art. 102 exige proteção adequada para evitar derramamento da carga."
+      ]
+    },
+    {
+      "title": "3. Segurança veicular, inspeções e alterações",
+      "paras": [
+        "O veículo deve atender aos requisitos de segurança do CTB e das normas complementares para circular (art. 103). Fabricantes e demais agentes indicados no dispositivo devem emitir certificado de segurança indispensável ao cadastro no RENAVAM, segundo as condições estabelecidas pelo CONTRAN.",
+        "O art. 104 trata da inspeção dos itens de segurança e de emissão de gases e ruídos. A regulamentação de segurança compete ao CONTRAN, enquanto a de emissões e ruídos compete ao CONAMA. O § 5º prevê retenção para veículos reprovados. O dispositivo prevê isenção inicial de três anos para veículos novos particulares com até sete passageiros e de dois anos para demais veículos novos, desde que atendidas as condições legais; a implementação concreta das inspeções depende da regulamentação.",
+        "Em veículo artesanal ou modificado, o art. 106 exige certificado de segurança expedido por instituição técnica credenciada, nos casos previstos. A simples autorização para modificar não substitui o certificado exigível nem a atualização do registro. O art. 113 estabelece responsabilidade civil e criminal dos fabricantes e demais agentes indicados por danos decorrentes de falhas de projeto ou qualidade."
+      ]
+    },
+    {
+      "title": "4. Equipamentos obrigatórios e condições de circulação",
+      "paras": [
+        "O art. 105 relaciona equipamentos obrigatórios, sujeitos às especificações do CONTRAN. Entre eles estão cintos de segurança, encostos de cabeça, dispositivos de controle de emissões e ruído, airbags frontais e luzes de rodagem diurna. As exigências devem ser interpretadas juntamente com a regulamentação e os cronogramas aplicáveis ao tipo e ano do veículo.",
+        "O equipamento registrador instantâneo e inalterável de velocidade e tempo é previsto para veículos escolares, transporte de passageiros com mais de dez lugares e carga com peso bruto total superior a 4.536 kg. Para bicicletas, o inciso VI prevê campainha, sinalização noturna dianteira, traseira, lateral e nos pedais, e espelho retrovisor esquerdo.",
+        "A regra do cinto possui exceção para veículos de transporte de passageiros em percursos nos quais se permite viajar em pé. O art. 105, § 2º, proíbe circular com acessórios ou equipamentos proibidos. A fiscalização deve verificar quais exigências são aplicáveis ao veículo, não presumir que todos os equipamentos previstos no artigo sejam obrigatórios em qualquer modelo ou situação."
+      ]
+    },
+    {
+      "title": "5. Identificação do chassi, placas e inscrições",
+      "paras": [
+        "A identificação interna do veículo utiliza caracteres gravados no chassi ou monobloco e reproduzidos em outras partes, conforme o CONTRAN. A gravação identifica o veículo, fabricante, características e ano de fabricação, que não pode ser alterado. A regravação, quando necessária, exige autorização prévia, comprovação de propriedade e estabelecimento credenciado, mantendo a identificação anterior (art. 114).",
+        "A identificação externa ocorre por placas, segundo os padrões regulamentares do art. 115. Os caracteres individualizados acompanham o veículo até a baixa do registro e não podem ser reaproveitados. Há exceções legais à regra das duas placas, como a identificação apenas traseira dos veículos de duas ou três rodas, e à utilização de lacre quando a tecnologia permite identificar o veículo conforme regulamentação.",
+        "O art. 116 disciplina placas particulares para veículos registrados e licenciados da União, dos Estados e do DF, ou sob posse de órgãos de segurança pública, estritamente utilizados em serviço reservado de caráter policial, nas condições legais. O art. 117 exige inscrições visíveis nos veículos de carga e coletivos de passageiros, indicando dados de tara, PBT, PBTC ou CMT e lotação. Não se deve confundir esses dados de capacidade com a categoria da habilitação do motorista."
+      ]
+    }
+  ],
+  "recall": [
+    "Oficial, aluguel e aprendizagem são espécie ou categoria?",
+    "Quem autoriza trânsito especial de carga fora dos limites legais?",
+    "Qual medida é prevista para veículo reprovado nas inspeções do art. 104?",
+    "Quais equipamentos de bicicleta constam do art. 105, VI?",
+    "Os caracteres de placa podem ser reutilizados após a baixa?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Código de Trânsito Brasileiro consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["ctb:16"]=[
+  [
+    "Quais critérios independentes classificam os veículos?",
+    "Tração, espécie e categoria, art. 96."
+  ],
+  [
+    "Uma autorização especial de trânsito elimina responsabilidade por danos?",
+    "Não, art. 101, § 2º."
+  ],
+  [
+    "Quem regulamenta a inspeção de segurança e a de emissões?",
+    "CONTRAN para segurança; CONAMA para gases e ruídos."
+  ],
+  [
+    "Qual limite de PBT para a previsão de registrador em veículos de carga?",
+    "Superior a 4.536 kg, art. 105, II."
+  ],
+  [
+    "É possível regravar a identificação sem autorização?",
+    "Não. Exige autorização, estabelecimento credenciado, prova de propriedade e manutenção da identificação anterior."
+  ]
+];
+FINAL_RECALL_ANSWERS["ctb:16"]=[
+  "Categoria do veículo, art. 96, III.",
+  "Autoridade com circunscrição sobre a via, nas condições do art. 101.",
+  "Retenção.",
+  "Campainha, sinalização noturna dianteira, traseira, lateral e nos pedais e retrovisor esquerdo.",
+  "Não, art. 115, § 1º."
+];
+LAW_NOTES["ctb:16"]=[
+  {
+    "id": "ctb-16-note-0",
+    "chapter": 0,
+    "article": "CTB · Art. 96",
+    "title": "Classificação",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Tração, espécie e categoria são critérios independentes.",
+    "trap": "Categoria do veículo não é categoria de CNH."
+  },
+  {
+    "id": "ctb-16-note-1",
+    "chapter": 1,
+    "article": "CTB · Arts. 97 a 102",
+    "title": "Características e carga",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Mudança exige autorização; limites de peso observam regras e tolerâncias.",
+    "trap": "Autorização especial não elimina responsabilidade."
+  },
+  {
+    "id": "ctb-16-note-2",
+    "chapter": 2,
+    "article": "CTB · Arts. 103, 104 e 106",
+    "title": "Segurança",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Inspeções e certificação seguem normas específicas.",
+    "trap": "Distinguir prazo de isenção legal e implementação regulamentar."
+  },
+  {
+    "id": "ctb-16-note-3",
+    "chapter": 3,
+    "article": "CTB · Art. 105",
+    "title": "Equipamentos",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "O CTB define equipamentos e remete às especificações do CONTRAN.",
+    "trap": "Aplicabilidade depende do veículo e regulamentação."
+  },
+  {
+    "id": "ctb-16-note-4",
+    "chapter": 4,
+    "article": "CTB · Arts. 114 a 117",
+    "title": "Identificação",
+    "source": "Planalto — CTB consolidado",
+    "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+    "comment": "Regravação autorizada preserva identificação; placas não são reutilizadas.",
+    "trap": "Identificação não se confunde com registro ou licenciamento."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 96 do CTB, a classificação 'oficial, particular, aluguel e aprendizagem' refere-se:",
+    "options": [
+      "À tração.",
+      "À espécie.",
+      "À categoria do veículo.",
+      "À categoria da habilitação.",
+      "Ao peso bruto total."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Tração possui critérios próprios.",
+      "Espécie trata de grupos como passageiros e carga.",
+      "Correta. Art. 96, III.",
+      "Não se confunde com CNH.",
+      "PBT é característica técnica."
+    ],
+    "source": "CTB, art. 96."
+  },
+  {
+    "mode": "lei",
+    "q": "Acerca da autorização especial de trânsito do art. 101, assinale a correta.",
+    "options": [
+      "Pode ser concedida pela autoridade com circunscrição sobre a via, com prazo certo e medidas de segurança.",
+      "Exime o beneficiário de qualquer dano à via.",
+      "É concedida exclusivamente pela JARI.",
+      "É necessariamente permanente.",
+      "Dispensa a identificação do percurso no requerimento."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Caput do art. 101.",
+      "O § 2º mantém responsabilidade.",
+      "Não é atribuição da JARI.",
+      "A autorização tem prazo certo.",
+      "O § 1º prevê especificação do percurso."
+    ],
+    "source": "CTB, art. 101."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 104, a regulamentação da inspeção de itens de segurança e da emissão de gases poluentes e ruído compete, respectivamente:",
+    "options": [
+      "CONAMA e CONTRAN.",
+      "CETRAN e JARI.",
+      "SENATRAN e PRF.",
+      "CONTRAN e CONAMA.",
+      "Município e proprietário."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Inverte as competências.",
+      "Não são os órgãos indicados.",
+      "Não corresponde ao dispositivo.",
+      "Correta. Art. 104.",
+      "O caput estabelece atribuições normativas específicas."
+    ],
+    "source": "CTB, art. 104."
+  },
+  {
+    "mode": "lei",
+    "q": "O equipamento registrador instantâneo inalterável de velocidade e tempo é previsto pelo art. 105, II, para veículos de carga com PBT:",
+    "options": [
+      "Igual ou superior a 3.500 kg.",
+      "Superior a 4.536 kg.",
+      "Inferior a 4.536 kg.",
+      "Superior a 6.000 kg exclusivamente.",
+      "De qualquer valor, sem distinção."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não é o limite do art. 105.",
+      "Correta. O texto exige valor superior a 4.536 kg.",
+      "A relação é superior, não inferior.",
+      "Não é o limite legal.",
+      "O dispositivo especifica limite."
+    ],
+    "source": "CTB, art. 105, II."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à regravação da identificação veicular, o art. 114, § 2º, exige:",
+    "options": [
+      "Alteração obrigatória do ano de fabricação.",
+      "Apenas autorização verbal do proprietário.",
+      "Atribuição de identificação inteiramente nova.",
+      "Dispensa de comprovação de propriedade.",
+      "Autorização prévia, estabelecimento credenciado, prova de propriedade e manutenção da identificação anterior."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O ano não pode ser alterado.",
+      "A autoridade deve autorizar.",
+      "A identificação anterior deve ser mantida.",
+      "A prova de propriedade é exigida.",
+      "Correta. São os requisitos do § 2º."
+    ],
+    "source": "CTB, art. 114."
+  },
+  {
+    "mode": "caso",
+    "q": "Um automóvel utilizado para transporte de passageiros em uso particular é classificado em três eixos. Qual combinação está correta?",
+    "options": [
+      "Tração automotor; espécie passageiros; categoria particular.",
+      "Tração particular; espécie automotor; categoria passageiros.",
+      "Tração passageiros; espécie particular; categoria B.",
+      "Tração aluguel; espécie passageiros; categoria oficial.",
+      "Tração automotor; espécie aprendizagem; categoria passageiros."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Os três critérios são independentes.",
+      "Inverte os critérios.",
+      "B é categoria da habilitação.",
+      "Aluguel e oficial são categorias.",
+      "Aprendizagem é categoria."
+    ],
+    "source": "CTB, art. 96."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma empresa possui autorização especial válida para transporte fora dos limites de dimensão. O veículo causa dano à via durante o percurso autorizado. A empresa afirma que a autorização exclui sua responsabilidade. Qual regra se aplica?",
+    "options": [
+      "A autorização exclui todo dever de reparação.",
+      "O dano deve ser sempre suportado exclusivamente pela JARI.",
+      "A autorização não exime o beneficiário de responsabilidade por danos à via ou terceiros.",
+      "A responsabilidade desaparece se houver prazo certo.",
+      "A autorização transfere automaticamente a responsabilidade ao CONTRAN."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O § 2º determina o contrário.",
+      "A JARI não tem esse papel.",
+      "Correta. Art. 101, § 2º.",
+      "O prazo não cria imunidade.",
+      "A autorização não transfere automaticamente a responsabilidade."
+    ],
+    "source": "CTB, art. 101, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Na hipótese de inspeção regularmente exigida pelo art. 104, um veículo é reprovado nos itens de segurança. Qual medida o § 5º prevê?",
+    "options": [
+      "Cassação imediata do registro.",
+      "Retenção do veículo.",
+      "Apreensão como penalidade geral.",
+      "Advertência obrigatória sem medida.",
+      "Suspensão automática da CNH por dois anos."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O § 5º prevê outra medida.",
+      "Correta. Retenção.",
+      "Apreensão foi revogada como penalidade geral.",
+      "Não é a providência indicada.",
+      "Não há essa suspensão automática."
+    ],
+    "source": "CTB, art. 104, § 5º."
+  },
+  {
+    "mode": "caso",
+    "q": "Após deterioração da gravação do chassi, o proprietário pretende solicitar regravação em oficina de sua preferência, sem autorização. Qual providência atende ao CTB?",
+    "options": [
+      "Regravar livremente, pois é proprietário.",
+      "Modificar também o ano de fabricação.",
+      "Substituir a identificação por sequência escolhida pelo interessado.",
+      "Obter autorização prévia e utilizar estabelecimento credenciado, comprovando a propriedade e mantendo a identificação anterior.",
+      "Solicitar apenas aprovação da seguradora."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A propriedade não dispensa autorização.",
+      "O ano deve ser preservado.",
+      "A identificação anterior deve ser mantida.",
+      "Correta. Art. 114, § 2º.",
+      "A seguradora não substitui a autoridade competente."
+    ],
+    "source": "CTB, art. 114, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa adquire veículo novo e solicita utilizar os caracteres das placas de outro veículo cujo registro foi baixado. O órgão deve:",
+    "options": [
+      "Aceitar se ambos tiverem o mesmo proprietário.",
+      "Aceitar se forem da mesma marca.",
+      "Aceitar mediante simples pagamento de taxa.",
+      "Aceitar se os veículos forem particulares.",
+      "Recusar o reaproveitamento dos caracteres individualizados."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O § 1º não prevê essa exceção.",
+      "A marca não altera a regra.",
+      "Taxa não afasta a proibição.",
+      "Categoria particular não cria exceção.",
+      "Correta. O art. 115, § 1º, veda reaproveitamento."
+    ],
+    "source": "CTB, art. 115, § 1º."
+  }
+]){const q=qa('ctb',"Classificação, segurança e identificação dos veículos",item.q,item.options,item.correct,item.explanations);q.lessonId="ctb:16";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
