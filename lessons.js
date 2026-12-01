@@ -10016,3 +10016,779 @@ for(const item of [
     "source": "CF, art. 5º, LXXIII; Lei 4.717/1965."
   }
 ]){const q=qa('const',"Remédios constitucionais e tutela de direitos coletivos",item.q,item.options,item.correct,item.explanations);q.lessonId="const:6";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V33 — organização do Estado e Administração Pública constitucional, texto consolidado e ECs recentes. */
+LESSONS["const:3"]={
+  "id": "const:3",
+  "title": "Organização do Estado e competências municipais",
+  "subtitle": "CF, arts. 18 a 24 e 29 a 31 · Federação, repartição de competências, Lei Orgânica e controle",
+  "minutes": 80,
+  "updated": "01/12/2026",
+  "objective": "Compreender a distribuição constitucional de competências e a autonomia municipal, distinguindo atribuições legislativas e administrativas e os mecanismos de controle do Município.",
+  "chapters": [
+    {
+      "title": "1. Federação, autonomia e vedações constitucionais",
+      "paras": [
+        "A organização político-administrativa do Brasil distribui atribuições entre União, Estados, Distrito Federal e Municípios. Todos possuem autonomia dentro dos limites constitucionais, conforme o art. 18. Autonomia permite organizar instituições, administrar recursos e exercer competências próprias; soberania é atributo do Estado brasileiro como um todo.",
+        "Brasília é a Capital Federal. Os Territórios Federais integram a União e não são entes federativos autônomos. O Distrito Federal reúne competências legislativas estaduais e municipais e não pode ser dividido em Municípios, nos termos do art. 32. Os Estados organizam-se por Constituições estaduais e os Municípios por leis orgânicas.",
+        "O art. 19 proíbe aos entes estabelecer cultos ou igrejas, subvencioná-los, dificultar seu funcionamento ou manter relações de dependência ou aliança, ressalvada colaboração de interesse público na forma legal. Também veda recusar fé a documentos públicos e estabelecer distinções entre brasileiros ou preferências entre os entes. A neutralidade religiosa do Estado não impede a cooperação legalmente justificada."
+      ]
+    },
+    {
+      "title": "2. Competências administrativas e legislativas da União",
+      "paras": [
+        "A repartição de competências define quem pode executar determinada atividade e quem pode produzir normas sobre ela. O art. 21 atribui à União atividades materiais, como defesa nacional, relações com Estados estrangeiros, emissão de moeda, serviços federais de telecomunicações e organização de serviços indicados no dispositivo. O art. 22, por sua vez, reúne matérias de legislação privativa federal.",
+        "Entre as matérias do art. 22 estão direito civil, penal, processual, eleitoral e do trabalho, trânsito e transporte, registros públicos e proteção e tratamento de dados pessoais. A reserva legislativa não significa que somente órgãos federais possam executar políticas relacionadas ao assunto. Municípios fiscalizam trânsito nas hipóteses legais, embora a legislação geral de trânsito pertença à União.",
+        "O parágrafo único do art. 22 permite que lei complementar federal autorize Estados a legislar sobre questões específicas das matérias enumeradas. Essa possibilidade não equivale a transferência integral da competência nem autoriza um Estado a legislar por conta própria sobre qualquer tema reservado."
+      ]
+    },
+    {
+      "title": "3. Competência comum e cooperação federativa",
+      "paras": [
+        "O art. 23 atribui à União, aos Estados, ao Distrito Federal e aos Municípios competências administrativas comuns. Entre elas estão conservação do patrimônio público, proteção da saúde, assistência social, meio ambiente, patrimônio histórico e cultural, combate à pobreza e políticas educativas voltadas à segurança do trânsito.",
+        "Competência comum não representa competência legislativa ilimitada. O fato de todos os entes poderem proteger o meio ambiente não significa que cada um possa substituir livremente as normas federais ou estaduais. A execução de ações deve respeitar a repartição legislativa e as atribuições estabelecidas em lei.",
+        "A cooperação federativa permite coordenação técnica, financeira e institucional para atender necessidades compartilhadas. Leis complementares disciplinam a cooperação prevista no parágrafo único do art. 23. Na prática municipal, ações educativas de trânsito e proteção de patrimônio podem envolver diversos órgãos, sem que a colaboração elimine suas competências próprias."
+      ]
+    },
+    {
+      "title": "4. Legislação concorrente e suplementação municipal",
+      "paras": [
+        "O art. 24 prevê competência concorrente da União, Estados e Distrito Federal em matérias como direito urbanístico, proteção ambiental, educação, defesa da saúde e proteção à infância. A União estabelece normas gerais; Estados e Distrito Federal complementam essas normas, observadas suas peculiaridades.",
+        "Na ausência de norma geral federal, o Estado pode exercer competência legislativa plena para atender às próprias necessidades. Se posteriormente surgir norma geral federal, a eficácia da legislação estadual fica suspensa na parte incompatível. Não há revogação automática integral da lei estadual.",
+        "Os Municípios não integram o rol do art. 24, mas possuem competência para legislar sobre interesse local e suplementar normas federais e estaduais no que couber, conforme art. 30, I e II. Essa suplementação deve ser compatível com as normas superiores e não permite substituir o regime nacional de matéria privativa da União."
+      ]
+    },
+    {
+      "title": "5. Autonomia municipal e Lei Orgânica",
+      "paras": [
+        "O Município organiza seu governo por Lei Orgânica. Pelo art. 29, a Câmara Municipal vota o texto em dois turnos, com intervalo mínimo de dez dias, aprova-o por dois terços de seus membros e o promulga. Esse procedimento não se confunde com a aprovação de uma lei ordinária submetida à sanção do prefeito.",
+        "Prefeito, vice-prefeito e vereadores são eleitos diretamente para mandato de quatro anos. A eleição de prefeito e vice segue a regra constitucional de segundo turno nos Municípios com mais de 200 mil eleitores, e não simplesmente habitantes. A posse do Executivo municipal ocorre em primeiro de janeiro do ano seguinte ao pleito.",
+        "A Câmara representa o Poder Legislativo municipal. Os vereadores possuem inviolabilidade por opiniões, palavras e votos no exercício do mandato e na circunscrição municipal. O art. 29-A impõe limites de despesa ao Legislativo local conforme a população e as receitas indicadas; seu § 1º limita a folha de pagamento da Câmara a 70% de sua receita, incluídos os subsídios dos vereadores."
+      ]
+    },
+    {
+      "title": "6. Atribuições municipais e fiscalização das contas",
+      "paras": [
+        "O art. 30 permite ao Município disciplinar interesses locais, instituir e arrecadar seus tributos, aplicar suas rendas, organizar distritos e prestar serviços de interesse local, inclusive transporte coletivo. Também prevê cooperação em educação infantil, ensino fundamental e saúde, planejamento urbano e proteção do patrimônio histórico-cultural local.",
+        "O controle externo das contas municipais é exercido pela Câmara com auxílio dos Tribunais ou Conselhos de Contas previstos na Constituição; o Executivo mantém controle interno. O parecer prévio sobre as contas anuais do prefeito somente deixa de prevalecer mediante decisão de dois terços dos membros da Câmara. As contas ficam disponíveis a qualquer contribuinte durante sessenta dias por ano.",
+        "A EC 139, promulgada em 5 de maio de 2026, alterou os arts. 31, § 1º, e 75 para reforçar o caráter permanente dos Tribunais de Contas e vedar sua extinção, criação ou instalação nos termos dos dispositivos. A vedação do art. 31, § 4º, à criação de órgãos de contas municipais permanece. A autonomia municipal não autoriza eliminar os mecanismos constitucionais de controle."
+      ]
+    }
+  ],
+  "recall": [
+    "Os Municípios fazem parte do rol do art. 24?",
+    "Como os Estados podem legislar sobre questões específicas do art. 22?",
+    "Qual o critério de segundo turno municipal?",
+    "Qual período anual de disponibilidade das contas municipais?",
+    "Qual alteração a EC 139/2026 introduziu no controle externo?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — organização do Estado",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "EC 139/2026 — Tribunais de Contas",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["const:3"]=[
+  [
+    "Qual a diferença entre autonomia e soberania?",
+    "Entes federativos exercem competências autônomas; a soberania pertence à República Federativa do Brasil."
+  ],
+  [
+    "Qual a diferença entre os arts. 21 e 22?",
+    "Art. 21: competências materiais federais; art. 22: legislação privativa da União."
+  ],
+  [
+    "Municípios integram o rol de competência comum?",
+    "Sim, juntamente com União, Estados e DF."
+  ],
+  [
+    "O que acontece com norma estadual conflitante após lei federal de normas gerais?",
+    "Suspensão de sua eficácia na parte contrária, art. 24, § 4º."
+  ],
+  [
+    "Qual rito de aprovação da Lei Orgânica municipal?",
+    "Dois turnos, intervalo mínimo de dez dias, aprovação por dois terços e promulgação pela Câmara."
+  ],
+  [
+    "Qual quórum para afastar o parecer prévio sobre contas anuais do prefeito?",
+    "Dois terços dos membros da Câmara."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:3"]=[
+  "Não; legislam sobre interesse local e suplementam normas, art. 30.",
+  "Mediante autorização por lei complementar federal.",
+  "Mais de 200 mil eleitores, observadas as regras do art. 77.",
+  "Sessenta dias.",
+  "Reforçou a permanência dos Tribunais de Contas e a vedação de extinção, criação ou instalação nos dispositivos alterados."
+];
+LAW_NOTES["const:3"]=[
+  {
+    "id": "const-3-note-0",
+    "chapter": 0,
+    "article": "CF, arts. 18, 19 e 32",
+    "title": "Autonomia federativa",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Entes possuem autonomia, não soberania; DF não se divide em Municípios.",
+    "trap": "Colaboração religiosa de interesse público tem ressalva legal."
+  },
+  {
+    "id": "const-3-note-1",
+    "chapter": 1,
+    "article": "CF, arts. 21 e 22",
+    "title": "Competências da União",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Separar execução administrativa e legislação privativa.",
+    "trap": "Lei complementar pode autorizar Estados em questões específicas."
+  },
+  {
+    "id": "const-3-note-2",
+    "chapter": 2,
+    "article": "CF, art. 23",
+    "title": "Competência comum",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Atividades administrativas compartilhadas.",
+    "trap": "Educação para segurança do trânsito integra o rol."
+  },
+  {
+    "id": "const-3-note-3",
+    "chapter": 3,
+    "article": "CF, arts. 24 e 30, I e II",
+    "title": "Competência concorrente e local",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Normas gerais federais; suplementação estadual e municipal nos limites próprios.",
+    "trap": "Suspensão parcial de eficácia não é revogação."
+  },
+  {
+    "id": "const-3-note-4",
+    "chapter": 4,
+    "article": "CF, arts. 29 e 29-A",
+    "title": "Organização municipal",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Lei Orgânica, mandatos e limites do Legislativo.",
+    "trap": "Segundo turno considera eleitores, não habitantes."
+  },
+  {
+    "id": "const-3-note-5",
+    "chapter": 5,
+    "article": "CF, arts. 30, 31 e 75; EC 139/2026",
+    "title": "Controle externo",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm",
+    "comment": "Câmara fiscaliza com auxílio dos órgãos de contas.",
+    "trap": "Parecer prévio só afastado por dois terços."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considere as competências constitucionais: I. Legislar sobre trânsito e transporte. II. Implantar política educativa de segurança do trânsito. III. Legislar sobre interesse local. Correspondem, respectivamente, a:",
+    "options": [
+      "Competência comum; privativa federal; concorrente.",
+      "Privativa federal; comum; municipal.",
+      "Concorrente; municipal exclusiva; privativa federal.",
+      "Material exclusiva federal; concorrente; comum.",
+      "Privativa estadual; comum; concorrente."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A legislação de trânsito é federal, não comum.",
+      "Correta. Arts. 22, XI; 23, XII; 30, I.",
+      "Trânsito e transporte não estão no rol concorrente.",
+      "O art. 22 trata de legislação; educação de trânsito é competência comum.",
+      "Estados não possuem competência privativa sobre legislação de trânsito."
+    ],
+    "source": "CF, arts. 22, 23 e 30."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 24, §§ 1º a 4º, da Constituição, qual alternativa descreve corretamente a competência legislativa concorrente?",
+    "options": [
+      "A União edita normas gerais; na ausência delas, os Estados podem legislar plenamente para atender suas peculiaridades.",
+      "A legislação federal posterior revoga integralmente todas as normas estaduais da matéria.",
+      "A edição de normas gerais federais elimina a suplementação estadual.",
+      "Os Municípios integram expressamente o rol do caput do art. 24.",
+      "Os Estados só podem legislar depois da edição de norma geral federal."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. É a disciplina dos §§ 1º e 3º.",
+      "Suspende-se a eficácia apenas no ponto contrário.",
+      "O § 2º preserva a competência suplementar.",
+      "O rol contém União, Estados e DF.",
+      "A ausência de norma geral permite competência plena."
+    ],
+    "source": "CF, art. 24."
+  },
+  {
+    "mode": "lei",
+    "q": "O procedimento constitucional de aprovação da Lei Orgânica municipal exige:",
+    "options": [
+      "Dois turnos e maioria absoluta, com sanção do prefeito.",
+      "Turno único e dois terços da Câmara.",
+      "Dois turnos, intervalo mínimo de dez dias, dois terços da Câmara e promulgação pela própria Câmara.",
+      "Três turnos e maioria simples.",
+      "Dois turnos, intervalo de cinco dias e aprovação pelo governador."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O quórum é de dois terços e a Câmara promulga.",
+      "São exigidos dois turnos.",
+      "Correta. Art. 29, caput.",
+      "Não corresponde ao procedimento constitucional.",
+      "Intervalo e autoridade promulgadora estão incorretos."
+    ],
+    "source": "CF, art. 29."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa compatível com o art. 31 da Constituição, considerando a EC 139/2026.",
+    "options": [
+      "O controle externo municipal cabe exclusivamente ao prefeito.",
+      "O parecer prévio sobre as contas do prefeito pode ser afastado por maioria simples da Câmara.",
+      "As contas ficam disponíveis aos contribuintes durante trinta dias ao ano.",
+      "O controle externo da Câmara recebe auxílio dos órgãos de contas constitucionalmente previstos, vedada sua extinção, criação ou instalação nos termos do § 1º.",
+      "Cada Município pode criar livremente tribunal de contas por Lei Orgânica."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O controle externo é legislativo.",
+      "O quórum é de dois terços.",
+      "O período constitucional é de sessenta dias.",
+      "Correta. Redação do § 1º pela EC 139/2026.",
+      "O § 4º veda a criação de órgãos de contas municipais."
+    ],
+    "source": "CF, art. 31; EC 139/2026."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a organização federativa, examine: I. Os Territórios Federais integram a União. II. O DF pode ser dividido em Municípios por sua Lei Orgânica. III. A colaboração religiosa de interesse público é ressalvada pelo art. 19, I. Está correto:",
+    "options": [
+      "II, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I, II e III.",
+      "I e III, apenas."
+    ],
+    "correct": 4,
+    "explanations": [
+      "II é falsa; I e III são verdadeiras.",
+      "II contraria o art. 32.",
+      "II é falsa e I é verdadeira.",
+      "A segunda assertiva é falsa.",
+      "Correta. Arts. 18, § 2º, 19, I e 32."
+    ],
+    "source": "CF, arts. 18, 19 e 32."
+  },
+  {
+    "mode": "caso",
+    "q": "Um Estado editou norma ambiental plena na ausência de norma geral federal. Anos depois, a União editou norma geral incompatível com apenas um dispositivo estadual. Qual consequência constitucional?",
+    "options": [
+      "Suspende-se a eficácia do dispositivo estadual incompatível, preservados os demais que não contrariem a norma geral.",
+      "Revoga-se automaticamente a lei estadual inteira.",
+      "A lei federal não pode produzir efeitos porque o Estado legislou primeiro.",
+      "A competência estadual torna-se inexistente definitivamente.",
+      "A norma estadual prevalece por ser anterior."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 24, § 4º.",
+      "O efeito é limitado à incompatibilidade.",
+      "A União mantém competência para normas gerais.",
+      "A suplementação permanece possível.",
+      "Anterioridade não resolve a distribuição constitucional."
+    ],
+    "source": "CF, art. 24, § 4º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma lei municipal pretende criar uma nova categoria nacional de habilitação para motoristas. O Município invoca sua competência de fiscalização de trânsito. Qual análise?",
+    "options": [
+      "A fiscalização municipal permite modificar categorias nacionais de CNH.",
+      "A atuação administrativa municipal não autoriza legislar sobre categorias nacionais reservadas à União.",
+      "A matéria é concorrente entre todos os entes.",
+      "A Câmara pode alterar o CTB com quórum qualificado.",
+      "O Município pode substituir a lei federal por decreto local."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Fiscalização e legislação são competências distintas.",
+      "Correta. Art. 22, XI; atribuições executivas locais seguem o CTB.",
+      "Trânsito e transporte são legislação privativa da União.",
+      "Quórum municipal não altera competência.",
+      "Decreto local não substitui o regime federal."
+    ],
+    "source": "CF, arts. 22, XI, e 30."
+  },
+  {
+    "mode": "caso",
+    "q": "Em Município com 230 mil habitantes, há 170 mil eleitores. Nenhum candidato a prefeito alcançou maioria absoluta dos votos válidos. Considerando exclusivamente o critério populacional-eleitoral do art. 29, II, qual conclusão?",
+    "options": [
+      "A população total obriga segundo turno.",
+      "A soma de habitantes e eleitores determina o segundo turno.",
+      "O critério é mais de 200 mil eleitores, não atendido no caso.",
+      "A Câmara pode convocar segundo turno facultativamente.",
+      "O segundo turno depende do número de vereadores."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A Constituição utiliza eleitores.",
+      "Não há soma desses indicadores.",
+      "Correta. O Município não alcança o critério constitucional.",
+      "Não cabe escolha local dessa regra.",
+      "Número de vereadores não é o critério."
+    ],
+    "source": "CF, art. 29, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Em Câmara com quinze membros, nove votam para afastar parecer prévio contrário às contas anuais do prefeito. Se não houver outra irregularidade, qual conclusão quanto ao quórum?",
+    "options": [
+      "Nove votos atendem ao quórum de dois terços.",
+      "Bastam oito votos por maioria absoluta.",
+      "O parecer não pode ser afastado em hipótese alguma.",
+      "Nove votos são insuficientes; são necessários dez.",
+      "O parecer é afastado automaticamente por decisão do prefeito."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Dois terços de quinze equivalem a dez.",
+      "O art. 31 exige quórum qualificado.",
+      "A Constituição prevê possibilidade de afastamento.",
+      "Correta. O requisito é de dez votos.",
+      "O prefeito não substitui a deliberação da Câmara."
+    ],
+    "source": "CF, art. 31, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "União, Estado e Município organizam conjuntamente campanha educativa para prevenir sinistros de trânsito. Um gestor afirma que, por ser privativa da União a legislação sobre trânsito, os demais entes não podem participar. Qual avaliação?",
+    "options": [
+      "A campanha só seria possível por emenda constitucional.",
+      "O Município pode participar apenas se legislar sobre normas gerais nacionais.",
+      "O Estado precisa exercer polícia judiciária para promover educação.",
+      "A competência comum está limitada à saúde e não abrange trânsito.",
+      "A implantação de política educativa de segurança do trânsito é competência comum, distinta da legislação privativa."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A Constituição já autoriza a atuação.",
+      "Não é necessário legislar nacionalmente.",
+      "Educação de trânsito não depende dessa condição.",
+      "O inciso XII do art. 23 inclui segurança do trânsito.",
+      "Correta. As competências coexistem."
+    ],
+    "source": "CF, arts. 22, XI, e 23, XII."
+  }
+]){const q=qa('const',"Organização do Estado e competências municipais",item.q,item.options,item.correct,item.explanations);q.lessonId="const:3";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["const:4"]={
+  "id": "const:4",
+  "title": "Administração Pública na Constituição: servidores e regimes funcionais",
+  "subtitle": "CF, arts. 37 a 41 · ingresso, remuneração, acumulação, mandato eletivo, previdência e estabilidade",
+  "minutes": 85,
+  "updated": "01/12/2026",
+  "objective": "Interpretar as regras constitucionais que disciplinam a Administração Pública e os vínculos funcionais, com ênfase em concurso, acumulação de cargos, estabilidade e alterações recentes.",
+  "chapters": [
+    {
+      "title": "1. Abrangência constitucional e ingresso no serviço público",
+      "paras": [
+        "O art. 37 disciplina a Administração direta e indireta de todos os Poderes e entes federativos. Seus cinco princípios expressos, estudados em Direito Administrativo, também orientam as regras de pessoal, contratação, publicidade e responsabilização. A exigência de concurso protege a igualdade de acesso e a seleção impessoal de agentes.",
+        "A investidura em cargo ou emprego público exige, como regra, concurso de provas ou provas e títulos. A exceção dos cargos em comissão depende de previsão legal de livre nomeação e exoneração. O prazo de validade do concurso é de até dois anos, prorrogável uma única vez por igual período; durante o prazo improrrogável previsto no edital, aprovados têm prioridade sobre novos concursados para o mesmo cargo ou emprego na carreira.",
+        "As funções de confiança são exclusivas de ocupantes de cargo efetivo. Cargos em comissão e funções de confiança destinam-se à direção, chefia e assessoramento. O art. 37, VIII, prevê reserva legal de percentual de cargos e empregos para pessoas com deficiência, e o inciso IX admite contratação temporária para necessidade temporária de excepcional interesse público, conforme lei."
+      ]
+    },
+    {
+      "title": "2. Remuneração, teto e garantias funcionais",
+      "paras": [
+        "A fixação ou alteração da remuneração e do subsídio dos agentes públicos exige lei específica, observada a iniciativa competente. O art. 37, X, assegura revisão geral anual na mesma data e sem distinção de índices. A previsão não equivale a reajuste automático em percentual escolhido individualmente pelo servidor.",
+        "O teto constitucional geral é o subsídio dos ministros do STF. A Constituição prevê limites próprios para diferentes entes e Poderes; no Município, a referência geral é o subsídio do prefeito, ressalvados regimes constitucionais e jurisprudência específicos. O inciso XV garante irredutibilidade de subsídios e vencimentos, com as ressalvas constitucionais.",
+        "A Constituição proíbe vinculação ou equiparação remuneratória para efeito de remuneração do pessoal do serviço público e impede utilizar acréscimos pecuniários recebidos como base para novos acréscimos. A EC 135/2024 alterou a disciplina do art. 37, § 11, relativa às parcelas indenizatórias excluídas do teto; sua aplicação deve considerar as condições e regras transitórias da própria emenda."
+      ]
+    },
+    {
+      "title": "3. Acumulação remunerada e EC 138/2025",
+      "paras": [
+        "A regra do art. 37, XVI, é a vedação de acumulação remunerada de cargos públicos. As exceções dependem de compatibilidade de horários e observância do regime constitucional remuneratório. A análise envolve tanto a natureza dos vínculos quanto a possibilidade real de cumprimento das jornadas.",
+        "A EC 138, de 19 de dezembro de 2025, ampliou a exceção relativa ao professor: a alínea b passou a permitir a acumulação de um cargo de professor com outro de qualquer natureza. A antiga exigência de que o segundo fosse técnico ou científico deixou de constar da redação vigente. Permanecem as hipóteses de dois cargos de professor e dois cargos ou empregos privativos de profissionais de saúde com profissões regulamentadas.",
+        "A proibição se estende a empregos e funções e alcança as entidades e sociedades relacionadas no inciso XVII. Portanto, não basta que um vínculo seja celetista para escapar da regra. Um guarda municipal que também ocupa cargo de professor pode enquadrar-se na alínea b, desde que cumpridos os requisitos constitucionais e demais condições legais aplicáveis. Dois cargos de guarda, por si sós, não constituem uma das exceções gerais."
+      ]
+    },
+    {
+      "title": "4. Mandato eletivo e regime dos servidores",
+      "paras": [
+        "O art. 38 disciplina o servidor da Administração direta, autárquica e fundacional investido em mandato eletivo. Nos mandatos federais, estaduais ou distritais, fica afastado do vínculo funcional. Investido como prefeito, afasta-se e pode escolher qual remuneração receber.",
+        "Para vereador, a Constituição distingue duas situações: se os horários forem compatíveis, o servidor recebe as vantagens do vínculo público e a remuneração eletiva; se incompatíveis, aplica-se a regra de afastamento e opção remuneratória do prefeito. Nos afastamentos necessários, o tempo de serviço é contado para todos os efeitos legais, exceto promoção por merecimento.",
+        "O STF julgou constitucional, na ADI 2135, a alteração do art. 39 pela EC 19/1998 que retirou a obrigatoriedade do regime jurídico único. A decisão foi modulada para futuras contratações, sem transposição automática do regime dos servidores atuais. A escolha de vínculos deve observar a legislação competente, o concurso e os requisitos constitucionais e legais próprios de cada carreira."
+      ]
+    },
+    {
+      "title": "5. Previdência, aposentadoria e readaptação",
+      "paras": [
+        "O art. 40 trata do regime próprio de previdência social dos titulares de cargos efetivos, com caráter contributivo e solidário e equilíbrio financeiro e atuarial. A Constituição prevê aposentadoria por incapacidade permanente quando não couber readaptação, aposentadoria compulsória e aposentadoria voluntária. Para Estados e Municípios, devem ser examinadas as normas constitucionais e locais pertinentes, sem aplicar automaticamente todas as idades e regras federais.",
+        "O art. 40 estabelece, em regra, vedação de requisitos diferenciados, ressalvadas hipóteses constitucionais. O § 4º-B permite disciplina diferenciada por lei complementar do respectivo ente para os cargos expressamente indicados, como agentes penitenciários, socioeducativos e policiais dos órgãos constitucionais enumerados. Não se pode presumir que a inclusão das guardas no sistema de segurança pública, por si só, inclua automaticamente todo guarda nesse dispositivo.",
+        "A EC 140/2026 acrescentou regra específica para agentes comunitários de saúde e de combate às endemias: idade de 57 anos para mulheres e 60 para homens, com pelo menos 25 anos de contribuição e efetivo exercício na atividade, nos termos constitucionais. Essa inovação não é regra especial da guarda municipal. O art. 37, § 13, admite readaptação de servidor efetivo para atribuições compatíveis com sua limitação física ou mental, atendida a habilitação e escolaridade exigidas e mantida a remuneração de origem."
+      ]
+    },
+    {
+      "title": "6. Estabilidade, perda do cargo e reintegração",
+      "paras": [
+        "A estabilidade do art. 41 exige nomeação para cargo efetivo em virtude de concurso e três anos de efetivo exercício, com avaliação especial de desempenho por comissão instituída para essa finalidade. Não se confunde aprovação, posse, exercício ou aquisição de estabilidade. A existência de vínculo público temporário ou comissionado não produz a mesma garantia.",
+        "O § 1º prevê perda do cargo por sentença judicial definitiva, processo administrativo com ampla defesa ou avaliação periódica de desempenho na forma de lei complementar, também com ampla defesa. A Constituição ainda disciplina a perda do cargo estável para adequação de despesas com pessoal, nas condições do art. 169, § 4º, que não pode ser confundida com punição disciplinar.",
+        "Quando a demissão do estável é invalidada por sentença judicial, ele será reintegrado. O eventual ocupante estável da vaga será reconduzido ao cargo de origem, sem indenização, aproveitado em outro cargo ou posto em disponibilidade com remuneração proporcional ao tempo de serviço. Extinto o cargo ou declarada sua desnecessidade, o servidor estável fica em disponibilidade proporcional até aproveitamento adequado."
+      ]
+    },
+    {
+      "title": "7. Responsabilização, transparência e controle",
+      "paras": [
+        "O art. 37, § 1º, limita a publicidade institucional à finalidade educativa, informativa ou de orientação social, vedada promoção pessoal. O § 3º prevê disciplina legal da participação dos usuários, inclusive reclamações, acesso a registros e representação contra exercício negligente ou abusivo de cargo, emprego ou função pública.",
+        "A Constituição exige licitação para contratações públicas, ressalvadas as hipóteses legais, e prevê responsabilização por improbidade administrativa nos termos do art. 37, § 4º, sem prejuízo da ação penal cabível. A imposição de sanções depende dos requisitos da legislação pertinente; não decorre automaticamente de qualquer erro funcional.",
+        "O § 6º fundamenta a responsabilidade objetiva das pessoas jurídicas abrangidas e o regresso por dolo ou culpa do agente, já estudados no módulo administrativo. O § 16 exige avaliação de políticas públicas e divulgação de objeto e resultados na forma da lei. Essas disposições conectam o desempenho funcional aos mecanismos de controle e à qualidade do serviço público."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais exceções gerais de acumulação estão no art. 37, XVI?",
+    "Qual efeito da ADI 2135 sobre vínculos existentes?",
+    "Qual regra remuneratória do servidor eleito prefeito?",
+    "Qual consequência da invalidação judicial da demissão do servidor estável?",
+    "Qual remuneração é mantida na readaptação do art. 37, § 13?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — arts. 37 a 41",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "EC 138/2025 — acumulação de cargos",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm"
+    },
+    {
+      "label": "EC 140/2026 — aposentadoria diferenciada",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc140.htm"
+    },
+    {
+      "label": "STF — julgamento da ADI 2135",
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/"
+    }
+  ]
+};
+CHAPTER_RECALL["const:4"]=[
+  [
+    "Qual a duração máxima inicial de concurso?",
+    "Até dois anos, prorrogável uma vez por igual período."
+  ],
+  [
+    "Qual é a referência geral de teto remuneratório municipal?",
+    "Subsídio do prefeito, ressalvadas hipóteses constitucionais e jurisprudenciais específicas."
+  ],
+  [
+    "Qual foi a mudança da EC 138/2025?",
+    "Permitiu professor acumular outro cargo de qualquer natureza, observados os requisitos."
+  ],
+  [
+    "Servidor eleito vereador com horários compatíveis precisa afastar-se?",
+    "Não; pode receber vantagens do vínculo e remuneração eletiva, art. 38, III."
+  ],
+  [
+    "A EC 140/2026 criou aposentadoria especial geral para guardas?",
+    "Não. A regra acrescentada destina-se aos agentes comunitários de saúde e de combate às endemias."
+  ],
+  [
+    "Quais requisitos para estabilidade?",
+    "Nomeação para cargo efetivo mediante concurso, três anos de efetivo exercício e avaliação especial."
+  ],
+  [
+    "O direito de regresso exige responsabilidade objetiva do agente?",
+    "Não; exige dolo ou culpa."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:4"]=[
+  "Dois cargos de professor; professor com outro de qualquer natureza; dois cargos ou empregos privativos de profissionais de saúde regulamentados, com compatibilidade de horários e observância do teto.",
+  "Não há conversão automática do regime dos atuais servidores; decisão modulada para futuras contratações.",
+  "Afastamento com faculdade de optar pela remuneração.",
+  "Reintegração, com tratamento do eventual ocupante estável conforme art. 41, § 2º.",
+  "A remuneração do cargo de origem."
+];
+LAW_NOTES["const:4"]=[
+  {
+    "id": "const-4-note-0",
+    "chapter": 0,
+    "article": "CF, art. 37, I a IX",
+    "title": "Concurso e ingresso",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Concurso é regra para cargo e emprego; função de confiança exige cargo efetivo.",
+    "trap": "Comissão não é via ordinária de ingresso técnico."
+  },
+  {
+    "id": "const-4-note-1",
+    "chapter": 1,
+    "article": "CF, art. 37, X a XV",
+    "title": "Remuneração",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Lei específica, teto e garantias remuneratórias.",
+    "trap": "Revisão anual não autoriza reajuste automático arbitrário."
+  },
+  {
+    "id": "const-4-note-2",
+    "chapter": 2,
+    "article": "CF, art. 37, XVI e XVII; EC 138/2025",
+    "title": "Acumulação",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+    "comment": "Professor pode acumular outro cargo de qualquer natureza.",
+    "trap": "Compatibilidade de horários permanece exigida."
+  },
+  {
+    "id": "const-4-note-3",
+    "chapter": 3,
+    "article": "CF, arts. 38 e 39; ADI 2135",
+    "title": "Mandato e vínculos",
+    "source": "STF — jurisprudência",
+    "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/",
+    "comment": "Vereador tem regra de compatibilidade; decisão sobre RJU alcança futuras contratações.",
+    "trap": "Não converter regimes existentes automaticamente."
+  },
+  {
+    "id": "const-4-note-4",
+    "chapter": 4,
+    "article": "CF, arts. 37, § 13, e 40; EC 140/2026",
+    "title": "Previdência e readaptação",
+    "source": "Planalto — legislação",
+    "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc140.htm",
+    "comment": "Regimes diferenciados dependem das hipóteses constitucionais.",
+    "trap": "Regra de agentes de saúde não é regra de guardas."
+  },
+  {
+    "id": "const-4-note-5",
+    "chapter": 5,
+    "article": "CF, arts. 41 e 169",
+    "title": "Estabilidade",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Garantia não elimina hipóteses constitucionais de perda.",
+    "trap": "Reintegração não se confunde com recondução."
+  },
+  {
+    "id": "const-4-note-6",
+    "chapter": 6,
+    "article": "CF, art. 37, §§ 1º, 3º, 4º, 6º e 16",
+    "title": "Controle",
+    "source": "Planalto — legislação",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "comment": "Publicidade, participação, responsabilidade e avaliação de políticas.",
+    "trap": "Responsabilidade regressiva depende de dolo ou culpa."
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "A redação vigente do art. 37, XVI, b, após a EC 138/2025, permite, atendidas as condições constitucionais, acumulação remunerada de:",
+    "options": [
+      "Dois cargos de qualquer natureza.",
+      "Um cargo de professor com outro de qualquer natureza.",
+      "Dois cargos técnicos ou científicos, sem professor.",
+      "Um cargo de guarda com outro cargo de guarda, necessariamente.",
+      "Três cargos de professor."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A exceção exige um cargo de professor.",
+      "Correta. A emenda retirou a exigência de natureza técnica ou científica do outro cargo.",
+      "Não corresponde às exceções gerais.",
+      "Não constitui hipótese geral do inciso XVI.",
+      "A alínea a admite dois cargos de professor."
+    ],
+    "source": "CF, art. 37, XVI, b; EC 138/2025."
+  },
+  {
+    "mode": "lei",
+    "q": "Considere as regras constitucionais sobre ingresso: I. Concurso é regra para cargos e empregos públicos. II. Funções de confiança são exclusivas de titulares de cargos efetivos. III. Cargos em comissão destinam-se indistintamente a funções técnicas permanentes. Está correto:",
+    "options": [
+      "I, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "II também é verdadeira.",
+      "III é falsa; I é verdadeira.",
+      "Correta. Os incisos II e V sustentam I e II.",
+      "III é falsa e II é verdadeira.",
+      "O inciso V limita comissão a direção, chefia e assessoramento."
+    ],
+    "source": "CF, art. 37, II e V."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 38, IV, quando o servidor deve afastar-se para exercer mandato eletivo, seu tempo de serviço é contado para todos os efeitos legais, exceto:",
+    "options": [
+      "Aposentadoria, em qualquer hipótese.",
+      "Disponibilidade.",
+      "Todos os adicionais funcionais, indistintamente.",
+      "Promoção por merecimento.",
+      "Promoção por antiguidade."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não corresponde à ressalva literal.",
+      "Não é a exceção indicada.",
+      "A Constituição não exclui genericamente esses efeitos.",
+      "Correta. Art. 38, IV.",
+      "A ressalva é promoção por merecimento."
+    ],
+    "source": "CF, art. 38, IV."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre estabilidade e disponibilidade, assinale a alternativa correta conforme art. 41.",
+    "options": [
+      "A estabilidade é adquirida na posse.",
+      "O servidor estável somente perde o cargo por sentença penal.",
+      "A disponibilidade decorrente de extinção do cargo assegura sempre remuneração integral.",
+      "A avaliação especial é facultativa.",
+      "A extinção ou declaração de desnecessidade do cargo pode gerar disponibilidade com remuneração proporcional até adequado aproveitamento."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Exige três anos de efetivo exercício e avaliação.",
+      "Há outras hipóteses constitucionais.",
+      "A remuneração prevista é proporcional.",
+      "A avaliação especial é condição obrigatória.",
+      "Correta. Art. 41, § 3º."
+    ],
+    "source": "CF, art. 41."
+  },
+  {
+    "mode": "lei",
+    "q": "A readaptação prevista no art. 37, § 13, para servidor titular de cargo efetivo exige:",
+    "options": [
+      "Atribuições compatíveis com a limitação, habilitação e escolaridade exigidas, mantendo-se a remuneração do cargo de origem.",
+      "Perda do vínculo de origem e novo concurso em todos os casos.",
+      "Redução automática dos vencimentos.",
+      "Ausência de qualquer requisito de escolaridade.",
+      "Conversão obrigatória do cargo em emprego celetista."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Reproduz os requisitos essenciais da norma.",
+      "O dispositivo prevê readaptação, não novo concurso obrigatório.",
+      "A remuneração de origem é mantida.",
+      "A escolaridade exigida deve ser observada.",
+      "Não há essa conversão constitucional."
+    ],
+    "source": "CF, art. 37, § 13."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma servidora ocupa cargo efetivo de guarda municipal e foi aprovada em concurso para professora da rede pública. As jornadas são compatíveis. O setor de pessoal nega a acumulação exclusivamente porque o cargo de guarda não seria técnico ou científico. Considerando a EC 138/2025, qual análise?",
+    "options": [
+      "O fundamento isolado da negativa está superado; é preciso verificar os demais requisitos legais e constitucionais.",
+      "A acumulação é sempre vedada porque guarda municipal é carreira civil.",
+      "A acumulação independe de horários desde 2025.",
+      "A exceção constitucional só beneficia professores federais.",
+      "A emenda permite automaticamente qualquer terceiro vínculo."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A natureza técnica ou científica deixou de ser condição da alínea b.",
+      "A natureza civil não exclui a hipótese.",
+      "Compatibilidade continua necessária.",
+      "A norma abrange os entes federativos.",
+      "Não há autorização para terceiro cargo."
+    ],
+    "source": "CF, art. 37, XVI; EC 138/2025."
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor efetivo de Município foi eleito vereador. Comprovada a compatibilidade de horários, a Administração exige afastamento obrigatório do cargo de origem e opção entre remunerações. Qual conclusão?",
+    "options": [
+      "A exigência é correta porque toda eleição impõe afastamento.",
+      "O art. 38, III, permite manter as vantagens funcionais e a remuneração eletiva nessa situação.",
+      "O servidor deve renunciar ao mandato para manter o cargo.",
+      "A compatibilidade só importa para prefeito.",
+      "O vínculo efetivo extingue-se na diplomação."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A Constituição distingue vereador dos demais mandatos.",
+      "Correta. A compatibilidade permite exercício simultâneo nos termos constitucionais.",
+      "Não é condição constitucional.",
+      "A regra de prefeito é afastamento com opção.",
+      "Não existe extinção automática do vínculo."
+    ],
+    "source": "CF, art. 38, II e III."
+  },
+  {
+    "mode": "caso",
+    "q": "Após a decisão do STF na ADI 2135, um gestor pretende transformar unilateralmente todos os servidores estatutários atuais em empregados celetistas. Afirma que o julgamento autorizou a conversão automática. Qual análise?",
+    "options": [
+      "A conversão é obrigatória por decisão do STF.",
+      "A mudança pode ser imposta por instrução interna sem lei.",
+      "A decisão foi modulada para futuras contratações e não permite essa transposição automática dos atuais vínculos.",
+      "A ADI 2135 extinguiu a exigência de concurso.",
+      "O regime jurídico de todos os guardas passou a ser militar."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O STF preservou vínculos existentes.",
+      "A decisão não autoriza conversão por instrução.",
+      "Correta. A modulação protege os atuais servidores.",
+      "O art. 37, II, permanece vigente.",
+      "A decisão não altera a natureza civil das guardas."
+    ],
+    "source": "STF, ADI 2135; CF, arts. 37 e 39."
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor estável é reintegrado por sentença que invalidou sua demissão. O cargo está ocupado por outro servidor também estável. Segundo a Constituição, qual tratamento cabe ao eventual ocupante?",
+    "options": [
+      "Demissão automática a título disciplinar.",
+      "Indenização obrigatória e permanência de ambos na mesma vaga.",
+      "Reintegração do ocupante ao cargo que nunca perdeu.",
+      "Recondução ao cargo de origem sem indenização, aproveitamento ou disponibilidade proporcional, conforme o caso.",
+      "Perda de todos os direitos funcionais adquiridos."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não se trata de punição ao ocupante.",
+      "A Constituição estabelece alternativas específicas.",
+      "Reintegração é o retorno do servidor demitido irregularmente.",
+      "Correta. Art. 41, § 2º.",
+      "A estabilidade do ocupante recebe proteção constitucional."
+    ],
+    "source": "CF, art. 41, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um guarda municipal pretende invocar exclusivamente a EC 140/2026 para obter os mesmos requisitos diferenciados de aposentadoria nela previstos para agentes de combate às endemias. Qual conclusão decorre da emenda?",
+    "options": [
+      "A regra alcança automaticamente todas as carreiras municipais.",
+      "A emenda criou aposentadoria única para toda a segurança pública.",
+      "A idade diferenciada aplica-se a qualquer servidor efetivo.",
+      "A emenda revogou a necessidade de examinar o regime previdenciário local.",
+      "A regra específica refere-se aos agentes comunitários de saúde e de combate às endemias, não se estendendo automaticamente ao guarda."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A hipótese é delimitada constitucionalmente.",
+      "A alteração destina-se às categorias de saúde indicadas.",
+      "Não existe extensão geral aos efetivos.",
+      "O regime aplicável permanece relevante.",
+      "Correta. Art. 40, § 5º-A, acrescentado pela EC 140/2026."
+    ],
+    "source": "CF, art. 40, § 5º-A; EC 140/2026."
+  }
+]){const q=qa('const',"Administração Pública na Constituição: servidores e regimes funcionais",item.q,item.options,item.correct,item.explanations);q.lessonId="const:4";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
