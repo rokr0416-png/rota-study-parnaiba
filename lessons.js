@@ -10792,3 +10792,393 @@ for(const item of [
     "source": "CF, art. 40, § 5º-A; EC 140/2026."
   }
 ]){const q=qa('const',"Administração Pública na Constituição: servidores e regimes funcionais",item.q,item.options,item.correct,item.explanations);q.lessonId="const:4";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V34 — conclusão de Direito Constitucional; art. 144, Estatuto, SUSP e jurisprudência oficial. */
+LESSONS["const:5"]={
+  "id": "const:5",
+  "title": "Segurança pública, guardas municipais e segurança viária",
+  "subtitle": "CF, art. 144 · órgãos policiais, guardas municipais, SUSP e segurança viária",
+  "minutes": 80,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as competências constitucionais dos órgãos de segurança pública e compreender o alcance e os limites das guardas municipais, especialmente na segurança urbana e viária.",
+  "chapters": [
+    {
+      "title": "1. Finalidade constitucional e estrutura da segurança pública",
+      "paras": [
+        "O art. 144 situa a segurança pública como dever estatal, direito de todas as pessoas e responsabilidade compartilhada pela sociedade. Sua finalidade é preservar a ordem pública e proteger a integridade das pessoas e do patrimônio. Essa responsabilidade coletiva não confere aos particulares as mesmas competências coercitivas dos agentes públicos.",
+        "O caput enumera a Polícia Federal, a Polícia Rodoviária Federal, a Polícia Ferroviária Federal, as polícias civis, as polícias militares, os corpos de bombeiros militares e as polícias penais federal, estaduais e distrital. A EC 104/2019 acrescentou as polícias penais. O reconhecimento das guardas como integrantes do sistema de segurança pública decorre do § 8º, da legislação e da interpretação do STF, e deve ser distinguido da enumeração literal do caput.",
+        "A organização das instituições e a distribuição de atribuições evitam que um órgão substitua indiscriminadamente outro. O § 7º prevê disciplina legal da organização e funcionamento dos órgãos para assegurar eficiência. O § 9º remete a remuneração dos servidores policiais abrangidos ao regime do art. 39, § 4º. A integração institucional não apaga as diferenças entre as carreiras."
+      ]
+    },
+    {
+      "title": "2. Órgãos federais e suas competências",
+      "paras": [
+        "A Polícia Federal é instituição permanente, mantida pela União e organizada em carreira. Exerce investigação criminal nas hipóteses federais constitucionalmente previstas, inclusive fatos contra interesses da União e de suas autarquias e empresas públicas. Também apura determinadas infrações de repercussão interestadual ou internacional quando a legislação exigir repressão uniforme. A mera existência de repercussão em mais de um Estado não transfere automaticamente toda investigação à PF.",
+        "A PF atua ainda na prevenção e repressão ao tráfico ilícito de drogas, ao contrabando e ao descaminho, sem excluir as atribuições de outros órgãos. Suas funções incluem polícia marítima, aeroportuária e de fronteiras. A exclusividade prevista no § 1º, IV, refere-se às funções de polícia judiciária da União, e não a toda atividade investigativa ou preventiva realizada no país.",
+        "A PRF tem por missão constitucional o patrulhamento ostensivo das rodovias federais. A Polícia Ferroviária Federal possui previsão constitucional para patrulhamento ostensivo das ferrovias federais. Ambas são descritas como órgãos permanentes, mantidos pela União e estruturados em carreira. A natureza federal da infraestrutura é elemento importante para distinguir essas atribuições."
+      ]
+    },
+    {
+      "title": "3. Polícias estaduais, bombeiros e polícias penais",
+      "paras": [
+        "As polícias civis, dirigidas por delegados de carreira, exercem polícia judiciária e apuram infrações penais, ressalvadas as atribuições federais e excluídas as infrações militares. Essa competência diferencia a investigação policial formal das ações preventivas e do atendimento inicial de uma ocorrência.",
+        "Às polícias militares cabem o policiamento ostensivo e a preservação da ordem pública. Os corpos de bombeiros militares executam atividades de defesa civil, além de outras atribuições legais. Polícias militares e bombeiros militares são forças auxiliares e reserva do Exército, sem que isso os torne órgãos federais de policiamento cotidiano.",
+        "As polícias penais asseguram a segurança dos estabelecimentos penais e vinculam-se à administração do sistema penal da respectiva unidade federativa. Polícias civis, militares, bombeiros militares e polícias penais estaduais e distrital submetem-se aos governadores na forma do § 6º. Não se deve incluir a Polícia Federal ou as guardas municipais nessa relação de subordinação."
+      ]
+    },
+    {
+      "title": "4. Guardas municipais: texto constitucional e jurisprudência",
+      "paras": [
+        "O § 8º autoriza os Municípios a constituir guardas para proteger seus bens, serviços e instalações, nos termos da lei. A Lei 13.022/2014 detalha a natureza civil, os princípios, as competências e os mecanismos de controle. A criação depende de decisão legislativa municipal; não é imposição constitucional universal a todos os Municípios.",
+        "A ADPF 995 afastou interpretações que excluíam guardas regularmente instituídas do sistema de segurança pública. A Lei 13.675/2018, art. 9º, inclui as guardas entre os integrantes operacionais do SUSP. A participação ocorre de forma cooperativa e dentro das competências próprias, sem transferência automática das atribuições de outras instituições.",
+        "No Tema 656, o STF reconheceu a atuação municipal na segurança urbana, inclusive mediante policiamento ostensivo e comunitário, respeitadas as funções dos demais órgãos. A decisão exclui atividades de polícia judiciária e estabelece sujeição ao controle externo policial pelo Ministério Público. Assim, a guarda não se limita à vigilância física de prédios, mas também não se converte em polícia civil municipal."
+      ]
+    },
+    {
+      "title": "5. Segurança viária: art. 144, § 10",
+      "paras": [
+        "A EC 82/2014 inseriu a segurança viária na Constituição. O objetivo é proteger a ordem pública, as pessoas e seus bens nas vias públicas. A disciplina compreende educação, engenharia e fiscalização do trânsito, além de atividades legalmente previstas que promovam mobilidade urbana eficiente. Segurança viária não se reduz à aplicação de multas.",
+        "No âmbito estadual, distrital e municipal, o § 10, II, atribui essa função aos órgãos ou entidades executivos correspondentes e aos agentes de trânsito organizados em carreira, conforme a lei. A regra deve ser interpretada com o CTB, que distribui atribuições administrativas e estabelece condições para exercício da fiscalização.",
+        "O Tema 472 do STF reconheceu a constitucionalidade da atribuição de poder de polícia de trânsito às guardas, inclusive quanto às sanções administrativas previstas legalmente. Isso não significa que todo guarda possa atuar como agente de trânsito sem observar a designação, a competência do órgão e as regras de autuação do CTB. Distinga a possibilidade constitucional da habilitação jurídica para o ato concreto."
+      ]
+    },
+    {
+      "title": "6. Cooperação institucional, flagrante e direitos fundamentais",
+      "paras": [
+        "A atuação integrada permite que a guarda atenda emergências, previna violações de direitos e coopere com outros órgãos. A Lei 13.022/2014, art. 5º, XIV, prevê o encaminhamento do autor de flagrante à autoridade policial competente e a preservação do local quando possível e necessária. O atendimento inicial e o encaminhamento não significam presidência do inquérito policial.",
+        "Uma operação conjunta não dispensa a identificação das atribuições de cada participante. A guarda deve apoiar a continuidade do atendimento quando o órgão competente comparecer, conforme o parágrafo único do art. 5º do Estatuto. A polícia judiciária permanece submetida à distribuição constitucional de competências.",
+        "A legitimidade da intervenção exige respeito aos direitos fundamentais e aos requisitos legais de cada medida. A integração ao SUSP não afasta a proteção do domicílio, a integridade física e moral, a presunção de inocência ou as garantias processuais. Na resolução de questões, identifique primeiro se a matéria é segurança urbana, investigação criminal ou fiscalização administrativa de trânsito, e depois verifique a atribuição legal correspondente."
+      ]
+    }
+  ],
+  "recall": [
+    "O Município é obrigado a criar guarda municipal?",
+    "Qual órgão realiza patrulhamento ostensivo das ferrovias federais segundo o art. 144?",
+    "A quem cabe a defesa civil no § 5º?",
+    "O Tema 472 admite atribuir fiscalização de trânsito às guardas?",
+    "Quem exerce controle externo policial das guardas conforme Tema 656?"
+  ],
+  "sources": [
+    {
+      "label": "Constituição Federal — art. 144",
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "label": "Lei 13.022/2014 — Estatuto das Guardas",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm"
+    },
+    {
+      "label": "Lei 13.675/2018 — SUSP",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13675.htm"
+    },
+    {
+      "label": "STF — ADPF 995",
+      "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=995"
+    },
+    {
+      "label": "STF — Tema 656",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656"
+    },
+    {
+      "label": "STF — Tema 472",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=472"
+    }
+  ]
+};
+CHAPTER_RECALL["const:5"]=[
+  [
+    "O que distingue o rol literal do caput da integração das guardas à segurança pública?",
+    "O caput enumera órgãos policiais e bombeiros; as guardas têm previsão no § 8º e integram o sistema conforme a legislação e a ADPF 995."
+  ],
+  [
+    "Qual função exclusiva da PF está prevista no § 1º, IV?",
+    "Polícia judiciária da União."
+  ],
+  [
+    "Qual a atribuição constitucional das polícias penais?",
+    "Segurança dos estabelecimentos penais, vinculadas à administração do sistema penal."
+  ],
+  [
+    "Qual limite expresso do Tema 656?",
+    "Respeito às atribuições dos demais órgãos, exclusão de polícia judiciária e controle externo pelo Ministério Público."
+  ],
+  [
+    "Quais atividades o § 10 inclui na segurança viária?",
+    "Educação, engenharia, fiscalização de trânsito e outras atividades legalmente previstas."
+  ],
+  [
+    "Encaminhar autor de flagrante ao delegado equivale a presidir investigação?",
+    "Não. Atendimento e encaminhamento são distintos da atividade de polícia judiciária."
+  ]
+];
+FINAL_RECALL_ANSWERS["const:5"]=[
+  "Não. O § 8º prevê faculdade.",
+  "Polícia Ferroviária Federal.",
+  "Aos corpos de bombeiros militares, além das atribuições legais.",
+  "Sim, inclusive sanções administrativas legalmente previstas, observados os requisitos legais de atuação.",
+  "Ministério Público, nos termos do art. 129, VII."
+];
+LAW_NOTES["const:5"]=[
+  {
+    "id": "const-5-note-0",
+    "chapter": 0,
+    "article": "CF, art. 144, caput e §§ 7º e 9º",
+    "title": "Estrutura constitucional",
+    "comment": "Separar enumeração literal e integração ao sistema.",
+    "trap": "A EC 104/2019 incluiu polícias penais.",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "source": "Planalto — legislação"
+  },
+  {
+    "id": "const-5-note-1",
+    "chapter": 1,
+    "article": "CF, art. 144, §§ 1º a 3º",
+    "title": "Órgãos federais",
+    "comment": "PF, PRF e Polícia Ferroviária Federal têm funções distintas.",
+    "trap": "Exclusividade da PF refere-se à polícia judiciária da União.",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "source": "Planalto — legislação"
+  },
+  {
+    "id": "const-5-note-2",
+    "chapter": 2,
+    "article": "CF, art. 144, §§ 4º a 6º",
+    "title": "Órgãos estaduais e penais",
+    "comment": "Distinguir apuração penal, policiamento ostensivo, defesa civil e segurança de estabelecimentos penais.",
+    "trap": "Polícias civis não apuram infrações militares nos termos do § 4º.",
+    "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+    "source": "Planalto — legislação"
+  },
+  {
+    "id": "const-5-note-3",
+    "chapter": 3,
+    "article": "CF, art. 144, § 8º; ADPF 995; Tema 656/STF",
+    "title": "Guardas e segurança urbana",
+    "comment": "Integram o sistema e exercem segurança urbana nos limites da tese.",
+    "trap": "Polícia judiciária excluída; controle externo pelo MP.",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656",
+    "source": "STF — jurisprudência"
+  },
+  {
+    "id": "const-5-note-4",
+    "chapter": 4,
+    "article": "CF, art. 144, § 10; Tema 472/STF",
+    "title": "Segurança viária",
+    "comment": "Educação, engenharia e fiscalização; atribuições das guardas dependem de fundamento legal.",
+    "trap": "Possibilidade constitucional não equivale a competência irrestrita.",
+    "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=472",
+    "source": "STF — jurisprudência"
+  },
+  {
+    "id": "const-5-note-5",
+    "chapter": 5,
+    "article": "Lei 13.022/2014, art. 5º",
+    "title": "Integração e atendimento",
+    "comment": "Cooperação, atendimento emergencial e encaminhamento ao delegado.",
+    "trap": "Não confundir flagrante e presidência de inquérito.",
+    "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+    "source": "Planalto — legislação"
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considerando exclusivamente a enumeração do caput do art. 144 da Constituição, analise: I. A Polícia Ferroviária Federal é enumerada. II. As polícias penais federal, estaduais e distrital são enumeradas. III. As guardas municipais são enumeradas no inciso VI. Está correto:",
+    "options": [
+      "I, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "II também está correta.",
+      "III é falsa e I é verdadeira.",
+      "Correta. O inciso III prevê a Polícia Ferroviária Federal e o VI as polícias penais; as guardas estão no § 8º.",
+      "III é falsa e II é verdadeira.",
+      "A terceira assertiva confunde § 8º e inciso VI."
+    ],
+    "source": "CF, art. 144, caput e § 8º."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa que associa corretamente instituição e atribuição constitucional do art. 144.",
+    "options": [
+      "Polícia Federal — exclusividade das funções de polícia judiciária da União.",
+      "Polícia Rodoviária Federal — patrulhamento ostensivo de todas as rodovias estaduais.",
+      "Polícias civis — apuração de infrações penais militares como regra geral.",
+      "Polícias penais — direção das investigações de todos os crimes contra a Administração.",
+      "Corpos de bombeiros militares — exercício exclusivo da polícia judiciária estadual."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. § 1º, IV.",
+      "O § 2º refere-se às rodovias federais.",
+      "O § 4º ressalva as infrações militares.",
+      "O § 5º-A trata da segurança dos estabelecimentos penais.",
+      "O § 5º prevê defesa civil e demais atribuições legais."
+    ],
+    "source": "CF, art. 144, §§ 1º a 5º-A."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da segurança viária prevista no art. 144, § 10, assinale a alternativa correta.",
+    "options": [
+      "Compreende exclusivamente a autuação de infratores.",
+      "A competência executiva estadual e municipal pertence privativamente à PRF.",
+      "A mobilidade urbana eficiente é estranha à finalidade constitucional.",
+      "Compreende educação, engenharia e fiscalização de trânsito, além de outras atividades previstas em lei.",
+      "A norma exige que todo agente de trânsito pertença à Polícia Militar."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O alcance inclui educação e engenharia.",
+      "A norma atribui a função aos órgãos executivos correspondentes.",
+      "O inciso I contempla mobilidade urbana eficiente.",
+      "Correta. Corresponde ao conteúdo do inciso I.",
+      "O inciso II menciona agentes de trânsito estruturados em carreira, não exige vínculo militar."
+    ],
+    "source": "CF, art. 144, § 10."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 144, §§ 4º e 5º-A, a polícia civil e a polícia penal possuem, respectivamente, as seguintes atribuições:",
+    "options": [
+      "Patrulhamento ferroviário e defesa civil.",
+      "Polícia judiciária e apuração penal, ressalvadas as competências constitucionais; segurança dos estabelecimentos penais.",
+      "Fiscalização exclusiva de trânsito e polícia marítima.",
+      "Segurança prisional e polícia judiciária da União.",
+      "Policiamento ostensivo federal e investigação de infrações militares."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não são essas as atribuições dos órgãos citados.",
+      "Correta. A polícia civil ressalva a competência da União e as infrações militares; a penal protege estabelecimentos penais.",
+      "Polícia marítima é atribuição da PF.",
+      "Inverte e confunde as competências.",
+      "Não corresponde aos parágrafos indicados."
+    ],
+    "source": "CF, art. 144, §§ 4º e 5º-A."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando o art. 144, § 8º, e o Tema 656 do STF, é correto afirmar que:",
+    "options": [
+      "A criação de guarda municipal é obrigatória para todos os Municípios.",
+      "As guardas exercem com exclusividade polícia judiciária local.",
+      "O controle externo da atividade policial das guardas é afastado por sua vinculação municipal.",
+      "A guarda limita-se necessariamente à proteção interna de instalações.",
+      "A atuação em segurança urbana pode abranger policiamento ostensivo e comunitário, respeitando as atribuições dos demais órgãos e excluindo polícia judiciária."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A Constituição prevê faculdade de criação.",
+      "A tese exclui polícia judiciária.",
+      "O MP exerce controle externo conforme a tese.",
+      "A decisão reconhece atuação urbana mais ampla.",
+      "Correta. Resume o Tema 656."
+    ],
+    "source": "CF, art. 144, § 8º; STF, Tema 656."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma prefeitura atribui por lei à sua guarda o exercício de fiscalização de trânsito. Um interessado sustenta que a atribuição é necessariamente inconstitucional apenas porque a guarda é prevista no § 8º do art. 144. Qual conclusão corresponde ao Tema 472?",
+    "options": [
+      "A tese reconhece a constitucionalidade da atribuição de poder de polícia de trânsito, inclusive sanções legalmente previstas, sem dispensar as condições legais de competência.",
+      "A guarda jamais pode lavrar auto de infração.",
+      "O Tema 472 transfere à guarda toda competência legislativa federal de trânsito.",
+      "A tese autoriza fiscalização sem designação ou fundamento legal.",
+      "A guarda passa a exercer polícia judiciária da União."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. A competência concreta deve observar CTB e legislação aplicável.",
+      "Contraria a tese do STF.",
+      "Competência legislativa da União permanece.",
+      "A constitucionalidade não elimina requisitos do ato.",
+      "A decisão trata de polícia administrativa de trânsito."
+    ],
+    "source": "STF, Tema 472; CF, art. 144."
+  },
+  {
+    "mode": "caso",
+    "q": "Em uma ocorrência de flagrante, guardas encaminham o autor à autoridade policial e preservam o local na medida necessária. Um gestor considera que isso permite à guarda assumir a presidência do inquérito. A interpretação adequada é:",
+    "options": [
+      "O flagrante transfere automaticamente a polícia judiciária.",
+      "O atendimento e o encaminhamento são compatíveis com o Estatuto, mas não conferem atribuição de polícia judiciária.",
+      "Somente a guarda pode investigar fatos em espaços públicos municipais.",
+      "A guarda não pode cooperar com a polícia civil.",
+      "O encaminhamento é proibido quando o fato não envolve prédio municipal."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não ocorre transferência de atribuições.",
+      "Correta. Art. 5º, XIV, e Tema 656.",
+      "O local não define exclusividade investigativa da guarda.",
+      "A cooperação é legalmente prevista.",
+      "O Estatuto contempla emergências e flagrantes."
+    ],
+    "source": "Lei 13.022/2014, art. 5º, XIV; STF, Tema 656."
+  },
+  {
+    "mode": "caso",
+    "q": "O Estado pretende atribuir exclusivamente à Polícia Rodoviária Federal a gestão e fiscalização administrativa de todas as vias urbanas do Município, invocando o art. 144, § 10. Qual análise constitucional?",
+    "options": [
+      "O dispositivo confere à PRF competência exclusiva sobre todas as vias públicas.",
+      "O § 10 elimina os órgãos executivos municipais.",
+      "A segurança viária municipal compete aos respectivos órgãos ou entidades executivos e agentes, conforme a lei; a PRF tem missão constitucional de patrulhamento das rodovias federais.",
+      "A competência municipal depende de existir rodovia federal no território.",
+      "O Município só pode promover engenharia, nunca fiscalização."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A missão constitucional da PRF refere-se às rodovias federais.",
+      "O dispositivo reconhece órgãos executivos locais.",
+      "Correta. Distingue § 2º e § 10, II.",
+      "Não há essa condição constitucional.",
+      "O inciso I contempla fiscalização."
+    ],
+    "source": "CF, art. 144, §§ 2º e 10."
+  },
+  {
+    "mode": "caso",
+    "q": "Um gestor determina que uma guarda regularmente instituída seja excluída de toda articulação do sistema de segurança pública, sob o argumento de que seu nome não consta dos incisos do caput do art. 144. Considerando a ADPF 995, qual conclusão?",
+    "options": [
+      "A ausência no caput impede participação no SUSP.",
+      "O STF condicionou a integração à transformação da guarda em polícia militar.",
+      "A ADPF 995 autorizou a transferência de todas as funções das polícias civis.",
+      "A exclusão genérica contraria a interpretação constitucional firmada pelo STF, sem que a integração suprima os limites de competência.",
+      "A integração depende de emenda à Constituição estadual."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O § 8º e a legislação devem ser considerados.",
+      "A guarda permanece civil.",
+      "As competências permanecem distintas.",
+      "Correta. A ADPF rejeitou a exclusão de guardas devidamente instituídas.",
+      "A tese não impõe essa condição."
+    ],
+    "source": "STF, ADPF 995; Lei 13.675/2018, art. 9º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma guarda participa de ações preventivas comunitárias e o prefeito sustenta que, por integrar a Administração municipal, não se submete ao controle externo policial pelo Ministério Público. À luz do Tema 656, qual alternativa é correta?",
+    "options": [
+      "O controle compete exclusivamente à chefia da guarda.",
+      "A ouvidoria municipal elimina qualquer controle ministerial.",
+      "A natureza civil torna inaplicável o controle externo policial.",
+      "O controle externo é exercido privativamente pela Polícia Militar.",
+      "O controle externo policial pelo Ministério Público permanece aplicável, nos termos do art. 129, VII."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O controle interno não é exclusivo.",
+      "Ouvidoria e controle ministerial são distintos.",
+      "A tese inclui expressamente o controle.",
+      "A PM não substitui o MP nessa competência.",
+      "Correta. É um limite expresso da tese."
+    ],
+    "source": "STF, Tema 656; CF, art. 129, VII."
+  }
+]){const q=qa('const',"Segurança pública, guardas municipais e segurança viária",item.q,item.options,item.correct,item.explanations);q.lessonId="const:5";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
