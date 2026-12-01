@@ -11182,3 +11182,727 @@ for(const item of [
     "source": "STF, Tema 656; CF, art. 129, VII."
   }
 ]){const q=qa('const',"Segurança pública, guardas municipais e segurança viária",item.q,item.options,item.correct,item.explanations);q.lessonId="const:5";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V35 — Parte Geral do CP; questões autorais inspiradas no formato de proposições e casos da IGEDUC (Altos/PI, 2026). */
+LESSONS["penal:0"]={
+  "id": "penal:0",
+  "title": "Princípios e aplicação da lei penal",
+  "subtitle": "CP, arts. 1º a 12 · legalidade, sucessão de leis, tempo, lugar e extraterritorialidade",
+  "minutes": 70,
+  "updated": "01/12/2026",
+  "objective": "Resolver conflitos de leis penais no tempo e no espaço, distinguindo os critérios do Código Penal e os limites constitucionais da punição.",
+  "chapters": [
+    {
+      "title": "1. Legalidade, anterioridade e limites da interpretação",
+      "paras": [
+        "A legalidade penal exige que a definição da infração e a previsão da pena decorram de lei anterior à conduta. O art. 1º do Código Penal e o art. 5º, XXXIX, da Constituição impedem que o Estado crie crimes ou agrave penas por analogia prejudicial, costume ou ato administrativo. A anterioridade é a dimensão temporal dessa garantia.",
+        "A interpretação identifica o sentido de uma norma existente. A analogia preenche uma lacuna mediante aplicação de disciplina prevista para situação semelhante. Em matéria penal, a analogia desfavorável não pode criar ou ampliar punição; a analogia favorável pode ser admitida quando compatível com o ordenamento. Não se deve confundir interpretação extensiva com criação de crime por analogia.",
+        "A intervenção mínima, a fragmentariedade e a subsidiariedade são princípios doutrinários relacionados à limitação do Direito Penal. Nem todo comportamento ilícito administrativamente constitui crime. A aplicação concreta depende dos elementos legais do tipo penal; o agente público não pode transformar uma infração administrativa em crime apenas por considerá-la grave."
+      ]
+    },
+    {
+      "title": "2. Sucessão de leis e retroatividade benéfica",
+      "paras": [
+        "A regra é a aplicação da lei vigente no momento da ação ou omissão. A lei posterior mais severa não retroage; a mais favorável alcança fatos anteriores, inclusive aqueles julgados definitivamente, conforme art. 2º, parágrafo único. Após o trânsito em julgado, a aplicação da lei benéfica compete ao juízo da execução, nos termos da Súmula 611 do STF.",
+        "A abolitio criminis ocorre quando a lei posterior deixa de considerar criminosa determinada conduta. Cessam a execução e os efeitos penais da condenação, mas os efeitos civis, como a obrigação de reparar dano, não desaparecem automaticamente. É preciso verificar se a conduta deixou efetivamente de ser típica ou apenas passou a ser prevista em outro dispositivo.",
+        "Uma lei nova pode ser favorável mesmo sem abolir o crime, por exemplo ao reduzir a pena aplicável. A lei anterior mais benéfica pode continuar a reger fatos ocorridos durante sua vigência, fenômeno chamado ultratividade. A análise compara os regimes aplicáveis ao caso; não se presume que a norma mais recente seja sempre a mais favorável."
+      ]
+    },
+    {
+      "title": "3. Tempo do crime e leis excepcionais ou temporárias",
+      "paras": [
+        "O art. 4º adota a teoria da atividade: considera-se praticado o crime no momento da ação ou omissão, ainda que o resultado ocorra posteriormente. Se a idade do agente ou a sucessão de leis mudar entre a conduta e o resultado, o marco temporal legal é a conduta, ressalvadas as peculiaridades dos crimes permanentes e continuados.",
+        "A lei temporária possui prazo de vigência predeterminado; a excepcional vincula-se a circunstância extraordinária. Pelo art. 3º, continuam aplicáveis aos fatos praticados durante sua vigência, mesmo após o término do prazo ou das circunstâncias que as motivaram. O encerramento da vigência não equivale automaticamente a abolitio criminis.",
+        "Nos crimes permanentes, a consumação se prolonga enquanto subsiste a situação ilícita. A Súmula 711 do STF também disciplina o crime continuado: a lei penal mais grave aplica-se quando sua vigência é anterior à cessação da continuidade ou da permanência. Esse entendimento não autoriza aplicar lei gravosa a crime instantâneo encerrado antes de sua vigência."
+      ]
+    },
+    {
+      "title": "4. Territorialidade e lugar do crime",
+      "paras": [
+        "O art. 5º estabelece territorialidade temperada: aplica-se a lei brasileira ao crime praticado no território nacional, ressalvados tratados, convenções e regras internacionais. Para efeitos penais, também são abrangidas as embarcações e aeronaves públicas brasileiras ou a serviço do governo brasileiro onde quer que estejam, e as mercantes ou privadas brasileiras nas condições do § 1º.",
+        "A lei brasileira também alcança crimes a bordo de aeronaves privadas estrangeiras quando em pouso no território ou em voo no espaço aéreo correspondente, e embarcações privadas estrangeiras em porto ou mar territorial brasileiro, nos termos do § 2º. O tipo de veículo, sua nacionalidade e sua localização são relevantes para resolver o caso.",
+        "O art. 6º adota a teoria da ubiquidade: o lugar do crime abrange tanto onde ocorreu total ou parcialmente a ação ou omissão quanto onde se produziu ou deveria produzir-se o resultado. Não confunda esse critério de aplicação espacial da lei penal com o critério de competência processual do CPP, que possui regras próprias."
+      ]
+    },
+    {
+      "title": "5. Extraterritorialidade e condições de aplicação",
+      "paras": [
+        "O art. 7º admite a incidência da lei brasileira a fatos praticados no exterior. As hipóteses incondicionadas do inciso I incluem crimes contra a vida ou liberdade do Presidente da República, contra o patrimônio ou fé pública dos entes e entidades enumerados, contra a Administração Pública por quem está a seu serviço e genocídio nas condições legais.",
+        "Nas hipóteses condicionadas do inciso II, como crime praticado por brasileiro no exterior, devem ser preenchidas cumulativamente as condições do § 2º: entrada do agente no território nacional, dupla tipicidade, inclusão entre crimes pelos quais a lei brasileira autoriza extradição, ausência de absolvição ou cumprimento da pena no exterior e ausência de perdão ou outra causa extintiva de punibilidade segundo a lei mais favorável.",
+        "Para crime de estrangeiro contra brasileiro fora do Brasil, o § 3º acrescenta às condições do § 2º a ausência de pedido de extradição ou sua negativa e a requisição do Ministro da Justiça. A pena cumprida no exterior pode atenuar ou ser computada na pena brasileira conforme art. 8º. Os arts. 9º a 12 disciplinam eficácia de sentença estrangeira, contagem de prazo, frações de pena e aplicação subsidiária da parte geral."
+      ]
+    }
+  ],
+  "recall": [
+    "Lei benéfica alcança condenação definitiva?",
+    "Qual a regra para lei temporária após o término?",
+    "Qual o alcance espacial de aeronave pública brasileira?",
+    "Qual a tese da Súmula 711/STF?",
+    "Quais requisitos adicionais para estrangeiro contra brasileiro no exterior?"
+  ],
+  "sources": [
+    {
+      "label": "Código Penal — texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+      "label": "Constituição Federal — art. 5º",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:0"]=[
+  [
+    "Qual a função da anterioridade penal?",
+    "Impedir punição por crime ou pena que não estavam previstos em lei antes da conduta."
+  ],
+  [
+    "A abolitio criminis extingue automaticamente a obrigação civil de indenizar?",
+    "Não. Cessam a execução e os efeitos penais, não necessariamente os civis."
+  ],
+  [
+    "Qual teoria define o tempo do crime?",
+    "Teoria da atividade, art. 4º."
+  ],
+  [
+    "Qual teoria define o lugar do crime?",
+    "Ubiquidade, art. 6º."
+  ],
+  [
+    "As condições do art. 7º, § 2º, são alternativas?",
+    "Não, são cumulativas."
+  ]
+];
+FINAL_RECALL_ANSWERS["penal:0"]=[
+  "Sim, art. 2º, parágrafo único.",
+  "Aplica-se aos fatos cometidos durante sua vigência, art. 3º.",
+  "É extensão territorial para efeitos penais onde quer que esteja.",
+  "Lei mais grave incide no crime continuado ou permanente se vigente antes da cessação da continuidade ou permanência.",
+  "Não ter sido pedida ou ter sido negada extradição e requisição do Ministro da Justiça, além do § 2º."
+];
+LAW_NOTES["penal:0"]=[
+  {
+    "id": "penal-0-note-0",
+    "chapter": 0,
+    "article": "CP, art. 1º; CF, art. 5º, XXXIX",
+    "title": "Legalidade",
+    "comment": "Crime e pena exigem lei anterior.",
+    "trap": "Analogia prejudicial não cria crime.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-0-note-1",
+    "chapter": 1,
+    "article": "CP, art. 2º",
+    "title": "Lei penal benéfica",
+    "comment": "Retroatividade alcança condenações definitivas.",
+    "trap": "Abolição não elimina automaticamente efeitos civis.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-0-note-2",
+    "chapter": 2,
+    "article": "CP, arts. 3º e 4º",
+    "title": "Tempo e ultratividade",
+    "comment": "Tempo da conduta; lei excepcional ou temporária rege os fatos de sua vigência.",
+    "trap": "Não confundir tempo do crime e resultado.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-0-note-3",
+    "chapter": 3,
+    "article": "CP, arts. 5º e 6º",
+    "title": "Espaço",
+    "comment": "Territorialidade temperada e ubiquidade.",
+    "trap": "Não confundir critério penal e competência processual.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-0-note-4",
+    "chapter": 4,
+    "article": "CP, arts. 7º a 12",
+    "title": "Extraterritorialidade",
+    "comment": "Hipóteses incondicionadas e condicionadas possuem pressupostos próprios.",
+    "trap": "Requisitos do § 2º são cumulativos.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Com base nos arts. 1º a 4º do CP, julgue: I. A lei posterior favorável alcança fatos definitivamente julgados. II. A lei excepcional rege fatos cometidos durante sua vigência após cessadas as circunstâncias que a determinaram. III. Considera-se praticado o crime exclusivamente quando ocorre o resultado. Assinale.",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é verdadeira.",
+      "Correta. I corresponde ao art. 2º e II ao art. 3º; III contraria o art. 4º.",
+      "III é falsa e I é verdadeira.",
+      "III é falsa; II é verdadeira.",
+      "O tempo do crime segue a atividade."
+    ],
+    "source": "CP, arts. 2º a 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "À luz dos arts. 5º e 6º, assinale a proposição correta.",
+    "options": [
+      "A lei brasileira só incide em território físico continental.",
+      "O lugar do crime é apenas o local de produção do resultado.",
+      "Embarcação mercante brasileira em porto estrangeiro é sempre extensão territorial brasileira para fins penais.",
+      "O lugar do crime inclui o local da ação ou omissão e aquele onde o resultado ocorreu ou deveria ocorrer.",
+      "Aeronave pública brasileira no exterior não é extensão territorial."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Art. 5º inclui hipóteses de extensão territorial.",
+      "O art. 6º adota ubiquidade.",
+      "A regra de extensão para mercantes depende das condições do § 1º.",
+      "Correta. Abrange conduta e resultado, inclusive pretendido.",
+      "Aeronaves públicas brasileiras são abrangidas onde quer que estejam."
+    ],
+    "source": "CP, arts. 5º e 6º."
+  },
+  {
+    "mode": "lei",
+    "q": "Constitui hipótese de extraterritorialidade incondicionada prevista no art. 7º, I, do CP:",
+    "options": [
+      "Crime contra a Administração Pública praticado por quem está a seu serviço.",
+      "Qualquer crime cometido por brasileiro no exterior.",
+      "Crime praticado por estrangeiro contra brasileiro fora do país.",
+      "Crime em aeronave mercante brasileira em território estrangeiro, quando ali não julgado.",
+      "Qualquer delito que o Brasil se obrigou por tratado a reprimir."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 7º, I, c.",
+      "Inciso II, b, sujeito ao § 2º.",
+      "§ 3º, sujeito a requisitos adicionais.",
+      "Inciso II, c, sujeito às condições.",
+      "Inciso II, a, condicionado."
+    ],
+    "source": "CP, art. 7º."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos casos do art. 7º, II, a aplicação da lei brasileira exige, entre outros requisitos cumulativos:",
+    "options": [
+      "A vítima ter nacionalidade brasileira em qualquer hipótese.",
+      "Requisição do Ministro da Justiça em todos os casos.",
+      "Entrada do agente no território nacional e punibilidade do fato também no país em que foi praticado.",
+      "Condenação estrangeira definitiva com pena integralmente cumprida.",
+      "Que o crime não admita extradição segundo a lei brasileira."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não constitui condição geral do § 2º.",
+      "Requisição é exigência adicional do § 3º.",
+      "Correta. Alíneas a e b do § 2º.",
+      "Cumprimento da pena no exterior obsta essa hipótese.",
+      "A condição é que o crime esteja entre aqueles que autorizam extradição."
+    ],
+    "source": "CP, art. 7º, § 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre pena cumprida no estrangeiro pelo mesmo crime, o art. 8º determina que:",
+    "options": [
+      "É sempre desprezada pelo juízo brasileiro.",
+      "Impede qualquer aplicação extraterritorial, inclusive incondicionada.",
+      "É computada quando diversa e atenua quando idêntica.",
+      "Extingue automaticamente os efeitos civis da condenação.",
+      "Atenua a pena brasileira quando diversas, ou nela é computada quando idênticas."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O artigo estabelece efeitos expressos.",
+      "Há extraterritorialidade incondicionada mesmo com julgamento estrangeiro.",
+      "Inverte as hipóteses legais.",
+      "O dispositivo trata da pena, não de efeitos civis.",
+      "Correta. É a distinção entre penas diversas e idênticas."
+    ],
+    "source": "CP, art. 8º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma conduta foi cometida sob lei que previa pena de dois a seis anos. Antes da sentença, lei nova elevou os limites para quatro a oito anos. Não houve permanência ou continuidade delitiva. Qual regime deve ser aplicado?",
+    "options": [
+      "A lei nova, porque a sentença é posterior.",
+      "A lei anterior, por ser a vigente na conduta e mais favorável.",
+      "A lei nova no mínimo e a anterior no máximo.",
+      "A lei escolhida pelo julgador segundo gravidade abstrata.",
+      "Nenhuma, pois houve sucessão normativa."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A data da sentença não autoriza retroatividade gravosa.",
+      "Correta. A lei anterior rege o fato instantâneo anterior.",
+      "Não se constrói automaticamente regime combinado.",
+      "A legalidade limita a escolha.",
+      "A sucessão não extingue a tipicidade."
+    ],
+    "source": "CP, arts. 2º e 4º; CF, art. 5º, XL."
+  },
+  {
+    "mode": "caso",
+    "q": "Lei temporária criminalizava certa conduta entre março e maio. O agente a praticou em abril; o julgamento ocorreu em agosto, após o encerramento da vigência. Considerando apenas o art. 3º, a lei:",
+    "options": [
+      "Não incide, porque a vigência terminou.",
+      "Incide somente se a pena já estivesse em execução.",
+      "É substituída necessariamente pela lei posterior mais severa.",
+      "Continua aplicável ao fato praticado durante sua vigência.",
+      "Só pode ser aplicada se reeditada."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Art. 3º determina ultratividade.",
+      "Não exige início da execução.",
+      "Não há retroatividade gravosa automática.",
+      "Correta. O fato ocorreu dentro do período de vigência.",
+      "Reedição não é requisito."
+    ],
+    "source": "CP, art. 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Pessoa pratica conduta típica aos 17 anos e 11 meses. O resultado ocorre depois de completar 18 anos, sem nova conduta ou permanência. Considerando os arts. 4º e 27, assinale.",
+    "options": [
+      "A idade relevante é a da ação ou omissão, de modo que permanece penalmente inimputável pelo CP.",
+      "A imputabilidade é aferida somente na data do resultado.",
+      "O agente responde pelo CP porque o resultado ocorreu na maioridade.",
+      "A teoria da ubiquidade determina o momento da imputabilidade.",
+      "A idade é aferida na sentença."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Aplica-se a teoria da atividade e a menoridade à época do fato.",
+      "Confunde resultado com tempo legal.",
+      "O resultado posterior não altera a idade na conduta.",
+      "Ubiquidade trata do espaço.",
+      "A sentença não define idade ao tempo do crime."
+    ],
+    "source": "CP, arts. 4º e 27."
+  },
+  {
+    "mode": "caso",
+    "q": "Conduta iniciada no exterior produz no Brasil o resultado exigido por determinado tipo penal. Considerando apenas a regra espacial do art. 6º, qual conclusão?",
+    "options": [
+      "O Brasil é excluído como lugar do crime porque a ação ocorreu fora.",
+      "O lugar é apenas o país de residência do agente.",
+      "O Brasil também é considerado lugar do crime, pois o resultado ocorreu em seu território.",
+      "A incidência exige sempre nacionalidade brasileira do autor.",
+      "A teoria aplicável é a da atividade, exclusivamente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A ubiquidade inclui o resultado.",
+      "Residência não é o critério do art. 6º.",
+      "Correta. O resultado constitui vínculo espacial.",
+      "Nacionalidade não é requisito do art. 6º.",
+      "Atividade define tempo, não lugar."
+    ],
+    "source": "CP, art. 6º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma lei posterior retira integralmente a natureza criminosa de fato pelo qual alguém foi condenado definitivamente, sem manter a tipicidade em outro dispositivo. Qual efeito decorre do art. 2º?",
+    "options": [
+      "Apenas redução de pena futura, sem afetar execução atual.",
+      "Manutenção de todos os efeitos penais pela coisa julgada.",
+      "Extinção automática de toda obrigação de indenizar.",
+      "Reabertura obrigatória da instrução para reapreciar a autoria.",
+      "Cessação da execução e dos efeitos penais da condenação, sem extinção automática dos efeitos civis."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A hipótese é de abolitio criminis, não simples redução.",
+      "A lei benéfica alcança a condenação definitiva.",
+      "Efeitos civis não são eliminados automaticamente.",
+      "O problema é a superveniência normativa, não a autoria.",
+      "Correta. Art. 2º, caput."
+    ],
+    "source": "CP, art. 2º."
+  }
+]){const q=qa('penal',"Princípios e aplicação da lei penal",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:0";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["penal:1"]={
+  "id": "penal:1",
+  "title": "Teoria do crime: fato típico, ilicitude e culpabilidade",
+  "subtitle": "CP, arts. 13 a 28 · causalidade, dolo, culpa, tentativa, erros e imputabilidade",
+  "minutes": 95,
+  "updated": "01/12/2026",
+  "objective": "Distinguir as categorias da teoria tripartida do crime e resolver situações de consumação, tentativa, desistência, arrependimento, dolo, culpa e erro.",
+  "chapters": [
+    {
+      "title": "1. Estrutura analítica do crime",
+      "paras": [
+        "A concepção tripartida, predominante na doutrina brasileira, analisa o crime como fato típico, ilícito e culpável. O fato típico corresponde à conduta que preenche os elementos da descrição penal; a ilicitude indica contrariedade ao ordenamento; a culpabilidade avalia a possibilidade de reprovação pessoal do agente. A punibilidade não integra essa estrutura na classificação adotada.",
+        "O fato típico reúne conduta, tipicidade e, nos crimes materiais, resultado naturalístico e nexo causal. Crimes formais podem consumar-se independentemente do resultado naturalístico pretendido, enquanto crimes de mera conduta não exigem resultado naturalístico separado. A análise deve seguir a estrutura de cada tipo, sem exigir resultado material em toda infração.",
+        "Uma conduta pode preencher a descrição legal sem ser ilícita, quando praticada sob causa de justificação. Pode também ser típica e ilícita, mas não culpável, como na inimputabilidade prevista no art. 26. As excludentes de ilicitude e o excesso serão aprofundados no módulo seguinte."
+      ]
+    },
+    {
+      "title": "2. Causalidade e omissão penalmente relevante",
+      "paras": [
+        "O art. 13 vincula o resultado penalmente relevante à causa que lhe deu origem. Considera causa a ação ou omissão sem a qual o resultado não teria ocorrido. A análise causal não dispensa os demais elementos de imputação do tipo, como dolo ou culpa. A existência de vínculo causal, isoladamente, não demonstra responsabilidade penal.",
+        "A causa superveniente relativamente independente exclui a imputação do resultado quando, por si só, o produz; os fatos anteriores continuam imputáveis a quem os praticou. A regra do § 1º não apaga automaticamente a responsabilidade por condutas anteriores. Deve-se distinguir uma nova causa suficiente do simples agravamento do resultado já causado.",
+        "Nos crimes omissivos impróprios, o art. 13, § 2º, exige que o agente devesse e pudesse agir para evitar o resultado. O dever de garantidor pode decorrer de obrigação legal de cuidado, proteção ou vigilância; assunção de responsabilidade; ou criação anterior do risco. O dever genérico de solidariedade não transforma toda pessoa em garantidor de qualquer resultado."
+      ]
+    },
+    {
+      "title": "3. Dolo, culpa e resultado agravador",
+      "paras": [
+        "No art. 18, o dolo abrange tanto a vontade de produzir o resultado quanto a assunção do risco de produzi-lo. A doutrina distingue dolo direto e eventual. Não se conclui pela presença do dolo eventual apenas pela gravidade do risco: é necessário avaliar os elementos do caso que sustentem a assunção do risco.",
+        "Na culpa, o resultado decorre de imprudência, negligência ou imperícia. Na culpa consciente, o agente prevê o resultado, mas confia que ele não ocorrerá; na inconsciente, não o prevê, embora fosse previsível nas circunstâncias. A punição por modalidade culposa depende de previsão legal expressa.",
+        "O art. 19 exige, em relação ao resultado que agrava especialmente a pena, que o agente o tenha causado ao menos culposamente. A regra impede agravação fundada exclusivamente no resultado, sem elemento subjetivo mínimo. Nos crimes preterdolosos, há dolo no antecedente e culpa no resultado mais grave, conforme a estrutura do tipo aplicável."
+      ]
+    },
+    {
+      "title": "4. Consumação, tentativa e iter criminis",
+      "paras": [
+        "A cogitação é a elaboração mental da intenção; a preparação reúne meios e condições; a execução inicia a realização do crime; a consumação ocorre quando estão presentes todos os elementos da definição legal, conforme art. 14, I. A preparação em regra não é punida como tentativa, sem prejuízo de eventual tipo autônomo.",
+        "A tentativa exige início de execução e ausência de consumação por circunstâncias alheias à vontade do agente. Salvo disposição em contrário, a pena do crime consumado é diminuída de um a dois terços. Na determinação da redução considera-se o percurso executivo e a proximidade da consumação, segundo o entendimento jurisprudencial usual.",
+        "O crime impossível do art. 17 não é punido como tentativa quando há ineficácia absoluta do meio ou absoluta impropriedade do objeto. Dificuldade relativa não é suficiente para afastar a tentativa. A distinção depende das circunstâncias concretas, não apenas da ausência de consumação."
+      ]
+    },
+    {
+      "title": "5. Desistência voluntária e arrependimentos",
+      "paras": [
+        "Na desistência voluntária, o agente interrompe voluntariamente a execução quando ainda poderia prosseguir. No arrependimento eficaz, já realizou os atos executórios que pretendia, mas impede o resultado. Em ambas as hipóteses do art. 15, responde apenas pelos atos já praticados que constituírem infração. Voluntariedade não exige necessariamente espontaneidade.",
+        "O arrependimento posterior pressupõe crime cometido sem violência ou grave ameaça à pessoa e reparação do dano ou restituição da coisa por ato voluntário até o recebimento da denúncia ou queixa. Nessa hipótese do art. 16, a pena diminui de um a dois terços. A consumação não é desfeita, e o benefício não equivale à extinção automática da punibilidade.",
+        "O momento da interrupção e sua causa são decisivos. Se a consumação foi impedida por intervenção de terceiro contra a vontade do agente, há em tese tentativa. Se houve interrupção voluntária ou impedimento eficaz do resultado pelo próprio agente, examina-se o art. 15. Se o crime se consumou e houve reparação tempestiva nas condições legais, examina-se o art. 16."
+      ]
+    },
+    {
+      "title": "6. Erros, culpabilidade e imputabilidade",
+      "paras": [
+        "O erro de tipo essencial (art. 20) recai sobre elemento constitutivo do tipo e exclui o dolo, admitindo punição culposa quando prevista e configurada. O erro de proibição (art. 21) recai sobre a ilicitude: se inevitável, isenta de pena; se evitável, permite diminuição de um sexto a um terço. Desconhecimento da lei, por si só, não é escusa.",
+        "Na concepção tripartida, culpabilidade envolve imputabilidade, potencial consciência da ilicitude e exigibilidade de conduta diversa. Coação moral irresistível e estrita obediência a ordem não manifestamente ilegal de superior hierárquico recebem a disciplina do art. 22. Não se confunde ordem manifestamente ilegal com obediência juridicamente protegida.",
+        "O art. 26 isenta de pena quem, em razão de doença mental ou desenvolvimento mental incompleto ou retardado, era inteiramente incapaz de compreender a ilicitude ou determinar-se conforme esse entendimento ao tempo da ação ou omissão. A capacidade reduzida pode ensejar redução de um a dois terços. Menores de 18 anos são inimputáveis e sujeitos à legislação especial; emoção, paixão e embriaguez voluntária ou culposa não excluem imputabilidade. Embriaguez completa por caso fortuito ou força maior pode isentar, se presentes os requisitos do art. 28, § 1º."
+      ]
+    }
+  ],
+  "recall": [
+    "Causa superveniente relativamente independente sempre exclui resultado?",
+    "Crime culposo pode ser punido sem previsão legal?",
+    "Quando a tentativa não é punida por crime impossível?",
+    "Até quando deve ocorrer restituição para art. 16?",
+    "Embriaguez voluntária exclui imputabilidade?"
+  ],
+  "sources": [
+    {
+      "label": "Código Penal — texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+      "label": "Constituição Federal — art. 5º",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:1"]=[
+  [
+    "Quais os elementos da concepção tripartida?",
+    "Fato típico, ilicitude e culpabilidade."
+  ],
+  [
+    "Quais fontes do dever de garantidor?",
+    "Obrigação legal de cuidado, proteção ou vigilância; assunção da responsabilidade; criação anterior do risco."
+  ],
+  [
+    "O que distingue dolo eventual e culpa consciente?",
+    "Assunção do risco versus previsão com confiança na não ocorrência."
+  ],
+  [
+    "Qual a redução geral de pena pela tentativa?",
+    "Um a dois terços, salvo disposição contrária."
+  ],
+  [
+    "Qual a diferença entre arrependimento eficaz e posterior?",
+    "O eficaz impede o resultado; o posterior ocorre após consumação e reduz pena se preenchidos os requisitos do art. 16."
+  ],
+  [
+    "Erro de tipo e erro de proibição recaem sobre quê?",
+    "Elemento do tipo e ilicitude, respectivamente."
+  ]
+];
+FINAL_RECALL_ANSWERS["penal:1"]=[
+  "Não. Deve produzi-lo por si só, art. 13, § 1º.",
+  "Não, art. 18, parágrafo único.",
+  "Ineficácia absoluta do meio ou absoluta impropriedade do objeto.",
+  "Até o recebimento da denúncia ou queixa.",
+  "Não, art. 28, II."
+];
+LAW_NOTES["penal:1"]=[
+  {
+    "id": "penal-1-note-0",
+    "chapter": 0,
+    "article": "CP, arts. 13, 18 e 23",
+    "title": "Estrutura do crime",
+    "comment": "Classificação tripartida é doutrinária.",
+    "trap": "Tipicidade não implica automaticamente ilicitude.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-1-note-1",
+    "chapter": 1,
+    "article": "CP, art. 13",
+    "title": "Causalidade e omissão",
+    "comment": "Causa, resultado e dever de agir.",
+    "trap": "Garantidor deve poder e dever agir.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-1-note-2",
+    "chapter": 2,
+    "article": "CP, arts. 18 e 19",
+    "title": "Dolo e culpa",
+    "comment": "Culpa exige previsão legal; resultado agravador exige ao menos culpa.",
+    "trap": "Risco elevado não demonstra sozinho dolo eventual.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-1-note-3",
+    "chapter": 3,
+    "article": "CP, arts. 14 e 17",
+    "title": "Tentativa",
+    "comment": "Execução iniciada e não consumação involuntária; impossibilidade absoluta afasta punição.",
+    "trap": "Impossibilidade relativa não basta.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-1-note-4",
+    "chapter": 4,
+    "article": "CP, arts. 15 e 16",
+    "title": "Desistência e arrependimentos",
+    "comment": "Distinguir impedimento da consumação e reparação posterior.",
+    "trap": "Recebimento da denúncia ou queixa, não mero oferecimento.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  },
+  {
+    "id": "penal-1-note-5",
+    "chapter": 5,
+    "article": "CP, arts. 20 a 22 e 26 a 28",
+    "title": "Erros e imputabilidade",
+    "comment": "Erro de tipo exclui dolo; erro de proibição inevitável isenta.",
+    "trap": "Embriaguez voluntária não exclui imputabilidade.",
+    "source": "Planalto — Código Penal",
+    "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Com base nos arts. 13 e 18 do CP, analise: I. Para relevância penal da omissão, o omitente deve poder e dever agir. II. A punição por crime culposo depende de previsão legal. III. Toda causa superveniente relativamente independente exclui a imputação do resultado. Assinale.",
+    "options": [
+      "I, apenas.",
+      "II e III, apenas.",
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "II também está correta.",
+      "III é falsa e I é verdadeira.",
+      "Correta. I e II são legais; III exige que a causa produza por si só o resultado.",
+      "III é falsa; II é verdadeira.",
+      "A terceira proposição omite requisito decisivo."
+    ],
+    "source": "CP, arts. 13 e 18."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando os arts. 14 a 17, assinale a alternativa correta.",
+    "options": [
+      "A tentativa, salvo disposição contrária, é punida com pena do crime consumado reduzida de um a dois terços.",
+      "A desistência voluntária exige interrupção causada por terceiro.",
+      "O arrependimento eficaz pressupõe consumação do resultado.",
+      "O arrependimento posterior exige reparação até a sentença definitiva.",
+      "A ineficácia relativa do meio impede sempre punição da tentativa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. Art. 14, parágrafo único.",
+      "A desistência deve ser voluntária.",
+      "O agente impede a produção do resultado.",
+      "Art. 16 exige reparação até o recebimento da denúncia ou queixa.",
+      "Art. 17 exige impossibilidade absoluta."
+    ],
+    "source": "CP, arts. 14 a 17."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o arrependimento posterior, o art. 16 do Código Penal exige:",
+    "options": [
+      "Crime com violência contra pessoa, desde que indenizada.",
+      "Reparação depois do recebimento da denúncia, necessariamente.",
+      "Restituição obrigatoriamente espontânea e anterior à investigação.",
+      "Crime sem violência ou grave ameaça à pessoa, reparação ou restituição voluntária até o recebimento da denúncia ou queixa.",
+      "Desistência antes de iniciar a execução."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Violência contra pessoa exclui a hipótese legal.",
+      "O limite é o recebimento, não momento posterior.",
+      "A lei exige voluntariedade, não espontaneidade.",
+      "Correta. Requisitos do art. 16.",
+      "Trata-se de instituto posterior à consumação."
+    ],
+    "source": "CP, art. 16."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo os arts. 20 e 21, o erro sobre elemento constitutivo do tipo penal e o erro inevitável sobre a ilicitude do fato produzem, respectivamente:",
+    "options": [
+      "Isenção de pena em ambos, sem ressalvas.",
+      "Exclusão do dolo, admitida culpa se prevista; isenção de pena.",
+      "Redução obrigatória de um sexto em ambos.",
+      "Exclusão da ilicitude e agravamento de pena.",
+      "Exclusão da imputabilidade e extinção da ação civil."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Erro de tipo pode permitir responsabilidade culposa.",
+      "Correta. Art. 20 e art. 21.",
+      "A diminuição do art. 21 refere-se ao erro evitável.",
+      "Não são esses os efeitos dos dispositivos.",
+      "Não tratam de imputabilidade ou responsabilidade civil."
+    ],
+    "source": "CP, arts. 20 e 21."
+  },
+  {
+    "mode": "lei",
+    "q": "À luz dos arts. 26 a 28, assinale a alternativa compatível com o CP.",
+    "options": [
+      "A emoção exclui imputabilidade se intensa.",
+      "A embriaguez voluntária completa exclui imputabilidade.",
+      "A incapacidade parcial decorrente de doença mental exige isenção total.",
+      "O menor de 18 anos responde pelo CP quando conhece a ilicitude.",
+      "A embriaguez completa proveniente de caso fortuito ou força maior pode isentar se houver inteira incapacidade nos termos legais."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Art. 28, I, não exclui imputabilidade.",
+      "Art. 28, II, afasta essa conclusão.",
+      "Art. 26, parágrafo único, admite redução.",
+      "Art. 27 prevê inimputabilidade pela idade.",
+      "Correta. Art. 28, § 1º."
+    ],
+    "source": "CP, arts. 26 a 28."
+  },
+  {
+    "mode": "caso",
+    "q": "Em três situações independentes, houve início de execução. Em I, terceiro impede a consumação contra a vontade do agente. Em II, o agente pode continuar, mas interrompe voluntariamente. Em III, realiza os atos executórios planejados e consegue impedir o resultado. A classificação é:",
+    "options": [
+      "Tentativa; desistência voluntária; arrependimento eficaz.",
+      "Desistência voluntária; tentativa; arrependimento posterior.",
+      "Tentativa; arrependimento eficaz; desistência voluntária.",
+      "Crime impossível; tentativa; arrependimento eficaz.",
+      "Tentativa; desistência voluntária; arrependimento posterior."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta. I: art. 14, II; II e III: art. 15.",
+      "Inverte I e II; III não envolve consumação.",
+      "Inverte os institutos do art. 15.",
+      "Não há impossibilidade absoluta em I.",
+      "III impede o resultado, não repara crime consumado."
+    ],
+    "source": "CP, arts. 14 e 15."
+  },
+  {
+    "mode": "caso",
+    "q": "Em crime patrimonial sem violência ou grave ameaça à pessoa, já consumado, o autor restitui integral e voluntariamente o bem depois do oferecimento, mas antes do recebimento da denúncia. Preenchidos os demais requisitos, qual consequência?",
+    "options": [
+      "Arrependimento eficaz e resposta apenas pelos atos anteriores.",
+      "Arrependimento posterior com diminuição de um a dois terços.",
+      "Benefício afastado porque a denúncia já foi oferecida.",
+      "Desistência voluntária com exclusão da tentativa.",
+      "Extinção automática da punibilidade."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O resultado já ocorreu.",
+      "Correta. O marco é o recebimento da denúncia.",
+      "O oferecimento não é o limite do art. 16.",
+      "Não houve interrupção executória.",
+      "A regra é diminuição de pena."
+    ],
+    "source": "CP, art. 16."
+  },
+  {
+    "mode": "caso",
+    "q": "Dois agentes, em situações independentes, cometem condutas perigosas. O primeiro prevê o resultado e aceita sua ocorrência; o segundo prevê o resultado, mas confia sinceramente que conseguirá evitá-lo. Demonstrados esses elementos, a distinção doutrinária é:",
+    "options": [
+      "Culpa inconsciente e dolo direto.",
+      "Dolo direto em ambos.",
+      "Dolo eventual e culpa consciente.",
+      "Culpa consciente e dolo eventual.",
+      "Culpa inconsciente em ambos."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O primeiro assume risco e o segundo prevê o resultado.",
+      "O segundo não quer nem assume o resultado segundo a premissa.",
+      "Correta. A aceitação do risco distingue as hipóteses.",
+      "Inverte a classificação.",
+      "Ambos preveem o resultado."
+    ],
+    "source": "CP, art. 18; classificação doutrinária."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa leva objeto alheio idêntico ao seu, acreditando justificadamente tratar-se do próprio objeto. A equivocada percepção recai sobre elemento do tipo de furto. Qual análise?",
+    "options": [
+      "Erro de proibição inevitável.",
+      "Desistência voluntária após consumação.",
+      "Dolo eventual pela aparência semelhante.",
+      "Erro de tipo, com exclusão do dolo; não há modalidade culposa de furto.",
+      "Culpabilidade reduzida por embriaguez."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O equívoco incide sobre circunstância fática do tipo.",
+      "Não se descreve interrupção voluntária de execução dolosa.",
+      "Os fatos não demonstram assunção do risco.",
+      "Correta. Art. 20; furto não tem previsão culposa.",
+      "Não há embriaguez narrada."
+    ],
+    "source": "CP, arts. 20 e 155."
+  },
+  {
+    "mode": "caso",
+    "q": "Em procedimento de apuração, verifica-se que uma nova causa relativamente independente, surgida depois da conduta inicial, produziu por si só o resultado final. Qual consequência do art. 13, § 1º?",
+    "options": [
+      "Todos os fatos anteriores tornam-se impuníveis.",
+      "A causa posterior é irrelevante para imputação.",
+      "O resultado final é imputado automaticamente ao primeiro agente.",
+      "O nexo é mantido sempre que houver uma conduta dolosa anterior.",
+      "Exclui-se a imputação do resultado final, sem afastar a imputação dos fatos anteriores praticados pelo agente."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O dispositivo preserva a imputação dos fatos anteriores.",
+      "A causa suficiente pode excluir o resultado.",
+      "Contraria o § 1º.",
+      "Dolo anterior não elimina a análise causal.",
+      "Correta. É a consequência expressa do dispositivo."
+    ],
+    "source": "CP, art. 13, § 1º."
+  }
+]){const q=qa('penal',"Teoria do crime: fato típico, ilicitude e culpabilidade",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:1";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
