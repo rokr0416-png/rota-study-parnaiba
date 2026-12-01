@@ -215,3 +215,44 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,
 .law-table-scroll tbody th{font-weight:700;min-width:76px}
 .law-table-scroll tr:last-child td,.law-table-scroll tbody tr:last-child th{border-bottom:0}
 @media(max-width:520px){.law-card summary,.law-card-body{padding:12px}.law-table-scroll table{font-size:.74rem}.law-table-scroll th,.law-table-scroll td{padding:8px 7px}.law-original{padding:12px}.law-original blockquote{font-size:.95rem}.law-source a{overflow-wrap:anywhere;max-width:100%}}
+
+/* V10 — modo foco: mesma aula, sem distrações; fullscreen opcional. */
+.reader-focus-bar{display:none}
+.reader-enter-focus{margin-left:auto;min-height:42px}
+.reader-focus .sidebar,.reader-focus .topbar,.reader-focus .mobile-nav,.reader-focus .footer-note,.reader-focus .reader-normal-header,.reader-focus .reader-index{display:none!important}
+.reader-focus .app-shell{display:block;min-height:100vh}
+.reader-focus .main{width:100%;min-width:0}
+.reader-focus .view{max-width:none;margin:0;padding:0 0 calc(32px + env(safe-area-inset-bottom))}
+.reader-focus .reader-page{max-width:none;margin:0}
+.reader-focus .reader-focus-bar{display:block;position:sticky;top:0;z-index:30;background:var(--panel);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top)}
+.reader-focus-inner{max-width:1040px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px clamp(16px,4vw,40px)}
+.reader-focus-title{min-width:0;display:flex;flex-direction:column;gap:4px}
+.reader-focus-title strong{font-size:.91rem;line-height:1.35;overflow-wrap:anywhere}
+.reader-focus-title .kicker{font-size:.62rem}
+.reader-focus-title .caption{font-size:.7rem}
+.reader-focus-actions{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.reader-focus-actions .btn{min-height:40px}
+.reader-focus-actions [hidden]{display:none!important}
+.reader-focus-progress{height:3px;background:var(--line)}
+.reader-focus-progress span{display:block;height:100%;background:var(--accent)}
+.reader-focus .reader-layout{display:block;max-width:920px;margin:0 auto;padding:24px clamp(14px,4vw,34px) 0}
+.reader-focus .reader-content{background:transparent;border:0;box-shadow:none;padding:clamp(8px,2vw,22px);scroll-margin-top:140px}
+.reader-focus .reader-chapter,.reader-focus .reader-objective,.reader-focus .reader-controls{max-width:70ch}
+.reader-focus .reader-chapter p{font-size:1.13rem;line-height:1.88}
+.reader-focus .reader-chapter .caption{font-size:.82rem;line-height:1.6}
+.reader-focus .reader-mobile-select{display:flex;flex-direction:column;gap:6px;max-width:70ch;margin:0 auto 26px}
+.reader-focus .reader-mobile-select label{font-size:.73rem;color:var(--muted);font-weight:650}
+.reader-focus .reader-mobile-select select{width:100%;background:var(--panel-2);color:var(--text);border:1px solid var(--line2);border-radius:8px;padding:10px 12px;font-size:.84rem}
+.reader-focus .reader-finish{max-width:852px;margin:16px auto 0;border-top:1px solid var(--line);background:transparent;box-shadow:none;border-radius:0;padding:20px clamp(18px,4vw,34px)}
+.reader-focus .toast{bottom:20px}
+@media(max-width:620px){
+ .reader-enter-focus{margin-left:0}
+ .reader-focus-inner{flex-wrap:wrap;gap:8px;padding:10px 15px}
+ .reader-focus-title{flex:1 1 100%}
+ .reader-focus-actions{width:100%;justify-content:flex-end}
+ .reader-focus-actions .btn{font-size:.73rem;min-height:44px}
+ .reader-focus .reader-layout{padding:16px 10px 0}
+ .reader-focus .reader-content{padding:12px 10px;scroll-margin-top:180px}
+ .reader-focus .reader-chapter p{font-size:1.04rem;line-height:1.8}
+ .reader-focus .reader-finish{margin:14px 14px 0;padding:16px 6px}
+}
