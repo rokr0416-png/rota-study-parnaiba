@@ -1,4 +1,4 @@
-const CACHE='rota-study-v5-lei-seca-1';
+const CACHE='rota-study-v6-snt-1';
 const ASSETS=['./','./index.html','./styles.css','./app.js','./data.js','./lessons.js','./icon.svg','./manifest.webmanifest'];
 self.addEventListener('install', event => {
  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
