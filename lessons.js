@@ -15082,3 +15082,281 @@ for(const item of [
     "source": "CP, art. 217-A."
   }
 ]){const q=qa('penal',"Crimes contra a dignidade sexual: liberdade, intimidade e vulnerabilidade",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:16";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V48 — fé pública e paz pública. */
+LESSONS["penal:17"]={
+  "id": "penal:17",
+  "title": "Crimes contra a fé pública e a paz pública",
+  "subtitle": "CP, arts. 286 a 288-A, 297 a 299, 304, 307 e 308",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os tipos de falsidade documental e identidade, incitação, apologia e associação criminosa, com aplicação das alterações de 2025.",
+  "chapters": [
+    {
+      "title": "1. Falsidade material e natureza do documento",
+      "paras": [
+        "A fé pública é a confiança social na autenticidade de documentos e outros sinais dotados de relevância jurídica. A falsidade material incide sobre a autenticidade do documento: cria-se documento que não é autêntico ou altera-se um documento verdadeiro. A classificação depende da natureza do documento, das equiparações legais e da aptidão da falsidade para enganar, e não apenas do prejuízo econômico eventualmente produzido.",
+        "O art. 297 prevê reclusão de dois a seis anos e multa. Seu § 1º aumenta a pena de um sexto quando funcionário público pratica o crime prevalecendo-se do cargo. O § 2º equipara determinados documentos a públicos para fins penais, inclusive livros mercantis e testamento particular. Os §§ 3º e 4º contêm figuras específicas relacionadas a informações previdenciárias, de modo que a distinção entre falsidade material e ideológica deve respeitar essas previsões especiais.",
+        "O art. 298 trata de documento particular, com reclusão de um a cinco anos e multa. Seu parágrafo único equipara cartão de crédito ou débito a documento particular. A falsidade grosseira incapaz de enganar pode afastar o crime contra a fé pública, sem que isso implique automaticamente inexistência de outro delito. A avaliação da aptidão enganosa depende do caso concreto."
+      ]
+    },
+    {
+      "title": "2. Falsidade ideológica e uso de documento falso",
+      "paras": [
+        "A falsidade ideológica do art. 299 atinge a veracidade da declaração incorporada a documento, que pode ser formalmente autêntico. O tipo abrange omitir declaração obrigatória ou inserir ou fazer inserir declaração falsa ou diversa da devida. Exige a finalidade de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.",
+        "A pena varia conforme a natureza do documento: reclusão de um a cinco anos e multa para documento público; um a três anos e multa para particular. O parágrafo único aumenta de um sexto quando funcionário se prevalece do cargo ou a falsificação ou alteração incide sobre assentamento de registro civil. Nem toda informação inexata satisfaz o dolo específico nem a relevância jurídica exigidos.",
+        "O art. 304 pune o uso consciente de documentos falsificados ou alterados referidos nos arts. 297 a 302, com a pena da falsidade correspondente. A mera posse não equivale automaticamente a uso. Quando o próprio falsificador utiliza o documento como desdobramento normal da falsificação, a análise de absorção evita dupla punição do mesmo contexto; situações autônomas exigem exame individual."
+      ]
+    },
+    {
+      "title": "3. Falsa identidade e documento alheio",
+      "paras": [
+        "O art. 307 pune atribuir falsa identidade a si ou a terceiro com finalidade de obter vantagem própria ou alheia ou causar dano a outrem. A vantagem não precisa ser efetivamente obtida para consumação. Trata-se de tipo subsidiário, com detenção de três meses a um ano ou multa. A apresentação material de documento não é requisito.",
+        "A Súmula 522 do STJ reconhece a tipicidade da atribuição de falsa identidade perante autoridade policial mesmo quando alegada autodefesa. O direito ao silêncio não se confunde com o direito de criar identidade falsa. A conclusão sobre responsabilidade exige prova dos elementos do tipo; mero erro de identificação não é dolo.",
+        "O art. 308 distingue-se por envolver uso de documento de identidade verdadeiro pertencente a outra pessoa como se fosse próprio, ou cessão de documento próprio ou de terceiro para esse uso. A pena é detenção de quatro meses a dois anos e multa, se não constituir elemento de crime mais grave. Documento adulterado pode exigir análise do art. 304, e não do art. 308."
+      ]
+    },
+    {
+      "title": "4. Incitação, apologia e publicidade",
+      "paras": [
+        "Os crimes contra a paz pública protegem a segurança coletiva e a tranquilidade social. O art. 286 tipifica incitação pública à prática de crime; seu parágrafo único contempla incitação pública à animosidade nas relações institucionais nele especificadas. A publicidade e o conteúdo da manifestação são relevantes, não bastando desacordo com autoridades ou exposição de opinião crítica.",
+        "A apologia do art. 287 consiste em exaltação pública de fato criminoso ou de autor de crime. Distingue-se da incitação porque esta estimula a prática criminosa, enquanto a apologia enaltece o fato ou seu autor. Ambas têm pena de detenção de três a seis meses ou multa. Não é necessário que terceiro efetivamente pratique um delito para a consumação das figuras públicas.",
+        "A liberdade de expressão protege debates sobre política criminal, inclusive propostas de alteração legislativa, e não deve ser confundida com estímulo a crimes. A análise de manifestações em espaços digitais exige examinar publicidade, conteúdo e dolo, sem presumir tipicidade por simples uso de rede social."
+      ]
+    },
+    {
+      "title": "5. Associação criminosa e figuras especiais",
+      "paras": [
+        "A associação criminosa do art. 288 exige três ou mais pessoas reunidas com finalidade específica de cometer crimes, com estabilidade e permanência do vínculo na figura básica. Diferencia-se do concurso eventual de agentes para um fato isolado. A pena do caput é reclusão de um a três anos, aumentada até a metade quando presente a hipótese do § 1º.",
+        "A Lei 15.245/2025 acrescentou o § 2º, que sujeita à pena do caput quem solicita ou contrata a prática de crime a integrante de associação criminosa, independentemente da aplicação da pena correspondente ao crime solicitado ou contratado. A hipótese equiparada não exige que o solicitante se torne integrante estável do grupo. A condição do destinatário e os demais requisitos devem ser demonstrados.",
+        "O art. 288-A prevê figura própria de constituição, organização, integração, manutenção ou custeio de milícia particular, organização paramilitar ou estruturas descritas no dispositivo, voltadas à prática de crimes previstos no Código Penal, com reclusão de quatro a oito anos. A organização criminosa da Lei 12.850/2013 também possui requisitos próprios. Não basta a pluralidade de pessoas para equiparar automaticamente todas essas figuras."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual aumento do art. 297, § 1º?",
+    "Quais finalidades específicas constam do art. 299?",
+    "Qual entendimento da Súmula 522 do STJ?",
+    "Qual o mínimo de pessoas no art. 288, caput?",
+    "Qual a pena do art. 288-A?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "STJ — Súmula 522",
+      "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=522.num."
+    },
+    {
+      "label": "Planalto — Lei 15.245/2025",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15245.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:17"]=[["Qual a natureza penal do cartão de crédito para o art. 298?","Equipara-se a documento particular."],["Qual a pena do art. 304?","A pena cominada à falsificação ou à alteração do documento utilizado."],["A falsa identidade exige apresentação de documento?","Não. O art. 307 pode ocorrer sem apresentação material de documento."],["Qual requisito expresso é comum aos arts. 286 e 287?","A publicidade da manifestação."],["Qual inovação do art. 288, § 2º?","Punição de quem solicita ou contrata crime a integrante de associação criminosa, nos termos do dispositivo."]];
+FINAL_RECALL_ANSWERS["penal:17"]=["Um sexto, quando funcionário se prevalece do cargo.","Prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.","A falsa identidade perante autoridade policial é típica mesmo sob alegação de autodefesa.","Três pessoas, com vínculo associativo e finalidade específica de cometer crimes.","Reclusão de quatro a oito anos."];
+LAW_NOTES["penal:17"]=[{"id":"penal-17-note-0","chapter":0,"article":"CP, arts. 297, 298","title":"Falsidade material e natureza do documento","comment":"Equipara-se a documento particular.","trap":"A natureza do documento não depende exclusivamente de quem o possui.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-17-note-1","chapter":1,"article":"CP, arts. 299, 304","title":"Falsidade ideológica e uso de documento falso","comment":"A pena cominada à falsificação ou à alteração do documento utilizado.","trap":"Não confunda autenticidade formal com verdade do conteúdo.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-17-note-2","chapter":2,"article":"CP, arts. 307, 308","title":"Falsa identidade e documento alheio","comment":"Não. O art. 307 pode ocorrer sem apresentação material de documento.","trap":"Silêncio não equivale à atribuição ativa de identidade falsa.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-17-note-3","chapter":3,"article":"CP, arts. 286, 287","title":"Incitação, apologia e publicidade","comment":"A publicidade da manifestação.","trap":"Defender mudança de lei não equivale, por si só, a estimular a prática de crime.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-17-note-4","chapter":4,"article":"CP, arts. 288, 288-A, 29","title":"Associação criminosa e figuras especiais","comment":"Punição de quem solicita ou contrata crime a integrante de associação criminosa, nos termos do dispositivo.","trap":"Não confunda vínculo estável do caput com a hipótese equiparada do § 2º.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise: I. O testamento particular é equiparado a documento público para fins do art. 297. II. Cartão de crédito ou débito é equiparado a documento particular pelo art. 298. III. O funcionário que se prevalece do cargo, no art. 297, recebe aumento de metade. Está correto:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é verdadeira.",
+      "I e II correspondem às equiparações expressas; III erra a fração.",
+      "III é falsa e I verdadeira.",
+      "III é falsa.",
+      "A fração do § 1º é um sexto."
+    ],
+    "source": "CP, arts. 297 e 298."
+  },
+  {
+    "mode": "lei",
+    "q": "Em relação à falsidade ideológica, assinale a alternativa compatível com o art. 299.",
+    "options": [
+      "Exige documento necessariamente público.",
+      "Prevê a mesma pena abstrata para documento público e particular.",
+      "Exige finalidade de prejudicar direito, criar obrigação ou alterar a verdade sobre fato juridicamente relevante.",
+      "Toda informação inexata, ainda que irrelevante, satisfaz o tipo.",
+      "O crime não admite omissão de declaração."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O tipo abrange ambos.",
+      "As faixas são distintas.",
+      "Corresponde ao fim especial descrito no caput.",
+      "A relevância jurídica e o dolo são exigidos.",
+      "A omissão é modalidade expressa."
+    ],
+    "source": "CP, art. 299."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 304 estabelece como pena para uso de documento falso:",
+    "options": [
+      "A cominada à falsificação ou à alteração correspondente.",
+      "Detenção de quinze dias a seis meses em todas as hipóteses.",
+      "Reclusão de dois a seis anos, independentemente do documento.",
+      "Apenas multa.",
+      "A pena do art. 307 em todos os casos."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a remissão legal expressa.",
+      "Não existe essa faixa geral.",
+      "A pena varia conforme a falsidade correspondente.",
+      "Não é a regra legal.",
+      "O art. 304 remete aos arts. 297 a 302."
+    ],
+    "source": "CP, art. 304."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o art. 288 após a Lei 15.245/2025, assinale.",
+    "options": [
+      "A figura básica exige pelo menos quatro pessoas.",
+      "O § 1º exige cumulativamente arma e participação de adolescente.",
+      "O § 2º beneficia quem contrata crime com redução obrigatória.",
+      "O § 2º prevê a pena do caput para quem solicita ou contrata crime a integrante de associação criminosa.",
+      "O § 2º revogou a figura associativa do caput."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O mínimo é três.",
+      "As hipóteses do § 1º são alternativas.",
+      "A regra estabelece punição, não redução.",
+      "É a figura equiparada incluída em 2025.",
+      "O caput permanece vigente."
+    ],
+    "source": "CP, art. 288."
+  },
+  {
+    "mode": "lei",
+    "q": "Qual alternativa distingue corretamente incitação ao crime e apologia de crime ou criminoso, conforme os arts. 286 e 287?",
+    "options": [
+      "Ambas exigem associação permanente de três pessoas.",
+      "A incitação prescinde de publicidade.",
+      "A apologia tem pena de reclusão de quatro a oito anos.",
+      "A incitação exige consumação posterior do crime estimulado.",
+      "A incitação pública estimula prática criminosa; a apologia pública enaltece fato criminoso ou autor de crime."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Esse requisito pertence à associação criminosa.",
+      "A publicidade é expressa.",
+      "A pena é detenção de três a seis meses ou multa.",
+      "O resultado posterior não é requisito do tipo.",
+      "Distingue os núcleos previstos nos dispositivos."
+    ],
+    "source": "CP, arts. 286 e 287."
+  },
+  {
+    "mode": "caso",
+    "q": "Em fiscalização municipal, identifica-se documento particular formalmente autêntico contendo declaração falsa inserida pelo responsável com finalidade comprovada de criar obrigação juridicamente relevante. Não houve adulteração material nem figura especial. Qual enquadramento deve ser examinado?",
+    "options": [
+      "Falsificação de documento público, pela fiscalização municipal.",
+      "Falsidade ideológica de documento particular.",
+      "Falsificação material de documento particular necessariamente.",
+      "Falsa identidade, independentemente da declaração.",
+      "Usurpação de função pública."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O local da fiscalização não muda a natureza do documento.",
+      "O conteúdo falso e a finalidade se ajustam ao art. 299.",
+      "O enunciado afasta a adulteração material.",
+      "Não se descreve atribuição de identidade falsa.",
+      "Não houve exercício indevido de função."
+    ],
+    "source": "CP, art. 299."
+  },
+  {
+    "mode": "caso",
+    "q": "Em abordagem, uma pessoa fornece deliberadamente nome falso à autoridade policial visando obter vantagem própria, sem apresentar documento e sem circunstâncias de delito mais grave. Alega ter agido em autodefesa. Qual conclusão é compatível com a Súmula 522?",
+    "options": [
+      "Fato atípico porque não houve documento.",
+      "Uso de documento falso necessariamente.",
+      "Falsa identidade, não afastada pela simples alegação de autodefesa.",
+      "Desobediência necessariamente, em substituição ao art. 307.",
+      "Falsificação material de documento público."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O art. 307 não exige documento.",
+      "Não houve uso documental.",
+      "A súmula mantém a tipicidade nas circunstâncias indicadas.",
+      "A conduta descrita possui tipo específico.",
+      "Não houve falsificação material."
+    ],
+    "source": "STJ, Súmula 522; CP, art. 307."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante identificação, uma pessoa apresenta como própria carteira de identidade verdadeira pertencente a terceiro. Comprovado o dolo e ausente crime mais grave, qual figura se ajusta especificamente ao fato?",
+    "options": [
+      "Uso de documento de identidade alheia, art. 308.",
+      "Falsificação de documento público, mesmo sendo verdadeiro.",
+      "Uso de documento falso do art. 304 necessariamente.",
+      "Falsidade ideológica em documento particular.",
+      "A conduta não é punível se o documento for autêntico."
+    ],
+    "correct": 0,
+    "explanations": [
+      "O uso como próprio de documento verdadeiro alheio é previsto no art. 308.",
+      "O documento não foi falsificado.",
+      "O art. 304 pressupõe falsidade correspondente.",
+      "Não houve inserção de declaração falsa em documento.",
+      "A autenticidade não elimina o uso indevido."
+    ],
+    "source": "CP, art. 308."
+  },
+  {
+    "mode": "caso",
+    "q": "Quatro indivíduos agem conjuntamente em um crime isolado. A investigação demonstra ajuste limitado ao fato, sem vínculo estável ou permanente destinado à prática de outros crimes. Ausentes elementos da figura equiparada do § 2º, assinale.",
+    "options": [
+      "A associação criminosa é automática por serem quatro pessoas.",
+      "A milícia privada configura-se independentemente de finalidade.",
+      "O concurso de pessoas é impossível com quatro agentes.",
+      "A pluralidade pode configurar concurso de pessoas, mas não basta para o art. 288, caput.",
+      "Toda reunião eventual atrai o § 1º do art. 288."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A estabilidade e finalidade associativa não são presumidas.",
+      "O art. 288-A tem elementos próprios.",
+      "O art. 29 admite pluralidade de agentes.",
+      "Distingue concurso eventual de vínculo associativo.",
+      "O § 1º pressupõe a figura aplicável e suas circunstâncias."
+    ],
+    "source": "CP, arts. 29 e 288."
+  },
+  {
+    "mode": "caso",
+    "q": "Em fato posterior à vigência da Lei 15.245/2025, apura-se que uma pessoa, sem integrar de modo estável o grupo, solicitou conscientemente a prática de crime a integrante de associação criminosa. Demonstrados os elementos do § 2º do art. 288, assinale.",
+    "options": [
+      "O § 2º não pode incidir sem ingresso permanente do solicitante no grupo.",
+      "O § 2º prevê somente multa.",
+      "A figura exige que o solicitante reúna pessoalmente três novos integrantes.",
+      "A contratação ou solicitação torna impossível qualquer punição pelo crime correspondente.",
+      "A hipótese equiparada prevê a pena do caput, independentemente da pena correspondente ao crime solicitado ou contratado."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A hipótese equiparada não exige adesão estável do solicitante.",
+      "A remissão é à reclusão do caput.",
+      "Não é requisito dessa figura.",
+      "O texto ressalva a aplicação da pena correspondente.",
+      "Corresponde à redação vigente do § 2º."
+    ],
+    "source": "CP, art. 288, § 2º."
+  }
+]){const q=qa('penal',"Crimes contra a fé pública e a paz pública",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:17";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
