@@ -257,15 +257,15 @@ function lawArticleRefs(n){
  return (typeof LAW_ARTICLE_LINKS==='undefined'?[]:LAW_ARTICLE_LINKS[n.id]||[]).map(([key,num])=>{const norm=typeof LAW_TEXTS==='undefined'?null:LAW_TEXTS[key];const art=norm?.articles?.[num];return {key,num,norm,art};});
 }
 function lawDate(date){return /^\d{4}-\d{2}-\d{2}$/.test(date||'')?date.split('-').reverse().join('/'):date||'não informada';}
-function renderLawArticle(n){
- const refs=lawArticleRefs(n),valid=refs.filter(r=>r.art&&r.norm);
+function renderLawArticle(n,selection=null){
+ const refs=lawArticleRefs(n).filter(r=>!selection||(r.key===selection.key&&String(r.num)===selection.num)),valid=refs.filter(r=>r.art&&r.norm);
  if(!valid.length)return '<div class="law-original"><span class="law-caption">DISPOSITIVO REFERENCIADO</span><p class="caption">Texto integral ainda não disponível nesta base local. O comentário abaixo é uma síntese; consulte a fonte específica quando necessário.</p>'+(n.excerpt?'<blockquote>'+escapeHtml(n.excerpt)+'</blockquote><small class="caption">Trecho parcial anteriormente selecionado</small>':'')+'</div>';
  return '<div class="law-original"><span class="law-caption">DISPOSITIVO REFERENCIADO · TEXTO INTEGRAL DO ARTIGO</span><p class="caption">'+escapeHtml(n.article)+' · abra os artigos para consultar a redação completa.</p>'+valid.map(({key,num,norm,art})=>'<details class="law-full-article"><summary><strong>'+escapeHtml(key.startsWith('L')&&key!=='LINDB'?'Lei '+key.slice(1):key)+' · '+escapeHtml(art.title)+'</strong><span class="caption">Lei seca</span></summary><div class="law-full-content"><p class="caption law-version">Cópia consolidada coletada em '+escapeHtml(lawDate(norm.retrieved))+' · origem: Planalto, via LawCodex/br. Alterações posteriores não estão automaticamente incluídas.</p>'+((key==='CF'&&num==='40')?'<p class="law-version caption">Atenção: a redação importada não contém a atualização da EC 140/2026 estudada na aula. Consulte a emenda na referência oficial antes de memorizar esse ponto.</p>':'')+'<div class="law-verbatim">'+art.text.split(/\n{2,}/).map(p=>'<p>'+escapeHtml(p)+'</p>').join('')+'</div><a class="reader-source-link" href="'+escapeHtml(norm.source)+'" target="_blank" rel="noopener noreferrer">Conferir redação oficial '+icon('arrow',13)+'</a></div></details>').join('')+(valid.length!==refs.length?'<p class="caption">Há dispositivos adicionais ainda não importados.</p>':'')+'</div>';
 }
 function renderLawNotes(l,page=null){
  const all=typeof LAW_NOTES==='undefined'?[]:(LAW_NOTES[l.id]||[]),notes=page===null?all:all.filter(x=>x.chapter===page);
  if(!notes.length)return '';
- return '<section class="law-study"><div class="law-study-head"><h3>'+(page===null?'Dispositivos desta aula':'Legislação comentada neste capítulo')+'</h3><p class="caption">Lei seca local, separada dos comentários. Abra somente os artigos que desejar consultar.</p></div>'+notes.map(n=>'<details class="law-card" id="law-'+escapeHtml(n.id)+'"><summary><span class="law-card-title"><span class="law-art">'+escapeHtml(n.article)+'</span><strong>'+escapeHtml(n.title)+'</strong></span></summary><div class="law-card-body">'+renderLawArticle(n)+'<div class="law-explanation"><span class="law-caption">ENTENDA A REGRA</span><p>'+readingText(n.comment)+'</p></div><div class="law-exam"><span class="law-caption">ATENÇÃO NA PROVA</span><p>'+readingText(n.trap)+'</p></div><div class="law-source"><span>Referência do comentário</span><a href="'+escapeHtml(n.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(n.source)+' '+icon('arrow',13)+'</a></div></div></details>').join('')+'</section>';
+ return '<section class="law-study"><div class="law-study-head"><h3>'+(page===null?'Dispositivos desta aula':'Legislação comentada neste capítulo')+'</h3><p class="caption">Lei seca local, separada dos comentários. Abra somente os artigos que desejar consultar.</p></div>'+notes.map(n=>'<details class="law-card" id="law-'+escapeHtml(n.id)+'"><summary><span class="law-card-title"><span class="law-art">'+escapeHtml(n.article)+'</span><strong>'+escapeHtml(n.title)+'</strong></span></summary><div class="law-card-body">'+lawReaderButton(n)+' '+renderLawArticle(n)+'<div class="law-explanation"><span class="law-caption">ENTENDA A REGRA</span><p>'+readingText(n.comment)+'</p></div><div class="law-exam"><span class="law-caption">ATENÇÃO NA PROVA</span><p>'+readingText(n.trap)+'</p></div><div class="law-source"><span>Referência do comentário</span><a href="'+escapeHtml(n.url)+'" target="_blank" rel="noopener noreferrer">'+escapeHtml(n.source)+' '+icon('arrow',13)+'</a></div></div></details>').join('')+'</section>';
 }
 
 function renderLawComparison(l,page){
@@ -399,9 +399,9 @@ function readerAppearance(){
  const p=readerState().prefs,el=$('.reader-page');if(!el)return;el.dataset.readerTheme=p.theme;el.dataset.readerSpacing=p.spacing;el.dataset.readerWidth=p.width;el.style.setProperty('--reader-size',p.size+'px');syncWorkspacePanels();
 }
 function workspacePreferences(){const p=readerState().prefs;return {p,left:readerFocus?'focusLeft':'left',right:readerFocus?'focusRight':'right'};}
-function syncWorkspacePanels(){const el=$('.reader-page');if(!el)return;const {p,left,right}=workspacePreferences();el.dataset.readerLeft=String(p[left]!==false);el.dataset.readerRight=String(p[right]!==false);for(const b of el.querySelectorAll('[data-action="reader-panel"]')){const on=p[b.dataset.side==='left'?left:right]!==false;b.setAttribute('aria-pressed',String(on));b.setAttribute('title',(on?'Ocultar ':'Mostrar ')+(b.dataset.side==='left'?'índice':'ferramentas'));}}
+function syncWorkspacePanels(){const el=$('.reader-page');if(!el)return;const {p,left,right}=workspacePreferences();el.dataset.readerLeft=String(p[left]!==false);el.dataset.readerRight=String(p[right]!==false||el.dataset.lawOpen==='true');for(const b of el.querySelectorAll('[data-action="reader-panel"]')){const on=b.dataset.side==='right'?el.dataset.readerRight==='true':p[left]!==false;b.setAttribute('aria-pressed',String(on));b.setAttribute('title',(on?'Ocultar ':'Mostrar ')+(b.dataset.side==='left'?'índice':'ferramentas'));}}
 function workspaceControls(){const {p,left,right}=workspacePreferences();return '<div class="workspace-panel-controls" aria-label="Layout da aula"><button class="btn ghost small" data-action="reader-panel" data-side="left" aria-controls="workspace-index" aria-pressed="'+(p[left]!==false)+'">'+icon('layers',15)+' Índice</button><button class="btn ghost small" data-action="reader-panel" data-side="right" aria-controls="workspace-tools" aria-pressed="'+(p[right]!==false)+'">'+icon('settings',15)+' Ferramentas</button><label class="workspace-width-label">Largura <select data-action="reader-width" aria-label="Largura da leitura">'+[['compact','Compacta'],['normal','Confortável'],['wide','Ampla']].map(([v,t])=>'<option value="'+v+'" '+(p.width===v?'selected':'')+'>'+t+'</option>').join('')+'</select></label></div>';}
-function workspaceToggle(side){if(view!=='lesson'||!['left','right'].includes(side))return;const {p,left,right}=workspacePreferences(),key=side==='left'?left:right;p[key]=p[key]===false;store();syncWorkspacePanels();}
+function workspaceToggle(side){if(view!=='lesson'||!['left','right'].includes(side))return;if(side==='right'&&$('#law-reader')?.open){lawReaderClose();return;}const {p,left,right}=workspacePreferences(),key=side==='left'?left:right;p[key]=p[key]===false;store();syncWorkspacePanels();}
 function readerToolbar(l){
  const r=lessonReader(l);
  return '<div class="reader-toolbar" aria-label="Ferramentas de leitura"><button class="btn ghost small" data-action="reader-tool" data-tool="appearance" aria-expanded="'+(readerTools==='appearance')+'"><b>Aa</b> Leitura</button><button class="btn ghost small" data-action="reader-favorite" aria-pressed="'+r.favorite+'">'+icon('bookmark',16)+' '+(r.favorite?'Favoritada':'Favoritar')+'</button><button class="btn ghost small" data-action="reader-tool" data-tool="notes" aria-expanded="'+(readerTools==='notes')+'">'+icon('note',16)+' Anotações</button></div>';
@@ -414,7 +414,7 @@ function readerToolPanel(l,page){
 }
 function readerParagraph(l,page,p,i){
  const marked=(lessonReader(l).marks[page]||[]).includes(i);
- return '<div class="reader-passage '+(marked?'is-marked':'')+'" id="reader-passage-'+i+'"><div class="reader-passage-text">'+readingParagraph(p)+'</div><button class="reader-mark" data-action="reader-mark" data-paragraph="'+i+'" aria-pressed="'+marked+'" aria-label="'+(marked?'Remover destaque':'Destacar parágrafo')+'" title="'+(marked?'Remover destaque':'Destacar parágrafo')+'">'+icon('highlight',15)+'</button></div>';
+ return '<div class="reader-passage '+(marked?'is-marked':'')+'" id="reader-passage-'+i+'"><div class="reader-passage-text">'+readingParagraph(p)+lawReaderLinks(l,page,p)+'</div><button class="reader-mark" data-action="reader-mark" data-paragraph="'+i+'" aria-pressed="'+marked+'" aria-label="'+(marked?'Remover destaque':'Destacar parágrafo')+'" title="'+(marked?'Remover destaque':'Destacar parágrafo')+'">'+icon('highlight',15)+'</button></div>';
 }
 function readerRecallCard(l,key,q,answer){
  if(!answer)return '<p>'+escapeHtml(q)+'</p>';
@@ -459,7 +459,7 @@ function renderLesson(){
  const refs=READING_REFERENCES[l.id]||[];
  const chapter=isTheory?l.chapters[page]:null;
  const content=isTheory?'<div class="reader-chapter"><span class="kicker">CAPÍTULO '+(page+1)+' DE '+n+'</span><h2>'+escapeHtml(chapter.title.replace(/^\d+\.\s*/,''))+'</h2>'+chapter.paras.map((p,i)=>readerParagraph(l,page,p,i)).join('')+renderLawComparison(l,page)+renderLawNotes(l,page)+readerChapterRecall(l,page)+'</div>':isRecall?'<div class="reader-chapter"><span class="kicker">RECORDAÇÃO ATIVA</span><h2>Responda sem consultar a teoria</h2><p>Explique cada resposta com suas próprias palavras antes de iniciar o treino.</p>'+readerFinalRecall(l)+'<p class="caption">Se tiver dificuldade, retorne ao capítulo correspondente.</p></div>':'<div class="reader-chapter"><span class="kicker">CONSULTA DENTRO DO APP</span><h2>Referências comentadas</h2><p>Consulte os artigos integrais disponíveis na base local, separados dos comentários e identificados pela data da versão. Referências não importadas permanecem assinaladas.</p>'+renderLawNotes(l)+refs.map(r=>'<details class="reader-reference"><summary>'+escapeHtml(r.label)+'</summary>'+r.paragraphs.map(i=>l.chapters[r.chapter]?.paras[i]).filter(Boolean).map(readingParagraph).join('')+'</details>').join('')+'<details class="reader-reference"><summary>Fontes oficiais · '+escapeHtml(l.updated)+'</summary><p class="caption">A consulta externa é opcional. Os links permitem conferir a redação oficial e eventuais alterações.</p>'+l.sources.map(src=>'<a class="reader-source-link" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(src.url)+'">'+escapeHtml(src.label)+' '+icon('arrow',14)+'</a>').join('')+'</details><p class="caption">Material original de estudo; questões inéditas, não oficiais da IGEDUC.</p></div>';
- return '<div class="lesson-page reader-page">'+renderReaderFocusBar(l,page,labels.length)+'<div class="reader-normal-header"><div class="lesson-back-links"><button class="btn ghost small" data-action="navigate" data-view="lessons">'+icon('back',15)+' Todas as aulas</button><button class="btn ghost small" data-action="back-to-topic" data-topic="'+escapeHtml(l.id)+'">Ver no edital '+icon('arrow',14)+'</button><button id="reader-enter-focus" class="btn secondary small reader-enter-focus" data-action="reader-focus-enter">'+icon('expand',16)+' Modo foco</button></div><div class="kicker" style="margin-top:20px">'+escapeHtml(getSubject(t?.subject)?.name||'Estudos')+'</div><h1 class="section-title">'+escapeHtml(l.title)+'</h1><p class="lead">'+escapeHtml(l.subtitle)+'</p><div class="lesson-metadata"><span>'+icon('clock',15)+' '+l.minutes+' min de referência</span><span>'+icon('quiz',15)+' '+count+' questões</span><span>'+escapeHtml(statuses[stat]||statuses[0])+'</span></div></div><div class="workspace-normal-bar"><span class="workspace-title">'+escapeHtml(l.title)+'</span><button class="btn ghost small workspace-back" data-action="navigate" data-view="lessons">'+icon('back',14)+' Aulas</button>'+workspaceControls()+'<button class="btn secondary small" data-action="reader-focus-enter">'+icon('expand',14)+' Foco</button></div><div class="reader-layout"><aside id="workspace-index" class="panel flat reader-index"><div class="reader-index-heading"><h2>Nesta aula</h2><small class="caption">Seção '+(page+1)+' de '+labels.length+'</small></div>'+readerProgress(l)+'<nav aria-label="Seções da aula">'+nav+'</nav><p class="caption reader-save-note">'+icon('check',13)+' Posição salva neste dispositivo.</p><p class="caption workspace-shortcuts">Shift + ← / → para trocar de seção.</p></aside><aside id="workspace-tools" class="panel flat workspace-tools" aria-label="Ferramentas da aula"><div class="workspace-tools-heading"><span class="kicker">ESPAÇO DE ESTUDO</span><h2>Ferramentas</h2></div>'+readerToolbar(l)+readerToolPanel(l,page)+'<div class="workspace-practice"><span class="kicker">FIXAÇÃO</span><button class="btn secondary block" data-action="flash-open-lesson" data-lesson="'+escapeHtml(l.id)+'">'+icon('layers',15)+' Flashcards desta aula</button><button class="btn secondary block" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">'+icon('quiz',15)+' Resolver '+count+' questões</button></div></aside><section class="panel flat reader-content" id="reader-content" aria-label="Conteúdo da aula" tabindex="-1">'+readerProgress(l)+'<div class="reader-mobile-select"><label for="reading-select">Ir para seção</label><select id="reading-select" data-action="reading-select">'+labels.map((label,i)=>'<option value="'+i+'" '+(i===page?'selected':'')+'>'+(r.done.includes(i)?'✓ ':'')+escapeHtml(label)+'</option>').join('')+'</select></div>'+(page===0?'<div class="reader-objective"><span class="kicker">OBJETIVO</span><p>'+readingText(l.objective)+'</p></div>':'')+content+'<div class="reader-controls"><button class="btn secondary" data-action="reading-page" data-page="'+(page-1)+'" '+(page===0?'disabled':'')+'>'+icon('back',14)+' Anterior</button><span class="caption">'+(page+1)+' / '+labels.length+'</span>'+(isTheory?'<button class="btn" data-action="reader-complete">'+(r.done.includes(page)?'Continuar':'Concluir capítulo')+' '+icon('check',14)+'</button>':page<labels.length-1?'<button class="btn" data-action="reading-page" data-page="'+(page+1)+'">Continuar '+icon('arrow',14)+'</button>':'<button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button>')+'</div>'+(isTheory&&r.done.includes(page)?'<button class="btn ghost small reader-undo" data-action="reader-uncomplete">Desmarcar conclusão</button>':'')+'</section></div><section class="panel flat reader-finish"><div><h2>Fixe o conteúdo</h2><p class="caption">Registre a aula quando concluir a leitura ou faça o treino de '+count+' questões comentadas.</p></div><div class="practice-feature-actions"><button class="btn secondary" data-action="register-lesson" data-lesson="'+escapeHtml(l.id)+'">'+icon('check',14)+' Registrar estudo ('+l.minutes+' min)</button><button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button></div></section></div>';
+ return '<div class="lesson-page reader-page">'+renderReaderFocusBar(l,page,labels.length)+'<div class="reader-normal-header"><div class="lesson-back-links"><button class="btn ghost small" data-action="navigate" data-view="lessons">'+icon('back',15)+' Todas as aulas</button><button class="btn ghost small" data-action="back-to-topic" data-topic="'+escapeHtml(l.id)+'">Ver no edital '+icon('arrow',14)+'</button><button id="reader-enter-focus" class="btn secondary small reader-enter-focus" data-action="reader-focus-enter">'+icon('expand',16)+' Modo foco</button></div><div class="kicker" style="margin-top:20px">'+escapeHtml(getSubject(t?.subject)?.name||'Estudos')+'</div><h1 class="section-title">'+escapeHtml(l.title)+'</h1><p class="lead">'+escapeHtml(l.subtitle)+'</p><div class="lesson-metadata"><span>'+icon('clock',15)+' '+l.minutes+' min de referência</span><span>'+icon('quiz',15)+' '+count+' questões</span><span>'+escapeHtml(statuses[stat]||statuses[0])+'</span></div></div><div class="workspace-normal-bar"><span class="workspace-title">'+escapeHtml(l.title)+'</span><button class="btn ghost small workspace-back" data-action="navigate" data-view="lessons">'+icon('back',14)+' Aulas</button>'+workspaceControls()+'<button class="btn secondary small" data-action="reader-focus-enter">'+icon('expand',14)+' Foco</button></div><div class="reader-layout"><aside id="workspace-index" class="panel flat reader-index"><div class="reader-index-heading"><h2>Nesta aula</h2><small class="caption">Seção '+(page+1)+' de '+labels.length+'</small></div>'+readerProgress(l)+'<nav aria-label="Seções da aula">'+nav+'</nav><p class="caption reader-save-note">'+icon('check',13)+' Posição salva neste dispositivo.</p><p class="caption workspace-shortcuts">Shift + ← / → para trocar de seção.</p></aside><aside id="workspace-tools" class="panel flat workspace-tools" aria-label="Ferramentas da aula"><div class="workspace-tools-heading"><span class="kicker">ESPAÇO DE ESTUDO</span><h2>Ferramentas</h2></div>'+readerToolbar(l)+readerToolPanel(l,page)+lawReaderMarkup()+'<div class="workspace-practice"><span class="kicker">FIXAÇÃO</span><button class="btn secondary block" data-action="flash-open-lesson" data-lesson="'+escapeHtml(l.id)+'">'+icon('layers',15)+' Flashcards desta aula</button><button class="btn secondary block" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">'+icon('quiz',15)+' Resolver '+count+' questões</button></div></aside><section class="panel flat reader-content" id="reader-content" aria-label="Conteúdo da aula" tabindex="-1">'+readerProgress(l)+'<div class="reader-mobile-select"><label for="reading-select">Ir para seção</label><select id="reading-select" data-action="reading-select">'+labels.map((label,i)=>'<option value="'+i+'" '+(i===page?'selected':'')+'>'+(r.done.includes(i)?'✓ ':'')+escapeHtml(label)+'</option>').join('')+'</select></div>'+(page===0?'<div class="reader-objective"><span class="kicker">OBJETIVO</span><p>'+readingText(l.objective)+'</p></div>':'')+content+'<div class="reader-controls"><button class="btn secondary" data-action="reading-page" data-page="'+(page-1)+'" '+(page===0?'disabled':'')+'>'+icon('back',14)+' Anterior</button><span class="caption">'+(page+1)+' / '+labels.length+'</span>'+(isTheory?'<button class="btn" data-action="reader-complete">'+(r.done.includes(page)?'Continuar':'Concluir capítulo')+' '+icon('check',14)+'</button>':page<labels.length-1?'<button class="btn" data-action="reading-page" data-page="'+(page+1)+'">Continuar '+icon('arrow',14)+'</button>':'<button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button>')+'</div>'+(isTheory&&r.done.includes(page)?'<button class="btn ghost small reader-undo" data-action="reader-uncomplete">Desmarcar conclusão</button>':'')+'</section></div><section class="panel flat reader-finish"><div><h2>Fixe o conteúdo</h2><p class="caption">Registre a aula quando concluir a leitura ou faça o treino de '+count+' questões comentadas.</p></div><div class="practice-feature-actions"><button class="btn secondary" data-action="register-lesson" data-lesson="'+escapeHtml(l.id)+'">'+icon('check',14)+' Registrar estudo ('+l.minutes+' min)</button><button class="btn" data-action="lesson-quiz" data-lesson="'+escapeHtml(l.id)+'">Resolver questões '+icon('arrow',14)+'</button></div></section></div>';
 }
 function setReadingPage(value){const l=lessonForTopic(activeLesson);if(!l||view!=='lesson')return;const n=Number(value);if(!Number.isInteger(n)||n<0||n>l.chapters.length+1)return;captureReaderOffset();clearTimeout(readerScrollTimer);state.readingPositions=state.readingPositions||{};state.readingPositions[l.id]=n;readerRevealed.clear();store();render();const el=$('#reader-content');el?.focus?.({preventScroll:true});el?.scrollIntoView?.({block:'start',behavior:'auto'});restoreReaderOffset(l);}
 
@@ -518,6 +518,8 @@ else if(act==='flash-open-lesson'){const l=lessonForTopic(b.dataset.lesson);if(!
  else if(act.startsWith('flash-')){flashAction(act,b);}
  else if(act==='open-topic'){modalTopic=b.dataset.topic;render();}
 else if(act==='open-lesson'){if(!lessonForTopic(b.dataset.lesson))return;captureReaderOffset();activeLesson=b.dataset.lesson;readerTools=window.matchMedia?.('(min-width:1100px)')?.matches?'notes':'';readerRevealed.clear();modalTopic=null;quiz=null;view='lesson';render();window.scrollTo(0,0);restoreReaderOffset(lessonForTopic(activeLesson));}
+else if(act==='law-reader-open'){lawReaderOpen(b);}
+else if(act==='law-reader-close'){lawReaderClose();}
 else if(act==='reader-panel'){workspaceToggle(b.dataset.side);}
  else if(act==='reader-focus-enter'){setReaderFocus(true);}
 else if(act==='reader-focus-exit'){setReaderFocus(false);}
@@ -629,6 +631,76 @@ function flashAction(act,b){
  else if(act==='flash-rate'){if(!flashRevealed||b.dataset.card!==c.id||!['again','partial','known'].includes(b.dataset.rating))return;rateFlashcard(c.id,b.dataset.rating);flashSession.add(c.id);flashRevealed=false;store();notify('Avaliação salva. Próxima revisão agendada.');}
  else return;render();
 }
+
+/* V37 — local legal reader; no change to stored progress. */
+function lawReaderNotes(l,page){
+ const notes=typeof LAW_NOTES==='undefined'?[]:(LAW_NOTES[l.id]||[]);
+ return page<l.chapters.length?notes.filter(n=>n.chapter===page):notes;
+}
+function lawReaderNumbers(value){
+ const numbers=new Set(),re=/\barts?\.?\s*(\d+[º°]?(?:\s*[-–]\s*[a-z])?(?:(?:\s*,\s*|\s+e\s+)\d+[º°]?(?:\s*[-–]\s*[a-z])?)*)/gi;
+ for(const m of String(value??'').matchAll(re)){
+  for(const x of m[1].matchAll(/\d+[º°]?(?:\s*[-–]\s*[a-z])?/gi))numbers.add(x[0].replace(/[º°\s]/g,'').replace('–','-').toUpperCase());
+ }
+ return numbers;
+}
+function lawReaderButton(n,key='',num='',label='Consultar no leitor'){
+ return '<button type="button" class="law-reader-link" data-action="law-reader-open" data-note="'+escapeHtml(n.id)+'" data-key="'+escapeHtml(key)+'" data-num="'+escapeHtml(num)+'" aria-haspopup="dialog">'+escapeHtml(label)+'</button>';
+}
+function lawReaderLinks(l,page,p){
+ const numbers=lawReaderNumbers(p);if(!numbers.size)return '';
+ const seen=new Set(),links=[];
+ for(const n of lawReaderNotes(l,page)){
+  const refs=lawArticleRefs(n);
+  for(const {key,num,art} of refs){
+   const id=key+':'+num;if(!numbers.has(String(num).toUpperCase())||seen.has(id)||!art)continue;
+   seen.add(id);links.push(lawReaderButton(n,key,num,key+' · '+art.title));
+  }
+ }
+ return links.length?'<div class="law-reader-links" aria-label="Dispositivos citados disponíveis na base local">'+links.join('')+'</div>':'';
+}
+function lawReaderMarkup(){
+ return '<dialog id="law-reader" class="law-reader-dialog" aria-labelledby="law-reader-title"><div class="law-reader-heading"><div><span class="kicker">CONSULTA JURÍDICA</span><h2 id="law-reader-title">Lei seca</h2></div><button type="button" class="btn secondary small" data-action="law-reader-close" autofocus aria-label="Fechar leitor jurídico">Fechar</button></div><div class="law-reader-body"></div></dialog>';
+}
+function lawReaderAnchor(){
+ const nodes=Array.from(document.querySelectorAll('#reader-content .reader-passage,#reader-content .law-card,#reader-content .reader-chapter h2'));
+ return nodes.find(el=>{const r=el.getBoundingClientRect();return r.bottom>110&&r.top<window.innerHeight;})||$('#reader-content');
+}
+function lawReaderKeepPosition(anchor,top){
+ if(anchor?.isConnected&&Number.isFinite(top))window.scrollBy(0,anchor.getBoundingClientRect().top-top);
+}
+function lawReaderOpen(b){
+ const l=lessonForTopic(activeLesson),pageEl=$('.reader-page'),d=$('#law-reader');
+ if(view!=='lesson'||!l||!pageEl||!d||typeof d.show!=='function'||typeof d.showModal!=='function')return;
+ const n=lawReaderNotes(l,readingPage(l)).find(x=>x.id===b.dataset.note);if(!n)return;
+ const key=b.dataset.key||'',num=b.dataset.num||'',chosen=key&&num?lawArticleRefs(n).find(r=>r.key===key&&String(r.num)===num&&r.art):null;
+ if((key||num)&&!chosen)return;
+ const body=d.querySelector('.law-reader-body'),heading=d.querySelector('#law-reader-title');
+ heading.textContent=chosen?chosen.art.title:n.title;
+ body.innerHTML='<p class="law-reader-norm">'+escapeHtml(chosen?chosen.norm.title:n.article)+'</p>'+renderLawArticle(n,chosen?{key,num}:null)+'<div class="law-reader-reference"><span class="law-caption">REFERÊNCIA DO COMENTÁRIO</span><a class="reader-source-link" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(n.url)+'">'+escapeHtml(n.source)+' '+icon('arrow',13)+'</a></div>';
+ for(const item of body.querySelectorAll('details.law-full-article'))item.open=true;
+ body.scrollTop=0;
+ if(d.open)return;
+ const anchor=lawReaderAnchor(),top=anchor?.getBoundingClientRect().top,tools=$('#workspace-tools'),previousToolsScroll=tools?.scrollTop||0;
+ d.addEventListener('close',()=>{
+  if(!d.isConnected)return;
+  const a=lawReaderAnchor(),y=a?.getBoundingClientRect().top;
+  delete pageEl.dataset.lawOpen;syncWorkspacePanels();
+  if(tools)tools.scrollTop=previousToolsScroll;
+  if(b.isConnected)b.focus({preventScroll:true});
+  lawReaderKeepPosition(a,y);
+ },{once:true});
+ pageEl.dataset.lawOpen='true';syncWorkspacePanels();
+ if(window.matchMedia('(min-width:1100px)').matches){d.show();if(tools)tools.scrollTop=0;}else d.showModal();
+ d.querySelector('[data-action="law-reader-close"]')?.focus({preventScroll:true});
+ lawReaderKeepPosition(anchor,top);
+}
+function lawReaderClose(){const d=$('#law-reader');if(d?.open)d.close();}
+document.addEventListener('keydown',e=>{
+ const d=$('#law-reader');
+ if(e.key==='Escape'&&d?.open){e.preventDefault();e.stopPropagation();lawReaderClose();}
+},true);
+
 // Inicialização não bloqueante: a interface abre mesmo se IndexedDB estiver indisponível.
 (function boot(){
   try {
