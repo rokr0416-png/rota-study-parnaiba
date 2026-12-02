@@ -15360,3 +15360,281 @@ for(const item of [
     "source": "CP, art. 288, § 2º."
   }
 ]){const q=qa('penal',"Crimes contra a fé pública e a paz pública",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:17";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V49 — racismo */
+LESSONS["penal:20"]={
+  "id": "penal:20",
+  "title": "Racismo e injúria racial — Lei 7.716/1989",
+  "subtitle": "Lei 7.716/1989, Lei 14.532/2023 e jurisprudência constitucional",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os crimes discriminatórios, majorantes, efeitos e garantias da vítima.",
+  "chapters": [
+    {
+      "title": "1. Fundamento constitucional e abrangência",
+      "paras": [
+        "O art. 5º, XLII, da Constituição estabelece que a prática de racismo é crime inafiançável e imprescritível, sujeito à reclusão, nos termos da lei. Imprescritibilidade significa que o transcurso do tempo não extingue a pretensão punitiva por prescrição. Inafiançabilidade não equivale à prisão preventiva obrigatória: a necessidade de custódia depende dos requisitos processuais aplicáveis.",
+        "A Lei 7.716/1989 alcança discriminação ou preconceito fundados em raça, cor, etnia, religião ou procedência nacional. Na ADO 26 e no MI 4733, o STF determinou o enquadramento de condutas homotransfóbicas nos tipos da lei enquanto não houver legislação autônoma aplicável. A decisão distingue manifestação religiosa legítima de discurso de ódio e não significa criminalizar qualquer divergência de opinião.",
+        "A análise deve individualizar o ato, o motivo discriminatório e os demais elementos do tipo. A condição da vítima, isoladamente, não demonstra a motivação do autor. O atendimento deve preservar dignidade, igualdade e segurança, sem minimizar a narrativa ou reproduzir ofensas desnecessariamente."
+      ]
+    },
+    {
+      "title": "2. Injúria racial e concurso de pessoas",
+      "paras": [
+        "A Lei 14.532/2023 inseriu o art. 2º-A na Lei 7.716. A injúria racial consiste em ofensa à dignidade ou ao decoro de alguém fundada em raça, cor, etnia ou procedência nacional. Sua pena é reclusão de dois a cinco anos e multa. Não confunda o rol desse artigo com o rol mais amplo do art. 1º.",
+        "Se duas ou mais pessoas cometem o delito em concurso, o parágrafo único aumenta a pena de metade. Trata-se de causa de aumento, não de requisito da figura básica. O fato de a ofensa dirigir-se a pessoa determinada não retira o caráter racial do crime. O STF reconheceu a imprescritibilidade da injúria racial no HC 154248.",
+        "A injúria racial não se confunde com discriminação em acesso a serviços nem com incitação à discriminação. O primeiro tipo protege diretamente a dignidade da pessoa atingida; os demais podem atingir o acesso igualitário e a coletividade. A classificação depende da conduta efetiva, não de rótulos."
+      ]
+    },
+    {
+      "title": "3. Discriminação em trabalho, ensino e serviços",
+      "paras": [
+        "Os arts. 3º e 4º protegem acesso e igualdade de oportunidades no trabalho público e privado. O art. 3º abrange pessoa habilitada para cargo público ou de concessionária e a obstrução discriminatória de promoção funcional. O art. 4º também contempla condutas discriminatórias no ambiente de trabalho e recrutamento. A existência de requisito legítimo deve ser distinguida de exclusão baseada em preconceito.",
+        "Os arts. 5º a 14 contemplam restrições discriminatórias em comércio, ensino, hospedagem, restaurantes, lazer, serviços pessoais, entradas de edifícios, transporte público, Forças Armadas e convivência familiar e social. A lei possui tipos específicos; deve-se identificar o serviço e o comportamento descrito.",
+        "No art. 6º, recusar ou impedir matrícula ou ingresso em estabelecimento de ensino público ou privado tem pena de três a cinco anos, agravada de um terço quando a vítima é menor de dezoito anos. No art. 8º, recusa discriminatória de atendimento em restaurante aberto ao público tem pena de um a três anos."
+      ]
+    },
+    {
+      "title": "4. Incitação, divulgação e racismo recreativo",
+      "paras": [
+        "O art. 20 tipifica praticar, induzir ou incitar discriminação ou preconceito, com reclusão de um a três anos e multa. O § 2º estabelece forma específica por meios de comunicação ou publicação, inclusive redes sociais. O § 2º-A prevê pena de dois a cinco anos e proibição de frequência por três anos nos contextos públicos e locais indicados pela norma.",
+        "A Lei 14.532/2023 introduziu o art. 20-A: contexto ou finalidade de diversão, descontração ou recreação aumenta a pena de um terço até metade. A alegação de brincadeira não afasta automaticamente o dolo e pode, quando configurado o delito, integrar a majorante.",
+        "O art. 20-B prevê a mesma faixa de aumento para crimes dos arts. 2º-A e 20 praticados por funcionário público no exercício da função ou a pretexto de exercê-la. A regra não abrange indistintamente todos os artigos da lei. O art. 20, § 2º-B, protege práticas religiosas, sem excluir a pena correspondente à violência."
+      ]
+    },
+    {
+      "title": "5. Efeitos da condenação e proteção da vítima",
+      "paras": [
+        "A condenação pode produzir perda de cargo ou função pública e suspensão do estabelecimento particular por até três meses. O art. 18 exige declaração motivada na sentença: esses efeitos não são automáticos. A perda funcional não se confunde com sanção administrativa apurada em procedimento próprio.",
+        "O art. 20-C orienta a interpretação judicial a considerar tratamentos discriminatórios que provoquem constrangimento, humilhação, vergonha, medo ou exposição indevida e sejam dispensados desigualmente aos grupos protegidos. O art. 20-D assegura acompanhamento por advogado ou defensor público em todos os atos processuais cíveis e criminais.",
+        "Na prática funcional, preserve evidências, descreva os fatos objetivamente e encaminhe a vítima aos serviços competentes. Não condicione a proteção imediata a uma classificação penal definitiva. Separe autoria, materialidade, elemento discriminatório e consequências processuais."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a regra constitucional do racismo?",
+    "Qual a pena do art. 2º-A?",
+    "Qual a pena da recusa discriminatória em restaurante?",
+    "Qual a fração do racismo recreativo?",
+    "Quem acompanha a vítima nos atos processuais?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Lei 7.716 consolidada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm"
+    },
+    {
+      "label": "STF — HC 154248",
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1036.htm"
+    },
+    {
+      "label": "STF — ADO 26",
+      "url": "https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADO&numProcesso=26"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:20"]=[["Racismo inafiançável significa prisão preventiva automática?","Não. Fiança e necessidade de custódia são questões distintas."],["Qual aumento no concurso de dois ou mais autores do art. 2º-A?","Metade."],["Qual aumento do art. 6º quando a vítima é menor de 18 anos?","Um terço."],["O art. 20-B abrange todos os tipos da lei?","Não, especificamente os arts. 2º-A e 20."],["Os efeitos do art. 16 são automáticos?","Não. Exigem declaração motivada na sentença."]];
+FINAL_RECALL_ANSWERS["penal:20"]=["Inafiançável e imprescritível, sujeito à reclusão nos termos da lei.","Reclusão de dois a cinco anos e multa.","Reclusão de um a três anos, art. 8º.","Um terço até metade.","Advogado ou defensor público."];
+LAW_NOTES["penal:20"]=[{"id":"penal-20-note-0","chapter":0,"article":"Lei 7.716, arts. 1","title":"Fundamento constitucional e abrangência","comment":"Não. Fiança e necessidade de custódia são questões distintas.","trap":"Diferencie a regra constitucional do juízo de necessidade cautelar.","source":"Planalto — Lei 7.716 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm"},{"id":"penal-20-note-1","chapter":1,"article":"Lei 7.716, arts. 2-A","title":"Injúria racial e concurso de pessoas","comment":"Metade.","trap":"Religião consta do art. 1º e do art. 20, mas não está expressamente no rol do art. 2º-A.","source":"Planalto — Lei 7.716 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm"},{"id":"penal-20-note-2","chapter":2,"article":"Lei 7.716, arts. 3, 5, 6, 8","title":"Discriminação em trabalho, ensino e serviços","comment":"Um terço.","trap":"A recusa precisa ser analisada em conjunto com o motivo discriminatório da lei.","source":"Planalto — Lei 7.716 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm"},{"id":"penal-20-note-3","chapter":3,"article":"Lei 7.716, arts. 20, 20-A, 20-B","title":"Incitação, divulgação e racismo recreativo","comment":"Não, especificamente os arts. 2º-A e 20.","trap":"Art. 20-A: todos os crimes da lei; art. 20-B: dois dispositivos determinados.","source":"Planalto — Lei 7.716 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm"},{"id":"penal-20-note-4","chapter":4,"article":"Lei 7.716, arts. 16, 18, 20-C, 20-D","title":"Efeitos da condenação e proteção da vítima","comment":"Não. Exigem declaração motivada na sentença.","trap":"Não confunda efeito penal da condenação com procedimento disciplinar.","source":"Planalto — Lei 7.716 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. Religião integra o art. 1º. II. O art. 2º-A prevê reclusão e multa. III. O concurso de duas pessoas aumenta a pena do art. 2º-A em um terço. Está correto:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é verdadeira.",
+      "I e II corretas; o aumento é de metade.",
+      "III é falsa; I é verdadeira.",
+      "III erra a fração.",
+      "III é falsa."
+    ],
+    "source": "Lei 7.716/1989 — Arts. 1º e 2º-A"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 20-B incide sobre quais crimes quando praticados por funcionário público no exercício da função ou a pretexto dela?",
+    "options": [
+      "Todos os crimes do Código Penal.",
+      "Somente art. 3º.",
+      "Arts. 2º-A e 20.",
+      "Somente art. 20-A.",
+      "Arts. 5º a 14 exclusivamente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A norma é específica.",
+      "O art. 3º não é indicado.",
+      "É o alcance expresso.",
+      "O art. 20-A trata de recreação.",
+      "Não são os dispositivos indicados."
+    ],
+    "source": "Lei 7.716/1989 — Art. 20-B"
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto aos efeitos dos arts. 16 e 18, assinale.",
+    "options": [
+      "A perda funcional e a suspensão do estabelecimento exigem declaração motivada na sentença.",
+      "A suspensão é sempre de seis meses.",
+      "A perda de cargo é automática.",
+      "A suspensão não possui limite.",
+      "A motivação é dispensável."
+    ],
+    "correct": 0,
+    "explanations": [
+      "O art. 18 exige motivação.",
+      "Limite de três meses.",
+      "Não é automática.",
+      "Há limite legal.",
+      "A motivação é expressa."
+    ],
+    "source": "Lei 7.716/1989 — Arts. 16 e 18"
+  },
+  {
+    "mode": "lei",
+    "q": "A pena do art. 6º é agravada em qual fração quando a vítima é menor de dezoito anos?",
+    "options": [
+      "Metade.",
+      "Dois terços.",
+      "Um sexto.",
+      "Um terço.",
+      "Dobro."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é a fração legal.",
+      "Não é a fração legal.",
+      "Não é a fração legal.",
+      "Corresponde ao parágrafo único.",
+      "Não há duplicação."
+    ],
+    "source": "Lei 7.716/1989 — Art. 6º"
+  },
+  {
+    "mode": "lei",
+    "q": "O acompanhamento da vítima de racismo por advogado ou defensor público, conforme o art. 20-D, ocorre:",
+    "options": [
+      "Somente no julgamento criminal.",
+      "Apenas na audiência cível.",
+      "Exclusivamente após condenação.",
+      "Somente quando o autor é funcionário.",
+      "Em todos os atos processuais cíveis e criminais."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O alcance é mais amplo.",
+      "Também inclui atos criminais.",
+      "Não depende de condenação.",
+      "Não depende do cargo do autor.",
+      "É o alcance legal."
+    ],
+    "source": "Lei 7.716/1989 — Art. 20-D"
+  },
+  {
+    "mode": "caso",
+    "q": "Dois agentes, em atuação conjunta, dirigem ofensa à dignidade de pessoa determinada em razão de sua etnia. Comprovadas as elementares e sem outra majorante, qual enquadramento?",
+    "options": [
+      "Art. 2º-A sem aumento.",
+      "Art. 2º-A com aumento de metade.",
+      "Art. 20-A necessariamente.",
+      "Fato atípico por atingir pessoa determinada.",
+      "Art. 3º."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O concurso aciona o parágrafo único.",
+      "A ofensa racial e o concurso estão descritos.",
+      "Não há contexto recreativo narrado.",
+      "O art. 2º-A protege a pessoa individual.",
+      "Não se trata de acesso a cargo."
+    ],
+    "source": "Lei 7.716/1989 — Art. 2º-A"
+  },
+  {
+    "mode": "caso",
+    "q": "Em concurso público, candidato habilitado tem seu acesso ao cargo impedido exclusivamente por motivo de procedência nacional. Comprovados os demais elementos, qual dispositivo específico?",
+    "options": [
+      "Art. 8º.",
+      "Art. 6º.",
+      "Art. 3º.",
+      "Art. 16 como tipo penal autônomo.",
+      "Art. 20-D."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Trata de restaurante e similares.",
+      "Trata de ensino.",
+      "Corresponde ao impedimento de acesso a cargo.",
+      "É efeito da condenação.",
+      "Trata de acompanhamento processual."
+    ],
+    "source": "Lei 7.716/1989 — Art. 3º"
+  },
+  {
+    "mode": "caso",
+    "q": "Em apresentação recreativa, uma pessoa pratica conduta já reconhecida como crime da Lei 7.716 e alega que pretendia apenas divertir a plateia. Qual regra deve ser considerada?",
+    "options": [
+      "A causa de aumento do art. 20-A, se demonstrado o contexto ou intuito legal.",
+      "Extinção automática da punibilidade.",
+      "Redução obrigatória de metade.",
+      "Atipicidade pela finalidade recreativa.",
+      "Art. 20-B independentemente de vínculo funcional."
+    ],
+    "correct": 0,
+    "explanations": [
+      "O contexto recreativo é majorante, não excludente automática.",
+      "Não existe tal previsão.",
+      "A lei prevê aumento.",
+      "Diversão não exclui necessariamente o dolo.",
+      "O art. 20-B exige situação funcional específica."
+    ],
+    "source": "Lei 7.716/1989 — Art. 20-A"
+  },
+  {
+    "mode": "caso",
+    "q": "O gerente de restaurante aberto ao público recusa atendimento a cliente exclusivamente pela sua cor. Comprovada a discriminação, qual tipo mais específico?",
+    "options": [
+      "Art. 2º-A necessariamente, sem ofensa descrita.",
+      "Art. 3º.",
+      "Art. 6º.",
+      "Art. 8º.",
+      "Art. 18."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não se descreve injúria.",
+      "Não se trata de cargo.",
+      "Não se trata de ensino.",
+      "A recusa discriminatória em restaurante corresponde ao tipo.",
+      "É regra de efeitos."
+    ],
+    "source": "Lei 7.716/1989 — Art. 8º"
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor pratica injúria racial no exercício das funções. Na sentença, pretende-se impor perda do cargo sem qualquer fundamentação. Assinale.",
+    "options": [
+      "A perda é sempre automática.",
+      "O art. 20-B não alcança injúria racial.",
+      "A majorante depende de três agentes.",
+      "A sanção funcional exclui a pena criminal.",
+      "O art. 20-B pode incidir; a perda do cargo prevista no art. 16 exige motivação."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Art. 18 afasta automatismo.",
+      "O art. 2º-A é expresso no art. 20-B.",
+      "Não há esse requisito.",
+      "São consequências distintas.",
+      "Distingue majorante e efeito da condenação."
+    ],
+    "source": "Lei 7.716/1989 — Arts. 16, 18 e 20-B"
+  }
+]){const q=qa('penal',"Racismo e injúria racial — Lei 7.716/1989",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:20";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
