@@ -12608,3 +12608,277 @@ for(const item of [
     "source": "CP, arts. 70, parágrafo único."
   }
 ]){const q=qa('penal',"Concurso de pessoas e concurso de crimes",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:12";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V42 — bloco de crimes de perigo e rixa. */
+LESSONS["penal:13"]={
+  "id": "penal:13",
+  "title": "Crimes contra a pessoa: perigo, abandono, omissão, maus-tratos e rixa",
+  "subtitle": "CP, arts. 132, 133, 135, 136 e 137 · bloco parcial de crimes contra a pessoa",
+  "minutes": 75,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os cinco delitos estudados, seus elementos, resultados agravadores e aplicação a ocorrências. Homicídio, lesões corporais e demais delitos de perigo serão estudados em blocos próprios.",
+  "chapters": [
+    {
+      "title": "1. Perigo concreto e subsidiariedade",
+      "paras": [
+        "Os delitos de perigo protegem a vida e a saúde antes que ocorra necessariamente uma lesão. O art. 132 exige exposição direta e iminente a perigo; não basta uma infração administrativa abstrata. A demonstração das circunstâncias concretas é essencial.",
+        "O tipo possui subsidiariedade expressa: somente se aplica quando o fato não constitui crime mais grave. Diferencie a intenção de expor a perigo da intenção de lesionar ou matar; a ausência de resultado lesivo não elimina, por si só, a possibilidade de tentativa de crime mais grave.",
+        "O parágrafo único estabelece aumento de um sexto a um terço na hipótese específica de transporte de pessoas para prestação de serviços em desconformidade com normas legais, quando dessa situação decorre a exposição a perigo. Não é uma majorante genérica aplicável a qualquer transporte irregular."
+      ]
+    },
+    {
+      "title": "2. Abandono de incapaz",
+      "paras": [
+        "O art. 133 exige relação de cuidado, guarda, vigilância ou autoridade e incapacidade da vítima de proteger-se dos riscos do abandono. A incapacidade é analisada concretamente: não se restringe à menoridade ou à interdição civil.",
+        "O abandono precisa expor a vítima aos riscos de que ela não consegue defender-se. O afastamento momentâneo, por si só, não basta; analise as condições do local, as possibilidades de proteção e o vínculo de responsabilidade. Se o resultado mais grave é dolosamente pretendido, o enquadramento deve considerar o tipo correspondente.",
+        "A Lei 15.163/2025 elevou as penas: reclusão de dois a cinco anos na figura básica, três a sete anos se resultar lesão grave e oito a quatorze se resultar morte. O § 3º prevê aumento de um terço nas hipóteses de lugar ermo, relações pessoais expressamente previstas ou vítima maior de sessenta anos."
+      ]
+    },
+    {
+      "title": "3. Omissão de socorro",
+      "paras": [
+        "O art. 135 pune a ausência de assistência quando possível sem risco pessoal, ou a falta de pedido de auxílio à autoridade pública nos casos legais. O dever de solidariedade não pressupõe que o agente tenha causado a situação de perigo.",
+        "A conduta deve ser possível diante das circunstâncias. Se a intervenção física expõe a pessoa a risco, deve-se examinar a possibilidade de solicitar socorro por meio seguro. A norma não exige que alguém execute procedimento técnico para o qual não possui habilitação.",
+        "A pena básica é detenção de um a seis meses ou multa. Se da omissão resultar lesão grave, aumenta-se de metade; se resultar morte, é triplicada. Quando o omitente possui dever jurídico específico de impedir o resultado, também deve ser examinada a regra do art. 13, § 2º, e eventual imputação do delito de resultado."
+      ]
+    },
+    {
+      "title": "4. Maus-tratos e distinção do abandono",
+      "paras": [
+        "O art. 136 exige autoridade, guarda ou vigilância para educação, ensino, tratamento ou custódia. A exposição a perigo pode ocorrer pela privação de alimentação ou cuidados indispensáveis, trabalho excessivo ou inadequado ou abuso de meios corretivos e disciplinares.",
+        "No abandono de incapaz, o núcleo é abandonar a pessoa sob responsabilidade; nos maus-tratos, a exposição ao risco decorre de uma das condutas descritas no art. 136, dentro da relação e finalidade legalmente exigidas. O simples rótulo de correção disciplinar não legitima a conduta.",
+        "As penas do art. 136 também foram elevadas pela Lei 15.163/2025: dois a cinco anos de reclusão na forma básica, três a sete se resultar lesão grave e oito a quatorze se resultar morte. A causa de aumento de um terço incide quando praticado contra pessoa menor de quatorze anos. A análise de tortura e de outros tipos exige verificar seus requisitos próprios."
+      ]
+    },
+    {
+      "title": "5. Rixa e resultado qualificador",
+      "paras": [
+        "Rixa é um confronto coletivo e recíproco, em regra entre pelo menos três pessoas, em que a participação ativa é punível. Uma briga entre apenas duas pessoas não caracteriza, por si só, esse delito. A presença passiva no local tampouco demonstra participação.",
+        "O art. 137 ressalva expressamente quem intervém apenas para separar os contendores. O objetivo da intervenção é determinante; se a pessoa ingressa no confronto para agredir, deve ser analisada sua conduta efetiva, não apenas sua justificativa posterior.",
+        "Se ocorre morte ou lesão corporal grave, a lei prevê pena de seis meses a dois anos de detenção pelo fato da participação na rixa. Isso não substitui a individualização de eventual autoria de homicídio ou lesão corporal. Não se deve atribuir automaticamente a todos os participantes a autoria do resultado lesivo."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a pena básica atual do abandono de incapaz?",
+    "Qual fração incide se da omissão resulta lesão grave?",
+    "Qual a idade da majorante dos maus-tratos?",
+    "Que resultado qualifica a rixa?",
+    "Qual a diferença entre perigo e lesão?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Código Penal compilado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    },
+    {
+      "label": "Lei 15.163/2025 — alterações no CP",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15163.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:13"]=[["Qual perigo exige o art. 132?","Direto e iminente, com aplicação subsidiária se não houver crime mais grave."],["O art. 133 exige incapacidade civil formal?","Não. Incapacidade concreta de defender-se dos riscos do abandono, dentro de uma relação de cuidado, guarda, vigilância ou autoridade."],["A omissão de socorro exige exposição do agente a risco pessoal?","Não. A assistência direta é exigida quando possível sem risco pessoal; deve-se avaliar a possibilidade de pedir auxílio à autoridade."],["Quais finalidades especiais exige o art. 136?","Educação, ensino, tratamento ou custódia."],["Quem separa os contendores pratica rixa?","Não, se sua intervenção se limita a separá-los."]];
+FINAL_RECALL_ANSWERS["penal:13"]=["Reclusão de dois a cinco anos.","Aumento de metade.","Vítima menor de quatorze anos.","Morte ou lesão corporal de natureza grave.","O primeiro exige exposição ao risco nos termos do tipo; a lesão exige ofensa à integridade corporal ou saúde."];
+LAW_NOTES["penal:13"]=[{"id":"penal-13-note-0","chapter":0,"article":"CP, art. 132","title":"Perigo concreto e subsidiariedade","comment":"Direto e iminente, com aplicação subsidiária se não houver crime mais grave.","trap":"A subsidiariedade é expressa.","source":"Planalto — Código Penal compilado","url":"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"},{"id":"penal-13-note-1","chapter":1,"article":"CP, art. 133","title":"Abandono de incapaz","comment":"Não. Incapacidade concreta de defender-se dos riscos do abandono, dentro de uma relação de cuidado, guarda, vigilância ou autoridade.","trap":"Incapacidade não equivale necessariamente a menoridade.","source":"Planalto — Código Penal compilado","url":"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"},{"id":"penal-13-note-2","chapter":2,"article":"CP, art. 135","title":"Omissão de socorro","comment":"Não. A assistência direta é exigida quando possível sem risco pessoal; deve-se avaliar a possibilidade de pedir auxílio à autoridade.","trap":"Socorro seguro pode ser solicitado.","source":"Planalto — Código Penal compilado","url":"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"},{"id":"penal-13-note-3","chapter":3,"article":"CP, art. 136","title":"Maus-tratos e distinção do abandono","comment":"Educação, ensino, tratamento ou custódia.","trap":"A pena foi alterada em 2025.","source":"Planalto — Código Penal compilado","url":"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"},{"id":"penal-13-note-4","chapter":4,"article":"CP, art. 137","title":"Rixa e resultado qualificador","comment":"Não, se sua intervenção se limita a separá-los.","trap":"Separar os contendores não constitui participação.","source":"Planalto — Código Penal compilado","url":"https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "À luz do art. 132, analise: I. Exige perigo direto e iminente. II. Aplica-se mesmo se o fato constitui crime mais grave, por expressa determinação legal. III. Prevê majorante específica para transporte irregular de trabalhadores quando dele resulta exposição a perigo. Está correto:",
+    "options": [
+      "I, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "II, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "III também está correta.",
+      "I e III correspondem ao caput e parágrafo único; II contraria a subsidiariedade.",
+      "II é incorreta e I correta.",
+      "II contraria o caput.",
+      "II é incorreta."
+    ],
+    "source": "CP, art. 132."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto ao abandono de incapaz, conforme redação vigente após a Lei 15.163/2025, a pena da modalidade básica é:",
+    "options": [
+      "Detenção de seis meses a três anos.",
+      "Reclusão de três a sete anos.",
+      "Reclusão de dois a cinco anos.",
+      "Reclusão de oito a quatorze anos.",
+      "Detenção de um a seis meses ou multa."
+    ],
+    "correct": 2,
+    "explanations": [
+      "É a antiga pena básica.",
+      "Corresponde ao resultado lesão grave.",
+      "É a pena do caput atual.",
+      "Corresponde ao resultado morte.",
+      "É a pena básica da omissão de socorro."
+    ],
+    "source": "CP, art. 133."
+  },
+  {
+    "mode": "lei",
+    "q": "Na omissão de socorro, o parágrafo único do art. 135 dispõe que a pena será:",
+    "options": [
+      "Aumentada de metade se resultar lesão grave e triplicada se resultar morte.",
+      "Duplicada em qualquer resultado lesivo.",
+      "Aumentada de um terço se resultar lesão leve.",
+      "Triplicada se resultar lesão grave e duplicada se resultar morte.",
+      "Aumentada de metade em ambos os resultados."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Corresponde às duas hipóteses legais.",
+      "Não é a fração prevista.",
+      "A regra refere-se à lesão grave.",
+      "Inverte e altera as frações legais.",
+      "A morte implica triplicação."
+    ],
+    "source": "CP, art. 135."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos maus-tratos, assinale a alternativa compatível com o art. 136.",
+    "options": [
+      "Exige exclusivamente vínculo familiar.",
+      "A finalidade de tratamento não se inclui no tipo.",
+      "A forma básica exige resultado lesão grave.",
+      "A pena aumenta de um terço se a vítima for menor de quatorze anos.",
+      "A exposição a perigo por privação de cuidados não é prevista."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O vínculo pode decorrer de autoridade, guarda ou vigilância.",
+      "Tratamento está expressamente previsto.",
+      "A exposição a perigo basta quando presentes os elementos.",
+      "É a majorante do § 3º.",
+      "A privação de cuidados indispensáveis consta do caput."
+    ],
+    "source": "CP, art. 136."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando o art. 137, assinale a alternativa correta.",
+    "options": [
+      "Toda pessoa presente no local da rixa é participante.",
+      "A lesão leve determina a forma qualificada.",
+      "O crime exige morte para consumar-se.",
+      "A intervenção destinada exclusivamente a separar os contendores é punível.",
+      "Morte ou lesão grave determina a pena específica do parágrafo único pelo fato da participação."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Presença não equivale a participação.",
+      "O texto exige lesão grave ou morte.",
+      "A forma simples não exige esse resultado.",
+      "O caput ressalva essa intervenção.",
+      "Corresponde ao parágrafo único."
+    ],
+    "source": "CP, art. 137."
+  },
+  {
+    "mode": "caso",
+    "q": "O responsável por acompanhar uma pessoa incapaz de proteger-se deixa-a deliberadamente em local isolado, exposta a riscos concretos, sem intenção de produzir lesão ou morte. Não ocorre resultado lesivo. Qual enquadramento em tese?",
+    "options": [
+      "Omissão de socorro sem relação especial.",
+      "Maus-tratos necessariamente, por qualquer vínculo.",
+      "Abandono de incapaz, considerando ainda a majorante de lugar ermo se configurada.",
+      "Homicídio consumado.",
+      "Fato atípico pela inexistência de lesão."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O vínculo especial e o abandono orientam o art. 133.",
+      "Não se descreve uma das condutas e finalidades do art. 136.",
+      "O art. 133 protege contra o risco do abandono e prevê lugar ermo.",
+      "Não houve morte.",
+      "A lesão não é necessária na figura básica."
+    ],
+    "source": "CP, art. 133."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma testemunha encontra pessoa ferida em grave perigo. A aproximação física oferece risco pessoal, mas é possível pedir imediatamente socorro à autoridade. A testemunha, ciente da situação, decide não fazê-lo. Em tese:",
+    "options": [
+      "O risco pessoal elimina qualquer dever de solicitar auxílio.",
+      "Pode configurar omissão de socorro pela falta de pedido possível de auxílio.",
+      "O tipo exige vínculo prévio de guarda.",
+      "Somente existe crime se sobrevier morte.",
+      "A testemunha responde automaticamente por lesão corporal dolosa."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O pedido de auxílio deve ser analisado separadamente da intervenção arriscada.",
+      "A falta de pedido de socorro é contemplada pelo art. 135.",
+      "O tipo não exige vínculo especial.",
+      "O resultado morte é majorante, não requisito básico.",
+      "O delito de resultado exige fundamentos próprios."
+    ],
+    "source": "CP, art. 135."
+  },
+  {
+    "mode": "caso",
+    "q": "Um responsável por instituição de custódia, sob pretexto de disciplina, priva deliberadamente uma pessoa sob sua vigilância de alimentação indispensável, expondo sua saúde a perigo. Ausentes elementos de delito mais grave, a figura adequada é:",
+    "options": [
+      "Maus-tratos.",
+      "Abandono de incapaz necessariamente.",
+      "Omissão de socorro comum.",
+      "Rixa.",
+      "Lesão corporal seguida de morte."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A finalidade de custódia e a privação de alimentação se ajustam ao art. 136.",
+      "Não foi descrito abandono.",
+      "A relação especial e a conduta correspondem a outro tipo.",
+      "Não há confronto coletivo.",
+      "Não houve morte."
+    ],
+    "source": "CP, art. 136."
+  },
+  {
+    "mode": "caso",
+    "q": "Três pessoas participam ativamente de agressões recíprocas em uma praça. Uma quarta intervém unicamente para separar o grupo e não agride ninguém. Em relação à quarta pessoa:",
+    "options": [
+      "Responde por rixa porque ingressou fisicamente no local.",
+      "Responde pela forma qualificada se alguém sofrer lesão grave, independentemente de participação.",
+      "Responde por omissão de socorro pela intervenção.",
+      "Sua conduta está ressalvada pelo caput do art. 137.",
+      "Deve receber a pena dos demais por solidariedade."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A lei ressalva quem separa os contendores.",
+      "A intervenção de separação não equivale a participação.",
+      "O enunciado não descreve omissão.",
+      "É a exceção expressa do caput.",
+      "A responsabilidade penal é pessoal."
+    ],
+    "source": "CP, art. 137."
+  },
+  {
+    "mode": "caso",
+    "q": "Em apuração de exposição direta e iminente de terceiro a perigo, os elementos também demonstram a configuração de crime mais grave que abrange o mesmo fato. O art. 132 deve ser aplicado:",
+    "options": [
+      "Sempre cumulativamente.",
+      "Mesmo se não houver perigo concreto.",
+      "Com aumento automático de um terço.",
+      "Somente se houver lesão grave.",
+      "Observada a cláusula de subsidiariedade expressa, não como imputação cumulativa automática."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Contraria a ressalva expressa.",
+      "O perigo direto e iminente é elemento do tipo.",
+      "A majorante depende de hipótese específica.",
+      "A lesão não é exigida no caput.",
+      "A regra exclui aplicação do tipo subsidiário quando o fato constitui crime mais grave."
+    ],
+    "source": "CP, art. 132."
+  }
+]){const q=qa('penal',"Crimes contra a pessoa: perigo, abandono, omissão, maus-tratos e rixa",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:13";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
