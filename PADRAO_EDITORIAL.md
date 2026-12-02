@@ -50,3 +50,13 @@ Esses elementos devem integrar uma explicação natural, com profundidade propor
 9. Exemplos e correções mostram o raciocínio e o detalhe decisivo, em vez de apenas indicar o artigo ou o gabarito?
 
 Este padrão aplica-se a todas as aulas existentes e futuras, independentemente da disciplina.
+
+## Ambiente das aulas — padrão de UI e UX da V54
+
+Aplicar o leitor compartilhado a todas as disciplinas existentes e futuras. O conteúdo deve aparecer antes dos controles acessórios, com cabeçalho compacto, capítulo atual e progresso de leitura. No computador, o índice fica disponível à esquerda; ferramentas podem ser recolhidas. No celular, índice e ferramentas abrem mediante ação explícita, com botão para fechar, e a navegação da aula substitui a navegação global enquanto se estuda.
+
+Exemplos devem iniciar com `Exemplo:` ou `Exemplo resolvido:` para receber destaque visual consistente. Blocos explicitamente iniciados por `Exceção:` ou `Compare:` também podem receber destaque. Não classificar um parágrafo como exceção apenas porque ele contém uma palavra isolada: o enquadramento deve ser editorial e corresponder ao texto. O destaque visual não dispensa explicar a regra e o raciocínio.
+
+Preservar identificação de parágrafos e trechos ao formatar: o destaque é feito no leitor, sem dividir ou reordenar o conteúdo armazenado. Capítulos lidos indicam atividade de leitura; a recordação é autoavaliação e os exercícios fornecem evidência adicional de compreensão. Não apresentar leitura concluída como domínio automaticamente comprovado.
+
+Verificar telas estreitas, teclado, foco, contraste nos temas de leitura, abertura de dispositivos legais, salvamento de notas e retomada da posição ao alterar o leitor.

@@ -1,8 +1,10 @@
-# Rota Study — V53
+# Rota Study — V54
 
 Plataforma de estudo para o concurso de Guarda Civil Municipal de Parnaíba (PI), baseada no edital IGEDUC nº 001/2026. A versão publicada está em [GitHub Pages](https://rokr0416-png.github.io/rota-study-parnaiba/). O material é independente, com aulas e questões autorais; não reproduz questões oficiais da banca.
 
 ## Nesta versão
+
+A V54 aplica o novo ambiente de leitura a todas as disciplinas: cabeçalho compacto, ferramentas sob demanda, índice móvel, objetivos expansíveis e destaque dos exemplos. A revisão e os testes estão em [REVISAO_UI_V54.md](REVISAO_UI_V54.md).
 
 A V53 inicia o aprofundamento didático de Legislação de Trânsito por **Fundamentos do CTB** (`ctb:9`) e **Sistema Nacional de Trânsito e competências** (`ctb:0`). Os 12 capítulos dessas aulas receberam casos resolvidos que identificam fatos, regra aplicável e diferença decisiva entre situações próximas. As justificativas das cinco alternativas das 20 questões vinculadas foram reescritas para explicar o raciocínio, preservando enunciados, alternativas, gabaritos, IDs e índices. A conferência normativa usou o [CTB consolidado divulgado pela ANTT](https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997), consultado em 02/12/2026. O escopo e a validação estão em [REVISAO_TRANSITO_V53.md](REVISAO_TRANSITO_V53.md).
 
