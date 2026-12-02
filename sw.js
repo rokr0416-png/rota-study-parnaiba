@@ -1,5 +1,5 @@
-const CACHE='rota-study-v54-leitor-2';
-const ASSETS=['./','./index.html','./styles.css','./app.js','./data.js','./lessons.js','./law-texts.js','./lesson-catalog.js','./laws-v52.js','./penal-v52.js','./questions-v52.js','./transito-v53.js','./icon.svg','./manifest.webmanifest'];
+const CACHE='rota-study-v55-portugues-1';
+const ASSETS=['./','./index.html','./styles.css','./app.js','./data.js','./lessons.js','./law-texts.js','./lesson-catalog.js','./laws-v52.js','./penal-v52.js','./questions-v52.js','./transito-v53.js','./portugues-v55.js','./portugues-questoes-v55.js','./icon.svg','./manifest.webmanifest'];
 self.addEventListener('install', event => {
  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });

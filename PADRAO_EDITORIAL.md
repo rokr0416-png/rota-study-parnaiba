@@ -60,3 +60,7 @@ Exemplos devem iniciar com `Exemplo:` ou `Exemplo resolvido:` para receber desta
 Preservar identificação de parágrafos e trechos ao formatar: o destaque é feito no leitor, sem dividir ou reordenar o conteúdo armazenado. Capítulos lidos indicam atividade de leitura; a recordação é autoavaliação e os exercícios fornecem evidência adicional de compreensão. Não apresentar leitura concluída como domínio automaticamente comprovado.
 
 Verificar telas estreitas, teclado, foco, contraste nos temas de leitura, abertura de dispositivos legais, salvamento de notas e retomada da posição ao alterar o leitor.
+
+## Disciplinas não jurídicas
+
+Usar `referenceType: 'study'` nas aulas sem estudo de dispositivos legais. O leitor oferece teoria, revisão e fontes de estudo sem exibir “Lei seca”. Cada questão nova deve indicar o capítulo de fundamento e explicar as cinco alternativas. A organização de tópicos por aula deve ser explícita, sem renomear IDs de estudo existentes.

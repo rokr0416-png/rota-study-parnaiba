@@ -1,8 +1,10 @@
-# Rota Study — V54
+# Rota Study — V55
 
 Plataforma de estudo para o concurso de Guarda Civil Municipal de Parnaíba (PI), baseada no edital IGEDUC nº 001/2026. A versão publicada está em [GitHub Pages](https://rokr0416-png.github.io/rota-study-parnaiba/). O material é independente, com aulas e questões autorais; não reproduz questões oficiais da banca.
 
 ## Nesta versão
+
+A V55 acrescenta dez aulas de Português, 40 capítulos, 100 questões com todas as alternativas comentadas e 80 cartões de recordação. Os 16 tópicos da disciplina no mapa dão acesso às aulas correspondentes. O [registro da entrega](ENTREGA_PORTUGUES_V55.md) descreve fontes, limites e verificações. A [continuidade das disciplinas](PLANO_DISCIPLINAS.md) mantém a auditoria geral para o fechamento do conjunto.
 
 A V54 aplica o novo ambiente de leitura a todas as disciplinas: cabeçalho compacto, ferramentas sob demanda, índice móvel, objetivos expansíveis e destaque dos exemplos. A revisão e os testes estão em [REVISAO_UI_V54.md](REVISAO_UI_V54.md).
 
