@@ -134,7 +134,7 @@ function notifications(){return ''}
 function render(){document.body.classList.toggle('reader-workspace',view==='lesson');if(view!=='lesson'&&readerFocus){readerFocus=false;readerExitNative();}document.body.classList.toggle('light',state.theme==='light');document.documentElement.style.setProperty('--font-size',state.font+'px');
 let name={today:'Seu plano de hoje',edital:'Cobertura do edital',lessons:'Biblioteca de aulas',questions:'Área de questões',review:'Revisão inteligente',progress:'Diagnóstico de evolução',settings:'Sua rotina de estudos',lesson:'Aula orientada'}[view]||'Rota Study';
 $('#app').innerHTML=`<div class="app-shell"><aside class="sidebar"><a class="brand" href="#inicio" data-action="navigate" data-view="today"><span class="logo">R<span class="logo-dot">.</span></span><span><b>rota study</b><small>PLATAFORMA DE ESTUDOS</small></span></a><span class="side-label">ESPAÇO DE ESTUDO</span><nav class="nav">${MENU.map(x=>navButton(x)).join('')}</nav><div class="side-bottom"><div class="track-tag"><span class="track-dot"></span><span class="track-copy"><strong>GCM Parnaíba</strong><small>IGEDUC · 2027</small></span></div><div class="footnote">Protótipo independente.<br>Seu progresso fica neste dispositivo.</div></div></aside><main class="main"><header class="topbar"><div class="topbar-desktop-title"><span class="eyebrow">${name}</span><span class="date">${cap(dateNice())}</span></div><div class="mobile-header"><span class="logo">R<span class="logo-dot">.</span></span><strong>rota study</strong></div><div class="top-actions"><span class="pill top-local">${icon('lock',13)} Armazenamento local</span><button class="top-quick" data-action="navigate" data-view="settings" title="Abrir ajustes" aria-label="Abrir ajustes">${icon('settings',17)}</button></div></header><div class="view">${view==='today'?renderToday():view==='edital'?renderEdital():view==='lessons'?renderLessons():view==='questions'?renderQuestions():view==='review'?renderFlashcards():view==='progress'?renderProgress():view==='lesson'?renderLesson():renderSettings()}<div class="footer-note">ROTA STUDY · Seu espaço de estudo · ${new Date().getFullYear()}<br>Conteúdo em expansão: aulas e treinos temáticos com referências; simulados mistos ainda demonstrativos. Consulte fontes oficiais.</div></div></main></div><nav class="mobile-nav" aria-label="Navegação principal">${MENU.filter(x=>x.id!=='settings').map(x=>navButton(x,true)).join('')}</nav>${modalTopic?renderTopicModal():''}`;
- syncReaderFocus();if(view==='lesson'){readerAppearance();}
+ snipClear();syncReaderFocus();if(view==='lesson'){readerAppearance();paintSnips();}
 }
 function renderToday(){
   const tasks=getTasks(),completed=tasks.filter(t=>state.doneTasks[doneKey(t)]).length,qavg=avgQuiz(),due=reviewDue();
@@ -263,7 +263,7 @@ function renderLawArticle(n,selection=null){
  if(typeof LAW_DOCTRINE_IDS!=='undefined'&&LAW_DOCTRINE_IDS.includes(n.id))return '<div class="law-original"><span class="law-caption">CONCEITO DOUTRINÁRIO</span><p class="caption">Classificação de estudo, não redação literal de um dispositivo. O comentário e a referência legislativa abaixo servem de apoio; não há artigo único a transcrever.</p></div>';
  if(!valid.length)return '<div class="law-original"><span class="law-caption">DISPOSITIVO REFERENCIADO</span><p class="caption">Texto integral ainda não disponível nesta base local. O comentário abaixo é uma síntese; consulte a fonte específica quando necessário.</p>'+(n.excerpt?'<blockquote>'+escapeHtml(n.excerpt)+'</blockquote><small class="caption">Trecho parcial anteriormente selecionado</small>':'')+'</div>';
  const kinds=[...new Set(valid.map(r=>r.norm.kind||'article'))],heading=kinds.length===1?lawKindLabel(kinds[0]):'Textos de referência';
- return '<div class="law-original"><span class="law-caption">DISPOSITIVO REFERENCIADO · '+escapeHtml(heading.toUpperCase())+'</span><p class="caption">'+escapeHtml(n.article)+' · abra os cartões para consultar.</p>'+valid.map(({key,num,norm,art})=>'<details class="law-full-article"><summary><strong>'+escapeHtml(norm.kind&&norm.kind!=='article'?art.title:(key==='R1031'?'Res. 1.031/2026':key.startsWith('L')&&key!=='LINDB'?'Lei '+key.slice(1):key)+' · '+art.title)+'</strong><span class="caption">'+escapeHtml(lawKindLabel(norm.kind))+'</span></summary><div class="law-full-content"><p class="caption law-version">Coleta em '+escapeHtml(lawDate(norm.retrieved))+' · origem: '+escapeHtml(norm.origin||'Planalto, via LawCodex/br')+'. Alterações posteriores não estão automaticamente incluídas.</p>'+(art.notice?'<p class="law-version caption">'+escapeHtml(art.notice)+'</p>':'')+'<div class="law-verbatim">'+art.text.split(/\n{2,}/).map(p=>'<p>'+escapeHtml(p)+'</p>').join('')+'</div><a class="reader-source-link" href="'+escapeHtml(norm.source)+'" target="_blank" rel="noopener noreferrer">Conferir fonte oficial '+icon('arrow',13)+'</a>'+(art.updateSource?'<a class="reader-source-link" href="'+escapeHtml(art.updateSource)+'" target="_blank" rel="noopener noreferrer">Conferir atualização pontual '+icon('arrow',13)+'</a>':'')+'</div></details>').join('')+(valid.length!==refs.length?'<p class="caption">Há dispositivos adicionais ainda não importados.</p>':'')+'</div>';
+ return '<div class="law-original"><span class="law-caption">DISPOSITIVO REFERENCIADO · '+escapeHtml(heading.toUpperCase())+'</span><p class="caption">'+escapeHtml(n.article)+' · abra os cartões para consultar.</p>'+valid.map(({key,num,norm,art})=>'<details class="law-full-article"><summary><strong>'+escapeHtml(norm.kind&&norm.kind!=='article'?art.title:(key==='R1031'?'Res. 1.031/2026':key.startsWith('L')&&key!=='LINDB'?'Lei '+key.slice(1):key)+' · '+art.title)+'</strong><span class="caption">'+escapeHtml(lawKindLabel(norm.kind))+'</span></summary><div class="law-full-content"><p class="caption law-version">Coleta em '+escapeHtml(lawDate(norm.retrieved))+' · origem: '+escapeHtml(norm.origin||'Planalto, via LawCodex/br')+'. Alterações posteriores não estão automaticamente incluídas.</p>'+(art.notice?'<p class="law-version caption">'+escapeHtml(art.notice)+'</p>':'')+'<div class="law-verbatim">'+art.text.split(/\n{2,}/).map((p,i)=>'<p '+snipAttrs('l:'+key+':'+num+':'+i,norm.title+' · '+art.title)+'>'+escapeHtml(p)+'</p>').join('')+'</div><a class="reader-source-link" href="'+escapeHtml(norm.source)+'" target="_blank" rel="noopener noreferrer">Conferir fonte oficial '+icon('arrow',13)+'</a>'+(art.updateSource?'<a class="reader-source-link" href="'+escapeHtml(art.updateSource)+'" target="_blank" rel="noopener noreferrer">Conferir atualização pontual '+icon('arrow',13)+'</a>':'')+'</div></details>').join('')+(valid.length!==refs.length?'<p class="caption">Há dispositivos adicionais ainda não importados.</p>':'')+'</div>';
 }
 function renderLawNotes(l,page=null){
  const all=typeof LAW_NOTES==='undefined'?[]:(LAW_NOTES[l.id]||[]),notes=page===null?all:all.filter(x=>x.chapter===page);
@@ -372,7 +372,7 @@ function normalizeReader(raw){
  const r=readerObj(raw),p=readerObj(r.prefs),out={prefs:{theme:['system','light','sepia','dark'].includes(p.theme)?p.theme:'system',size:Number.isFinite(+p.size)?Math.max(14,Math.min(28,+p.size)):18,spacing:['compact','normal','wide'].includes(p.spacing)?p.spacing:'normal',width:['compact','normal','wide'].includes(p.width)?p.width:'normal',left:p.left!==false,right:p.right!==false,focusLeft:p.focusLeft!==false,focusRight:p.focusRight!==false},lessons:{}};
  for(const l of Object.values(typeof LESSONS==='undefined'?{}:LESSONS)){
   const x=readerObj(readerObj(r.lessons)[l.id]),n=l.chapters.length,valid=(v,max)=>Number.isInteger(+v)&&+v>=0&&+v<max;
-  const y={done:[...new Set((Array.isArray(x.done)?x.done:[]).map(Number).filter(v=>valid(v,n)))],favorite:x.favorite===true,notes:{},marks:{},recall:{},offsets:{}};
+  const y={done:[...new Set((Array.isArray(x.done)?x.done:[]).map(Number).filter(v=>valid(v,n)))],favorite:x.favorite===true,notes:{},marks:{},recall:{},offsets:{},snippets:normalizeSnips(x.snippets),personalCards:normalizePersonalCards(x.personalCards)};
   for(const [k,v] of Object.entries(readerObj(x.notes)))if(valid(k,n)&&typeof v==='string')y.notes[k]=v.slice(0,12000);
   for(const [k,v] of Object.entries(readerObj(x.marks)))if(valid(k,n)&&Array.isArray(v))y.marks[k]=[...new Set(v.map(Number).filter(i=>valid(i,l.chapters[+k].paras.length)))];
   for(const [k,v] of Object.entries(readerObj(x.recall)))if(/^(c\d+|f\d+)$/.test(k)&&['again','partial','known'].includes(v))y.recall[k]=v;
@@ -381,7 +381,7 @@ function normalizeReader(raw){
  }return out;
 }
 function readerState(){if(!state.reader?.prefs||!state.reader?.lessons)state.reader=normalizeReader(state.reader);return state.reader;}
-function lessonReader(l){const r=readerState();return r.lessons[l.id]||(r.lessons[l.id]={done:[],favorite:false,notes:{},marks:{},recall:{},offsets:{}});}
+function lessonReader(l){const r=readerState();return r.lessons[l.id]||(r.lessons[l.id]={done:[],favorite:false,notes:{},marks:{},recall:{},offsets:{},snippets:[],personalCards:[]});}
 function readerDone(l){return lessonReader(l).done.length;}
 let readerTools='',readerRevealed=new Set(),readerScrollTimer=null,readerRestoring=false,readerScrollEpoch=0,readerFavoritesOnly=false,readerLibrarySubject='all',readerLibraryStatus='all',readerLibraryQuery='';
 function captureReaderOffset(){
@@ -407,17 +407,18 @@ function workspaceControls(){const {p,left,right}=workspacePreferences();return 
 function workspaceToggle(side){if(view!=='lesson'||!['left','right'].includes(side))return;if(side==='right'&&$('#law-reader')?.open){lawReaderClose();return;}const {p,left,right}=workspacePreferences(),key=side==='left'?left:right;p[key]=p[key]===false;store();syncWorkspacePanels();}
 function readerToolbar(l){
  const r=lessonReader(l);
- return '<div class="reader-toolbar" aria-label="Ferramentas de leitura"><button class="btn ghost small" data-action="reader-tool" data-tool="appearance" aria-expanded="'+(readerTools==='appearance')+'"><b>Aa</b> Leitura</button><button class="btn ghost small" data-action="reader-favorite" aria-pressed="'+r.favorite+'">'+icon('bookmark',16)+' '+(r.favorite?'Favoritada':'Favoritar')+'</button><button class="btn ghost small" data-action="reader-tool" data-tool="notes" aria-expanded="'+(readerTools==='notes')+'">'+icon('note',16)+' Anotações</button></div>';
+ return '<div class="reader-toolbar" aria-label="Ferramentas de leitura"><button class="btn ghost small" data-action="reader-tool" data-tool="appearance" aria-expanded="'+(readerTools==='appearance')+'"><b>Aa</b> Leitura</button><button class="btn ghost small" data-action="reader-favorite" aria-pressed="'+r.favorite+'">'+icon('bookmark',16)+' '+(r.favorite?'Favoritada':'Favoritar')+'</button><button class="btn ghost small" data-action="reader-tool" data-tool="notes" aria-expanded="'+(readerTools==='notes')+'">'+icon('note',16)+' Anotações</button><button class="btn ghost small" data-action="reader-tool" data-tool="snippets" aria-expanded="'+(readerTools==='snippets')+'">'+icon('highlight',15)+' Trechos</button></div>';
 }
 function readerToolPanel(l,page){
  const r=lessonReader(l),p=readerState().prefs;
  if(readerTools==='appearance')return '<section class="reader-tool-panel" aria-label="Preferências de leitura"><div class="reader-tool-heading"><strong>Preferências de leitura</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div><div class="reader-pref-row"><span>Tamanho do texto</span><div><button class="btn secondary small" data-action="reader-size" data-delta="-2" '+(p.size<=14?'disabled':'')+' aria-label="Diminuir texto">A−</button> <strong>'+p.size+' px</strong> <button class="btn secondary small" data-action="reader-size" data-delta="2" '+(p.size>=28?'disabled':'')+' aria-label="Aumentar texto">A+</button></div></div><div class="reader-pref-row"><label for="reader-theme">Aparência</label><select id="reader-theme" data-action="reader-theme">'+[['system','Do aplicativo'],['light','Claro'],['sepia','Sépia'],['dark','Escuro']].map(([v,t])=>'<option value="'+v+'" '+(p.theme===v?'selected':'')+'>'+t+'</option>').join('')+'</select></div><div class="reader-pref-row"><label for="reader-spacing">Espaçamento</label><select id="reader-spacing" data-action="reader-spacing">'+[['compact','Compacto'],['normal','Normal'],['wide','Amplo']].map(([v,t])=>'<option value="'+v+'" '+(p.spacing===v?'selected':'')+'>'+t+'</option>').join('')+'</select></div><p class="caption">Ajustes exclusivos do leitor, salvos neste dispositivo.</p></section>';
+ if(readerTools==='snippets')return '<section class="reader-tool-panel" aria-label="Trechos e flashcards pessoais"><div class="reader-tool-heading"><strong>Meus trechos</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div>'+snipNotebook(l)+'</section>';
  if(readerTools==='notes')return '<section class="reader-tool-panel" aria-label="Caderno da aula"><div class="reader-tool-heading"><strong>Caderno da aula</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div>'+(page<l.chapters.length?'<label for="reader-note">Anotação do capítulo '+(page+1)+'</label><textarea id="reader-note" data-action="reader-note" rows="4" maxlength="12000" placeholder="Escreva com suas palavras…">'+escapeHtml(r.notes[page]||'')+'</textarea><p class="caption">Salvamento automático ao digitar.</p>':'<p class="caption">Abra um capítulo para escrever uma anotação.</p>')+'<div class="reader-notebook">'+l.chapters.map((ch,i)=>{const marks=r.marks[i]||[],note=r.notes[i]||'';return note||marks.length?'<details><summary>'+escapeHtml(ch.title)+' · '+marks.length+' destaque(s)</summary>'+(note?'<p class="reader-note-copy">'+escapeHtml(note)+'</p>':'')+marks.map(j=>'<blockquote>'+escapeHtml(ch.paras[j]||'')+'</blockquote>').join('')+'<button class="btn ghost small" data-action="reading-page" data-page="'+i+'">Ir ao capítulo '+icon('arrow',14)+'</button></details>':''}).join('')+'</div></section>';
  return '';
 }
 function readerParagraph(l,page,p,i){
  const marked=(lessonReader(l).marks[page]||[]).includes(i);
- return '<div class="reader-passage '+(marked?'is-marked':'')+'" id="reader-passage-'+i+'"><div class="reader-passage-text">'+readingParagraph(p)+lawReaderLinks(l,page,p)+'</div><button class="reader-mark" data-action="reader-mark" data-paragraph="'+i+'" aria-pressed="'+marked+'" aria-label="'+(marked?'Remover destaque':'Destacar parágrafo')+'" title="'+(marked?'Remover destaque':'Destacar parágrafo')+'">'+icon('highlight',15)+'</button></div>';
+ return '<div class="reader-passage '+(marked?'is-marked':'')+'" id="reader-passage-'+i+'"><div class="reader-passage-text">'+'<div '+snipAttrs('t:'+page+':'+i,l.chapters[page].title)+'>'+readingParagraph(p)+'</div>'+lawReaderLinks(l,page,p)+'</div><button class="reader-mark" data-action="reader-mark" data-paragraph="'+i+'" aria-pressed="'+marked+'" aria-label="'+(marked?'Remover destaque':'Destacar parágrafo')+'" title="'+(marked?'Remover destaque':'Destacar parágrafo')+'">'+icon('highlight',15)+'</button></div>';
 }
 function readerRecallCard(l,key,q,answer){
  if(!answer)return '<p>'+escapeHtml(q)+'</p>';
@@ -430,7 +431,7 @@ function readerProgress(l){const done=readerDone(l),n=l.chapters.length;return '
 function readerAction(act,b){
  const l=lessonForTopic(activeLesson);if(view!=='lesson'||!l)return;
  const r=lessonReader(l),p=readerState().prefs,page=readingPage(l),n=l.chapters.length;
- if(act==='reader-tool'){const t=b.dataset.tool;readerTools=readerTools===t?'':(['appearance','notes'].includes(t)?t:'');}
+ if(act==='reader-tool'){const t=b.dataset.tool;readerTools=readerTools===t?'':(['appearance','notes','snippets'].includes(t)?t:'');}
  else if(act==='reader-favorite'){r.favorite=!r.favorite;}
  else if(act==='reader-size'){p.size=Math.max(14,Math.min(28,p.size+Number(b.dataset.delta||0)));}
  else if(act==='reader-mark'){const i=Number(b.dataset.paragraph);if(page>=n||!Number.isInteger(i)||i<0||i>=l.chapters[page].paras.length)return;const marks=r.marks[page]||[];r.marks[page]=marks.includes(i)?marks.filter(x=>x!==i):[...marks,i];}
@@ -583,6 +584,7 @@ function flashDeck(){
   const answers=typeof FINAL_RECALL_ANSWERS==='undefined'?[]:(FINAL_RECALL_ANSWERS[l.id]||[]);
   chapters.forEach((pair,i)=>{if(pair?.[0]&&pair?.[1])cards.push({id:l.id+':c'+i,lesson:l.id,title:l.title,q:pair[0],answer:pair[1],active,kind:'Capítulo '+(i+1)});});
   (l.recall||[]).forEach((q,i)=>{if(q&&answers[i])cards.push({id:l.id+':f'+i,lesson:l.id,title:l.title,q,answer:answers[i],active,kind:'Recordação final'});});
+  for(const c of snipData(l).personalCards)cards.push({id:l.id+':personal:'+c.id,lesson:l.id,title:l.title,q:c.q,answer:c.answer,source:c.source,active:true,kind:'Flashcard pessoal'});
  }
  for(const q of QUIZ_BANK){
   const id=quizFlashId(q);if(!state.flashcards[id])continue;
@@ -603,7 +605,7 @@ function rateFlashcard(id,rating){
  const gaps=[1,3,7,14,30,60],days=rating==='again'?1:rating==='partial'?2:gaps[step];
  state.flashcards[id]={rating,step,dueAt:offsetDate(todayKey(),days),reviews:(prior?.reviews||0)+1};
  if(rating!=='known'&&!id.startsWith('quiz:')){
-  const topic=id.replace(/:[cf]\d+$/,'');if(getTopic(topic)){scheduleFirstReview(topic);const review=state.reviews[topic],tomorrow=offsetDate(todayKey(),1);if(review&&review.dueAt>tomorrow)review.dueAt=tomorrow;}
+  const topic=id.replace(/:personal:s-[a-z0-9-]+$/,'').replace(/:[cf]\d+$/,'');if(getTopic(topic)){scheduleFirstReview(topic);const review=state.reviews[topic],tomorrow=offsetDate(todayKey(),1);if(review&&review.dueAt>tomorrow)review.dueAt=tomorrow;}
  }
 }
 function recordQuizFlashcards(run){
@@ -622,8 +624,8 @@ function renderFlashcards(){
  const lessons=[...new Map(deck.map(x=>[x.lesson,x.title])).entries()];
  const btn=(mode,label)=>'<button class="btn secondary small" data-action="flash-mode" data-mode="'+mode+'" aria-pressed="'+(flashMode===mode)+'">'+label+'</button>';
  let body='<div class="panel flat flash-empty"><h2>'+ (flashSession.size?'Sessão concluída!':'Nenhum cartão disponível nesta seleção')+'</h2><p class="caption">'+(flashSession.size?'Suas avaliações foram salvas. Volte na próxima data indicada.':'Estude uma aula ou explore os cartões disponíveis.')+'</p><button class="btn secondary" data-action="flash-mode" data-mode="all">Explorar cartões</button></div>';
- if(c){const v=state.flashcards[c.id];body='<section class="panel flat flash-card" aria-label="Cartão de revisão"><div class="space wrap"><span class="kicker">'+escapeHtml(c.kind)+'</span><span class="quiet-tag">'+queue.length+' restantes nesta fila</span></div><p class="caption">'+escapeHtml(c.title)+'</p><h2 class="flash-question">'+escapeHtml(c.q)+'</h2>'+(c.options?'<div class="flash-options">'+c.options.map((o,i)=>'<p>'+String.fromCharCode(65+i)+') '+escapeHtml(o)+'</p>').join('')+'</div>':'')+(flashRevealed?'<div class="flash-answer"><span class="kicker">RESPOSTA</span><p>'+escapeHtml(c.answer)+'</p><p class="caption">Avalie sua recordação, não apenas o reconhecimento.</p><div class="flash-actions">'+[['again','Não lembrei · 1 dia'],['partial','Parcial · 2 dias'],['known','Lembrei']].map(([rating,label])=>'<button class="btn secondary" data-action="flash-rate" data-rating="'+rating+'" data-card="'+escapeHtml(c.id)+'">'+label+'</button>').join('')+'</div></div>':'<p class="caption">Responda mentalmente antes de revelar.</p><button class="btn block" data-action="flash-reveal">Revelar resposta</button>')+(v?'<p class="caption">Próxima revisão registrada: '+escapeHtml(v.dueAt.split('-').reverse().join('/'))+'</p>':'')+'<button class="btn ghost small" data-action="flash-skip">Pular por enquanto</button></section>';}
- return '<div class="kicker">MEMÓRIA ATIVA</div><h1 class="section-title">Revisão inteligente</h1><p class="lead">Recupere o conteúdo da memória e revise mais cedo aquilo que ainda não domina.</p><div class="quick-stats flash-stats"><div class="panel stat compact-stat"><span>Para revisar</span><strong>'+due+'</strong></div><div class="panel stat compact-stat"><span>Lembrados</span><strong>'+known+'</strong></div><div class="panel stat compact-stat"><span>Nesta sessão</span><strong>'+flashSession.size+'</strong></div></div><div class="panel flat flash-filter"><div class="flash-actions">'+btn('due','Para hoje')+btn('all','Explorar todos')+'</div><label class="caption" for="flash-lesson">Filtrar por aula</label><select id="flash-lesson" data-action="flash-lesson"><option value="all">Todas</option>'+lessons.map(([id,title])=>'<option value="'+escapeHtml(id)+'" '+(flashLesson===id?'selected':'')+'>'+escapeHtml(id==='mixed'?'Simulados mistos':title)+'</option>').join('')+'</select></div>'+body+'<p class="caption flash-foot">Os intervalos se adaptam às suas avaliações (1 a 60 dias). Os cartões usam as respostas existentes das aulas e os erros registrados após esta atualização. O domínio indicado é autoavaliado; não substitui uma prova.</p>';
+ if(c){const v=state.flashcards[c.id];body='<section class="panel flat flash-card" aria-label="Cartão de revisão"><div class="space wrap"><span class="kicker">'+escapeHtml(c.kind)+'</span><span class="quiet-tag">'+queue.length+' restantes nesta fila</span></div><p class="caption">'+escapeHtml(c.title)+'</p><h2 class="flash-question">'+escapeHtml(c.q)+'</h2>'+(c.options?'<div class="flash-options">'+c.options.map((o,i)=>'<p>'+String.fromCharCode(65+i)+') '+escapeHtml(o)+'</p>').join('')+'</div>':'')+(flashRevealed?'<div class="flash-answer"><span class="kicker">RESPOSTA</span><p>'+escapeHtml(c.answer)+'</p>'+(c.source?'<p class="caption">Fonte: '+escapeHtml(c.source)+'</p>':'')+'<p class="caption">Avalie sua recordação, não apenas o reconhecimento.</p><div class="flash-actions">'+[['again','Não lembrei · 1 dia'],['partial','Parcial · 2 dias'],['known','Lembrei']].map(([rating,label])=>'<button class="btn secondary" data-action="flash-rate" data-rating="'+rating+'" data-card="'+escapeHtml(c.id)+'">'+label+'</button>').join('')+'</div></div>':'<p class="caption">Responda mentalmente antes de revelar.</p><button class="btn block" data-action="flash-reveal">Revelar resposta</button>')+(v?'<p class="caption">Próxima revisão registrada: '+escapeHtml(v.dueAt.split('-').reverse().join('/'))+'</p>':'')+'<button class="btn ghost small" data-action="flash-skip">Pular por enquanto</button></section>';}
+ return '<div class="kicker">MEMÓRIA ATIVA</div><h1 class="section-title">Revisão inteligente</h1><p class="lead">Recupere o conteúdo da memória e revise mais cedo aquilo que ainda não domina.</p><div class="quick-stats flash-stats"><div class="panel stat compact-stat"><span>Para revisar</span><strong>'+due+'</strong></div><div class="panel stat compact-stat"><span>Lembrados</span><strong>'+known+'</strong></div><div class="panel stat compact-stat"><span>Nesta sessão</span><strong>'+flashSession.size+'</strong></div></div><div class="panel flat flash-filter"><div class="flash-actions">'+btn('due','Para hoje')+btn('all','Explorar todos')+'</div><label class="caption" for="flash-lesson">Filtrar por aula</label><select id="flash-lesson" data-action="flash-lesson"><option value="all">Todas</option>'+lessons.map(([id,title])=>'<option value="'+escapeHtml(id)+'" '+(flashLesson===id?'selected':'')+'>'+escapeHtml(id==='mixed'?'Simulados mistos':title)+'</option>').join('')+'</select></div>'+body+'<p class="caption flash-foot">Os intervalos se adaptam às suas avaliações (1 a 60 dias). Os cartões usam as respostas das aulas, os erros registrados e os flashcards pessoais criados a partir de trechos. O domínio indicado é autoavaliado; não substitui uma prova.</p>';
 }
 function flashAction(act,b){
  if(view!=='review')return;
@@ -681,7 +683,7 @@ function lawReaderOpen(b){
  const body=d.querySelector('.law-reader-body'),heading=d.querySelector('#law-reader-title');
  heading.textContent=chosen?chosen.art.title:n.title;
  body.innerHTML='<p class="law-reader-norm">'+escapeHtml(chosen?chosen.norm.title:n.article)+'</p>'+renderLawArticle(n,chosen?{key,num}:null)+'<div class="law-reader-reference"><span class="law-caption">REFERÊNCIA DO COMENTÁRIO</span><a class="reader-source-link" target="_blank" rel="noopener noreferrer" href="'+escapeHtml(n.url)+'">'+escapeHtml(n.source)+' '+icon('arrow',13)+'</a></div>';
- for(const item of body.querySelectorAll('details.law-full-article'))item.open=true;
+ snipClear();for(const item of body.querySelectorAll('details.law-full-article'))item.open=true;paintSnips();
  body.scrollTop=0;
  if(d.open)return;
  const anchor=lawReaderAnchor(),top=anchor?.getBoundingClientRect().top,tools=$('#workspace-tools'),previousToolsScroll=tools?.scrollTop||0;
@@ -698,11 +700,123 @@ function lawReaderOpen(b){
  d.querySelector('[data-action="law-reader-close"]')?.focus({preventScroll:true});
  lawReaderKeepPosition(anchor,top);
 }
-function lawReaderClose(){const d=$('#law-reader');if(d?.open)d.close();}
+function lawReaderClose(){const d=$('#law-reader');if(d?.open){snipClear();d.close();}}
 document.addEventListener('keydown',e=>{
  const d=$('#law-reader');
- if(e.key==='Escape'&&d?.open){e.preventDefault();e.stopPropagation();lawReaderClose();}
+ if(e.key==='Escape'&&$('#snip-toolbar')){e.preventDefault();e.stopPropagation();snipClear();window.getSelection?.()?.removeAllRanges();return;}if(e.key==='Escape'&&d?.open){e.preventDefault();e.stopPropagation();lawReaderClose();}
 },true);
+
+
+/* V39: exact text highlights and personal flashcards. */
+const SNIP_COLORS={yellow:'Amarelo',green:'Verde',blue:'Azul',pink:'Rosa'};
+const SNIP_KEYS=Object.keys(SNIP_COLORS);
+let snipDraft=null,snipEditing=false;
+function snipHash(t){let h=2166136261;for(let i=0;i<t.length;i++)h=Math.imul(h^t.charCodeAt(i),16777619);return (h>>>0).toString(36);}
+function snipValidId(id){return typeof id==='string'&&/^s-[a-z0-9-]{5,80}$/.test(id);}
+function normalizeSnips(raw){
+ const out=[],seen=new Set();
+ for(const x of Array.isArray(raw)?raw:[]){
+  if(out.length>=500||!x||!snipValidId(x.id)||seen.has(x.id)||!SNIP_KEYS.includes(x.color))continue;
+  if(typeof x.segment!=='string'||!/^(t:\d+:\d+|l:[a-zA-Z0-9_-]+:[a-zA-Z0-9_-]+:\d+)$/.test(x.segment))continue;
+  if(!Number.isInteger(x.start)||!Number.isInteger(x.end)||x.start<0||x.end<=x.start||x.end>1000000||typeof x.quote!=='string'||x.quote.length!==x.end-x.start||x.quote.length>1600||!x.quote.trim()||typeof x.hash!=='string'||!/^[a-z0-9]+$/.test(x.hash))continue;
+  seen.add(x.id);out.push({id:x.id,segment:x.segment,start:x.start,end:x.end,quote:x.quote,hash:x.hash,color:x.color,source:String(x.source||'Trecho da aula').slice(0,350)});
+ }return out;
+}
+function normalizePersonalCards(raw){
+ const out=[],seen=new Set();
+ for(const x of Array.isArray(raw)?raw:[]){
+  if(out.length>=200||!x||!snipValidId(x.id)||seen.has(x.id)||typeof x.q!=='string'||typeof x.answer!=='string'||!x.q.trim()||!x.answer.trim()||x.q.length>240||x.answer.length>1600)continue;
+  seen.add(x.id);out.push({id:x.id,q:x.q,answer:x.answer,source:String(x.source||'Trecho da aula').slice(0,350)});
+ }return out;
+}
+function snipId(items){let id;do{id='s-'+Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,10);}while(items.some(x=>x.id===id));return id;}
+function snipData(l){const r=lessonReader(l);if(!Array.isArray(r.snippets))r.snippets=[];if(!Array.isArray(r.personalCards))r.personalCards=[];return r;}
+function snipAttrs(segment,source){return 'data-snip-segment="'+escapeHtml(segment)+'" data-snip-source="'+escapeHtml(source)+'"';}
+function snipMatches(m,text){return m.hash===snipHash(text)&&text.slice(m.start,m.end)===m.quote;}
+function snipMerge(items,draft,color,id){
+ const out=[];
+ for(const m of items){
+  if(m.segment!==draft.segment||m.hash!==draft.hash||m.end<=draft.start||m.start>=draft.end){out.push(m);continue;}
+  if(m.start<draft.start)out.push({...m,end:draft.start,quote:m.quote.slice(0,draft.start-m.start)});
+  if(m.end>draft.end)out.push({...m,id:m.start<draft.start?snipId([...items,...out]):m.id,start:draft.end,quote:m.quote.slice(draft.end-m.start)});
+ }
+ out.push({...draft,id,color});return out;
+}
+function paintSnips(){
+ const l=lessonForTopic(activeLesson);if(view!=='lesson'||!l)return;
+ const marks=snipData(l).snippets;
+ for(const el of document.querySelectorAll('[data-snip-segment]')){
+  for(const m of el.querySelectorAll('mark[data-personal-highlight]'))m.replaceWith(...m.childNodes);
+  el.normalize();const text=el.textContent||'',matches=marks.filter(m=>m.segment===el.dataset.snipSegment&&snipMatches(m,text));
+  if(!matches.length)continue;
+  const w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),nodes=[];let n,offset=0;
+  while(n=w.nextNode()){nodes.push({node:n,start:offset,end:offset+n.length});offset+=n.length;}
+  for(const p of nodes){
+   const hits=matches.filter(m=>m.start<p.end&&m.end>p.start).sort((a,b)=>b.start-a.start);let limit=p.end;
+   for(const m of hits){
+    const a=Math.max(p.start,m.start),b=Math.min(limit,m.end);if(b<=a)continue;
+    const target=p.node.splitText(a-p.start);target.splitText(b-a);
+    const tag=document.createElement('mark');tag.dataset.personalHighlight=m.id;tag.dataset.color=m.color;tag.title=SNIP_COLORS[m.color];target.replaceWith(tag);tag.append(target);limit=a;
+   }
+  }
+ }
+}
+function snipElement(n){return (n?.nodeType===1?n:n?.parentElement)?.closest?.('[data-snip-segment]')||null;}
+function snipCapture(){
+ if(view!=='lesson'||snipEditing)return;
+ const l=lessonForTopic(activeLesson),sel=window.getSelection?.();if(!l||!sel||sel.isCollapsed||sel.rangeCount!==1)return;
+ const r=sel.getRangeAt(0),el=snipElement(r.startContainer);
+ if(!el||el!==snipElement(r.endContainer)){snipClear();return;}
+ const before=document.createRange();before.selectNodeContents(el);before.setEnd(r.startContainer,r.startOffset);
+ const start=before.toString().length,quote=r.toString(),text=el.textContent||'',end=start+quote.length;
+ if(!quote.trim()||quote.length>1600||text.slice(start,end)!==quote){snipClear();return;}
+ snipDraft={lesson:l.id,segment:el.dataset.snipSegment,source:el.dataset.snipSource||'Trecho da aula',start,end,quote,hash:snipHash(text)};
+ snipShow(el);
+}
+function snipClear(){snipDraft=null;snipEditing=false;$('#snip-toolbar')?.remove();}
+function snipShow(el){
+ const host=el.closest('#law-reader')||$('.reader-page');if(!host)return;
+ let bar=$('#snip-toolbar');if(bar&&bar.parentElement===host)return;
+ bar?.remove();bar=document.createElement('section');bar.id='snip-toolbar';bar.className='snip-toolbar';bar.setAttribute('aria-label','Ações do trecho selecionado');
+ bar.innerHTML='<div class="snip-head"><strong>Trecho selecionado</strong><button type="button" class="btn ghost small" data-action="snip-cancel">Fechar</button></div><div class="snip-actions">'+SNIP_KEYS.map(c=>'<button type="button" class="snip-swatch" data-color="'+c+'" data-action="snip-mark" aria-label="Destacar em '+SNIP_COLORS[c]+'" title="'+SNIP_COLORS[c]+'"><span></span></button>').join('')+'<button type="button" class="btn secondary small" data-action="snip-create">'+icon('layers',15)+' Flashcard</button></div><p class="caption">Escolha a cor ou crie um cartão.</p>';host.append(bar);
+}
+function snipEditor(){
+ const bar=$('#snip-toolbar');if(!bar||!snipDraft)return;snipEditing=true;
+ bar.innerHTML='<div class="snip-head"><strong>Novo flashcard pessoal</strong><button type="button" class="btn ghost small" data-action="snip-cancel">Cancelar</button></div><label for="snip-question">Pergunta (com suas palavras)</label><textarea id="snip-question" maxlength="240" rows="2" placeholder="O que preciso lembrar?"></textarea><div class="snip-preview"><span class="kicker">RESPOSTA · TRECHO SELECIONADO</span><p>'+escapeHtml(snipDraft.quote)+'</p><small class="caption">'+escapeHtml(snipDraft.source)+'</small></div><button type="button" class="btn block" data-action="snip-save">Salvar flashcard</button><p class="caption">O cartão entrará na revisão espaçada desta aula.</p>';$('#snip-question')?.focus({preventScroll:true});
+}
+function snipNotebook(l){
+ const r=snipData(l);
+ return '<div class="snip-notebook"><p class="caption">Selecione um trecho dentro de um único parágrafo da teoria ou da legislação (até 1.600 caracteres). Os dados ficam neste dispositivo.</p><h4>Trechos destacados · '+r.snippets.length+'</h4>'+(r.snippets.length?r.snippets.map(m=>'<article class="snip-item"><div class="snip-head"><span class="snip-tag" data-color="'+escapeHtml(m.color)+'">'+escapeHtml(SNIP_COLORS[m.color])+'</span><button class="btn ghost small" data-action="snip-delete-mark" data-id="'+escapeHtml(m.id)+'">Remover</button></div><blockquote>'+escapeHtml(m.quote)+'</blockquote><p class="caption">'+escapeHtml(m.source)+'</p></article>').join(''):'<p class="caption">Nenhum trecho destacado.</p>')+'<h4>Flashcards pessoais · '+r.personalCards.length+'</h4>'+(r.personalCards.length?r.personalCards.map(c=>'<article class="snip-item"><div class="snip-head"><strong>'+escapeHtml(c.q)+'</strong><button class="btn ghost small" data-action="snip-delete-card" data-id="'+escapeHtml(c.id)+'">Excluir</button></div><blockquote>'+escapeHtml(c.answer)+'</blockquote><p class="caption">'+escapeHtml(c.source)+'</p></article>').join(''):'<p class="caption">Nenhum flashcard pessoal.</p>')+'</div>';
+}
+function snipRefresh(l){const el=$('.snip-notebook');if(el)el.outerHTML=snipNotebook(l);}
+function snipAct(act,b){
+ if(act==='snip-cancel'){window.getSelection?.()?.removeAllRanges();snipClear();return;}
+ const l=lessonForTopic(activeLesson);if(view!=='lesson'||!l)return;const r=snipData(l);
+ if(act==='snip-delete-mark'||act==='snip-delete-card'){
+  const id=b.dataset.id;if(!snipValidId(id))return;
+  if(act==='snip-delete-mark'){r.snippets=r.snippets.filter(x=>x.id!==id);paintSnips();}
+  else{if(!r.personalCards.some(x=>x.id===id)||!confirm('Excluir este flashcard pessoal e seu histórico de revisão?'))return;r.personalCards=r.personalCards.filter(x=>x.id!==id);delete state.flashcards[l.id+':personal:'+id];}
+  store();snipRefresh(l);return;
+ }
+ if(!snipDraft||snipDraft.lesson!==l.id)return;
+ if(act==='snip-create'){snipEditor();return;}
+ if(act==='snip-save'){
+  const q=($('#snip-question')?.value||'').trim();if(!q||q.length>240){$('#snip-question')?.focus();return;}
+  if(r.personalCards.length>=200){notify('Limite de 200 cartões pessoais nesta aula.');return;}
+  if(r.personalCards.some(x=>x.q===q&&x.answer===snipDraft.quote)){notify('Este cartão já existe.');return;}
+  r.personalCards.push({id:snipId(r.personalCards),q,answer:snipDraft.quote,source:snipDraft.source});store();window.getSelection?.()?.removeAllRanges();snipClear();snipRefresh(l);notify('Flashcard salvo na revisão inteligente.');return;
+ }
+ if(act==='snip-mark'){
+  const color=b.dataset.color;if(!SNIP_KEYS.includes(color))return;
+  const {lesson,...draft}=snipDraft,updated=snipMerge(r.snippets,draft,color,snipId(r.snippets));
+  if(updated.length>500){notify('Limite de 500 destaques nesta aula.');return;}
+  r.snippets=updated;store();window.getSelection?.()?.removeAllRanges();snipClear();paintSnips();snipRefresh(l);notify('Trecho destacado.');
+ }
+}
+document.addEventListener('selectionchange',snipCapture);
+document.addEventListener('pointerdown',e=>{if(snipDraft&&!snipEditing&&!e.target.closest?.('#snip-toolbar'))snipClear();});
+document.addEventListener('pointerup',()=>{if(view==='lesson'&&!snipEditing)snipCapture();});
+document.addEventListener('click',e=>{const b=e.target.closest?.('[data-action^="snip-"]');if(b)snipAct(b.dataset.action,b);});
 
 // Inicialização não bloqueante: a interface abre mesmo se IndexedDB estiver indisponível.
 (function boot(){
