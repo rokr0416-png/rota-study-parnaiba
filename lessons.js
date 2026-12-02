@@ -15638,3 +15638,281 @@ for(const item of [
     "source": "Lei 7.716/1989 — Arts. 16, 18 e 20-B"
   }
 ]){const q=qa('penal',"Racismo e injúria racial — Lei 7.716/1989",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:20";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V49 — hediondos */
+LESSONS["penal:21"]={
+  "id": "penal:21",
+  "title": "Crimes hediondos — Lei 8.072/1990",
+  "subtitle": "Lei 8.072/1990, alterações de 2026 e jurisprudência",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Reconhecer o rol, equiparações, restrições e efeitos na execução, distinguindo lei e jurisprudência.",
+  "chapters": [
+    {
+      "title": "1. Sistema legal e crimes equiparados",
+      "paras": [
+        "A hediondez decorre de previsão legal, não de avaliação pessoal sobre a gravidade do fato. O rol do art. 1º abrange crimes tentados e consumados. A analogia prejudicial ao réu não pode criar novas hipóteses. O art. 2º estende tratamento específico à tortura, ao tráfico ilícito de drogas e ao terrorismo, usualmente chamados equiparados a hediondos.",
+        "A Constituição, no art. 5º, XLIII, estabelece inafiançabilidade e insuscetibilidade de graça ou anistia. A Lei 8.072 acrescenta expressamente o indulto. A inafiançabilidade não impõe, por si, prisão preventiva: liberdade provisória sem fiança e medidas cautelares dependem dos requisitos processuais.",
+        "O tráfico privilegiado do art. 33, § 4º, da Lei de Drogas não é hediondo nem equiparado para fins de progressão, conforme art. 112, § 5º, da LEP. Não confunda associação para o tráfico, tráfico comum e modalidade privilegiada. A classificação exige identificação precisa do tipo e da lei aplicável ao tempo do fato."
+      ]
+    },
+    {
+      "title": "2. Rol do Código Penal e alterações recentes",
+      "paras": [
+        "O rol inclui homicídio qualificado, homicídio em atividade típica de grupo de extermínio, feminicídio e, desde a Lei 15.384/2026, vicaricídio. O homicídio simples sem a circunstância expressa de extermínio não é automaticamente hediondo. A Lei 15.159/2025 ampliou hipóteses de lesão dolosa gravíssima e lesão seguida de morte ligadas à função pública protegida ou ao contexto escolar. Não incluiu indistintamente toda lesão grave.",
+        "Nos crimes patrimoniais, estão incluídas modalidades específicas de roubo, extorsão, extorsão mediante sequestro e furto qualificado pelo emprego de explosivo com perigo comum. O roubo com arma branca, isoladamente, não consta desse rol. O simples aumento de pena de um crime em outra lei não implica automaticamente inclusão como hediondo.",
+        "O rol contempla ainda estupro, estupro de vulnerável, epidemia com morte, delitos específicos relativos a produtos terapêuticos, exploração sexual de vulneráveis, condutas digitais do art. 122, cárcere privado de menor de dezoito anos e tráfico de pessoas contra criança ou adolescente. Consulte a remissão legal exata para não generalizar uma figura qualificada."
+      ]
+    },
+    {
+      "title": "3. Crimes de leis especiais e atualização de 2026",
+      "paras": [
+        "O parágrafo único inclui genocídio, posse ou porte ilegal de arma de fogo de uso proibido, comércio ilegal de armas, tráfico internacional de armas e organização criminosa direcionada a crime hediondo ou equiparado. A previsão relativa ao art. 16 do Estatuto do Desarmamento especifica uso proibido; não se deve incluir automaticamente toda infração desse artigo.",
+        "A Lei 14.688/2023 incluiu delitos militares que apresentem identidade com os crimes do art. 1º. A Lei 15.487/2026 modificou o inciso VII para abranger as figuras expressamente enumeradas do ECA (arts. 240, 241, 241-A, 241-B, 241-D e 244-A nos recortes legais). A lei não declara hediondo todo crime do ECA.",
+        "O inciso VIII, acrescentado pela Lei 15.358/2026, inclui domínio social estruturado e favorecimento ao domínio social estruturado nos dispositivos específicos do marco legal. Não se confunde o novo regime com associação criminosa genérica. A leitura deve combinar a lei de hediondos e a descrição do crime referenciado."
+      ]
+    },
+    {
+      "title": "4. Restrições legais e regime inicial",
+      "paras": [
+        "O art. 2º veda anistia, graça, indulto e fiança. O § 3º exige decisão motivada sobre recurso em liberdade após condenação. O § 4º prevê prisão temporária de trinta dias, prorrogável por igual período em extrema e comprovada necessidade, quando satisfeitos os requisitos da medida. Não se trata de prazo obrigatório para toda prisão.",
+        "Embora o § 1º ainda traga a previsão de regime inicial fechado, o STF declarou inconstitucional sua imposição automática, no HC 111840 e no Tema 972. A individualização da pena exige análise das circunstâncias concretas e fundamentação. Regime inicial e progressão são institutos distintos.",
+        "O art. 3º trata de estabelecimentos federais de segurança máxima para condenados de alta periculosidade cuja permanência em presídios estaduais ofereça o risco previsto. A transferência depende de requisitos próprios. A classificação do delito não determina automaticamente o estabelecimento prisional."
+      ]
+    },
+    {
+      "title": "5. Progressão, associação e direito intertemporal",
+      "paras": [
+        "O antigo § 2º do art. 2º foi revogado. Os requisitos de progressão encontram-se no art. 112 da LEP. A Lei 15.358/2026 alterou as frações de crimes hediondos e equiparados: 70% para primário na hipótese geral; 75% nas hipóteses específicas do inciso VI; 80% para reincidente em hediondo ou equiparado; 85% para reincidente específico em crime dessa natureza com resultado morte. Observe cada inciso, inclusive vedações de livramento condicional, e a redação vigente na data do fato.",
+        "O inciso VI abrange, entre outras hipóteses, primário condenado por hediondo ou equiparado com resultado morte e primário condenado por feminicídio, com vedação de livramento condicional. Atingir a fração não dispensa os demais requisitos legais de progressão. Leis posteriores mais severas não retroagem; não aplique as novas frações indiscriminadamente a condenações antigas.",
+        "O art. 8º fixa reclusão de três a seis anos para associação do art. 288 relacionada aos crimes indicados. O parágrafo único reduz a pena de um a dois terços se a denúncia do grupo à autoridade possibilitar seu desmantelamento. A aula aborda as regras especiais relevantes; a execução penal completa será estudada separadamente."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais os três equiparados tradicionais?",
+    "Qual novo crime contra a vida entrou no rol em 2026?",
+    "O porte de arma de uso restrito, isoladamente, é a previsão do inciso II do parágrafo único?",
+    "Pode o regime inicial fechado ser automático apenas pela hediondez?",
+    "Qual redução no art. 8º, parágrafo único?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Lei 8.072 consolidada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm"
+    },
+    {
+      "label": "Planalto — LEP, art. 112",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210compilado.htm"
+    },
+    {
+      "label": "STF — Tema 972",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=972"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:21"]=[["A tentativa de crime do rol pode ser hedionda?","Sim, a lei abrange crimes consumados e tentados."],["O roubo com arma branca isoladamente integra o rol?","Não, salvo se presente outra circunstância legal que o enquadre."],["Todo delito do Estatuto do Desarmamento é hediondo?","Não; somente as hipóteses expressamente incluídas."],["Qual o prazo legal da prisão temporária em crimes do art. 2º?","30 dias, prorrogável por mais 30 em extrema e comprovada necessidade."],["Onde estão as frações de progressão atuais?","Art. 112 da Lei de Execução Penal, não no revogado § 2º do art. 2º da Lei 8.072."]];
+FINAL_RECALL_ANSWERS["penal:21"]=["Tortura, tráfico ilícito de drogas e terrorismo.","Vicaricídio.","Não; o texto especifica arma de uso proibido.","Não, segundo o Tema 972 do STF.","Um a dois terços, se a denúncia possibilitar o desmantelamento."];
+LAW_NOTES["penal:21"]=[{"id":"penal-21-note-0","chapter":0,"article":"Lei 8.072, arts. 1, 2","title":"Sistema legal e crimes equiparados","comment":"Sim, a lei abrange crimes consumados e tentados.","trap":"Hediondez não se cria por analogia.","source":"Planalto — Lei 8.072 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm"},{"id":"penal-21-note-1","chapter":1,"article":"Lei 8.072, arts. 1","title":"Rol do Código Penal e alterações recentes","comment":"Não, salvo se presente outra circunstância legal que o enquadre.","trap":"Lesão grave não equivale a gravíssima.","source":"Planalto — Lei 8.072 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm"},{"id":"penal-21-note-2","chapter":2,"article":"Lei 8.072, arts. 1","title":"Crimes de leis especiais e atualização de 2026","comment":"Não; somente as hipóteses expressamente incluídas.","trap":"Verifique os incisos do parágrafo único.","source":"Planalto — Lei 8.072 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm"},{"id":"penal-21-note-3","chapter":3,"article":"Lei 8.072, arts. 2, 3","title":"Restrições legais e regime inicial","comment":"30 dias, prorrogável por mais 30 em extrema e comprovada necessidade.","trap":"Texto do § 1º não deve ser confundido com a jurisprudência constitucional.","source":"Planalto — Lei 8.072 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm"},{"id":"penal-21-note-4","chapter":4,"article":"Lei 8.072, arts. 2, 8","title":"Progressão, associação e direito intertemporal","comment":"Art. 112 da Lei de Execução Penal, não no revogado § 2º do art. 2º da Lei 8.072.","trap":"Não aplique retroativamente fração mais gravosa.","source":"Planalto — Lei 8.072 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. O rol abrange tentativa. II. O vicaricídio está expressamente incluído. III. Todo roubo é hediondo. Está correto:",
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é correta.",
+      "I e II são corretas; III generaliza o inciso II.",
+      "III é falsa e I correta.",
+      "III é falsa.",
+      "Nem todo roubo consta do rol."
+    ],
+    "source": "Art. 1º"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 2º prevê insuscetibilidade de:",
+    "options": [
+      "Fiança e toda liberdade provisória.",
+      "Somente graça.",
+      "Anistia, graça, indulto e fiança.",
+      "Somente indulto e prescrição.",
+      "Prescrição e recurso."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Liberdade provisória sem fiança não é proibida automaticamente.",
+      "O rol é mais amplo.",
+      "É o conjunto legal.",
+      "Prescrição não consta.",
+      "Não há vedação geral de recurso."
+    ],
+    "source": "Art. 2º"
+  },
+  {
+    "mode": "lei",
+    "q": "O prazo da prisão temporária nos crimes abrangidos pelo art. 2º, preenchidos os requisitos, é:",
+    "options": [
+      "30 dias, prorrogáveis por igual período em extrema e comprovada necessidade.",
+      "5 dias, sempre improrrogáveis.",
+      "15 dias, prorrogáveis livremente.",
+      "60 dias iniciais obrigatórios.",
+      "Indeterminado."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Corresponde ao § 4º.",
+      "Não é o prazo especial.",
+      "Não é o prazo legal.",
+      "O prazo inicial é 30 dias.",
+      "A medida tem prazo."
+    ],
+    "source": "Art. 2º, § 4º"
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 8º, parágrafo único, a denúncia que possibilite desmantelar a associação enseja:",
+    "options": [
+      "Perdão obrigatório.",
+      "Aumento de metade.",
+      "Redução de um sexto.",
+      "Redução de um a dois terços.",
+      "Isenção automática."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é a consequência legal.",
+      "É redução.",
+      "A faixa é diversa.",
+      "É a faixa prevista.",
+      "A lei prevê redução."
+    ],
+    "source": "Art. 8º"
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 112, V, da LEP na redação da Lei 15.358/2026, a fração geral do primário condenado por hediondo ou equiparado, sem hipótese especial, é:",
+    "options": [
+      "40%.",
+      "50%.",
+      "60%.",
+      "85%.",
+      "70%."
+    ],
+    "correct": 4,
+    "explanations": [
+      "É parâmetro anterior.",
+      "Não é o inciso V vigente.",
+      "Não é o inciso V vigente.",
+      "É hipótese distinta de reincidência com morte.",
+      "Corresponde ao inciso V."
+    ],
+    "source": "LEP, art. 112, V"
+  },
+  {
+    "mode": "caso",
+    "q": "Agente é condenado por roubo circunstanciado exclusivamente por arma branca. Sem outras hipóteses do art. 1º, qual conclusão?",
+    "options": [
+      "Todo roubo é hediondo.",
+      "A circunstância isolada não está no rol.",
+      "É hediondo por analogia.",
+      "É equiparado a tortura.",
+      "É crime imprescritível."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O rol é específico.",
+      "Arma branca isolada não é a previsão do inciso II.",
+      "Analogia prejudicial é vedada.",
+      "Os institutos são distintos.",
+      "Hediondez não gera imprescritibilidade."
+    ],
+    "source": "Art. 1º, II"
+  },
+  {
+    "mode": "caso",
+    "q": "Em fato posterior à Lei 15.159/2025, lesão corporal dolosa gravíssima ocorre nas dependências de instituição de ensino. Comprovada a modalidade do art. 129, § 2º, assinale.",
+    "options": [
+      "Não há hipótese escolar.",
+      "Somente homicídio escolar é hediondo.",
+      "A hipótese está expressamente no inciso I-A, c.",
+      "Toda lesão leve escolar também é hedionda.",
+      "A hediondez depende de emprego de arma."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A alínea c prevê a hipótese.",
+      "O inciso I-A inclui lesões específicas.",
+      "É a previsão legal.",
+      "O rol não abrange toda lesão.",
+      "Não é requisito dessa alínea."
+    ],
+    "source": "Art. 1º, I-A"
+  },
+  {
+    "mode": "caso",
+    "q": "Juiz impõe regime inicial fechado exclusivamente pela natureza hedionda, sem motivação individualizada. Conforme Tema 972 do STF:",
+    "options": [
+      "A fundamentação exclusiva é insuficiente; deve-se individualizar o regime.",
+      "O regime fechado é sempre obrigatório.",
+      "Todo condenado deve iniciar no aberto.",
+      "O art. 2º foi integralmente revogado.",
+      "A gravidade abstrata basta."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É o entendimento constitucional.",
+      "O automatismo é inconstitucional.",
+      "O regime depende do caso.",
+      "A decisão não revogou todo o artigo.",
+      "Exige-se fundamentação concreta."
+    ],
+    "source": "STF, Tema 972"
+  },
+  {
+    "mode": "caso",
+    "q": "Para fato anterior à Lei 15.358/2026, a fração nova de progressão é mais severa do que a aplicável ao tempo do delito. Qual regra?",
+    "options": [
+      "A nova fração retroage sempre.",
+      "O juiz pode escolher livremente.",
+      "A data do julgamento elimina a regra temporal.",
+      "A lei penal mais gravosa não retroage.",
+      "Toda progressão é proibida."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A retroatividade prejudicial é vedada.",
+      "Aplica-se o direito intertemporal.",
+      "A data do fato é relevante.",
+      "Preserva a garantia constitucional.",
+      "A progressão possui requisitos."
+    ],
+    "source": "CF, art. 5º, XL; LEP, art. 112"
+  },
+  {
+    "mode": "caso",
+    "q": "Pessoa investigada por hediondo requer liberdade provisória sem fiança. A autoridade afirma que a hediondez, por si só, obriga a manutenção da prisão. Assinale.",
+    "options": [
+      "A prisão é obrigatória.",
+      "A liberdade depende sempre de fiança.",
+      "A hediondez exclui toda medida cautelar diversa.",
+      "A investigação equivale à condenação.",
+      "A inafiançabilidade não dispensa análise dos requisitos da custódia cautelar."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há prisão automática.",
+      "Liberdade sem fiança pode ser examinada.",
+      "A análise é individual.",
+      "Presunção de inocência subsiste.",
+      "Distingue fiança e necessidade cautelar."
+    ],
+    "source": "Art. 2º; CPP"
+  }
+]){const q=qa('penal',"Crimes hediondos — Lei 8.072/1990",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:21";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
