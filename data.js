@@ -143,7 +143,8 @@ const OFFICIAL_ADDONS={
     'Estatuto da Pessoa Idosa, arts. 93 a 108: crimes',
     'Estatuto da Pessoa com Deficiência: crimes e infrações',
     'Lei nº 13.869/2019: dolo específico, condutas e efeitos da condenação',
-    'Patrimônio: complemento de dano, estelionato e receptação'
+    'Patrimônio: complemento de dano, estelionato e receptação',
+    'Crimes contra a vida e a saúde: complemento'
   ],
   dh:[
     'Direitos humanos: universalidade, indivisibilidade, igualdade e não discriminação',

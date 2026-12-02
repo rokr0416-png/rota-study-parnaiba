@@ -13982,3 +13982,277 @@ for(const item of [
     "source": "CP, art. 183, III."
   }
 ]){const q=qa('penal',"Crimes contra o patrimônio: dano, estelionato e receptação",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:30";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V46 — complemento vida. */
+LESSONS["penal:31"]={
+  "id": "penal:31",
+  "title": "Crimes contra a vida e a saúde: complemento",
+  "subtitle": "CP, arts. 122 a 128, 130, 131 e 134 · complemento",
+  "minutes": 85,
+  "updated": "02/12/2026",
+  "objective": "Completar o estudo de crimes contra a vida e de modalidades de perigo selecionadas, diferenciando lei e jurisprudência.",
+  "chapters": [
+    {
+      "title": "1. Induzimento, instigação ou auxílio a suicídio ou automutilação",
+      "paras": [
+        "O art. 122, reformulado em 2019, protege a vida e a integridade da vítima. Induzir significa fazer surgir a decisão; instigar, reforçar uma decisão; auxiliar materialmente, fornecer contribuição objetiva. A figura básica passou a ter pena própria, de seis meses a dois anos de reclusão, sem exigir o resultado grave previsto nas modalidades dos §§ 1º e 2º.",
+        "Os §§ 1º e 2º estabelecem formas com resultados mais graves. Os §§ 3º a 5º contêm causas de aumento relativas à motivação, vulnerabilidade da vítima e circunstâncias digitais. Distinga a duplicação do § 3º, o aumento até o dobro do § 4º e a duplicação do § 5º para responsável ou administrador de comunidade virtual, na redação de 2024.",
+        "Os §§ 6º e 7º determinam enquadramento nos arts. 129, § 2º, ou 121 quando presentes os resultados e situações de vulnerabilidade neles descritos. Não se deve aplicar o art. 122 mecanicamente sem avaliar a capacidade de discernimento ou resistência da vítima. No atendimento, a prioridade é a proteção da vida e o encaminhamento a serviço de saúde."
+      ]
+    },
+    {
+      "title": "2. Infanticídio e estado puerperal",
+      "paras": [
+        "O infanticídio do art. 123 exige que a mãe mate o próprio filho sob influência do estado puerperal durante o parto ou logo após. Trata-se de crime próprio. O estado puerperal não se confunde automaticamente com doença mental ou incapacidade de entendimento, e a influência desse estado deve ser demonstrada.",
+        "A expressão logo após não estabelece prazo numérico fixo. A interpretação depende da relação temporal com o parto e da persistência da influência do estado puerperal. A simples condição de mãe não basta para distinguir infanticídio de homicídio.",
+        "A pena é detenção de dois a seis anos. A elementar pessoal pode comunicar-se ao concorrente quando presentes as condições dos arts. 29 e 30, inclusive o conhecimento da circunstância. Evite confundir o infanticídio com exposição ou abandono de recém-nascido, cuja finalidade específica é outra."
+      ]
+    },
+    {
+      "title": "3. Aborto: figuras típicas e consentimento",
+      "paras": [
+        "O Código Penal diferencia a conduta da gestante que provoca ou consente no aborto (art. 124) e a do terceiro que o provoca. O art. 125 trata da ausência de consentimento e tem pena de três a dez anos; o art. 126 trata do consentimento válido, com pena de um a quatro anos. O art. 124 prevê detenção de um a três anos.",
+        "O parágrafo único do art. 126 determina aplicação da pena do art. 125 quando a gestante não é maior de quatorze anos ou quando se verificam as demais situações de invalidade do consentimento expressamente previstas, entre elas fraude, violência ou grave ameaça. Assim, a aparência de anuência não comprova necessariamente consentimento juridicamente válido.",
+        "O art. 127 estabelece aumento de um terço se resultar lesão grave à gestante e duplicação se resultar morte, em consequência do aborto ou dos meios empregados. Aplica-se às penas dos dois artigos anteriores, não à figura do art. 124. A análise deve respeitar o elemento subjetivo e o nexo causal."
+      ]
+    },
+    {
+      "title": "4. Hipóteses de não punição e ADPF 54",
+      "paras": [
+        "O art. 128 prevê duas hipóteses de aborto praticado por médico não punível: inexistência de outro meio para salvar a vida da gestante e gravidez resultante de estupro, precedido de consentimento da gestante ou de representante legal se incapaz. Não há requisito de condenação penal do autor do estupro no inciso II.",
+        "Em 2012, no julgamento da ADPF 54, o STF afastou a interpretação que enquadrava como crime a interrupção da gestação de feto anencéfalo. Trata-se de decisão constitucional, não de novo inciso escrito no art. 128. O reconhecimento dessa hipótese não equivale à descriminalização geral do aborto.",
+        "Para resolver questões, identifique se a banca pede literalidade do Código ou entendimento constitucional. Na atuação funcional, respeite o sigilo, a dignidade, a assistência de saúde e a proteção de vítimas; não cabe ao agente criar requisitos que a norma não prevê."
+      ]
+    },
+    {
+      "title": "5. Perigo de contágio e abandono de recém-nascido",
+      "paras": [
+        "O art. 130 disciplina perigo de contágio de doença venérea e exige conhecimento ou dever de conhecimento da contaminação. O § 1º traz forma com intenção de transmissão. O § 2º exige representação. O art. 131 exige finalidade de transmitir doença grave e ato capaz de produzir contágio, não se confundindo com a simples condição de pessoa doente.",
+        "Os crimes de perigo protegem a saúde antes da lesão efetiva. A mera presença de diagnóstico não prova crime; devem ser demonstradas as circunstâncias típicas e o elemento subjetivo. A abordagem jurídica deve evitar estigmatização e preservar confidencialidade.",
+        "O art. 134 exige exposição ou abandono de recém-nascido para ocultar desonra própria. A finalidade especial diferencia esse delito do art. 133. A pena básica é detenção de seis meses a dois anos; lesão grave e morte ensejam as figuras dos §§ 1º e 2º. O atendimento emergencial condicionado a garantia financeira é outro tipo, o art. 135-A, que permanece reservado a complemento próprio."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a pena da figura básica do art. 122?",
+    "Qual a pena do infanticídio?",
+    "Qual a pena do aborto sem consentimento?",
+    "Quais hipóteses legais do art. 128?",
+    "Qual o requisito de ação penal do art. 130?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "STF — ADPF 54",
+      "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=54"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:31"]=[["O resultado grave é requisito do caput?","Não. O caput tem pena própria; os §§ 1º e 2º disciplinam resultados específicos."],["Quais elementos especiais o art. 123 exige?","Próprio filho, influência do estado puerperal e fato durante o parto ou logo após."],["A forma do art. 127 alcança diretamente o art. 124?","Não. A remissão é às penas dos arts. 125 e 126."],["A ADPF 54 acrescentou inciso ao art. 128?","Não. A decisão afastou a interpretação incriminadora da interrupção de gestação de feto anencéfalo."],["Qual finalidade especial distingue o art. 134?","Ocultar desonra própria."]];
+FINAL_RECALL_ANSWERS["penal:31"]=["Reclusão de seis meses a dois anos.","Detenção de dois a seis anos.","Reclusão de três a dez anos.","Aborto necessário para salvar a vida da gestante e gravidez resultante de estupro, observados os requisitos.","Representação."];
+LAW_NOTES["penal:31"]=[{"id":"penal-31-note-0","chapter":0,"article":"CP, arts. 122","title":"Induzimento, instigação ou auxílio a suicídio ou automutilação","comment":"Não. O caput tem pena própria; os §§ 1º e 2º disciplinam resultados específicos.","trap":"Atenção à redação atual: não use o antigo tipo anterior a 2019.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-31-note-1","chapter":1,"article":"CP, arts. 123, 121","title":"Infanticídio e estado puerperal","comment":"Próprio filho, influência do estado puerperal e fato durante o parto ou logo após.","trap":"Não há prazo fixo em dias para a expressão logo após.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-31-note-2","chapter":2,"article":"CP, arts. 124, 125, 126, 127","title":"Aborto: figuras típicas e consentimento","comment":"Não. A remissão é às penas dos arts. 125 e 126.","trap":"Diferencie o consentimento válido do consentimento viciado.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-31-note-3","chapter":3,"article":"CP, arts. 128","title":"Hipóteses de não punição e ADPF 54","comment":"Não. A decisão afastou a interpretação incriminadora da interrupção de gestação de feto anencéfalo.","trap":"Distinga texto da lei de jurisprudência do STF.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-31-note-4","chapter":4,"article":"CP, arts. 130, 131, 134","title":"Perigo de contágio e abandono de recém-nascido","comment":"Ocultar desonra própria.","trap":"A condição de saúde ou o abandono, isoladamente, não provam todos os elementos dos tipos especiais.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Sobre o art. 122, assinale a alternativa correta.",
+    "options": [
+      "O resultado morte é necessário à figura básica.",
+      "A figura básica tem pena própria, e resultados graves são tratados em parágrafos específicos.",
+      "O § 5º foi revogado em 2024.",
+      "A condição de menor de 14 anos é indiferente aos §§ 6º e 7º.",
+      "Todos os aumentos têm fração fixa de metade."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O caput não exige morte.",
+      "O caput e os §§ 1º e 2º distinguem as figuras.",
+      "O § 5º recebeu nova redação em 2024.",
+      "Esses parágrafos atribuem relevância específica à vulnerabilidade.",
+      "As frações variam."
+    ],
+    "source": "CP, art. 122."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 123 exige, cumulativamente:",
+    "options": [
+      "Somente maternidade e morte do filho.",
+      "Nascimento ocorrido há exatamente 30 dias.",
+      "Influência do estado puerperal, morte do próprio filho durante o parto ou logo após.",
+      "Doença mental incapacitante obrigatória.",
+      "Motivo de relevante valor social."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Faltam as demais elementares.",
+      "Não há prazo numérico.",
+      "É a estrutura do tipo.",
+      "Não há essa exigência.",
+      "Não integra o tipo."
+    ],
+    "source": "CP, art. 123."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando o art. 127, assinale.",
+    "options": [
+      "As penas dos arts. 125 e 126 aumentam um terço em caso de lesão grave e duplicam em caso de morte da gestante, nas condições legais.",
+      "A regra aplica-se apenas ao art. 124.",
+      "Toda lesão leve duplica a pena.",
+      "Morte produz aumento fixo de um terço.",
+      "A pena é sempre triplicada."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Reproduz a incidência e as frações.",
+      "A remissão é aos dois artigos anteriores.",
+      "O artigo exige lesão grave para o aumento.",
+      "Morte implica duplicação.",
+      "A lei não estabelece triplicação."
+    ],
+    "source": "CP, art. 127."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a hipótese expressamente prevista no art. 128, II.",
+    "options": [
+      "Qualquer gravidez indesejada.",
+      "Interrupção por terceiro sem consentimento.",
+      "Interrupção por decisão exclusiva do agente de segurança.",
+      "Gravidez resultante de estupro, procedimento por médico e consentimento na forma legal.",
+      "Exigência de condenação definitiva do autor do estupro."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é a hipótese legal.",
+      "A lei exige consentimento.",
+      "Não cabe ao agente decidir.",
+      "Corresponde ao inciso II.",
+      "O inciso não contém esse requisito."
+    ],
+    "source": "CP, art. 128."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 134 descreve exposição ou abandono de recém-nascido com qual finalidade?",
+    "options": [
+      "Obter vantagem patrimonial obrigatoriamente.",
+      "Punir terceiro por rivalidade.",
+      "Descumprir dever funcional.",
+      "Evitar investigação administrativa.",
+      "Ocultar desonra própria."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é a finalidade típica.",
+      "Não é a elementar.",
+      "Não é requisito.",
+      "Não está no tipo.",
+      "É a finalidade especial expressa."
+    ],
+    "source": "CP, art. 134."
+  },
+  {
+    "mode": "caso",
+    "q": "Em prova, uma questão descreve que a mãe, sob influência comprovada do estado puerperal, matou o próprio filho logo após o parto. Ausentes outras circunstâncias, qual tipo especial?",
+    "options": [
+      "Homicídio culposo.",
+      "Infanticídio.",
+      "Abandono de incapaz.",
+      "Aborto sem consentimento.",
+      "Lesão corporal seguida de morte."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não é a figura descrita.",
+      "Reúne as elementares do art. 123.",
+      "Não se descreve abandono.",
+      "O fato ocorreu logo após o parto.",
+      "O núcleo descrito é matar."
+    ],
+    "source": "CP, art. 123."
+  },
+  {
+    "mode": "caso",
+    "q": "Em investigação, comprova-se que terceiro praticou aborto com aparente consentimento obtido mediante grave ameaça. Qual regra de pena deve ser examinada?",
+    "options": [
+      "Art. 124, exclusivamente.",
+      "Art. 128, I.",
+      "Art. 126, parágrafo único, que remete à pena do art. 125.",
+      "Art. 126, caput, sem considerar o vício.",
+      "Art. 127, mesmo sem resultado agravador."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A conduta é de terceiro.",
+      "Não se descreve necessidade médica.",
+      "A grave ameaça invalida a anuência para essa regra.",
+      "O parágrafo único incide.",
+      "Não se narra resultado grave."
+    ],
+    "source": "CP, art. 126."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma questão apresenta gestação com diagnóstico de anencefalia e pergunta pelo entendimento firmado pelo STF na ADPF 54. Assinale.",
+    "options": [
+      "A decisão afastou a interpretação que criminalizava a interrupção dessa gestação.",
+      "O STF incluiu um novo inciso na redação do Código Penal.",
+      "A decisão revogou todos os crimes de aborto.",
+      "O julgamento exigiu condenação criminal prévia de terceiro.",
+      "A decisão só se referiu ao aborto necessário do inciso I."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a conclusão do julgamento.",
+      "Não houve alteração textual do Código.",
+      "A decisão tem alcance específico.",
+      "Não é requisito do julgamento.",
+      "O objeto foi a anencefalia."
+    ],
+    "source": "STF, ADPF 54."
+  },
+  {
+    "mode": "caso",
+    "q": "Em apuração de perigo de contágio de moléstia venérea, demonstrados os requisitos do art. 130 e ausente figura mais grave, a autoridade deve observar:",
+    "options": [
+      "Ação privada mediante queixa.",
+      "Obrigatória condenação por lesão corporal.",
+      "Ação pública incondicionada em todos os casos.",
+      "Exigência de representação prevista no § 2º.",
+      "Extinção automática pela ausência de lesão."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não se trata de queixa.",
+      "O tipo é de perigo.",
+      "O § 2º exige representação.",
+      "É a regra expressa.",
+      "A ausência de lesão não elimina o crime de perigo."
+    ],
+    "source": "CP, art. 130."
+  },
+  {
+    "mode": "caso",
+    "q": "Ao examinar exposição de recém-nascido a perigo, não se comprova a finalidade de ocultar desonra própria, mas existe vínculo de guarda e incapacidade de defesa. Qual conclusão?",
+    "options": [
+      "Incide obrigatoriamente o art. 134.",
+      "A ausência dessa finalidade torna toda conduta lícita.",
+      "Aplica-se sempre infanticídio.",
+      "É dispensável verificar os requisitos de outros tipos.",
+      "Não se presume o art. 134; deve-se examinar, conforme os fatos, o art. 133 e outros tipos."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Falta elemento especial.",
+      "Outro tipo pode incidir.",
+      "Não houve descrição dos elementos do art. 123.",
+      "A subsunção exige exame individual.",
+      "Distingue as elementares dos tipos."
+    ],
+    "source": "CP, art. 133 e 134."
+  }
+]){const q=qa('penal',"Crimes contra a vida e a saúde: complemento",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:31";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
