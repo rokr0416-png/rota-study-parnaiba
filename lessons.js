@@ -17547,3 +17547,537 @@ for(const item of [
     "source": "Lei nº 10.741/2003, art. 107"
   }
 ]){const q=qa('penal',"Estatuto da Pessoa Idosa — crimes dos arts. 93 a 108",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:27";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V51 — Estatuto da Pessoa com Deficiência — crimes e infrações */
+LESSONS["penal:28"]={
+  "id": "penal:28",
+  "title": "Estatuto da Pessoa com Deficiência — crimes e infrações",
+  "subtitle": "Lei nº 13.146/2015 · dispositivos selecionados",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os tipos penais, requisitos subjetivos, causas de aumento e limites da atuação funcional.",
+  "chapters": [
+    {
+      "title": "1. Igualdade, autonomia e discriminação",
+      "paras": [
+        "A Lei Brasileira de Inclusão não equipara deficiência à incapacidade civil. Os arts. 6º, 84 e 85 asseguram autonomia e capacidade legal, e restringem a curatela, quando necessária, à esfera patrimonial e negocial. O atendimento de segurança deve respeitar a comunicação acessível, a vontade da pessoa e suas necessidades concretas.",
+        "O art. 88 criminaliza atos de discriminação em razão da deficiência, inclusive induzir ou incitar terceiros. A prova deve identificar a conduta e a razão discriminatória. A pena básica é reclusão de um a três anos e multa. A vítima sob cuidado e responsabilidade do agente enseja aumento de um terço."
+      ]
+    },
+    {
+      "title": "2. Discriminação em meios de comunicação",
+      "paras": [
+        "A forma do § 2º do art. 88 prevê reclusão de dois a cinco anos e multa quando o delito ocorre por meio de comunicação social ou publicação. Trata-se de faixa autônoma, não de mera soma de um percentual à pena do caput.",
+        "O § 3º permite providências judiciais sobre materiais e mensagens discriminatórias, com participação do Ministério Público, mesmo antes do inquérito. O § 4º condiciona a destruição do material apreendido ao trânsito em julgado. Não confunda providência provisória e efeito definitivo da condenação."
+      ]
+    },
+    {
+      "title": "3. Apropriação e desvio patrimonial",
+      "paras": [
+        "O art. 89 protege rendimentos e bens da pessoa com deficiência. Apropriar-se indica inverter a posse em benefício indevido; desviar significa dar destinação incompatível com a legítima administração. A pena é de um a quatro anos de reclusão e multa.",
+        "O aumento de um terço alcança as qualidades indicadas no parágrafo único e a apropriação em razão de ofício ou profissão. Curatela não transfere a propriedade dos bens ao curador. O exercício regular de administração, devidamente autorizado, não se confunde com apropriação ilícita."
+      ]
+    },
+    {
+      "title": "4. Abandono e resultados qualificadores",
+      "paras": [
+        "O art. 90 protege contra abandono em estabelecimentos de saúde ou acolhimento e, no § 3º, contra desprovimento das necessidades básicas quando existe obrigação legal ou judicial. Não se presume abandono pelo simples encaminhamento legítimo a serviço especializado.",
+        "A Lei 15.163/2025 elevou a pena básica para reclusão de dois a cinco anos e multa e criou faixas específicas de três a sete anos para lesão grave e oito a quatorze para morte, ambas com multa. O antigo parágrafo único foi revogado e a hipótese de desprovimento passou ao § 3º. Resultados agravadores exigem nexo causal e imputação jurídica."
+      ]
+    },
+    {
+      "title": "5. Retenção de instrumentos financeiros e comparação de tipos",
+      "paras": [
+        "O art. 91 abrange retenção ou utilização indevida de cartão, meio eletrônico ou documento financeiro com finalidade específica de vantagem indevida. A pena é detenção de seis meses a dois anos e multa. Tutor ou curador sofre aumento de um terço.",
+        "Compare o art. 91 com o art. 89: retenção ou uso para vantagem indevida não exige que a apropriação tenha efetivamente ocorrido; o art. 89 tem núcleos de apropriação ou desvio. No caso concreto, examine autonomia dos fatos e eventual absorção, sem dupla punição automática. O título II da LBI compreende os arts. 88 a 91; responsabilidades administrativas e civis podem decorrer de outras normas."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual aumento do art. 88, § 1º?",
+    "Em que momento ocorre a destruição do material apreendido?",
+    "Qual a pena básica do art. 89?",
+    "Qual a pena do abandono com morte após 2025?",
+    "Quem atrai a majorante do art. 91?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:28"]=[["Deficiência implica incapacidade civil automaticamente?","Não. A capacidade legal é assegurada, e curatela é medida excepcional."],["Qual pena do art. 88, § 2º?","Reclusão de dois a cinco anos e multa."],["Qual a fração do art. 89, parágrafo único?","Um terço."],["Qual a pena vigente do abandono básico?","Reclusão de dois a cinco anos e multa."],["Qual elemento subjetivo especial do art. 91?","Finalidade de obter vantagem indevida para si ou terceiro."]];
+FINAL_RECALL_ANSWERS["penal:28"]=["Um terço.","Após trânsito em julgado, na hipótese do art. 88, § 2º.","Reclusão de um a quatro anos e multa.","Reclusão de oito a quatorze anos e multa.","Tutor ou curador."];
+LAW_NOTES["penal:28"]=[{"id":"penal-28-note-0","chapter":0,"article":"Lei nº 13.146/2015, arts. 88","title":"Igualdade, autonomia e discriminação","comment":"Não. A capacidade legal é assegurada, e curatela é medida excepcional.","trap":"Distinguir a condição de deficiência dos requisitos particulares de cada crime.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"},{"id":"penal-28-note-1","chapter":1,"article":"Lei nº 13.146/2015, arts. 88","title":"Discriminação em meios de comunicação","comment":"Reclusão de dois a cinco anos e multa.","trap":"Destruição do material: após trânsito em julgado.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"},{"id":"penal-28-note-2","chapter":2,"article":"Lei nº 13.146/2015, arts. 89","title":"Apropriação e desvio patrimonial","comment":"Um terço.","trap":"A relação de curatela não exclui a responsabilidade penal.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"},{"id":"penal-28-note-3","chapter":3,"article":"Lei nº 13.146/2015, arts. 90","title":"Abandono e resultados qualificadores","comment":"Reclusão de dois a cinco anos e multa.","trap":"A redação anterior de seis meses a três anos foi substituída.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"},{"id":"penal-28-note-4","chapter":4,"article":"Lei nº 13.146/2015, arts. 91, 89","title":"Retenção de instrumentos financeiros e comparação de tipos","comment":"Finalidade de obter vantagem indevida para si ou terceiro.","trap":"Não confundir a pena de detenção do art. 91 com a reclusão do art. 89.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. O art. 88 abrange praticar, induzir ou incitar discriminação. II. Seu § 1º prevê aumento de um terço por cuidado e responsabilidade. III. Publicação discriminatória tem pena exclusivamente de multa. Está correto:",
+    "correct": 1,
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "explanations": [
+      "II também é verdadeira.",
+      "III ignora a reclusão do § 2º.",
+      "III é falsa.",
+      "III é falsa.",
+      "A forma por publicação tem reclusão e multa."
+    ],
+    "source": "Lei nº 13.146/2015, art. 88"
+  },
+  {
+    "mode": "lei",
+    "q": "A forma do art. 88, § 2º, é punida com:",
+    "correct": 2,
+    "options": [
+      "Detenção de seis meses a dois anos.",
+      "Reclusão de um a três anos e multa.",
+      "Reclusão de dois a cinco anos e multa.",
+      "Reclusão de três a sete anos.",
+      "Multa exclusivamente."
+    ],
+    "explanations": [
+      "Faixa do art. 91, sem a espécie correspondente.",
+      "Faixa do caput.",
+      "Faixa específica da publicação.",
+      "Faixa do abandono com lesão grave.",
+      "Há reclusão."
+    ],
+    "source": "Lei nº 13.146/2015, art. 88"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 90, § 1º, após a Lei 15.163/2025, prevê:",
+    "correct": 0,
+    "options": [
+      "Reclusão de três a sete anos e multa se resultar lesão grave.",
+      "Reclusão de dois a cinco anos sem multa.",
+      "Detenção de seis meses a três anos.",
+      "Reclusão de oito a quatorze anos sem multa.",
+      "Aumento fixo de metade."
+    ],
+    "explanations": [
+      "É a faixa vigente.",
+      "Não é a figura qualificada.",
+      "Não corresponde à redação vigente.",
+      "A hipótese de morte inclui multa.",
+      "Há pena qualificada própria."
+    ],
+    "source": "Lei nº 13.146/2015, art. 90"
+  },
+  {
+    "mode": "lei",
+    "q": "Qual a pena básica do art. 91?",
+    "correct": 3,
+    "options": [
+      "Reclusão de um a quatro anos e multa.",
+      "Reclusão de dois a cinco anos e multa.",
+      "Detenção de um a três anos.",
+      "Detenção de seis meses a dois anos e multa.",
+      "Somente multa."
+    ],
+    "explanations": [
+      "Art. 89.",
+      "Art. 90, caput.",
+      "Faixa diversa.",
+      "Corresponde ao caput.",
+      "Há pena privativa de liberdade."
+    ],
+    "source": "Lei nº 13.146/2015, art. 91"
+  },
+  {
+    "mode": "lei",
+    "q": "A destruição do material apreendido no art. 88, § 4º, constitui efeito da condenação:",
+    "correct": 4,
+    "options": [
+      "Antes do inquérito obrigatoriamente.",
+      "A partir de denúncia.",
+      "No momento da apreensão.",
+      "Antes da sentença em todos os casos.",
+      "Após o trânsito em julgado, na hipótese legal."
+    ],
+    "explanations": [
+      "O § 3º cuida de medidas antecedentes.",
+      "Não é o marco previsto.",
+      "Não é automática na apreensão.",
+      "A condenação deve transitar.",
+      "É o requisito expresso."
+    ],
+    "source": "Lei nº 13.146/2015, art. 88"
+  },
+  {
+    "mode": "caso",
+    "q": "Cuidador responsável pela vítima pratica discriminação em razão da deficiência, comprovada a figura do art. 88, caput. Qual consequência específica?",
+    "correct": 1,
+    "options": [
+      "Isenção pelo vínculo de cuidado.",
+      "Aumento de um terço.",
+      "Aumento obrigatório de metade.",
+      "Desclassificação automática para infração civil.",
+      "Perda automática da capacidade da vítima."
+    ],
+    "explanations": [
+      "O vínculo agrava.",
+      "O § 1º contempla cuidado e responsabilidade.",
+      "Fração diversa.",
+      "O tipo é penal.",
+      "Deficiência não implica incapacidade."
+    ],
+    "source": "Lei nº 13.146/2015, art. 88"
+  },
+  {
+    "mode": "caso",
+    "q": "Curador desvia rendimentos da pessoa sob sua responsabilidade para proveito próprio. Demonstrados os elementos, assinale:",
+    "correct": 2,
+    "options": [
+      "A curatela legitima o desvio.",
+      "Art. 91 necessariamente, mesmo sem instrumento financeiro.",
+      "Art. 89, com aumento de um terço.",
+      "Art. 90, mesmo sem abandono.",
+      "Fato atípico por vínculo de confiança."
+    ],
+    "explanations": [
+      "Não transfere propriedade.",
+      "Não há a conduta específica narrada.",
+      "Curador figura no parágrafo único.",
+      "Falta o núcleo típico.",
+      "O vínculo é majorante."
+    ],
+    "source": "Lei nº 13.146/2015, art. 89"
+  },
+  {
+    "mode": "caso",
+    "q": "Em fato posterior à mudança de 2025, abandono em entidade de acolhimento resulta em morte imputável. Qual pena abstrata?",
+    "correct": 0,
+    "options": [
+      "Reclusão de oito a quatorze anos e multa.",
+      "Detenção de seis meses a dois anos.",
+      "Reclusão de dois a cinco anos.",
+      "Reclusão de três a sete anos e multa.",
+      "Multa somente."
+    ],
+    "explanations": [
+      "Art. 90, § 2º.",
+      "Faixa diversa.",
+      "Caput, sem considerar o resultado.",
+      "Lesão grave.",
+      "Não corresponde à lei."
+    ],
+    "source": "Lei nº 13.146/2015, art. 90"
+  },
+  {
+    "mode": "caso",
+    "q": "Tutor utiliza meio eletrônico de recebimento de benefício da pessoa com deficiência com a finalidade comprovada de vantagem indevida, sem apropriação efetiva demonstrada. Qual tipo específico deve ser examinado?",
+    "correct": 3,
+    "options": [
+      "Art. 89 necessariamente consumado.",
+      "Art. 90.",
+      "Art. 88.",
+      "Art. 91, com majorante de um terço.",
+      "Fato lícito pela tutela."
+    ],
+    "explanations": [
+      "A apropriação não foi demonstrada.",
+      "Não houve abandono.",
+      "Não houve discriminação narrada.",
+      "Uso com finalidade indevida e condição de tutor.",
+      "A tutela não autoriza a finalidade indevida."
+    ],
+    "source": "Lei nº 13.146/2015, art. 91"
+  },
+  {
+    "mode": "caso",
+    "q": "Agente de atendimento presume que toda pessoa com deficiência intelectual é incapaz e recusa ouvi-la, sem analisar suas necessidades ou situação. Qual premissa jurídica orienta a avaliação?",
+    "correct": 4,
+    "options": [
+      "Deficiência suprime automaticamente capacidade legal.",
+      "Curatela abrange todos os direitos pessoais.",
+      "Todo acompanhante substitui a vontade da pessoa.",
+      "A condição dispensa avaliação individual.",
+      "A deficiência não elimina automaticamente a capacidade; deve-se garantir acessibilidade e examinar eventual discriminação."
+    ],
+    "explanations": [
+      "Contraria a LBI.",
+      "Seu alcance é limitado.",
+      "A autonomia deve ser respeitada.",
+      "A avaliação deve ser concreta.",
+      "Conforme os arts. 6º, 84 e 88."
+    ],
+    "source": "Lei nº 13.146/2015, arts. 6º, 84 e 88"
+  }
+]){const q=qa('penal',"Estatuto da Pessoa com Deficiência — crimes e infrações",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:28";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V51 — Abuso de Autoridade — dolo específico, crimes e efeitos */
+LESSONS["penal:29"]={
+  "id": "penal:29",
+  "title": "Abuso de Autoridade — dolo específico, crimes e efeitos",
+  "subtitle": "Lei nº 13.869/2019 · dispositivos selecionados",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os tipos penais, requisitos subjetivos, causas de aumento e limites da atuação funcional.",
+  "chapters": [
+    {
+      "title": "1. Sujeitos e finalidade específica",
+      "paras": [
+        "A Lei 13.869/2019 não transforma todo erro funcional em crime. Exige conduta típica do agente público no exercício das funções ou a pretexto de exercê-las e finalidade específica: prejudicar alguém, beneficiar a si ou terceiro, ou atuar por mero capricho ou satisfação pessoal. Deve-se provar a finalidade além do dolo exigido pelo tipo particular.",
+        "A divergência razoável na interpretação jurídica ou na avaliação de fatos e provas, por si, não configura abuso. O conceito de agente público é amplo e abrange funções transitórias e sem remuneração. A lista do art. 2º inclui agentes de diferentes poderes e instituições. Ausência de remuneração não afasta a qualidade funcional."
+      ]
+    },
+    {
+      "title": "2. Ação penal, efeitos e sanções",
+      "paras": [
+        "Os crimes são de ação pública incondicionada, admitida ação privada subsidiária se o MP não agir no prazo legal. O prazo subsidiário é seis meses a partir do esgotamento do prazo para denúncia. O MP mantém as atribuições descritas no art. 3º.",
+        "A inabilitação de um a cinco anos e a perda funcional exigem reincidência em abuso de autoridade e declaração motivada. A obrigação de reparar o dano é efeito distinto; a pedido do ofendido, o juiz fixa valor mínimo. O art. 5º prevê prestação de serviços ou suspensão funcional de um a seis meses com perda de vencimentos e vantagens, aplicáveis isolada ou cumulativamente.",
+        "As consequências civis e administrativas têm autonomia relativa diante da criminal: decisões sobre autoria, existência do fato e excludentes reconhecidas judicialmente podem vincular as outras esferas (arts. 6º a 8º). Compare a inabilitação como efeito da condenação com a suspensão como pena substitutiva."
+      ]
+    },
+    {
+      "title": "3. Liberdade, custódia e identificação",
+      "paras": [
+        "O art. 9º pune decretação de privação de liberdade manifestamente contrária às hipóteses legais e contém omissões específicas de autoridade judicial. O art. 12 trata das comunicações de prisão, nota de culpa e liberação tempestiva. O prazo da nota de culpa é de 24 horas; a comunicação à família ou pessoa indicada é imediata.",
+        "O art. 13 veda constrangimento do preso com os meios descritos para exposição pública, vexame ou produção de prova contra si ou terceiro. O art. 16 pune ausência ou falsidade de identificação nos momentos devidos. O art. 20 protege entrevista reservada com advogado. Cada crime exige seus elementos e a finalidade específica do art. 1º.",
+        "A atuação regular em flagrante, devidamente fundamentada, não é abuso por si. Deve-se respeitar os direitos do custodiado e os limites da competência, sem antecipar culpa ou utilizar exposição como punição."
+      ]
+    },
+    {
+      "title": "4. Violência institucional, domicílio e prova",
+      "paras": [
+        "O art. 15-A, incluído pela Lei 14.321/2022, tipifica violência institucional por procedimentos desnecessários que produzam revitimização nos termos legais. Se o agente permite intimidação por terceiro com revitimização, o aumento é de dois terços; se intimida diretamente, a pena é duplicada. Atendimento legítimo indispensável não se confunde com procedimento desnecessário.",
+        "O art. 22 protege a inviolabilidade domiciliar. O § 1º, III, prevê a hipótese de cumprimento de mandado após 21h ou antes de 5h. Não é autorização genérica de entrada: observam-se a Constituição, a ordem e as condições legais. O § 2º ressalva socorro e necessidade de ingresso por fundados indícios de flagrante ou desastre.",
+        "O art. 25 trata da obtenção de prova por meio manifestamente ilícito e do uso consciente da prova ilícita em desfavor do investigado ou fiscalizado. A mera invalidação processual posterior não prova automaticamente o crime. A análise deve preservar direitos e documentar os fundamentos da diligência."
+      ]
+    },
+    {
+      "title": "5. Acesso a autos, exigências ilegais e aplicação integrada",
+      "paras": [
+        "O art. 32 protege o acesso e as cópias de procedimentos investigatórios, ressalvando elementos de diligências em curso ou futuras cujo sigilo seja imprescindível. A negativa de acesso deve respeitar essas exceções estritas e os direitos da defesa; sigilo genérico não legitima toda negativa.",
+        "O art. 33 pune exigência de informação ou obrigação sem amparo legal e o uso da condição funcional para escapar de obrigação ou obter vantagem indevida. Não se confunde automaticamente com concussão, que exige vantagem indevida em razão da função. Outros crimes da lei, como constrangimento de testemunha, fraude probatória e antecipação de culpa, devem ser consultados na fonte integral.",
+        "Na prova, resolva em três etapas: sujeito abrangido, verbo e circunstâncias do tipo específico, e finalidade do art. 1º. A responsabilidade penal não decorre somente da anulação de ato administrativo nem elimina a apuração funcional cabível."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual tipo de ação penal?",
+    "Qual prazo de ação subsidiária?",
+    "Qual o prazo da inabilitação funcional?",
+    "Qual a majorante se o agente intimida diretamente a vítima no art. 15-A?",
+    "Qual elemento não pode ser presumido a partir de mera ilegalidade?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:29"]=[["Qual a finalidade específica exigida pelo art. 1º, § 1º?","Prejudicar alguém, beneficiar a si ou terceiro, ou mero capricho ou satisfação pessoal."],["A perda funcional é automática?","Não. Requer reincidência em abuso de autoridade e motivação judicial."],["Qual prazo para entregar a nota de culpa?","24 horas, conforme art. 12, parágrafo único, III."],["Qual a fração do art. 15-A, § 1º?","Dois terços."],["A ressalva do art. 32 permite negar acesso a toda investigação?","Não. É restrita a peças relativas a diligências em curso ou futuras com sigilo imprescindível."]];
+FINAL_RECALL_ANSWERS["penal:29"]=["Pública incondicionada.","Seis meses após esgotamento do prazo para denúncia.","Um a cinco anos.","Pena em dobro, quando gera indevida revitimização.","A finalidade específica do art. 1º, § 1º."];
+LAW_NOTES["penal:29"]=[{"id":"penal-29-note-0","chapter":0,"article":"Lei nº 13.869/2019, arts. 1, 2","title":"Sujeitos e finalidade específica","comment":"Prejudicar alguém, beneficiar a si ou terceiro, ou mero capricho ou satisfação pessoal.","trap":"Ilegalidade isolada não substitui prova do tipo e da finalidade.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"},{"id":"penal-29-note-1","chapter":1,"article":"Lei nº 13.869/2019, arts. 3, 4, 5","title":"Ação penal, efeitos e sanções","comment":"Não. Requer reincidência em abuso de autoridade e motivação judicial.","trap":"Inabilitação: anos; suspensão substitutiva: meses.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"},{"id":"penal-29-note-2","chapter":2,"article":"Lei nº 13.869/2019, arts. 9, 12, 13, 16, 20","title":"Liberdade, custódia e identificação","comment":"24 horas, conforme art. 12, parágrafo único, III.","trap":"A comunicação familiar é imediata, não em 24 horas.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"},{"id":"penal-29-note-3","chapter":3,"article":"Lei nº 13.869/2019, arts. 15-A, 22, 25","title":"Violência institucional, domicílio e prova","comment":"Dois terços.","trap":"Art. 15-A: atuação direta do agente na intimidação gera pena em dobro.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"},{"id":"penal-29-note-4","chapter":4,"article":"Lei nº 13.869/2019, arts. 32, 33","title":"Acesso a autos, exigências ilegais e aplicação integrada","comment":"Não. É restrita a peças relativas a diligências em curso ou futuras com sigilo imprescindível.","trap":"Identificar a hipótese exata antes de classificar a conduta.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. Exige-se finalidade específica do art. 1º, § 1º. II. Agente não remunerado pode ser sujeito ativo. III. Toda divergência interpretativa constitui abuso. Está correto:",
+    "correct": 1,
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "explanations": [
+      "II também é correta.",
+      "O § 2º afasta a generalização da III.",
+      "III é falsa.",
+      "III contraria a lei.",
+      "A divergência não configura crime por si."
+    ],
+    "source": "Lei nº 13.869/2019, arts. 1º e 2º"
+  },
+  {
+    "mode": "lei",
+    "q": "A inabilitação e a perda funcional do art. 4º, II e III, exigem:",
+    "correct": 2,
+    "options": [
+      "Primariedade e efeito automático.",
+      "Qualquer condenação anterior.",
+      "Reincidência em abuso de autoridade e declaração motivada.",
+      "Apenas sanção administrativa.",
+      "Pena superior a oito anos, necessariamente."
+    ],
+    "explanations": [
+      "A lei exige reincidência específica.",
+      "Reincidência em abuso de autoridade.",
+      "É o parágrafo único.",
+      "São efeitos da condenação.",
+      "Não é requisito legal."
+    ],
+    "source": "Lei nº 13.869/2019, art. 4º"
+  },
+  {
+    "mode": "lei",
+    "q": "O prazo da ação privada subsidiária conta-se:",
+    "correct": 0,
+    "options": [
+      "Por seis meses a partir do esgotamento do prazo para denúncia.",
+      "Por cinco dias a partir da prisão.",
+      "Por um ano a partir da sentença.",
+      "Por três meses após a investigação.",
+      "Por seis meses a partir da data do fato necessariamente."
+    ],
+    "explanations": [
+      "Art. 3º, § 2º.",
+      "Marco e prazo incorretos.",
+      "Não corresponde à regra.",
+      "Não é o prazo legal.",
+      "O marco é o esgotamento do prazo para denúncia."
+    ],
+    "source": "Lei nº 13.869/2019, art. 3º"
+  },
+  {
+    "mode": "lei",
+    "q": "A suspensão funcional substitutiva do art. 5º, II, tem duração de:",
+    "correct": 3,
+    "options": [
+      "Um a cinco anos.",
+      "Dois a oito anos.",
+      "Até 24 horas.",
+      "Um a seis meses, com perda de vencimentos e vantagens.",
+      "Prazo indefinido."
+    ],
+    "explanations": [
+      "Faixa da inabilitação, efeito distinto.",
+      "Não corresponde ao art. 5º.",
+      "Prazo de outra matéria.",
+      "Corresponde ao inciso II.",
+      "Há limite legal."
+    ],
+    "source": "Lei nº 13.869/2019, art. 5º"
+  },
+  {
+    "mode": "lei",
+    "q": "No art. 15-A, se o agente permite que terceiro intimide a vítima de crime violento, causando indevida revitimização, a pena:",
+    "correct": 4,
+    "options": [
+      "É reduzida de metade.",
+      "É triplicada.",
+      "É aumentada de um sexto.",
+      "É duplicada necessariamente.",
+      "É aumentada de dois terços."
+    ],
+    "explanations": [
+      "A lei prevê aumento.",
+      "Não é a fração.",
+      "Não corresponde ao § 1º.",
+      "A duplicação refere-se à intimidação direta.",
+      "Corresponde ao § 1º."
+    ],
+    "source": "Lei nº 13.869/2019, art. 15-A"
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor adota interpretação fundamentada de regra controvertida, posteriormente afastada pelo Judiciário, sem finalidade específica de abuso demonstrada. Assinale:",
+    "correct": 1,
+    "options": [
+      "Toda anulação é crime.",
+      "A divergência, por si, não configura abuso; é indispensável examinar os requisitos típicos.",
+      "O agente responde objetivamente.",
+      "A ausência de vantagem pessoal prova capricho.",
+      "Há perda automática do cargo."
+    ],
+    "explanations": [
+      "Invalidade não basta.",
+      "Art. 1º, §§ 1º e 2º.",
+      "A lei exige finalidade específica.",
+      "O capricho exige demonstração.",
+      "O art. 4º exige outros requisitos."
+    ],
+    "source": "Lei nº 13.869/2019, art. 1º"
+  },
+  {
+    "mode": "caso",
+    "q": "Agente público, por satisfação pessoal, impede sem justa causa que preso converse reservadamente com advogado. Presentes os demais requisitos, qual tipo específico?",
+    "correct": 2,
+    "options": [
+      "Art. 9º necessariamente.",
+      "Art. 22.",
+      "Art. 20.",
+      "Art. 25.",
+      "Fato atípico por ser agente público."
+    ],
+    "explanations": [
+      "Não há decretação descrita.",
+      "Não há ingresso em imóvel.",
+      "A entrevista reservada é o objeto do tipo.",
+      "Não se descreve obtenção de prova.",
+      "A condição funcional é abrangida."
+    ],
+    "source": "Lei nº 13.869/2019, art. 20"
+  },
+  {
+    "mode": "caso",
+    "q": "Durante captura, agente deliberadamente se identifica falsamente ao preso para prejudicá-lo. Qual enquadramento específico, presentes as elementares?",
+    "correct": 0,
+    "options": [
+      "Art. 16.",
+      "Art. 32.",
+      "Art. 4º como tipo penal.",
+      "Art. 33 necessariamente.",
+      "Atipicidade pela existência de captura legítima."
+    ],
+    "explanations": [
+      "Identificação falsa ao preso e finalidade específica.",
+      "Não se descreve acesso a autos.",
+      "Trata de efeitos.",
+      "O art. 16 descreve a conduta particular.",
+      "A captura lícita não legitima a identificação falsa."
+    ],
+    "source": "Lei nº 13.869/2019, art. 16"
+  },
+  {
+    "mode": "caso",
+    "q": "Em ocorrência, agente ingressa em imóvel exclusivamente para prestar socorro diante de necessidade comprovada. Quanto ao art. 22:",
+    "correct": 3,
+    "options": [
+      "O ingresso sempre constitui abuso.",
+      "A ausência de mandado implica tipicidade automática.",
+      "O socorro só é admitido mediante ordem judicial.",
+      "A hipótese de socorro é expressamente ressalvada, sem prejuízo de verificar os fatos.",
+      "A decisão depende do consentimento posterior do ocupante."
+    ],
+    "explanations": [
+      "Há ressalva expressa.",
+      "O § 2º prevê exceções.",
+      "Não é a regra.",
+      "Art. 22, § 2º.",
+      "Não é requisito da ressalva."
+    ],
+    "source": "Lei nº 13.869/2019, art. 22"
+  },
+  {
+    "mode": "caso",
+    "q": "Defensor pede cópia de diligências já documentadas, sem sigilo imprescindível de medidas em curso ou futuras. Agente recusa para prejudicar investigado. Qual conclusão?",
+    "correct": 4,
+    "options": [
+      "Sigilo de toda investigação justifica automaticamente a negativa.",
+      "O direito só surge após condenação.",
+      "Art. 32 exige recebimento de vantagem econômica.",
+      "A finalidade de prejudicar é irrelevante.",
+      "Pode incidir o art. 32, demonstrados os requisitos e ausente a ressalva legal."
+    ],
+    "explanations": [
+      "A ressalva é específica.",
+      "Não é a regra.",
+      "Não é elementar.",
+      "Art. 1º exige finalidade específica.",
+      "A negativa e a finalidade estão descritas."
+    ],
+    "source": "Lei nº 13.869/2019, arts. 1º e 32"
+  }
+]){const q=qa('penal',"Abuso de Autoridade — dolo específico, crimes e efeitos",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:29";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
