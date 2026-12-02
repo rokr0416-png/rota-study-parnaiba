@@ -13152,3 +13152,277 @@ for(const item of [
     "source": "CP, art. 148."
   }
 ]){const q=qa('penal',"Crimes contra a liberdade pessoal: constrangimento, ameaça, perseguição e cárcere privado",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:14";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V44 — vida e lesões. */
+LESSONS["penal:3"]={
+  "id": "penal:3",
+  "title": "Crimes contra a vida e lesões corporais",
+  "subtitle": "CP, arts. 121, 121-A, 121-B e 129 · bloco de homicídios e lesões",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir homicídio, feminicídio, vicaricídio e modalidades de lesão corporal, aplicando os requisitos e alterações vigentes. Outros crimes contra a vida e o patrimônio são estudados separadamente.",
+  "chapters": [
+    {
+      "title": "1. Homicídio simples, privilegiado e culposo",
+      "paras": [
+        "O art. 121 protege a vida humana. O homicídio simples tem pena de seis a vinte anos de reclusão. O elemento subjetivo distingue homicídio doloso, em que se quer a morte ou se assume seu risco, e culposo, em que se viola o dever objetivo de cuidado. A tentativa é compatível com o homicídio doloso, quando iniciada a execução e frustrada a consumação por circunstâncias alheias à vontade do agente.",
+        "O privilégio do § 1º reduz a pena de um sexto a um terço em caso de relevante valor moral ou social ou domínio de violenta emoção logo após injusta provocação. Mera influência emocional ou provocação remota não satisfaz a hipótese. Não é causa de exclusão de ilicitude.",
+        "O § 3º prevê detenção de um a três anos para homicídio culposo. O § 4º prevê aumento de um terço nas hipóteses legais, como inobservância de regra técnica e omissão de socorro imediato. O § 5º permite perdão judicial quando as consequências atingem tão gravemente o próprio agente que a sanção se torna desnecessária. Parentesco, isoladamente, não basta."
+      ]
+    },
+    {
+      "title": "2. Homicídio qualificado e proteção funcional",
+      "paras": [
+        "O § 2º estabelece reclusão de doze a trinta anos. Qualificadoras subjetivas, como motivo torpe e fútil, dizem respeito à motivação; qualificadoras objetivas relacionam-se ao meio, modo de execução ou outras circunstâncias. Em tese, privilégio e qualificadora objetiva compatível podem coexistir.",
+        "O inciso VII, alterado em 2025, distingue agentes e autoridades de segurança e membros das instituições de justiça expressamente enumerados. Exige nexo com a função ou, para familiares, com a condição protegida. A alínea a indica parentes consanguíneos até terceiro grau; a alínea b abrange também afinidade. A simples profissão não basta.",
+        "Os incisos IX e X contemplam vítima menor de quatorze anos e dependências de instituição de ensino, com causas específicas de aumento nos §§ 2º-B e 2º-C. O § 2º-D, incluído pela Lei 15.358/2026, prevê faixa de vinte a quarenta anos na hipótese específica de criminalidade organizada. Não se deve computar duas vezes uma mesma circunstância sem fundamento autônomo."
+      ]
+    },
+    {
+      "title": "3. Feminicídio e vicaricídio",
+      "paras": [
+        "Desde a Lei 14.994/2024, o feminicídio é crime autônomo, art. 121-A, com pena de vinte a quarenta anos. Exige violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher. Nem toda morte dolosa de mulher é feminicídio; é preciso demonstrar a elementar do tipo.",
+        "O § 2º prevê aumento de um terço até metade em circunstâncias como gestação, vulnerabilidade, presença física ou virtual de descendente ou ascendente e descumprimento das medidas protetivas expressamente indicadas. O § 3º trata da comunicação das elementares aos concorrentes.",
+        "A Lei 15.384/2026 acrescentou o art. 121-B: vicaricídio, com pena de vinte a quarenta anos. Exige morte de pessoa em uma das relações enumeradas com a mulher e finalidade específica de causar-lhe sofrimento, punição ou controle em contexto de violência doméstica e familiar. O parágrafo único contém causas de aumento próprias."
+      ]
+    },
+    {
+      "title": "4. Lesão corporal: classificação pelos resultados",
+      "paras": [
+        "O art. 129 protege integridade corporal e saúde. A forma simples tem detenção de três meses a um ano. A lesão grave (§ 1º) abrange incapacidade para ocupações habituais por mais de trinta dias, perigo de vida, debilidade permanente e aceleração de parto; sua pena é de um a cinco anos de reclusão.",
+        "O § 2º, usualmente denominado lesão gravíssima, abrange incapacidade permanente para o trabalho, enfermidade incurável, perda ou inutilização de membro, sentido ou função, deformidade permanente e aborto. A pena é de dois a oito anos. Debilidade permanente não equivale a perda de função; ocupações habituais não são apenas atividade remunerada.",
+        "Lesão seguida de morte (§ 3º) exige dolo no antecedente e culpa no resultado morte, que não foi desejado nem teve o risco assumido. Se houver dolo de matar, examina-se homicídio. A lesão culposa (§ 6º) é punida com detenção de dois meses a um ano. O § 8º remete ao perdão judicial."
+      ]
+    },
+    {
+      "title": "5. Lesão corporal em contextos especiais",
+      "paras": [
+        "O § 9º prevê pena de dois a cinco anos de reclusão nas relações domésticas e familiares expressas; a Lei 15.455/2026 incluiu relações de trabalho doméstico. O § 10 determina aumento de um terço nas figuras dos §§ 1º a 3º quando presentes as circunstâncias do § 9º; o § 11 trata de vítima com deficiência na hipótese do § 9º.",
+        "O § 12 estabelece causas de aumento para lesão dolosa em contextos funcionais e escolares, com faixas distintas nos incisos I e II. O § 13 prevê reclusão de dois a cinco anos para lesão contra mulher por razões da condição do sexo feminino. Compare os elementos de cada norma antes de determinar o enquadramento.",
+        "A Lei 15.358/2026 introduziu o § 3º-A e o § 8º-A: o primeiro estabelece pena específica de vinte a quarenta anos para lesão seguida de morte no contexto descrito; o segundo prevê aumento de dois terços na hipótese própria, excetuado o § 3º-A. Não se presume o contexto especial a partir da gravidade do resultado."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a pena do homicídio simples?",
+    "Qual a fração do privilégio?",
+    "Qual a finalidade específica do vicaricídio?",
+    "Qual modalidade envolve incapacidade para ocupações habituais por mais de trinta dias?",
+    "Qual elemento subjetivo da lesão seguida de morte?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "Lei 15.384/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15384.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:3"]=[["Qual requisito emocional exige o privilégio?","Domínio de violenta emoção imediatamente após injusta provocação da vítima."],["O nexo funcional é indispensável na qualificadora do inciso VII?","Sim, nos termos de cada alínea."],["Feminicídio continua qualificadora do homicídio?","Não, é crime autônomo do art. 121-A."],["Debilidade permanente e perda de função são equivalentes?","Não. Integram respectivamente os §§ 1º e 2º do art. 129."],["Qual nova relação foi incluída no § 9º em 2026?","Relação de trabalho doméstico."]];
+FINAL_RECALL_ANSWERS["penal:3"]=["Reclusão de seis a vinte anos.","Um sexto a um terço.","Causar sofrimento, punição ou controle à mulher em contexto de violência doméstica e familiar.","Lesão grave.","Dolo de lesionar e culpa no resultado morte."];
+LAW_NOTES["penal:3"]=[{"id":"penal-3-note-0","chapter":0,"article":"CP, art. 121","title":"Homicídio simples, privilegiado e culposo","comment":"Domínio de violenta emoção imediatamente após injusta provocação da vítima.","trap":"Mera influência emocional não basta.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-3-note-1","chapter":1,"article":"CP, art. 121","title":"Homicídio qualificado e proteção funcional","comment":"Sim, nos termos de cada alínea.","trap":"O nexo funcional não pode ser presumido.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-3-note-2","chapter":2,"article":"CP, arts. 121-A e 121-B","title":"Feminicídio e vicaricídio","comment":"Não, é crime autônomo do art. 121-A.","trap":"O art. 121-A é autônomo desde 2024.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-3-note-3","chapter":3,"article":"CP, art. 129","title":"Lesão corporal: classificação pelos resultados","comment":"Não. Integram respectivamente os §§ 1º e 2º do art. 129.","trap":"Ocupações habituais e trabalho são conceitos diferentes.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-3-note-4","chapter":4,"article":"CP, art. 129","title":"Lesão corporal em contextos especiais","comment":"Relação de trabalho doméstico.","trap":"Trabalho doméstico passou a integrar o § 9º.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise as proposições sobre homicídio privilegiado: I. Relevante valor moral pode fundamentar redução. II. Mera influência de emoção, independentemente do momento da provocação, é suficiente. III. A redução legal é de um sexto a um terço. Está correto:",
+    "options": [
+      "I, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "II, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "III também é verdadeira.",
+      "I e III refletem o § 1º; II omite domínio e imediatidade.",
+      "II é falsa e I verdadeira.",
+      "II é falsa.",
+      "II contraria o texto."
+    ],
+    "source": "CP, art. 121, § 1º."
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 121, § 5º, é possível deixar de aplicar a pena do homicídio culposo quando:",
+    "options": [
+      "A vítima é necessariamente parente do agente.",
+      "O agente é primário, independentemente das consequências.",
+      "As consequências da infração atingem o próprio agente tão gravemente que a sanção penal se torna desnecessária.",
+      "O agente invoca emoção, ainda que tenha agido dolosamente.",
+      "Há reconciliação entre familiares, obrigatoriamente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O parentesco não é requisito expresso.",
+      "Primariedade não basta.",
+      "Corresponde ao perdão judicial legal.",
+      "A hipótese diz respeito ao homicídio culposo.",
+      "Não é requisito do dispositivo."
+    ],
+    "source": "CP, art. 121, § 5º."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 121-A, são razões da condição do sexo feminino:",
+    "options": [
+      "Violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher.",
+      "Exclusivamente vínculo conjugal vigente.",
+      "Qualquer motivo econômico.",
+      "A condição feminina, isoladamente, em toda morte.",
+      "A presença de descendente, independentemente da motivação."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Corresponde aos dois incisos do § 1º.",
+      "A lei não exige casamento.",
+      "Não é suficiente isoladamente.",
+      "Exige-se a elementar específica.",
+      "É causa de aumento, não definição da elementar."
+    ],
+    "source": "CP, art. 121-A."
+  },
+  {
+    "mode": "lei",
+    "q": "Qual resultado se enquadra no § 2º do art. 129, e não no § 1º?",
+    "options": [
+      "Aceleração de parto.",
+      "Perigo de vida.",
+      "Debilidade permanente de sentido.",
+      "Incapacidade permanente para o trabalho.",
+      "Incapacidade para ocupações habituais por mais de trinta dias."
+    ],
+    "correct": 3,
+    "explanations": [
+      "§ 1º, IV.",
+      "§ 1º, II.",
+      "§ 1º, III.",
+      "§ 2º, I.",
+      "§ 1º, I."
+    ],
+    "source": "CP, art. 129."
+  },
+  {
+    "mode": "lei",
+    "q": "A Lei 15.455/2026 incluiu expressamente no art. 129, § 9º:",
+    "options": [
+      "Qualquer relação comercial.",
+      "Somente casamento vigente.",
+      "Todo conflito em lugar público.",
+      "Apenas relação funcional de agente público.",
+      "Relações de trabalho doméstico."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A alteração é específica.",
+      "O rol já era mais amplo.",
+      "Lugar público não é elemento determinante.",
+      "Nexo funcional é matéria do § 12.",
+      "É a alteração de julho de 2026."
+    ],
+    "source": "CP, art. 129, § 9º."
+  },
+  {
+    "mode": "caso",
+    "q": "Após injusta provocação, um agente, sob domínio de violenta emoção e imediatamente depois dela, comete homicídio. Ausentes causas de justificação e demonstrados os requisitos, qual instituto é aplicável?",
+    "options": [
+      "Legítima defesa necessariamente.",
+      "Homicídio privilegiado, com redução legal.",
+      "Erro de tipo necessariamente.",
+      "Homicídio culposo.",
+      "Perdão judicial obrigatório."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Provocação não equivale automaticamente a agressão atual ou iminente.",
+      "Estão presentes os requisitos do § 1º.",
+      "Não se descreve erro.",
+      "Emoção não exclui dolo.",
+      "O privilégio não é perdão."
+    ],
+    "source": "CP, art. 121, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Em contexto de violência doméstica e familiar, uma pessoa causa dolosamente a morte de dependente de uma mulher com a finalidade comprovada de puni-la. Presentes os demais elementos, a figura autônoma pertinente é:",
+    "options": [
+      "Homicídio culposo.",
+      "Lesão seguida de morte.",
+      "Vicaricídio.",
+      "Feminicídio da mulher sobrevivente.",
+      "Ameaça."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Há dolo de morte.",
+      "Não se trata de resultado não querido.",
+      "O contexto, a relação e a finalidade especial correspondem ao art. 121-B.",
+      "A vítima direta não é a mulher indicada.",
+      "A figura exige morte."
+    ],
+    "source": "CP, art. 121-B."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa, vítima de lesão, fica incapaz de realizar suas ocupações habituais durante quarenta dias e recupera-se integralmente. Sem outros resultados, a classificação é:",
+    "options": [
+      "Lesão grave.",
+      "Lesão gravíssima por incapacidade permanente.",
+      "Lesão leve pela recuperação.",
+      "Lesão necessariamente culposa.",
+      "Lesão seguida de morte."
+    ],
+    "correct": 0,
+    "explanations": [
+      "O prazo supera trinta dias.",
+      "Não há incapacidade permanente.",
+      "A recuperação não apaga o período de incapacidade.",
+      "O resultado não determina o elemento subjetivo.",
+      "Não houve morte."
+    ],
+    "source": "CP, art. 129, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Comprovado dolo de lesionar e morte imputável a título de culpa, sem vontade de matar ou assunção desse risco e sem contexto especial, qual figura penal?",
+    "options": [
+      "Homicídio doloso.",
+      "Homicídio culposo, desprezada a lesão intencional.",
+      "Tentativa de homicídio.",
+      "Lesão corporal seguida de morte.",
+      "Lesão simples, desprezado o óbito."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Falta dolo de matar.",
+      "Desconsidera o antecedente doloso.",
+      "A morte ocorreu e não houve dolo de matar.",
+      "Corresponde ao § 3º.",
+      "O resultado agravador deve ser considerado."
+    ],
+    "source": "CP, art. 129, § 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma mulher é morta por menosprezo comprovado à sua condição feminina, na presença virtual de sua ascendente. Ausentes outras circunstâncias, assinale.",
+    "options": [
+      "Homicídio simples porque não há vínculo conjugal.",
+      "Homicídio qualificado pelo revogado inciso VI.",
+      "Feminicídio sem aumento, porque a presença não foi física.",
+      "Vicaricídio necessariamente.",
+      "Feminicídio com a causa de aumento do art. 121-A, § 2º, III."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O menosprezo é razão legal independente de casamento.",
+      "O feminicídio é autônomo.",
+      "A presença virtual está expressamente contemplada.",
+      "A vítima direta e a finalidade do vicaricídio são distintas.",
+      "A condição narrada se ajusta ao inciso III."
+    ],
+    "source": "CP, art. 121-A."
+  }
+]){const q=qa('penal',"Crimes contra a vida e lesões corporais",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:3";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
