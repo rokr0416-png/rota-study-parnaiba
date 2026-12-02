@@ -1,5 +1,7 @@
 # ROTA STUDY | Auditoria de cobertura — Edital IGEDUC 001/2026
 
+> Atualização da fonte na V52 (02/12/2026): a banca disponibiliza o [edital atualizado em 01/12/2026, com 36 páginas](https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/55817e18-d856-44f6-a29c-17a628ca6b4f.pdf). A referência do aplicativo foi atualizada. O texto abaixo é o registro histórico da matriz anterior; a reconferência dirigida de Penal está em `AUDITORIA_PENAL_V52.md` e suas correções em `CORRECOES_V52.md`.
+
 **Conferência:** 01/12/2026. **Cargo:** Guarda Civil Municipal de Parnaíba (PI).
 
 ## Fonte primária

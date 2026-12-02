@@ -1,4 +1,10 @@
-# ROTA STUDY V5 — Primeira aula completa e treino temático
+# ROTA STUDY — V52: correções da auditoria de Penal
+
+A V52 amplia Direito Penal com 24 capítulos, 32 questões, textos oficiais offline e correções de navegação e treino. Consulte [as correções e validações](CORRECOES_V52.md) e [a auditoria original](AUDITORIA_PENAL_V52.md).
+
+O aplicativo é estático, sem etapa de build. Sirva a pasta por HTTP para desenvolvimento; a publicação em HTTPS habilita o service worker. Publique todos os arquivos de aplicação listados no `sw.js`, incluindo `laws-v52.js`, `penal-v52.js` e `questions-v52.js`. Os dados dos estudantes continuam locais, sob a mesma chave; mantenha o domínio de origem para preservar o acesso ao progresso.
+
+## Registro histórico da V5
 
 Este release mantém o aplicativo da V4 (187 unidades de estudo, 20 questões demonstrativas e armazenamento local) e adiciona **uma aula real** com **10 questões inéditas** sobre Lei Seca — CTB 165, 165-A, 277 e 306; Resolução CONTRAN 1.031/2026.
 

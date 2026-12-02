@@ -1,0 +1,37 @@
+{
+  "CP": {
+    "source": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+    "reviewed": "2026-12-02",
+    "sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4",
+    "articles": 6,
+    "matches_snapshot": true
+  },
+  "L10826": {
+    "source": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10826-22-dezembro-2003-490580-normaatualizada-pl.html",
+    "reviewed": "2026-12-02",
+    "sha256": "0e0c435410b964bdc25c4ca876c6d6c9390f16ee59e8264219ede9e4826797ad",
+    "articles": 9,
+    "matches_snapshot": true
+  },
+  "L11340": {
+    "source": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html",
+    "reviewed": "2026-12-02",
+    "sha256": "b02420f09f0ce1a4de35f39efe44c79e4d6953a64342d2155813c7485fe92f8a",
+    "articles": 1,
+    "matches_snapshot": true
+  },
+  "L8069": {
+    "source": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+    "reviewed": "2026-12-02",
+    "sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
+    "articles": 70,
+    "matches_snapshot": true
+  },
+  "L13869": {
+    "source": "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13869-5-setembro-2019-789094-normaatualizada-pl.html",
+    "reviewed": "2026-12-02",
+    "sha256": "a3bc1f3eec945e5e359721b722fc63208975c3e5fb8c661b8ec9cb0638687d03",
+    "articles": 40,
+    "matches_snapshot": true
+  }
+}

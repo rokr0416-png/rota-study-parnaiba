@@ -16,6 +16,19 @@ Escrever em português brasileiro, com linguagem didática de nível intermediá
 - Referenciar artigo, parágrafo, inciso e ato normativo pertinentes. Conferir vigência em fonte oficial antes de criar conteúdo jurídico novo; não inventar dispositivos, prazos, penalidades ou jurisprudência.
 - Não apresentar atualização normativa como verificada quando não houver conferência efetiva.
 
+## Compreensão, recordação e aplicação em questões
+O objetivo de cada aula é permitir que o candidato compreenda o assunto, consiga explicá-lo com suas próprias palavras e recupere o conhecimento necessário diante de uma questão. A aprovação editorial depende dessa ligação entre teoria e aplicação, além da correção jurídica e da cobertura do edital.
+
+- Desenvolver os conceitos em texto conectado: explicar o significado da regra, sua finalidade e seus requisitos, sem depender de o estudante já conhecer os termos usados.
+- Apresentar exemplos concretos dos pontos centrais e explicar a conclusão: quais fatos importam, qual regra incide e como esses elementos conduzem à resposta.
+- Nos assuntos sujeitos a confusão, comparar situações próximas e mostrar qual detalhe muda o enquadramento ou a solução. Quando pertinente, apresentar também um caso em que a regra não se aplica.
+- Ajudar a recordar por meio da compreensão: destacar a distinção decisiva e retomá-la em perguntas de recordação, sem transformar palavras isoladas do enunciado em atalhos infalíveis.
+- Manter correspondência entre teoria e exercícios: o conhecimento necessário para resolver a questão deve estar desenvolvido na aula ou em pré-requisito acessível e identificado. Se uma questão depender de um detalhe não ensinado, complementar a explicação antes de considerá-la validada.
+- Nas correções, reconstruir o raciocínio: identificar o ponto cobrado, relacionar os fatos aos requisitos e explicar por que a alternativa correta se sustenta e onde as demais falham. A citação do artigo acompanha essa explicação.
+- Avaliar a compreensão com casos que mudem personagens, contexto e detalhes relevantes. Repetir apenas a formulação da aula não demonstra capacidade de aplicar o conhecimento em uma questão nova.
+
+Esses elementos devem integrar uma explicação natural, com profundidade proporcional à dificuldade do assunto. Não exigem repetir uma fórmula ou os mesmos subtítulos em todos os capítulos. A diretriz vale para criação e revisão das aulas existentes e futuras; sua inclusão neste documento não certifica automaticamente que todas as aulas já a atendem.
+
 ## Prática e revisão
 - Questões inéditas A–E compatíveis com edital e perfil da banca; preservar a formalidade pertinente de enunciados, sem construções artificiais.
 - Explicar todas as alternativas, com fundamento e motivo do acerto/erro, no mesmo nível intermediário da teoria.
@@ -33,5 +46,7 @@ Escrever em português brasileiro, com linguagem didática de nível intermediá
 5. Questões e flashcards correspondem ao conteúdo?
 6. Fontes oficiais e vigência foram verificadas quando aplicável?
 7. Progresso, identificadores e referências internas permanecem compatíveis?
+8. O candidato encontra na aula uma explicação suficiente para compreender e resolver os exercícios vinculados, inclusive diante de casos novos?
+9. Exemplos e correções mostram o raciocínio e o detalhe decisivo, em vez de apenas indicar o artigo ou o gabarito?
 
 Este padrão aplica-se a todas as aulas existentes e futuras, independentemente da disciplina.

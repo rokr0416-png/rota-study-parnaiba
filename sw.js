@@ -1,5 +1,5 @@
-const CACHE='rota-study-v51-protecao-autoridade-2';
-const ASSETS=['./','./index.html','./styles.css','./app.js','./data.js','./lessons.js','./law-texts.js','./lesson-catalog.js','./icon.svg','./manifest.webmanifest'];
+const CACHE='rota-study-v52-auditoria-penal-2';
+const ASSETS=['./','./index.html','./styles.css','./app.js','./data.js','./lessons.js','./law-texts.js','./lesson-catalog.js','./laws-v52.js','./penal-v52.js','./questions-v52.js','./icon.svg','./manifest.webmanifest'];
 self.addEventListener('install', event => {
  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
 });

@@ -19,9 +19,9 @@ const SUBJECTS=[
 const EDITAL_REFERENCE={
   name:'Edital nº 001/2026 — GCM Parnaíba (PI)',
   published:'2026-11-30',
-  verified:'2026-12-01',
-  annex:'Anexo II, páginas 27–29',
-  pdf:'https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/38372155-f2d8-4d45-afbc-05596f3a0b34.pdf',
+  verified:'2026-12-02',
+  annex:'Anexo II, páginas 29–32 — atualização de 01/12/2026',
+  pdf:'https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/55817e18-d856-44f6-a29c-17a628ca6b4f.pdf',
   listing:'https://www.igeduc.org.br/informacoes/190',
   examQuestions:60,
   examPoints:100,
