@@ -14256,3 +14256,273 @@ for(const item of [
     "source": "CP, art. 133 e 134."
   }
 ]){const q=qa('penal',"Crimes contra a vida e a saúde: complemento",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:31";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V46 — crimes funcionais. */
+LESSONS["penal:18"]={
+  "id": "penal:18",
+  "title": "Crimes funcionais: peculato, concussão, corrupção passiva e prevaricação",
+  "subtitle": "CP, arts. 312, 313, 316, 317, 319 e 327",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os principais crimes funcionais e seus elementos, com atenção ao nexo funcional e à finalidade da conduta.",
+  "chapters": [
+    {
+      "title": "1. Funcionário público para efeitos penais",
+      "paras": [
+        "O conceito penal de funcionário público é mais amplo que a categoria de servidor estatutário. O art. 327 abrange quem exerce cargo, emprego ou função pública, ainda que de maneira transitória ou sem remuneração. O critério é o exercício da função, não apenas a forma de ingresso ou a existência de vínculo permanente.",
+        "O § 1º equipara quem exerce função em entidade paraestatal e quem trabalha para empresa contratada ou conveniada para executar atividade típica da Administração. Não basta qualquer prestação de serviço ao Estado: a equiparação deve satisfazer o requisito legal.",
+        "A condição funcional, quando constitui elementar do delito, pode comunicar-se ao particular que participa conscientemente do crime, nos termos do art. 30. O § 2º do art. 327 estabelece aumento de um terço em hipóteses específicas de cargos em comissão ou funções de direção e assessoramento nas entidades enumeradas. Não se aplica a todo agente público indistintamente."
+      ]
+    },
+    {
+      "title": "2. Peculato-apropriação, desvio e furto",
+      "paras": [
+        "O peculato protege a probidade e o patrimônio relacionados à Administração. No caput do art. 312, o funcionário possui dinheiro, valor ou outro bem móvel em razão do cargo e dele se apropria ou o desvia em proveito próprio ou alheio. O bem pode ser público ou particular; a posse funcional é o elemento decisivo.",
+        "Na apropriação, o agente passa a comportar-se como titular do bem que detinha legitimamente. No desvio, altera a destinação do bem, orientando-o ao proveito indevido. Em ambas as formas, a pena abstrata é reclusão de dois a doze anos e multa.",
+        "O § 1º descreve o peculato-furto: o funcionário não possui previamente o bem, mas o subtrai ou concorre para sua subtração aproveitando a facilidade proporcionada pela função. A mera condição de funcionário, sem esse nexo, não basta. A distinção entre posse funcional anterior e facilidade funcional de acesso é central nas provas."
+      ]
+    },
+    {
+      "title": "3. Peculato culposo e peculato mediante erro",
+      "paras": [
+        "O art. 312, § 2º, prevê peculato culposo quando o funcionário, por violação do dever de cuidado, concorre para o crime de outra pessoa. Não se trata de simples perda acidental de material público: é preciso comprovar a contribuição culposa para crime alheio. A pena é detenção de três meses a um ano.",
+        "O § 3º estabelece efeito especial da reparação exclusivamente nessa modalidade culposa. Se antecede a sentença irrecorrível, extingue a punibilidade; se posterior, reduz pela metade a pena imposta. Não confunda o trânsito em julgado com o recebimento da denúncia nem estenda automaticamente esse benefício ao peculato doloso.",
+        "O art. 313 disciplina apropriação de dinheiro ou utilidade recebidos por erro de outrem durante o exercício do cargo. A origem da disponibilidade é o erro de terceiro, e não a entrega funcional regular típica do art. 312. O funcionário percebe o erro e se apropria do que recebeu. A pena é de um a quatro anos de reclusão e multa."
+      ]
+    },
+    {
+      "title": "4. Concussão e corrupção passiva",
+      "paras": [
+        "Na concussão, o funcionário exige vantagem indevida em razão da função. Na corrupção passiva, solicita, recebe ou aceita promessa de vantagem indevida. Exigir envolve imposição; solicitar envolve pedido. Ambos os tipos podem ocorrer fora da função ou antes de assumi-la, desde que haja relação com a função pública.",
+        "A concussão consuma-se com a exigência, independentemente do pagamento. A corrupção passiva na modalidade de solicitação também independe do efetivo recebimento. O art. 317, § 1º, aumenta a pena de um terço quando, em consequência da vantagem ou promessa, ocorre retardo, omissão ou prática de ato de ofício com infração funcional.",
+        "Os §§ 1º e 2º do art. 316 tratam do excesso de exação e do desvio do que foi recebido indevidamente para os cofres públicos. O excesso de exação envolve exigência de tributo ou contribuição indevida ou cobrança devida por meio vexatório ou gravoso não autorizado pela lei. Não é sinônimo genérico de qualquer cobrança ilícita."
+      ]
+    },
+    {
+      "title": "5. Prevaricação e corrupção passiva privilegiada",
+      "paras": [
+        "A prevaricação do art. 319 exige retardar ou omitir indevidamente ato de ofício, ou praticá-lo contra disposição expressa de lei, para satisfazer interesse ou sentimento pessoal. A finalidade específica é indispensável: uma falha administrativa, por si só, não comprova prevaricação.",
+        "A corrupção passiva privilegiada do art. 317, § 2º, também envolve prática, omissão ou retardo de ato de ofício com infração de dever funcional, mas o funcionário cede a pedido ou influência de outra pessoa. A motivação distingue a figura da prevaricação. Essa modalidade tem detenção de três meses a um ano ou multa; a prevaricação prevê detenção na mesma faixa e multa.",
+        "Ao resolver casos, identifique primeiro o dever funcional, depois a conduta indevida e por fim a motivação. Se houver exigência de vantagem, examine concussão; se houver solicitação, recebimento ou aceitação de promessa, corrupção passiva; se houver interesse pessoal sem essas vantagens, examine os elementos da prevaricação. Os crimes praticados por particular serão estudados separadamente."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual artigo define funcionário público para efeitos penais?",
+    "Qual pena do peculato doloso do caput?",
+    "Quando a reparação extingue a punibilidade do peculato culposo?",
+    "O recebimento da vantagem é necessário para consumar concussão?",
+    "Qual elemento subjetivo especial da prevaricação?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:18"]=[["O exercício transitório e não remunerado exclui a condição penal de funcionário?","Não. O art. 327 contempla expressamente essas situações."],["Qual o critério distintivo entre caput e § 1º do art. 312?","No caput existe posse em razão do cargo; no § 1º a subtração aproveita facilidade funcional sem posse prévia."],["Qual efeito da reparação posterior à sentença irrecorrível no peculato culposo?","Reduz pela metade a pena imposta."],["Qual verbo distingue a concussão da modalidade solicitada de corrupção passiva?","Exigir, em contraste com solicitar."],["O mero atraso administrativo configura automaticamente prevaricação?","Não. É necessário demonstrar o ato indevido e a finalidade de satisfazer interesse ou sentimento pessoal."]];
+FINAL_RECALL_ANSWERS["penal:18"]=["Art. 327 do Código Penal.","Reclusão de dois a doze anos e multa.","Se precede a sentença irrecorrível.","Não. A exigência consuma o delito.","Satisfazer interesse ou sentimento pessoal."];
+LAW_NOTES["penal:18"]=[{"id":"penal-18-note-0","chapter":0,"article":"CP, arts. 327, 29, 30","title":"Funcionário público para efeitos penais","comment":"Não. O art. 327 contempla expressamente essas situações.","trap":"O conceito penal é mais amplo que o vínculo estatutário.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-18-note-1","chapter":1,"article":"CP, arts. 312","title":"Peculato-apropriação, desvio e furto","comment":"No caput existe posse em razão do cargo; no § 1º a subtração aproveita facilidade funcional sem posse prévia.","trap":"O bem não precisa pertencer ao Estado.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-18-note-2","chapter":2,"article":"CP, arts. 312, 313","title":"Peculato culposo e peculato mediante erro","comment":"Reduz pela metade a pena imposta.","trap":"A extinção da punibilidade do § 3º é específica do peculato culposo.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-18-note-3","chapter":3,"article":"CP, arts. 316, 317","title":"Concussão e corrupção passiva","comment":"Exigir, em contraste com solicitar.","trap":"Os dois tipos exigem nexo com a função, ainda que antes de assumi-la.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-18-note-4","chapter":4,"article":"CP, arts. 319, 317","title":"Prevaricação e corrupção passiva privilegiada","comment":"Não. É necessário demonstrar o ato indevido e a finalidade de satisfazer interesse ou sentimento pessoal.","trap":"Prevaricação e corrupção passiva privilegiada têm finalidades distintas.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Segundo o art. 327 do CP, assinale a alternativa correta.",
+    "options": [
+      "Somente é funcionário público o servidor efetivo remunerado.",
+      "Quem exerce função pública transitoriamente ou sem remuneração pode ser funcionário para efeitos penais.",
+      "A equiparação depende de estabilidade no serviço.",
+      "Todo contratado do Estado é equiparado independentemente da atividade.",
+      "O § 2º aumenta a pena de qualquer servidor."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O conceito não se restringe a efetivos.",
+      "O caput contempla transitoriedade e ausência de remuneração.",
+      "A estabilidade não é requisito.",
+      "O § 1º exige condições específicas.",
+      "O aumento exige os cargos e funções enumerados."
+    ],
+    "source": "CP, art. 327."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o peculato, analise: I. O caput pode abranger bem particular. II. O § 1º pressupõe posse anterior do bem em razão do cargo. III. O § 2º prevê contribuição culposa para crime de outrem. Está correto:",
+    "options": [
+      "I, apenas.",
+      "II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "III também é correta.",
+      "II contraria o § 1º.",
+      "I e III correspondem ao caput e § 2º.",
+      "II é falsa e I verdadeira.",
+      "II é incorreta."
+    ],
+    "source": "CP, art. 312."
+  },
+  {
+    "mode": "lei",
+    "q": "No peculato culposo, a reparação do dano, segundo o art. 312, § 3º:",
+    "options": [
+      "Extingue a punibilidade se precede a sentença irrecorrível e reduz a pena pela metade se posterior.",
+      "Extingue a punibilidade somente até o recebimento da denúncia.",
+      "Reduz a pena de um a dois terços em qualquer momento.",
+      "Extingue sempre a punibilidade, inclusive no peculato doloso.",
+      "Não produz efeito penal."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a regra expressa.",
+      "O marco legal é a sentença irrecorrível.",
+      "A fração posterior é metade.",
+      "A norma refere-se ao § 2º.",
+      "O § 3º prevê efeitos penais."
+    ],
+    "source": "CP, art. 312, § 3º."
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a alternativa que apresenta os verbos nucleares do caput do art. 317.",
+    "options": [
+      "Exigir e impor.",
+      "Apropriar-se e desviar.",
+      "Retardar e omitir por interesse pessoal.",
+      "Solicitar, receber ou aceitar promessa de vantagem indevida.",
+      "Subtrair mediante facilidade funcional."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Relacionam-se à concussão, não ao art. 317.",
+      "Relacionam-se ao peculato.",
+      "Relacionam-se à prevaricação.",
+      "São os verbos da corrupção passiva.",
+      "É figura do peculato-furto."
+    ],
+    "source": "CP, art. 317."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 319 prevê prevaricação quando o funcionário pratica indevidamente a conduta funcional descrita com a finalidade de:",
+    "options": [
+      "Receber necessariamente vantagem financeira.",
+      "Ceder obrigatoriamente a pedido de superior.",
+      "Obter dinheiro que recebeu por erro de terceiro.",
+      "Desviar bem móvel de que tem posse.",
+      "Satisfazer interesse ou sentimento pessoal."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é a finalidade do tipo.",
+      "O art. 317, § 2º, trata de ceder a pedido ou influência.",
+      "É matéria do art. 313.",
+      "É peculato-desvio.",
+      "Corresponde à finalidade especial do art. 319."
+    ],
+    "source": "CP, art. 319."
+  },
+  {
+    "mode": "caso",
+    "q": "Um servidor responsável pela guarda de equipamento particular apreendido passa a dele dispor como se fosse seu, em proveito próprio. Qual modalidade, em tese?",
+    "options": [
+      "Furto comum, pois o bem é particular.",
+      "Peculato-apropriação, pois a posse decorre do cargo.",
+      "Concussão.",
+      "Peculato culposo.",
+      "Corrupção passiva privilegiada."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O caput abrange bem particular sob posse funcional.",
+      "Há posse funcional e apropriação dolosa.",
+      "Não há exigência de vantagem.",
+      "A apropriação foi intencional.",
+      "Não se descreve influência externa."
+    ],
+    "source": "CP, art. 312."
+  },
+  {
+    "mode": "caso",
+    "q": "Um funcionário sem posse prévia de bem público o subtrai aproveitando acesso especial conferido pela função. Presentes os demais elementos, assinale.",
+    "options": [
+      "Peculato mediante erro de outrem.",
+      "Peculato culposo.",
+      "Peculato-furto, na forma do § 1º.",
+      "Apenas dano qualificado.",
+      "Concussão."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não houve recebimento por erro.",
+      "A subtração é dolosa.",
+      "A facilidade funcional substitui a posse prévia nessa modalidade.",
+      "O núcleo é subtrair, não deteriorar.",
+      "Não houve exigência."
+    ],
+    "source": "CP, art. 312, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Antes de assumir função pública, uma pessoa já designada exige vantagem indevida de terceiro em razão dessa função. A vítima não efetua o pagamento. Qual conclusão?",
+    "options": [
+      "Pode configurar concussão consumada, pois o tipo contempla exigência antes da assunção em razão da função.",
+      "É necessariamente tentativa, pela ausência de pagamento.",
+      "Só pode configurar corrupção passiva.",
+      "É atípico pela falta de exercício efetivo no momento.",
+      "Configura peculato mediante erro."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A exigência é núcleo do art. 316.",
+      "O pagamento não é necessário à consumação.",
+      "O verbo exigir caracteriza a concussão.",
+      "A lei prevê a hipótese anterior à assunção.",
+      "Não houve apropriação por erro."
+    ],
+    "source": "CP, art. 316."
+  },
+  {
+    "mode": "caso",
+    "q": "Um agente solicita vantagem indevida em razão do cargo para beneficiar terceiro. Não recebe a vantagem. Considerando comprovada a solicitação, qual figura?",
+    "options": [
+      "Concussão, independentemente de imposição.",
+      "Prevaricação, exclusivamente.",
+      "Peculato-desvio.",
+      "Corrupção passiva na modalidade solicitar.",
+      "Atipicidade pelo não recebimento."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Solicitar difere de exigir.",
+      "A vantagem indevida orienta o art. 317.",
+      "Não houve desvio de bem sob posse.",
+      "Solicitar é modalidade consumativa autônoma.",
+      "O recebimento é verbo alternativo."
+    ],
+    "source": "CP, art. 317."
+  },
+  {
+    "mode": "caso",
+    "q": "Em duas situações independentes, A retarda indevidamente ato de ofício por vingança pessoal; B pratica ato com infração de dever funcional cedendo à influência de terceiro, sem vantagem indevida. Presentes os demais requisitos, quais figuras respectivamente?",
+    "options": [
+      "Concussão e peculato.",
+      "Corrupção passiva comum e concussão.",
+      "Prevaricação em ambas necessariamente.",
+      "Peculato culposo e prevaricação.",
+      "Prevaricação e corrupção passiva privilegiada."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há exigência ou apropriação.",
+      "Não houve vantagem nas hipóteses.",
+      "A motivação de B corresponde ao § 2º do art. 317.",
+      "Não se descreve contribuição culposa para crime alheio.",
+      "Distingue interesse pessoal de pedido ou influência de outrem."
+    ],
+    "source": "CP, art. 319 e 317, § 2º."
+  }
+]){const q=qa('penal',"Crimes funcionais: peculato, concussão, corrupção passiva e prevaricação",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:18";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}

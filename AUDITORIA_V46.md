@@ -1,0 +1,3 @@
+# V46 — Direito Penal: vida e crimes funcionais
+
+Duas aulas, penal:31 e penal:18; 10 capítulos, 20 questões inéditas A–E, 20 flashcards, 50% questões de lei e 50% casos. Dezesseis novos dispositivos do CP conferidos na Câmara dos Deputados em 02/12/2026. ADPF 54 identificada como jurisprudência com fonte oficial. Art. 135-A permanece pendente de integração integral por erro técnico. A aula de Administração Pública é o primeiro bloco, sem afirmar cobertura integral da disciplina. Validação estrutural e dos vínculos; revisão independente e teste visual ainda pendentes. IDs anteriores preservados.
