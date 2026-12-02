@@ -1,0 +1,3 @@
+# V47 — Crimes praticados por particular
+
+Aula penal:19, 5 capítulos, 10 questões inéditas (5 letra de lei e 5 casos), 10 flashcards. Seis artigos integrais (328–333), consultados na Câmara em 02/12/2026. Tema 1060 do STJ e ADPF 496 do STF identificados na teoria com fontes oficiais, sem confundi-los com lei seca. Referência de estilo: IGEDUC Campo Alegre 2026, questão pública de resistência, consultada em https://questoes.grancursosonline.com.br/questoes-de-concursos/direito-penal-406223/4867985 ; nenhuma questão copiada. Tópico amplo penal:4 passa a referenciar os dois blocos, sem alteração de IDs. Sintaxe e integridade estrutural aprovadas; teste visual e revisão jurídica independente pendentes. Não representa cobertura de todos os crimes contra Administração.

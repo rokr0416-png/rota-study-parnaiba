@@ -14526,3 +14526,281 @@ for(const item of [
     "source": "CP, art. 319 e 317, § 2º."
   }
 ]){const q=qa('penal',"Crimes funcionais: peculato, concussão, corrupção passiva e prevaricação",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:18";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V47 — crimes praticados por particular. */
+LESSONS["penal:19"]={
+  "id": "penal:19",
+  "title": "Crimes contra a Administração Pública: resistência, desobediência e desacato",
+  "subtitle": "CP, arts. 328 a 333 · crimes praticados por particular e jurisprudência",
+  "minutes": 85,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os crimes praticados por particulares mais relevantes ao edital, seus elementos, consequências e limites constitucionais.",
+  "chapters": [
+    {
+      "title": "1. Usurpação de função pública",
+      "paras": [
+        "O capítulo dos crimes praticados por particular contra a Administração em geral protege a regularidade da atuação estatal. O sujeito ativo não precisa ocupar cargo público, embora a condição funcional concreta também possa ser relevante. A definição penal de funcionário público é a do art. 327, que alcança o exercício transitório ou não remunerado de função pública.",
+        "A usurpação do art. 328 consiste em exercer indevidamente uma função pública, praticando ato inerente a ela sem investidura ou autorização. A mera afirmação de possuir determinado cargo, sem exercício da função, não basta para preencher esse tipo. É necessário distinguir a falsa qualidade pessoal da efetiva atuação como autoridade.",
+        "A pena básica é detenção de três meses a dois anos e multa. Se o agente aufere vantagem em decorrência da usurpação, o parágrafo único prevê reclusão de dois a cinco anos e multa. A vantagem precisa ser obtida para incidir a figura qualificada; sua mera pretensão não satisfaz esse resultado."
+      ]
+    },
+    {
+      "title": "2. Resistência: ato legal e oposição violenta",
+      "paras": [
+        "A resistência consiste em oposição à execução de ato legal mediante violência ou ameaça contra funcionário competente ou pessoa que lhe preste auxílio. Os requisitos são cumulativos: legalidade do ato, competência do executor, oposição consciente e emprego de violência ou ameaça. A simples discordância, recusa verbal sem ameaça ou fuga não satisfazem, por si sós, o art. 329.",
+        "A consumação da figura básica não depende de impedir a execução do ato. Se o funcionário consegue realizá-lo apesar da resistência, pode subsistir a figura do caput. A forma do § 1º exige que a resistência seja a causa da não execução, com pena de reclusão de um a três anos, em lugar da detenção de dois meses a dois anos do caput.",
+        "O § 2º preserva as penas dos crimes correspondentes à violência, quando configurados. Não significa punir duas vezes a mesma elementar sem fundamento. Ao examinar uma ocorrência, devem ser individualizados os atos, a legalidade da medida original e os resultados comprovados. A existência de resistência não autoriza emprego desproporcional de força."
+      ]
+    },
+    {
+      "title": "3. Desobediência e ordem legal de parada",
+      "paras": [
+        "A desobediência do art. 330 protege o cumprimento de ordens legais de funcionário público. A ordem precisa ser concreta, juridicamente exigível, emitida por autoridade competente e conhecida pelo destinatário. A impossibilidade material de cumprimento ou a ausência de dolo não se confundem com recusa deliberada.",
+        "O tipo não exige violência ou ameaça. A pena é detenção de quinze dias a seis meses e multa. A existência de sanção administrativa específica exige examinar a relação entre as normas: em regra, quando há sanção extrapenal própria sem previsão de cumulação, a jurisprudência analisa a subsidiariedade do art. 330. Não se presume crime por todo descumprimento de orientação administrativa.",
+        "No Tema Repetitivo 1060, o STJ reconheceu a tipicidade da desobediência à ordem legal de parada no policiamento ostensivo de prevenção e repressão de crimes. A tese não equivale a dizer que toda infração de trânsito configura desobediência. A finalidade da abordagem, a legalidade da ordem e as circunstâncias subjetivas continuam relevantes."
+      ]
+    },
+    {
+      "title": "4. Desacato e liberdade de expressão",
+      "paras": [
+        "O desacato pressupõe conduta de menosprezo à função pública, dirigida a funcionário no exercício de suas atribuições ou em razão delas. A pena é detenção de seis meses a dois anos ou multa. Uma ofensa estritamente particular, sem relação funcional, não preenche automaticamente esse tipo, ainda que o destinatário seja servidor.",
+        "A ADPF 496 foi julgada improcedente pelo STF em 2020, mantendo a compatibilidade constitucional da tipificação. O Tribunal também destacou a necessidade de interpretação restrita: agentes públicos estão sujeitos a crítica e escrutínio, e o delito deve alcançar situações graves de menosprezo funcional, não mera insatisfação com o atendimento.",
+        "A crítica a uma decisão administrativa, a cobrança de explicações e o exercício regular de direitos não constituem, por si, desacato. A análise deve considerar o conteúdo, o contexto, o destinatário e o dolo. Uma mesma ocorrência pode apresentar condutas distintas, mas não se deve confundir a oposição violenta a ato legal com a ofensa à função ou a recusa de ordem."
+      ]
+    },
+    {
+      "title": "5. Tráfico de influência e corrupção ativa",
+      "paras": [
+        "No tráfico de influência, o agente busca ou obtém vantagem ou promessa alegando poder influenciar ato de funcionário público. O pretexto de influência é o elemento distintivo; não é indispensável que o funcionário participe da negociação. A pena é reclusão de dois a cinco anos e multa, aumentada de metade se o agente alega ou insinua que parte da vantagem também será destinada ao funcionário.",
+        "Na corrupção ativa, a vantagem indevida é oferecida ou prometida ao funcionário com finalidade de determiná-lo a praticar, omitir ou retardar ato de ofício. A pena básica é reclusão de dois a doze anos e multa. A aceitação pelo servidor não é condição para consumação quando a oferta ou promessa típica chega ao seu conhecimento.",
+        "O parágrafo único do art. 333 aumenta a pena de um terço se, em consequência da vantagem ou promessa, o servidor retarda, omite ou pratica ato infringindo dever funcional. Compare os verbos: corrupção ativa é oferecer ou prometer; corrupção passiva é solicitar, receber ou aceitar promessa; concussão é exigir. A responsabilidade de cada participante deve ser analisada autonomamente."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a pena da usurpação qualificada?",
+    "Quando incide o art. 329, § 1º?",
+    "Qual a pena do art. 330?",
+    "Qual a diferença entre as multas dos arts. 330 e 331?",
+    "Qual o aumento do art. 332, parágrafo único?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "STJ — Tema Repetitivo 1060",
+      "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1060&cod_tema_inicial=1060&novaConsulta=true&tipo_pesquisa=T"
+    },
+    {
+      "label": "STF — ADPF 496",
+      "url": "https://noticias.stf.jus.br/postsnoticias/tipificacao-do-crime-de-desacato-nao-viola-a-garantia-de-liberdade-de-expressao/"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:19"]=[["O simples anúncio de uma condição funcional falsa constitui usurpação?","Não. O art. 328 exige usurpação do exercício da função."],["A execução bem-sucedida do ato elimina a resistência?","Não. A não execução em razão da resistência é requisito da forma qualificada, não do caput."],["Qual contexto delimita o Tema 1060 do STJ?","Ordem legal de parada em policiamento ostensivo destinado à prevenção e repressão de crimes."],["O STF declarou o desacato incompatível com a Constituição?","Não. Na ADPF 496, manteve a tipificação, com interpretação restritiva."],["A recusa do servidor impede a consumação da corrupção ativa?","Não, se a oferta ou promessa típica chegou ao seu conhecimento."]];
+FINAL_RECALL_ANSWERS["penal:19"]=["Reclusão de dois a cinco anos e multa.","Quando o ato não se executa em razão da resistência.","Detenção de quinze dias a seis meses e multa.","No art. 330, detenção e multa; no art. 331, detenção ou multa.","Metade, se alegada ou insinuada destinação da vantagem também ao funcionário."];
+LAW_NOTES["penal:19"]=[{"id":"penal-19-note-0","chapter":0,"article":"CP, arts. 328, 327","title":"Usurpação de função pública","comment":"Não. O art. 328 exige usurpação do exercício da função.","trap":"A vantagem efetivamente auferida distingue a figura do parágrafo único.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-19-note-1","chapter":1,"article":"CP, arts. 329","title":"Resistência: ato legal e oposição violenta","comment":"Não. A não execução em razão da resistência é requisito da forma qualificada, não do caput.","trap":"Violência ou ameaça é indispensável; simples recusa não equivale à resistência.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-19-note-2","chapter":2,"article":"CP, arts. 330","title":"Desobediência e ordem legal de parada","comment":"Ordem legal de parada em policiamento ostensivo destinado à prevenção e repressão de crimes.","trap":"Não confunda a tese com qualquer descumprimento de sinalização de trânsito.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-19-note-3","chapter":3,"article":"CP, arts. 331","title":"Desacato e liberdade de expressão","comment":"Não. Na ADPF 496, manteve a tipificação, com interpretação restritiva.","trap":"Crítica legítima ao serviço público não é automaticamente desacato.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-19-note-4","chapter":4,"article":"CP, arts. 332, 333, 317, 316","title":"Tráfico de influência e corrupção ativa","comment":"Não, se a oferta ou promessa típica chegou ao seu conhecimento.","trap":"Distinguir a negociação direta com o funcionário do pretexto de influenciar sua atuação.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise as proposições sobre os arts. 328 e 329: I. A vantagem auferida qualifica a usurpação. II. A resistência pode ser dirigida a quem auxilia o funcionário competente. III. A resistência simples exige que o ato não seja executado. Está correto:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também corresponde ao caput do art. 329.",
+      "I e II corretas; III descreve requisito da forma qualificada.",
+      "III é falsa e I verdadeira.",
+      "III é falsa.",
+      "III confunde caput e § 1º."
+    ],
+    "source": "CP, arts. 328 e 329."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a resistência, assinale a alternativa compatível com a redação do art. 329.",
+    "options": [
+      "A pena da forma básica é reclusão de um a três anos.",
+      "A ameaça só é relevante quando dirigida diretamente ao funcionário.",
+      "A não execução do ato em razão da resistência acarreta reclusão de um a três anos.",
+      "A pena correspondente à violência é sempre absorvida.",
+      "O ato ilegal é suficiente para preencher o tipo."
+    ],
+    "correct": 2,
+    "explanations": [
+      "É a faixa do § 1º.",
+      "O caput também protege quem auxilia o funcionário.",
+      "É a figura do § 1º.",
+      "O § 2º determina aplicação sem prejuízo da violência.",
+      "A legalidade do ato integra o tipo."
+    ],
+    "source": "CP, art. 329."
+  },
+  {
+    "mode": "lei",
+    "q": "Comparando as penas abstratas da desobediência e do desacato, assinale.",
+    "options": [
+      "A desobediência prevê detenção e multa; o desacato, detenção ou multa.",
+      "Ambos preveem reclusão e multa.",
+      "Ambos preveem detenção ou multa.",
+      "A desobediência prevê apenas multa.",
+      "O desacato prevê necessariamente detenção cumulada com multa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Corresponde aos arts. 330 e 331.",
+      "Ambos preveem detenção.",
+      "A multa é cumulativa no art. 330.",
+      "Há detenção cumulada.",
+      "A multa é alternativa no art. 331."
+    ],
+    "source": "CP, arts. 330 e 331."
+  },
+  {
+    "mode": "lei",
+    "q": "No tráfico de influência, a alegação ou insinuação de que a vantagem é também destinada ao funcionário público produz:",
+    "options": [
+      "Qualificadora com pena de seis a doze anos.",
+      "Redução de um terço.",
+      "Aumento de dois terços.",
+      "Aumento de metade.",
+      "Aumento de um sexto."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é a regra do art. 332.",
+      "A regra é de aumento.",
+      "A fração não corresponde ao dispositivo.",
+      "É a fração do parágrafo único.",
+      "A fração é metade."
+    ],
+    "source": "CP, art. 332."
+  },
+  {
+    "mode": "lei",
+    "q": "O parágrafo único do art. 333 determina aumento de um terço quando:",
+    "options": [
+      "O funcionário simplesmente toma conhecimento da promessa, sem consequência funcional.",
+      "A vantagem é oferecida por duas pessoas.",
+      "O particular não possui cargo público.",
+      "O servidor rejeita imediatamente a oferta.",
+      "Em razão da vantagem ou promessa, o funcionário retarda ou omite ato de ofício, ou o pratica infringindo dever funcional."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O aumento exige consequência funcional descrita.",
+      "O concurso de agentes não é essa causa de aumento.",
+      "A condição de particular não aciona a majorante.",
+      "A recusa não corresponde à consequência exigida.",
+      "É a hipótese literal do parágrafo único."
+    ],
+    "source": "CP, art. 333."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante cumprimento de ato legal por funcionário competente, um particular ameaça seriamente a pessoa que auxilia o executor, com a finalidade de impedir a medida. A equipe consegue concluir o ato. Considerados comprovados os demais elementos, assinale.",
+    "options": [
+      "Desobediência, pois a conclusão elimina a resistência.",
+      "Resistência na forma básica; a execução do ato não impede a tipificação.",
+      "Resistência qualificada pela simples existência de ameaça.",
+      "Desacato necessariamente, porque houve ameaça.",
+      "Fato atípico porque o auxiliar não é funcionário."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A ameaça integra a resistência.",
+      "O caput inclui quem auxilia e não exige frustração do ato.",
+      "O § 1º exige que o ato não se execute.",
+      "A finalidade narrada é oposição à execução.",
+      "O auxiliar está expressamente protegido."
+    ],
+    "source": "CP, art. 329."
+  },
+  {
+    "mode": "caso",
+    "q": "Em patrulhamento ostensivo voltado à prevenção de crimes, um motorista recebe ordem legal e inequívoca de parada, pode cumpri-la, mas deliberadamente não o faz, sem violência ou ameaça. Conforme o Tema 1060 do STJ, qual enquadramento deve ser examinado?",
+    "options": [
+      "Resistência qualificada, mesmo sem violência ou ameaça.",
+      "Apenas desacato, pela insatisfação do agente.",
+      "Desobediência, nos termos do art. 330, no contexto delimitado pela tese.",
+      "Fato atípico porque não houve violência.",
+      "Corrupção ativa."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Faltam os meios exigidos no art. 329.",
+      "Não há menosprezo funcional descrito.",
+      "A ordem legal em policiamento ostensivo se enquadra na tese, considerados os elementos.",
+      "O art. 330 não exige violência.",
+      "Não há oferta de vantagem."
+    ],
+    "source": "STJ, Tema 1060; CP, art. 330."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma usuária de serviço municipal contesta com firmeza, sem insultos ou ameaças, a demora no atendimento e pede identificação funcional para formular reclamação. À luz da ADPF 496, assinale.",
+    "options": [
+      "O exercício de crítica legítima, sem elementos de menosprezo funcional grave, não caracteriza automaticamente desacato.",
+      "Toda contestação de servidor durante o expediente constitui desacato.",
+      "O art. 331 foi revogado pelo STF.",
+      "A reclamação configura resistência mesmo sem oposição violenta a ato legal.",
+      "A identificação funcional solicitada constitui necessariamente desobediência."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A interpretação restritiva protege crítica legítima.",
+      "A função pública está sujeita a escrutínio.",
+      "O STF manteve a tipificação.",
+      "Faltam os elementos do art. 329.",
+      "Não houve ordem legal descumprida."
+    ],
+    "source": "STF, ADPF 496; CP, art. 331."
+  },
+  {
+    "mode": "caso",
+    "q": "Um particular solicita pagamento a comerciante alegando que pode influenciar fiscal municipal para obter decisão favorável. O fiscal desconhece a negociação. O particular ainda insinua que parte do pagamento seria destinada ao servidor. Presentes os elementos típicos, assinale.",
+    "options": [
+      "Concussão praticada pelo fiscal.",
+      "Corrupção passiva praticada pelo fiscal, independentemente de sua ciência.",
+      "Corrupção ativa necessariamente, ainda que inexista oferta ao funcionário.",
+      "Tráfico de influência com a majorante de metade.",
+      "Usurpação de função pública pela mera alegação de influência."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não há exigência atribuída ao fiscal.",
+      "Não há conduta do fiscal descrita.",
+      "A negociação é feita a pretexto de influência.",
+      "O art. 332 e seu parágrafo único abrangem a hipótese.",
+      "Não foi narrado exercício indevido de função."
+    ],
+    "source": "CP, art. 332."
+  },
+  {
+    "mode": "caso",
+    "q": "Um cidadão oferece espontaneamente vantagem indevida a agente público para que deixe de praticar ato de ofício. O agente recusa e realiza regularmente sua atribuição. Assinale.",
+    "options": [
+      "Concussão, porque a vantagem se relaciona a cargo público.",
+      "Corrupção passiva consumada pelo agente que recusou.",
+      "Tentativa de corrupção ativa necessariamente, porque não houve aceitação.",
+      "Corrupção ativa majorada pelo parágrafo único.",
+      "Corrupção ativa na forma básica, presentes os elementos da oferta típica."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não houve exigência do funcionário.",
+      "A recusa não constitui os verbos do art. 317.",
+      "A aceitação não é condição de consumação da oferta típica.",
+      "O ato foi executado regularmente, sem consequência funcional prevista.",
+      "A oferta típica é suficiente, ainda que recusada."
+    ],
+    "source": "CP, art. 333."
+  }
+]){const q=qa('penal',"Crimes contra a Administração Pública: resistência, desobediência e desacato",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:19";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
