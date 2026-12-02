@@ -16741,3 +16741,277 @@ for(const item of [
     "source": "Lei 11.340 — Art. 24-A, § 4º"
   }
 ]){const q=qa('penal',"Lei Maria da Penha — violência doméstica e proteção de urgência",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:24";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V50 — Lei de Drogas */
+LESSONS["penal:25"]={
+  "id": "penal:25",
+  "title": "Lei de Drogas — consumo pessoal, tráfico e delitos relacionados",
+  "subtitle": "Lei 11.343/2006 · arts. 28 e 33–40-A, Tema 506",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir consumo pessoal, tráfico, privilégio, associação, delitos relacionados e majorantes; separar texto legal e jurisprudência.",
+  "chapters": [
+    {
+      "title": "1. Consumo pessoal e Tema 506",
+      "paras": [
+        "O art. 28 distingue a destinação pessoal das condutas de tráfico. Na literalidade da lei, prevê advertência, prestação de serviços comunitários e comparecimento a programa educativo, sem pena de prisão. O § 2º exige análise de natureza e quantidade da substância, circunstâncias do fato, condições pessoais e outros elementos nele previstos. Não se deve reduzir a classificação a uma medida isolada.",
+        "No Tema 506, o STF afastou a natureza penal do porte de cannabis para consumo pessoal, preservando a ilicitude extrapenal e as medidas de advertência e comparecimento educativo em procedimento não penal. A presunção relativa de consumo pessoal estabelecida no julgamento não equivale à autorização de comércio e pode ser afastada por elementos objetivos devidamente fundamentados. Quantidade superior ao parâmetro não determina, sozinha, tráfico. A decisão se limita à cannabis e não descriminaliza o consumo de todas as substâncias.",
+        "Em questões, verifique se a banca cobra a redação literal do artigo ou a interpretação constitucional. A atuação deve respeitar a presunção de inocência, a individualização e a proteção à saúde, sem usar condição social como prova automática de tráfico."
+      ]
+    },
+    {
+      "title": "2. Tráfico e figuras específicas do art. 33",
+      "paras": [
+        "O art. 33 contém tipo de ação múltipla e pena de cinco a quinze anos de reclusão, além de 500 a 1.500 dias-multa. Lucro não é requisito geral, pois a lei inclui fornecimento gratuito. A autorização legal e a finalidade das condutas compartilhadas com o art. 28 são importantes na distinção.",
+        "O § 1º contém figuras equiparadas. O § 2º tem pena própria para induzimento, instigação ou auxílio ao uso indevido. A interpretação não criminaliza automaticamente a defesa pública de alteração legislativa, conforme ADI 4274. O § 3º possui figura especial de oferecimento eventual, sem lucro, a pessoa do relacionamento do agente para consumo conjunto, com pena de detenção de seis meses a um ano e multa.",
+        "As circunstâncias do § 3º devem estar reunidas: não se trata de excludente geral por gratuidade. O enquadramento depende da prova dos elementos de cada figura e da destinação, não da simples ausência de pagamento."
+      ]
+    },
+    {
+      "title": "3. Tráfico privilegiado e individualização",
+      "paras": [
+        "O § 4º é causa de diminuição aplicável ao caput e ao § 1º, com faixa de um sexto a dois terços. Exige cumulativamente primariedade, bons antecedentes, ausência de dedicação a atividades criminosas e ausência de integração a organização criminosa. A primariedade isolada não assegura a redução.",
+        "A expressão que vedava conversão em penas restritivas de direitos teve execução suspensa pela Resolução do Senado Federal 5/2012. A eventual substituição depende dos requisitos gerais e da pena concretamente fixada. A Lei de Execução Penal, art. 112, § 5º, afasta a hediondez do tráfico privilegiado para os fins desse artigo.",
+        "A quantidade e a natureza da droga influenciam a dosimetria nos termos do art. 42. O mesmo fundamento não deve ser utilizado indevidamente em duplicidade. A dosimetria exige análise individualizada, e a redução não transforma o fato em porte para consumo pessoal."
+      ]
+    },
+    {
+      "title": "4. Delitos dos arts. 34 a 39",
+      "paras": [
+        "O art. 34 trata de objetos destinados à produção de drogas sem autorização, com pena de três a dez anos. A associação do art. 35 exige duas ou mais pessoas e finalidade específica; a jurisprudência exige vínculo estável e permanente, distinto do concurso eventual para um fato isolado. A pena é de três a dez anos, além de multa.",
+        "O art. 36 prevê financiamento ou custeio dos delitos referidos, com pena de oito a vinte anos; o art. 37 disciplina colaboração como informante, com pena de dois a seis anos. Deve-se diferenciar a atuação descrita no tipo autônomo da participação no delito principal e evitar dupla valoração da mesma conduta.",
+        "O art. 38 prevê expressamente a modalidade culposa de prescrição ou administração irregular de drogas, com comunicação da condenação ao conselho profissional. O art. 39 trata de embarcação ou aeronave após consumo, com exposição da incolumidade alheia a dano potencial. Não se confunde com o delito de condução de veículo automotor do CTB."
+      ]
+    },
+    {
+      "title": "5. Majorantes, contexto organizado e lei no tempo",
+      "paras": [
+        "O art. 40 prevê aumento de um sexto a dois terços nos delitos dos arts. 33 a 37 nas hipóteses enumeradas, incluindo transnacionalidade, prevalecimento de função pública, locais especialmente protegidos, violência, tráfico interestadual, envolvimento de vulneráveis e financiamento. Não abrange automaticamente os arts. 38 e 39.",
+        "O art. 40-A foi acrescentado pela Lei 15.358/2026 e prevê duplicação das penas dos arts. 33 a 37 no contexto especial de atuação de organizações definido pelo novo marco legal. O parágrafo único contém regra própria de concurso material. Não se aplica automaticamente a qualquer delito cometido por várias pessoas.",
+        "A aplicação de causas de aumento exige identificação do fundamento legal e dos elementos provados. Observe a vigência temporal das alterações e a proibição de retroatividade prejudicial. O texto do art. 40-A deve ser lido junto com a norma a que remete."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual o efeito penal do Tema 506?",
+    "Qual a pena básica do tráfico?",
+    "Quais requisitos do tráfico privilegiado?",
+    "Qual artigo tipifica a prescrição culposa?",
+    "Qual a fração do art. 40?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Lei de Drogas consolidada",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"
+    },
+    {
+      "label": "STF — Tema 506",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4034145&numeroTema=506"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:25"]=[["O Tema 506 abrange todas as drogas?","Não. A decisão é delimitada à cannabis para consumo pessoal."],["A obtenção de lucro é requisito do caput?","Não."],["Qual a faixa de redução do § 4º?","Um sexto a dois terços."],["Qual o mínimo de integrantes do art. 35?","Dois, além dos demais elementos associativos."],["Qual o alcance dos arts. 40 e 40-A?","Delitos dos arts. 33 a 37, nas respectivas hipóteses."]];
+FINAL_RECALL_ANSWERS["penal:25"]=["Afasta a natureza penal do porte de cannabis para consumo pessoal, mantidas consequências extrapenais.","Reclusão de cinco a quinze anos e 500 a 1.500 dias-multa.","Primariedade, bons antecedentes, não dedicação criminosa e não integração a organização criminosa.","Art. 38.","Um sexto a dois terços."];
+LAW_NOTES["penal:25"]=[{"id":"penal-25-note-0","chapter":0,"article":"Lei 11.343, arts. 28","title":"Consumo pessoal e Tema 506","comment":"Não. A decisão é delimitada à cannabis para consumo pessoal.","trap":"Descriminalização não equivale a legalização irrestrita.","source":"Câmara — Lei de Drogas consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"},{"id":"penal-25-note-1","chapter":1,"article":"Lei 11.343, arts. 33","title":"Tráfico e figuras específicas do art. 33","comment":"Não.","trap":"O § 3º contém requisitos cumulativos e pena própria.","source":"Câmara — Lei de Drogas consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"},{"id":"penal-25-note-2","chapter":2,"article":"Lei 11.343, arts. 33","title":"Tráfico privilegiado e individualização","comment":"Um sexto a dois terços.","trap":"Não confunda causa de diminuição com tipo do art. 28.","source":"Câmara — Lei de Drogas consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"},{"id":"penal-25-note-3","chapter":3,"article":"Lei 11.343, arts. 34, 35, 36, 37, 38, 39","title":"Delitos dos arts. 34 a 39","comment":"Dois, além dos demais elementos associativos.","trap":"Concurso eventual não basta para a associação.","source":"Câmara — Lei de Drogas consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"},{"id":"penal-25-note-4","chapter":4,"article":"Lei 11.343, arts. 40, 40-A","title":"Majorantes, contexto organizado e lei no tempo","comment":"Delitos dos arts. 33 a 37, nas respectivas hipóteses.","trap":"Não confunda aumento de um sexto a dois terços com duplicação do art. 40-A.","source":"Câmara — Lei de Drogas consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise: I. O art. 28 prevê medidas sem prisão. II. O art. 33, caput, abrange fornecimento gratuito. III. O art. 33, § 4º, exige apenas primariedade. Está correto:",
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também está correta.",
+      "I e II corretas; III omite requisitos cumulativos.",
+      "III é falsa.",
+      "III é falsa.",
+      "III contraria o § 4º."
+    ],
+    "source": "Lei 11.343 — Arts. 28 e 33"
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 33, § 4º, a causa de diminuição corresponde a:",
+    "options": [
+      "Metade fixa.",
+      "Um a dois terços.",
+      "Um sexto a dois terços.",
+      "Um terço a metade.",
+      "Dois terços fixos."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A fração é variável.",
+      "Não é a faixa legal.",
+      "É a faixa expressa.",
+      "É faixa distinta.",
+      "Não é fixa."
+    ],
+    "source": "Lei 11.343 — Art. 33, § 4º"
+  },
+  {
+    "mode": "lei",
+    "q": "Assinale a modalidade expressamente culposa entre os tipos abaixo.",
+    "options": [
+      "Prescrição ou administração irregular de drogas do art. 38.",
+      "Associação do art. 35.",
+      "Financiamento do art. 36.",
+      "Colaboração como informante do art. 37.",
+      "Tráfico do art. 33, caput."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A culpa é expressa no art. 38.",
+      "Exige finalidade associativa.",
+      "Não há modalidade culposa expressa.",
+      "Exige colaboração típica dolosa.",
+      "Não prevê forma culposa."
+    ],
+    "source": "Lei 11.343 — Art. 38"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 40 prevê majorantes de um sexto a dois terços sobre quais penas?",
+    "options": [
+      "Somente art. 28.",
+      "Arts. 38 e 39 exclusivamente.",
+      "Todos os crimes de qualquer lei especial.",
+      "Arts. 33 a 37.",
+      "Apenas o art. 33, caput."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não abrange o art. 28.",
+      "Esses artigos não estão no alcance indicado.",
+      "A norma tem alcance específico.",
+      "É o intervalo expresso.",
+      "Abrange outros delitos."
+    ],
+    "source": "Lei 11.343 — Art. 40"
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme a redação de 2026, o art. 40-A determina, nas condições especiais previstas:",
+    "options": [
+      "Isenção de pena.",
+      "Redução de um terço.",
+      "Aumento fixo de metade.",
+      "Apenas multa adicional.",
+      "Aplicação em dobro das penas dos arts. 33 a 37."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há isenção.",
+      "Não é causa de redução.",
+      "Não é a fração prevista.",
+      "A regra abrange as penas indicadas.",
+      "É a determinação do caput."
+    ],
+    "source": "Lei 11.343 — Art. 40-A"
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa é identificada com cannabis destinada comprovadamente ao próprio consumo. À luz do Tema 506, qual afirmação é adequada?",
+    "options": [
+      "O STF manteve toda consequência criminal do art. 28 para cannabis.",
+      "A conduta não constitui infração penal, sem prejuízo das consequências extrapenais definidas pelo STF.",
+      "A decisão legalizou toda comercialização.",
+      "A decisão descriminalizou o porte pessoal de todas as drogas.",
+      "A destinação pessoal é juridicamente irrelevante."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O STF afastou efeitos penais nessa hipótese.",
+      "Corresponde à tese constitucional.",
+      "O comércio não foi legalizado.",
+      "O alcance da decisão é específico.",
+      "A finalidade pessoal é decisiva."
+    ],
+    "source": "STF, Tema 506"
+  },
+  {
+    "mode": "caso",
+    "q": "Em processo por tráfico, dois acusados atuaram juntos em um fato isolado. Não se demonstrou estabilidade ou permanência de vínculo associativo. Qual conclusão?",
+    "options": [
+      "A associação é automática por haver duas pessoas.",
+      "A pluralidade elimina o tráfico.",
+      "Pode haver concurso de agentes no delito principal sem configuração automática do art. 35.",
+      "A associação exige quatro pessoas.",
+      "A atuação conjunta torna o fato atípico."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Exige-se vínculo associativo.",
+      "A pluralidade não exclui o delito.",
+      "Distingue coautoria eventual e associação estável.",
+      "O mínimo legal é dois.",
+      "Não há essa excludente."
+    ],
+    "source": "Lei 11.343 — Art. 35; jurisprudência"
+  },
+  {
+    "mode": "caso",
+    "q": "Em condenação pelo art. 33, caput, comprovam-se primariedade, bons antecedentes e ausência de dedicação criminosa ou vínculo com organização criminosa. Qual instituto deve ser analisado?",
+    "options": [
+      "A causa de diminuição do § 4º.",
+      "O perdão judicial obrigatório.",
+      "A desclassificação automática para art. 28.",
+      "A extinção automática da punibilidade.",
+      "O aumento obrigatório do art. 40-A."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Estão presentes os requisitos legais da redução.",
+      "Não há perdão obrigatório.",
+      "O privilégio não muda automaticamente o tipo.",
+      "Não é causa extintiva.",
+      "Não se descreve o contexto especial."
+    ],
+    "source": "Lei 11.343 — Art. 33, § 4º"
+  },
+  {
+    "mode": "caso",
+    "q": "Em prova, o enunciado descreve agente que, comprovadamente, financia a prática de delito do art. 33 sem realizar os núcleos do tráfico principal. Pergunta pelo tipo autônomo especificamente dedicado ao financiamento. Qual artigo?",
+    "options": [
+      "Art. 28.",
+      "Art. 38.",
+      "Art. 39.",
+      "Art. 36.",
+      "Art. 35, necessariamente."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Trata de consumo pessoal.",
+      "Trata de prescrição culposa.",
+      "Trata de embarcação e aeronave.",
+      "É o tipo de financiamento ou custeio.",
+      "Associação exige elementos próprios."
+    ],
+    "source": "Lei 11.343 — Art. 36"
+  },
+  {
+    "mode": "caso",
+    "q": "Uma condenação é analisada por fato anterior à vigência da Lei 15.358/2026. Pretende-se aplicar retroativamente a duplicação do art. 40-A, mais gravosa. Qual regra?",
+    "options": [
+      "A nova lei retroage por envolver segurança pública.",
+      "A data da sentença autoriza qualquer agravamento retroativo.",
+      "A lei posterior gravosa deve prevalecer.",
+      "A Constituição veda apenas retroatividade processual.",
+      "A nova regra penal mais gravosa não retroage."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A matéria não afasta a garantia constitucional.",
+      "O momento do fato é determinante.",
+      "Contraria a irretroatividade prejudicial.",
+      "A garantia protege contra lei penal mais gravosa.",
+      "É a regra do art. 5º, XL, da CF."
+    ],
+    "source": "CF, art. 5º, XL; Lei 11.343, art. 40-A"
+  }
+]){const q=qa('penal',"Lei de Drogas — consumo pessoal, tráfico e delitos relacionados",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:25";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
