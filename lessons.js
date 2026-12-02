@@ -17015,3 +17015,535 @@ for(const item of [
     "source": "CF, art. 5º, XL; Lei 11.343, art. 40-A"
   }
 ]){const q=qa('penal',"Lei de Drogas — consumo pessoal, tráfico e delitos relacionados",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:25";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V51 — ECA — ato infracional, medidas socioeducativas e crimes */
+LESSONS["penal:26"]={
+  "id": "penal:26",
+  "title": "ECA — ato infracional, medidas socioeducativas e crimes",
+  "subtitle": "Lei nº 8.069/1990 · dispositivos selecionados",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Identificar os requisitos legais, distinguir as hipóteses e resolver questões de concurso com aplicação individualizada.",
+  "chapters": [
+    {
+      "title": "1. Ato infracional e idade",
+      "paras": [
+        "O ECA adota proteção integral e distingue criança (até doze anos incompletos) de adolescente (entre doze e dezoito anos). A responsabilidade socioeducativa considera a idade na data do fato. Não se aplica pena criminal de adulto a quem era menor de dezoito anos naquele momento.",
+        "A conduta pode corresponder tanto a crime como a contravenção. Para criança, a resposta é protetiva, nos termos do art. 101; para adolescente, podem incidir medidas socioeducativas e as protetivas indicadas no art. 112. Não confunda inimputabilidade penal com ausência de resposta estatal."
+      ]
+    },
+    {
+      "title": "2. Apreensão e garantias individuais",
+      "paras": [
+        "A apreensão exige flagrante ou ordem judicial escrita e fundamentada. O adolescente deve conhecer seus direitos e a identidade dos responsáveis; o art. 107 exige comunicação imediata ao juízo e à família ou pessoa indicada, com exame da liberação imediata. O art. 109 excepciona a identificação compulsória apenas para confronto quando houver dúvida fundada.",
+        "A internação provisória tem limite de 45 dias e depende de decisão motivada, indícios suficientes de autoria e materialidade e necessidade imperiosa. Não se confunde com medida definitiva. Defesa técnica, devido processo e respeito à dignidade continuam indispensáveis."
+      ]
+    },
+    {
+      "title": "3. Medidas em meio aberto",
+      "paras": [
+        "O art. 112 prevê advertência, reparação do dano, serviços comunitários, liberdade assistida, semiliberdade, internação e medidas protetivas selecionadas. A escolha considera capacidade de cumprimento e gravidade e circunstâncias do fato. A advertência admite indícios suficientes de autoria com prova de materialidade; as medidas II a VI exigem prova suficiente de autoria e materialidade, ressalvada remissão.",
+        "A prestação comunitária tem duração máxima de seis meses e jornada máxima de oito horas semanais, sem comprometer escola ou trabalho. A liberdade assistida tem prazo mínimo de seis meses e visa orientação e acompanhamento, podendo ser revista com as oitivas legais. A obrigação de reparar dano pode ser substituída diante de manifesta impossibilidade."
+      ]
+    },
+    {
+      "title": "4. Semiliberdade, internação e direitos",
+      "paras": [
+        "A semiliberdade pode iniciar a execução ou servir de transição; atividades externas independem de autorização judicial e escolarização e profissionalização são obrigatórias. Não tem prazo determinado, aplicando-se as disposições pertinentes da internação.",
+        "A internação exige excepcionalidade, brevidade e respeito à condição de desenvolvimento. As hipóteses legais são ato com violência ou grave ameaça à pessoa, reiteração de infrações graves e descumprimento reiterado e injustificável de medida. Nesta última hipótese, o limite é três meses, com devido processo. A internação ordinária tem teto de três anos e reavaliação pelo menos semestral; liberação compulsória aos 21 anos.",
+        "Não se aplica internação quando outra medida for adequada. A entidade deve ser exclusiva para adolescentes; atividades pedagógicas e direitos de comunicação, defesa e visitas são assegurados. A incomunicabilidade é proibida (art. 124)."
+      ]
+    },
+    {
+      "title": "5. Crimes e infrações administrativas do Título VII",
+      "paras": [
+        "Os crimes do ECA são de ação pública incondicionada. O art. 226, § 1º, afasta a Lei 9.099 para crimes contra crianças e adolescentes. Os arts. 230 a 236 protegem a liberdade, a dignidade e o funcionamento das instituições de proteção. A Lei 15.163/2025 acrescentou ao art. 230 a vedação expressa da Lei 9.099.",
+        "Os arts. 240 e seguintes foram atualizados pela Lei 15.487/2026, reforçando a proteção contra conteúdo de violência sexual e a assistência à vítima. O art. 243 pune inclusive fornecimento gratuito de bebida alcoólica e, desde 2025, há aumento de um terço até metade se houver consumo ou utilização. O art. 244-B trata de corrupção de menores; segundo a Súmula 500 do STJ, não se exige prova de corrupção efetiva.",
+        "Infrações administrativas têm regime distinto de crimes: arts. 245 a 258-B incluem omissão de comunicação de maus-tratos pelos profissionais indicados, divulgação indevida da identidade de adolescente e outras violações. O art. 227-A disciplina efeito funcional em reincidência. Este capítulo seleciona os núcleos mais relevantes; o Título VII completo permanece disponível na fonte oficial."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a medida cabível à criança autora de ato infracional?",
+    "Qual o prazo da comunicação da apreensão?",
+    "Qual a jornada máxima de serviços comunitários?",
+    "Qual idade de liberação compulsória?",
+    "Qual a ação penal dos crimes do ECA?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:26"]=[["Qual idade determina o regime aplicável?","A idade na data do fato."],["Qual o limite da internação provisória?","45 dias."],["Compare os prazos de serviços comunitários e liberdade assistida.","Serviços: máximo de seis meses; liberdade assistida: mínimo de seis meses."],["Qual limite da internação-sanção?","Três meses, conforme art. 122, § 1º."],["O art. 243 exige venda remunerada?","Não, inclui fornecimento gratuito."]];
+FINAL_RECALL_ANSWERS["penal:26"]=["Medidas do art. 101.","Imediatamente.","Oito horas semanais.","21 anos.","Pública incondicionada."];
+LAW_NOTES["penal:26"]=[{"id":"penal-26-note-0","chapter":0,"article":"Lei nº 8.069/1990, arts. 103, 104, 105","title":"Ato infracional e idade","comment":"A idade na data do fato.","trap":"A maioridade posterior não muda a natureza do ato anterior.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"},{"id":"penal-26-note-1","chapter":1,"article":"Lei nº 8.069/1990, arts. 106, 108","title":"Apreensão e garantias individuais","comment":"45 dias.","trap":"A comunicação não pode aguardar o fim do plantão.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"},{"id":"penal-26-note-2","chapter":2,"article":"Lei nº 8.069/1990, arts. 112, 117, 118","title":"Medidas em meio aberto","comment":"Serviços: máximo de seis meses; liberdade assistida: mínimo de seis meses.","trap":"Não inverter máximo e mínimo.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"},{"id":"penal-26-note-3","chapter":3,"article":"Lei nº 8.069/1990, arts. 121, 122, 125","title":"Semiliberdade, internação e direitos","comment":"Três meses, conforme art. 122, § 1º.","trap":"Não confundir 45 dias, três meses e três anos.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"},{"id":"penal-26-note-4","chapter":4,"article":"Lei nº 8.069/1990, arts. 227, 230, 243, 244-B","title":"Crimes e infrações administrativas do Título VII","comment":"Não, inclui fornecimento gratuito.","trap":"Infração administrativa não equivale a crime.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. Ato infracional abrange contravenção. II. A idade relevante é a da data do fato. III. Criança recebe necessariamente internação socioeducativa. Está correto:",
+    "correct": 1,
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "explanations": [
+      "II também é correta.",
+      "Arts. 103–105 confirmam I e II; III é falsa.",
+      "III é falsa.",
+      "III confunde proteção e socioeducação.",
+      "A criança está sujeita ao art. 101."
+    ],
+    "source": "Lei nº 8.069/1990, arts. 103–105"
+  },
+  {
+    "mode": "lei",
+    "q": "A internação anterior à sentença, presentes os requisitos, tem prazo máximo de:",
+    "correct": 2,
+    "options": [
+      "30 dias.",
+      "Três meses.",
+      "45 dias.",
+      "Seis meses.",
+      "Três anos."
+    ],
+    "explanations": [
+      "Não corresponde ao art. 108.",
+      "É o limite da internação-sanção.",
+      "Limite expresso do art. 108.",
+      "Intervalo de reavaliação da medida definitiva.",
+      "Teto da internação definitiva."
+    ],
+    "source": "Lei nº 8.069/1990, art. 108"
+  },
+  {
+    "mode": "lei",
+    "q": "Prestação de serviços à comunidade e liberdade assistida possuem, respectivamente:",
+    "correct": 0,
+    "options": [
+      "Máximo de seis meses e mínimo de seis meses.",
+      "Mínimo de seis meses em ambas.",
+      "Máximo de seis meses em ambas.",
+      "Prazo fixo de três meses em ambas.",
+      "Prazo fixo de 45 dias em ambas."
+    ],
+    "explanations": [
+      "Arts. 117 e 118.",
+      "Serviços têm máximo.",
+      "Liberdade assistida tem mínimo.",
+      "Não é a regra.",
+      "Confunde internação provisória."
+    ],
+    "source": "Lei nº 8.069/1990, arts. 117–118"
+  },
+  {
+    "mode": "lei",
+    "q": "Na internação definitiva, o intervalo máximo de reavaliação e a idade de liberação compulsória são:",
+    "correct": 3,
+    "options": [
+      "Três meses e 18 anos.",
+      "Um ano e 21 anos.",
+      "Seis meses e 18 anos.",
+      "Seis meses e 21 anos.",
+      "Dois anos e 25 anos."
+    ],
+    "explanations": [
+      "Ambos incorretos.",
+      "Intervalo superior ao legal.",
+      "Idade incorreta.",
+      "Art. 121, §§ 2º e 5º.",
+      "Sem base legal."
+    ],
+    "source": "Lei nº 8.069/1990, art. 121"
+  },
+  {
+    "mode": "lei",
+    "q": "A majorante do art. 243, parágrafo único, incide quando:",
+    "correct": 4,
+    "options": [
+      "Há apenas oferta, sem utilização.",
+      "O agente é primário.",
+      "O produto é vendido a adulto.",
+      "A venda é obrigatoriamente onerosa.",
+      "A criança ou adolescente utiliza ou consome o produto."
+    ],
+    "explanations": [
+      "Não satisfaz o resultado da majorante.",
+      "Não é requisito.",
+      "Não é a hipótese.",
+      "Gratuidade não exclui o tipo.",
+      "Aumento de um terço até metade."
+    ],
+    "source": "Lei nº 8.069/1990, art. 243"
+  },
+  {
+    "mode": "caso",
+    "q": "Jovem praticou ato aos 17 anos e completou 18 antes do julgamento. Qual regime deve orientar a apuração?",
+    "correct": 1,
+    "options": [
+      "Penal adulto em razão do julgamento.",
+      "ECA, considerada a idade na data do fato.",
+      "Extinção automática.",
+      "Apenas sanção administrativa.",
+      "Escolha livre do órgão julgador."
+    ],
+    "explanations": [
+      "A data do fato prevalece.",
+      "Art. 104, parágrafo único.",
+      "Maioridade posterior não extingue automaticamente.",
+      "O ECA prevê resposta própria.",
+      "A regra é legal."
+    ],
+    "source": "Lei nº 8.069/1990, art. 104"
+  },
+  {
+    "mode": "caso",
+    "q": "Em fiscalização, adolescente civilmente identificado apresenta documento sem sinais de dúvida fundada. Pretende-se impor identificação compulsória por rotina. Assinale:",
+    "correct": 2,
+    "options": [
+      "Obrigatória em toda abordagem.",
+      "Obrigatória pelo simples fato de ser adolescente.",
+      "Vedada nessa hipótese, ressalvado confronto diante de dúvida fundada.",
+      "Permitida sem qualquer motivo.",
+      "O documento não tem valor antes de 18 anos."
+    ],
+    "explanations": [
+      "Não é a regra.",
+      "A condição etária não basta.",
+      "Art. 109.",
+      "Exige exceção legal.",
+      "Não há tal regra."
+    ],
+    "source": "Lei nº 8.069/1990, art. 109"
+  },
+  {
+    "mode": "caso",
+    "q": "Após descumprimento reiterado e injustificável de medida, o juiz avalia internação-sanção. Existe outra medida adequada. Qual solução?",
+    "correct": 0,
+    "options": [
+      "Não aplicar internação se houver outra medida adequada.",
+      "Internação obrigatória de três anos.",
+      "Internação sem processo.",
+      "Internação de seis meses obrigatória.",
+      "Internação por decisão administrativa."
+    ],
+    "explanations": [
+      "Art. 122, § 2º.",
+      "Confunde hipóteses e ignora subsidiariedade.",
+      "Exige devido processo.",
+      "Limite específico é três meses.",
+      "Exige decisão judicial."
+    ],
+    "source": "Lei nº 8.069/1990, art. 122"
+  },
+  {
+    "mode": "caso",
+    "q": "Responsável por evento entrega gratuitamente bebida alcoólica a adolescente, que efetivamente a consome. Presentes os elementos e ausente crime mais grave, assinale:",
+    "correct": 3,
+    "options": [
+      "Atípico por gratuidade.",
+      "Somente infração administrativa.",
+      "Caput sem possibilidade de aumento.",
+      "Art. 243 com aumento de um terço até metade.",
+      "Corrupção de menores automaticamente."
+    ],
+    "explanations": [
+      "O art. 243 inclui gratuidade.",
+      "Há previsão penal.",
+      "O consumo aciona a majorante.",
+      "O consumo é a hipótese legal.",
+      "O art. 243 é o tipo específico narrado."
+    ],
+    "source": "Lei nº 8.069/1990, art. 243"
+  },
+  {
+    "mode": "caso",
+    "q": "Adulto pratica infração penal em conjunto com menor de 18 anos; a defesa alega que o adolescente já havia praticado atos anteriores. Segundo Súmula 500 do STJ:",
+    "correct": 4,
+    "options": [
+      "A corrupção exige mudança moral comprovada.",
+      "A prática anterior exclui o tipo.",
+      "O art. 244-B só vale para menores de 12.",
+      "A lei exige condenação prévia do menor.",
+      "A corrupção efetiva não precisa ser demonstrada, presentes os elementos típicos."
+    ],
+    "explanations": [
+      "O delito é formal.",
+      "Não exclui por si.",
+      "Abrange menores de 18.",
+      "Não é requisito.",
+      "Entendimento da Súmula 500."
+    ],
+    "source": "Lei nº 8.069/1990, art. 244-B; STJ, Súmula 500"
+  }
+]){const q=qa('penal',"ECA — ato infracional, medidas socioeducativas e crimes",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:26";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V51 — Estatuto da Pessoa Idosa — crimes dos arts. 93 a 108 */
+LESSONS["penal:27"]={
+  "id": "penal:27",
+  "title": "Estatuto da Pessoa Idosa — crimes dos arts. 93 a 108",
+  "subtitle": "Lei nº 10.741/2003 · dispositivos selecionados",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Identificar os requisitos legais, distinguir as hipóteses e resolver questões de concurso com aplicação individualizada.",
+  "chapters": [
+    {
+      "title": "1. Proteção legal, ação penal e mudança de 2025",
+      "paras": [
+        "O estatuto protege pessoas a partir de 60 anos completos. O art. 93 prevê aplicação subsidiária da Lei da Ação Civil Pública quando pertinente. Nos crimes do estatuto, aplicam-se CP e CPP no que couber. A Lei 15.163/2025 modificou o art. 94, afastando a Lei 9.099 dos delitos do estatuto e dos crimes praticados com violência contra pessoa idosa, independentemente da pena.",
+        "O art. 95 torna a ação penal pública incondicionada e exclui as escusas dos arts. 181 e 182 do CP. Relação familiar não autoriza apropriação de benefício nem torna necessária representação nos crimes do estatuto. Não se deve confundir o alcance etário geral com dispositivos do CP que usam idade superior a 60."
+      ]
+    },
+    {
+      "title": "2. Discriminação, atendimento e acesso",
+      "paras": [
+        "O art. 96 abrange obstáculos à cidadania por idade e, no § 1º, humilhação ou menosprezo. A majorante de um terço exige que a vítima esteja sob cuidado ou responsabilidade do autor. A negativa de crédito por superendividamento não é crime nos termos do § 3º; não se trata de autorização geral para discriminação bancária.",
+        "O art. 100 enumera obstáculos a cargo ou emprego, atendimento de saúde, cumprimento de ordem judicial em ação civil prevista no estatuto e entrega de dados técnicos ao MP. O art. 101 cuida de ordem em ação na qual a pessoa idosa seja parte ou interveniente. A distinção é importante: art. 100 prevê reclusão; art. 101, detenção."
+      ]
+    },
+    {
+      "title": "3. Omissão, abandono e exposição a perigo",
+      "paras": [
+        "O art. 97 exige possibilidade de prestar auxílio sem risco pessoal nas situações legais ou pedido de socorro, além de contemplar recusa, atraso ou dificuldade injustificada de assistência à saúde. A lesão grave resultante aumenta a pena de metade; a morte triplica.",
+        "O art. 98 protege contra abandono em instituições e desprovimento de necessidades básicas quando há dever legal ou judicial. O art. 99 pune exposição a perigo por condições degradantes, privação de cuidados ou trabalho excessivo. A Lei 15.163/2025 elevou as faixas do art. 99: dois a cinco anos na figura básica, três a sete por lesão grave, oito a quatorze por morte, todas de reclusão. Não se confunde com o art. 98, que conserva detenção."
+      ]
+    },
+    {
+      "title": "4. Proteção patrimonial e acolhimento",
+      "paras": [
+        "O art. 102 pune apropriação ou desvio de recursos da pessoa idosa com aplicação diferente da finalidade. A mera administração autorizada e regular não é desvio. O art. 103 proíbe condicionar acolhimento ou permanência à procuração em favor da entidade.",
+        "O art. 104 exige retenção de cartão ou documento para assegurar pagamento ou ressarcimento de dívida. A finalidade especial diferencia retenção coercitiva de guarda consentida e legítima. Não é preciso que a dívida seja inexistente: a cobrança de crédito não autoriza a retenção típica."
+      ]
+    },
+    {
+      "title": "5. Dignidade, procuração e atos notariais",
+      "paras": [
+        "O art. 105 trata da veiculação de material depreciativo ou injurioso por meios de comunicação. O art. 106 exige induzimento de pessoa sem discernimento para procuração patrimonial. O art. 107 pune coação para doação, contrato, testamento ou procuração, sem exigir incapacidade da vítima.",
+        "O art. 108 se dirige à lavratura de ato notarial envolvendo pessoa sem discernimento, sem representação devida. Idade avançada, por si só, não prova ausência de discernimento; a autonomia deve ser respeitada. Em ocorrências, a autoridade deve avaliar risco e registrar os elementos concretos, sem infantilizar a vítima."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual idade mínima do estatuto?",
+    "Que espécie de pena prevê o art. 101?",
+    "Qual pena do art. 99 com morte?",
+    "Qual pena do art. 102?",
+    "Qual pena do art. 107?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — texto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:27"]=[["Aplica-se a Lei 9.099 aos crimes do estatuto?","Não, segundo a redação de 2025."],["Qual aumento do art. 96, § 2º?","Um terço."],["Qual a pena básica vigente do art. 99?","Reclusão de dois a cinco anos."],["Qual finalidade especial do art. 104?","Assegurar recebimento ou ressarcimento de dívida."],["Qual diferença central entre arts. 106 e 107?","O 106 exige falta de discernimento e induzimento; o 107 exige coação."]];
+FINAL_RECALL_ANSWERS["penal:27"]=["60 anos completos.","Detenção de seis meses a um ano e multa.","Reclusão de oito a quatorze anos.","Reclusão de um a quatro anos e multa.","Reclusão de dois a cinco anos."];
+LAW_NOTES["penal:27"]=[{"id":"penal-27-note-0","chapter":0,"article":"Lei nº 10.741/2003, arts. 93, 94, 95","title":"Proteção legal, ação penal e mudança de 2025","comment":"Não, segundo a redação de 2025.","trap":"A regra antiga dos quatro anos foi alterada.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm"},{"id":"penal-27-note-1","chapter":1,"article":"Lei nº 10.741/2003, arts. 96, 100, 101","title":"Discriminação, atendimento e acesso","comment":"Um terço.","trap":"Negativa de crédito por superendividamento tem ressalva legal.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm"},{"id":"penal-27-note-2","chapter":2,"article":"Lei nº 10.741/2003, arts. 97, 98, 99","title":"Omissão, abandono e exposição a perigo","comment":"Reclusão de dois a cinco anos.","trap":"Não usar a pena antiga de detenção.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm"},{"id":"penal-27-note-3","chapter":3,"article":"Lei nº 10.741/2003, arts. 102, 103, 104","title":"Proteção patrimonial e acolhimento","comment":"Assegurar recebimento ou ressarcimento de dívida.","trap":"Dívida verdadeira não autoriza automaticamente retenção.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm"},{"id":"penal-27-note-4","chapter":4,"article":"Lei nº 10.741/2003, arts. 105, 106, 107, 108","title":"Dignidade, procuração e atos notariais","comment":"O 106 exige falta de discernimento e induzimento; o 107 exige coação.","trap":"Idade isolada não prova incapacidade.","source":"Planalto — texto consolidado","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. O art. 95 prevê ação pública incondicionada. II. Afasta os arts. 181 e 182 do CP. III. A Lei 9.099 continua aplicável a todo crime com pena até quatro anos. Está correto:",
+    "correct": 1,
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "explanations": [
+      "II também é verdadeira.",
+      "III contraria o art. 94 vigente.",
+      "III é incorreta.",
+      "III é incorreta.",
+      "A regra processual mudou em 2025."
+    ],
+    "source": "Lei nº 10.741/2003, arts. 94–95"
+  },
+  {
+    "mode": "lei",
+    "q": "A majorante de um terço do art. 96 incide quando:",
+    "correct": 2,
+    "options": [
+      "A vítima tem mais de 80 anos, necessariamente.",
+      "O agente é funcionário público, sempre.",
+      "A vítima está sob os cuidados ou responsabilidade do agente.",
+      "O crédito é negado por superendividamento.",
+      "O agente é primário."
+    ],
+    "explanations": [
+      "Não é a hipótese do § 2º.",
+      "Não é o requisito.",
+      "Hipótese expressa.",
+      "O § 3º ressalva essa hipótese.",
+      "Não integra a majorante."
+    ],
+    "source": "Lei nº 10.741/2003, art. 96"
+  },
+  {
+    "mode": "lei",
+    "q": "No art. 97, se da omissão resulta lesão grave ou morte, a pena será, respectivamente:",
+    "correct": 0,
+    "options": [
+      "Aumentada de metade e triplicada.",
+      "Aumentada de um terço e duplicada.",
+      "Duplicada em ambos.",
+      "Triplicada em ambos.",
+      "Reduzida de metade e duplicada."
+    ],
+    "explanations": [
+      "Parágrafo único.",
+      "Frações incorretas.",
+      "As hipóteses diferem.",
+      "Lesão grave tem aumento de metade.",
+      "A norma prevê aumento."
+    ],
+    "source": "Lei nº 10.741/2003, art. 97"
+  },
+  {
+    "mode": "lei",
+    "q": "A faixa vigente do art. 99, § 2º, após a Lei 15.163/2025, é:",
+    "correct": 3,
+    "options": [
+      "Detenção de seis meses a um ano.",
+      "Reclusão de dois a cinco anos.",
+      "Reclusão de três a sete anos.",
+      "Reclusão de oito a quatorze anos.",
+      "Reclusão de quatro a doze anos."
+    ],
+    "explanations": [
+      "Redação e figura diversas.",
+      "Caput.",
+      "Lesão grave.",
+      "Resultado morte.",
+      "Faixa de outro delito."
+    ],
+    "source": "Lei nº 10.741/2003, art. 99"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 106 pressupõe:",
+    "correct": 4,
+    "options": [
+      "Qualquer contrato com pessoa de 60 anos.",
+      "Coação obrigatória, independentemente da procuração.",
+      "Apropriação de benefício consumada.",
+      "Lavratura de ato notarial exclusivamente.",
+      "Induzimento de pessoa idosa sem discernimento a outorgar procuração patrimonial."
+    ],
+    "explanations": [
+      "Idade não basta.",
+      "Corresponde a hipótese diversa.",
+      "Não é requisito desse tipo.",
+      "É matéria do art. 108.",
+      "Descrição específica."
+    ],
+    "source": "Lei nº 10.741/2003, art. 106"
+  },
+  {
+    "mode": "caso",
+    "q": "Um banco nega crédito exclusivamente por superendividamento comprovado, sem ato humilhante ou discriminação adicional. Em relação ao art. 96:",
+    "correct": 1,
+    "options": [
+      "Crime consumado em qualquer negativa.",
+      "A negativa está ressalvada pelo § 3º.",
+      "Crime do art. 104.",
+      "Majorante por cuidado automaticamente.",
+      "Crime do art. 102."
+    ],
+    "explanations": [
+      "Há ressalva legal.",
+      "A motivação descrita é expressamente excluída.",
+      "Não há retenção.",
+      "O vínculo não foi descrito.",
+      "Não há apropriação."
+    ],
+    "source": "Lei nº 10.741/2003, art. 96"
+  },
+  {
+    "mode": "caso",
+    "q": "Cuidador expõe pessoa idosa a condições degradantes, com perigo comprovado e resultado lesão grave imputável. Fato posterior à Lei 15.163/2025. Qual pena abstrata do tipo especial?",
+    "correct": 2,
+    "options": [
+      "Detenção de seis meses a três anos e multa.",
+      "Reclusão de dois a cinco anos.",
+      "Reclusão de três a sete anos.",
+      "Reclusão de oito a quatorze anos.",
+      "Somente multa."
+    ],
+    "explanations": [
+      "Art. 98, não art. 99 qualificado.",
+      "Caput sem resultado grave.",
+      "Art. 99, § 1º.",
+      "Resultado morte.",
+      "Não é a pena."
+    ],
+    "source": "Lei nº 10.741/2003, art. 99"
+  },
+  {
+    "mode": "caso",
+    "q": "Entidade de longa permanência nega acolhimento porque a pessoa idosa não quer outorgar-lhe procuração. Qual enquadramento específico?",
+    "correct": 0,
+    "options": [
+      "Art. 103.",
+      "Art. 104.",
+      "Art. 108.",
+      "Art. 97 necessariamente.",
+      "Fato atípico por ausência de lesão."
+    ],
+    "explanations": [
+      "A negativa tem a finalidade descrita.",
+      "Não houve retenção de cartão.",
+      "Não se descreve ato notarial.",
+      "O art. 103 especifica a conduta.",
+      "O tipo não exige lesão."
+    ],
+    "source": "Lei nº 10.741/2003, art. 103"
+  },
+  {
+    "mode": "caso",
+    "q": "Credor retém cartão de benefício de pessoa idosa para assegurar recebimento de dívida, sem autorização legítima. Qual tipo especial deve ser examinado?",
+    "correct": 3,
+    "options": [
+      "Art. 105.",
+      "Art. 106.",
+      "Art. 101.",
+      "Art. 104.",
+      "Fato lícito pela existência da dívida."
+    ],
+    "explanations": [
+      "Não há divulgação.",
+      "Não há induzimento a procuração.",
+      "Não há ordem judicial.",
+      "A retenção tem a finalidade legal.",
+      "A dívida não legitima a retenção típica."
+    ],
+    "source": "Lei nº 10.741/2003, art. 104"
+  },
+  {
+    "mode": "caso",
+    "q": "Pessoa idosa com discernimento preservado é coagida a testar em favor de terceiro. Qual conclusão?",
+    "correct": 4,
+    "options": [
+      "O art. 107 exige ausência de discernimento.",
+      "Só o art. 106 pode incidir.",
+      "A capacidade civil exclui todo crime.",
+      "Não há crime sem procuração.",
+      "O art. 107 contempla coação para testar."
+    ],
+    "explanations": [
+      "Não exige.",
+      "Não há o induzimento específico.",
+      "A coação permanece relevante.",
+      "O testamento é expresso.",
+      "Presentes as demais elementares."
+    ],
+    "source": "Lei nº 10.741/2003, art. 107"
+  }
+]){const q=qa('penal',"Estatuto da Pessoa Idosa — crimes dos arts. 93 a 108",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:27";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
