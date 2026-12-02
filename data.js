@@ -142,7 +142,8 @@ const OFFICIAL_ADDONS={
     'ECA: ato infracional arts. 103–109, medidas 112–125 e Título VII',
     'Estatuto da Pessoa Idosa, arts. 93 a 108: crimes',
     'Estatuto da Pessoa com Deficiência: crimes e infrações',
-    'Lei nº 13.869/2019: dolo específico, condutas e efeitos da condenação'
+    'Lei nº 13.869/2019: dolo específico, condutas e efeitos da condenação',
+    'Patrimônio: complemento de dano, estelionato e receptação'
   ],
   dh:[
     'Direitos humanos: universalidade, indivisibilidade, igualdade e não discriminação',

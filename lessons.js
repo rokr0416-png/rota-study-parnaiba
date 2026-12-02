@@ -13708,3 +13708,277 @@ for(const item of [
     "source": "CP, art. 157, § 3º, II."
   }
 ]){const q=qa('penal',"Crimes contra o patrimônio: furto, roubo e extorsão",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:15";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V45 — complemento patrimônio. */
+LESSONS["penal:30"]={
+  "id": "penal:30",
+  "title": "Crimes contra o patrimônio: dano, estelionato e receptação",
+  "subtitle": "CP, arts. 163, 167, 171, 171-A e 180 a 183-A",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Complementar os crimes patrimoniais previstos no edital e distinguir os efeitos das alterações de 2026.",
+  "chapters": [
+    {
+      "title": "1. Dano: conduta, objeto e qualificadoras",
+      "paras": [
+        "O dano protege a integridade do patrimônio alheio. Destruir elimina a coisa; inutilizar impede sua finalidade; deteriorar reduz sua qualidade ou valor. O tipo exige dolo e coisa alheia, e não prevê modalidade culposa. O simples prejuízo econômico decorrente de acidente não configura, por si só, o art. 163.",
+        "Na forma simples, a pena é detenção de um a seis meses ou multa. O parágrafo único qualifica o dano em quatro hipóteses: violência ou grave ameaça à pessoa; emprego de substância inflamável ou explosiva, ressalvado crime mais grave; patrimônio público ou das entidades listadas; motivo egoístico ou prejuízo considerável. A pena qualificada é detenção de seis meses a três anos e multa, além da pena correspondente à violência.",
+        "A ação penal exige atenção: o art. 167 prevê queixa no dano simples e na figura do inciso IV, além do art. 164. As demais qualificadoras do art. 163 seguem, em regra, ação pública incondicionada. Uma depredação dolosa de bem municipal não se transforma em dano simples apenas porque não houve violência contra pessoa."
+      ]
+    },
+    {
+      "title": "2. Estelionato: fraude, erro, disposição patrimonial e prejuízo",
+      "paras": [
+        "O art. 171 exige vantagem ilícita para o agente ou terceiro, prejuízo alheio e emprego de fraude para induzir ou manter alguém em erro. Na figura básica, a consumação pressupõe a obtenção da vantagem com correspondente prejuízo. A existência de dívida ou inadimplemento contratual não basta para caracterizar estelionato; a fraude e o dolo devem ser demonstrados.",
+        "A diferença em relação ao furto mediante fraude está na dinâmica patrimonial: no estelionato, o erro provoca uma disposição patrimonial da vítima; no furto, a fraude facilita a subtração sem essa disposição voluntária. A pena básica vigente é reclusão de um a cinco anos e multa. O § 1º exige primariedade e pequeno valor do prejuízo para a incidência do privilégio por remissão ao art. 155, § 2º.",
+        "O § 2º descreve figuras equiparadas, entre elas a negociação de bem alheio como próprio e a fraude na entrega de coisa. A Lei 15.397/2026 introduziu o inciso VII, referente à cessão de conta bancária para circulação de recursos vinculados à atividade criminosa. A responsabilidade não é automática pelo simples fato de alguém ser titular da conta: é necessária a prova da conduta e do elemento subjetivo exigido."
+      ]
+    },
+    {
+      "title": "3. Fraude eletrônica e ação penal após 2026",
+      "paras": [
+        "A fraude eletrônica do § 2º-A tem faixa de quatro a oito anos de reclusão e multa. A figura envolve informações fornecidas pela vítima ou por terceiro induzido a erro e meios definidos pela lei, inclusive digitais. A análise do tipo não se reduz à constatação de que houve uso de telefone ou computador.",
+        "O § 2º-B prevê aumento de um terço a dois terços quando empregado servidor mantido fora do território nacional, considerada a relevância do resultado gravoso. O § 3º prevê aumento de um terço para os entes e institutos indicados; o § 4º determina aumento de um terço ao dobro contra idoso ou vulnerável. O art. 171-A disciplina especificamente fraude envolvendo carteiras ou operações com ativos virtuais, mobiliários ou financeiros.",
+        "O antigo § 5º foi revogado pela Lei 15.397/2026, eliminando a regra geral especial de representação do estelionato. Para fatos novos, a regra é ação pública incondicionada, ressalvadas normas específicas como o art. 182. Não aplique automaticamente essa mudança a fatos anteriores: regras de ação penal com repercussão material exigem exame do direito intertemporal."
+      ]
+    },
+    {
+      "title": "4. Receptação dolosa, qualificada e culposa",
+      "paras": [
+        "Na receptação, a origem criminosa da coisa deve ser demonstrada. A modalidade dolosa do caput abrange a aquisição e outras condutas descritas quando o agente sabe da procedência criminosa, bem como a influência sobre terceiro de boa-fé. A pena vigente após a Lei 15.397/2026 é de dois a seis anos de reclusão e multa. A identificação ou condenação do autor do crime antecedente não constitui requisito, conforme o § 4º.",
+        "A figura qualificada do § 1º pressupõe atividade comercial ou industrial e a prática de um dos verbos típicos com o elemento subjetivo correspondente. A lei equipara comércio clandestino ou irregular, mesmo residencial, à atividade comercial. A faixa é de três a oito anos e multa. A expressão deve saber não autoriza responsabilidade objetiva.",
+        "O § 3º tipifica a receptação culposa na aquisição ou recebimento quando a natureza da coisa, o preço desproporcional ou a condição do ofertante impõem a presunção de origem criminosa. Esses indícios devem ser apreciados em conjunto, sem inverter automaticamente o ônus da prova. O antigo § 5º, que continha perdão judicial e remissão ao privilégio, foi revogado em março de 2026."
+      ]
+    },
+    {
+      "title": "5. Modalidades especiais e disposições gerais",
+      "paras": [
+        "O § 6º do art. 180 dobra a pena do caput para os bens públicos e das entidades nele enumeradas. O § 7º dobra a pena do caput ou do § 1º conforme a hipótese de receptação de cabos, equipamentos e cargas legalmente especificados. O § 8º prevê aumento de dois terços no contexto especial de criminalidade organizada. O art. 180-A, atualizado em 2026, contempla também animal doméstico, com finalidade de produção ou comercialização e pena de três a oito anos e multa.",
+        "As escusas patrimoniais não eliminam a tipicidade do delito. O art. 181 estabelece isenção de pena em relações familiares específicas; o art. 182 exige representação em outras relações expressamente previstas. O art. 183 afasta ambas as regras nos casos de violência ou grave ameaça, participação de estranho (quanto a este) ou vítima com idade igual ou superior a sessenta anos.",
+        "O art. 183-A aumenta a pena de um terço até o dobro quando o crime patrimonial é praticado contra instituições financeiras e prestadores de segurança privada abrangidos pela norma. A incidência de qualificadoras, majorantes e regras de ação penal deve ser justificada pelos elementos de cada caso, distinguindo o texto vigente de sua aplicação temporal."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais são os três verbos do dano?",
+    "Qual a faixa da fraude eletrônica?",
+    "Qual a pena atual da receptação simples?",
+    "O comércio clandestino residencial pode configurar atividade comercial para receptação qualificada?",
+    "Qual a finalidade exigida no art. 180-A?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "Lei 15.397/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:30"]=[["Qual a ação penal no dano simples?","Privada, mediante queixa, conforme art. 167."],["O mero inadimplemento configura estelionato?","Não. Exigem-se fraude, dolo e os elementos do tipo."],["Qual a mudança do § 5º do art. 171 em 2026?","Foi revogado, afastando a regra especial geral de representação para fatos novos, sem prejuízo de regras específicas."],["É indispensável identificar o autor do delito antecedente?","Não, conforme art. 180, § 4º; a origem criminosa deve ser provada."],["Qual a idade que afasta as escusas dos arts. 181 e 182?","Idade igual ou superior a sessenta anos."]];
+FINAL_RECALL_ANSWERS["penal:30"]=["Destruir, inutilizar ou deteriorar coisa alheia.","Quatro a oito anos de reclusão e multa.","Dois a seis anos de reclusão e multa.","Sim, art. 180, § 2º.","Produção ou comercialização."];
+LAW_NOTES["penal:30"]=[{"id":"penal-30-note-0","chapter":0,"article":"CP, arts. 163, 167","title":"Dano: conduta, objeto e qualificadoras","comment":"Privada, mediante queixa, conforme art. 167.","trap":"Queixa no dano simples e no inciso IV, não em todo dano qualificado.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-30-note-1","chapter":1,"article":"CP, arts. 171, 155","title":"Estelionato: fraude, erro, disposição patrimonial e prejuízo","comment":"Não. Exigem-se fraude, dolo e os elementos do tipo.","trap":"Fraude e prejuízo não se presumem pelo inadimplemento.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-30-note-2","chapter":2,"article":"CP, arts. 171, 171-A","title":"Fraude eletrônica e ação penal após 2026","comment":"Foi revogado, afastando a regra especial geral de representação para fatos novos, sem prejuízo de regras específicas.","trap":"Não use o § 5º revogado como regra atual.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-30-note-3","chapter":3,"article":"CP, arts. 180","title":"Receptação dolosa, qualificada e culposa","comment":"Não, conforme art. 180, § 4º; a origem criminosa deve ser provada.","trap":"O § 5º do art. 180 também foi revogado em 2026.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-30-note-4","chapter":4,"article":"CP, arts. 180, 180-A, 181, 182, 183, 183-A","title":"Modalidades especiais e disposições gerais","comment":"Idade igual ou superior a sessenta anos.","trap":"A vítima de 60 anos completos já atrai a exceção do art. 183.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise: I. O dano contra patrimônio municipal pode ser qualificado. II. O dano simples procede mediante queixa. III. Todo dano qualificado também exige queixa. Assinale.",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também está correta.",
+      "I e II correspondem aos arts. 163 e 167; III generaliza indevidamente a ação privada.",
+      "III é falsa e I verdadeira.",
+      "III é falsa.",
+      "III não corresponde ao art. 167."
+    ],
+    "source": "CP, art. 163 e 167."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando fatos posteriores à vigência da Lei 15.397/2026, qual alteração ocorreu no art. 171?",
+    "options": [
+      "A fraude eletrônica tornou-se modalidade culposa.",
+      "A pena do caput passou a quatro a oito anos.",
+      "Foi revogado o § 5º que previa a regra especial de representação.",
+      "A primariedade passou a excluir a tipicidade.",
+      "A pena do § 2º-A passou a ser somente multa."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não há modalidade culposa criada.",
+      "Essa é a faixa da fraude eletrônica.",
+      "A revogação consta da Lei 15.397/2026.",
+      "A primariedade integra os requisitos do privilégio.",
+      "O § 2º-A prevê reclusão e multa."
+    ],
+    "source": "CP, art. 171."
+  },
+  {
+    "mode": "lei",
+    "q": "A receptação simples, na redação vigente após a Lei 15.397/2026, é punida com:",
+    "options": [
+      "Reclusão de dois a seis anos e multa.",
+      "Reclusão de um a quatro anos e multa.",
+      "Reclusão de três a oito anos e multa.",
+      "Detenção de um mês a um ano, exclusivamente.",
+      "Reclusão de quatro a oito anos e multa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a faixa atual do caput.",
+      "É a faixa anterior.",
+      "Corresponde à figura qualificada.",
+      "Confunde a modalidade culposa e omite a alternativa de multa.",
+      "Não corresponde ao caput."
+    ],
+    "source": "CP, art. 180."
+  },
+  {
+    "mode": "lei",
+    "q": "Em relação às disposições gerais dos crimes patrimoniais, assinale a alternativa correta.",
+    "options": [
+      "O art. 181 abrange qualquer parente.",
+      "O art. 182 isenta de pena todo irmão.",
+      "O art. 183 mantém as escusas em caso de roubo.",
+      "As regras dos arts. 181 e 182 não se aplicam se a vítima tem idade igual ou superior a sessenta anos.",
+      "O estranho que participa do delito sempre se beneficia da escusa do familiar."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O rol do art. 181 é específico.",
+      "O art. 182 trata de representação.",
+      "O roubo integra as exceções.",
+      "É o disposto no art. 183, III.",
+      "O art. 183, II, excepciona o estranho."
+    ],
+    "source": "CP, art. 181 a 183."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o art. 180-A na redação de 2026, assinale.",
+    "options": [
+      "Exige exclusivamente gado bovino.",
+      "Prevê detenção de seis meses a um ano.",
+      "Dispensa a finalidade prevista no tipo.",
+      "Exige que o animal esteja vivo.",
+      "Abrange semovente domesticável de produção, mesmo abatido ou dividido, ou animal doméstico, com finalidade de produção ou comercialização."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A abrangência é maior.",
+      "A pena é reclusão de três a oito anos e multa.",
+      "A finalidade é expressa.",
+      "O dispositivo contempla semovente abatido.",
+      "Corresponde ao tipo vigente."
+    ],
+    "source": "CP, art. 180-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa, sem intenção de apropriar-se de qualquer bem, deteriora deliberadamente equipamento pertencente ao município. Inexistem violência à pessoa ou outros crimes mais graves. Assinale.",
+    "options": [
+      "Furto consumado, pelo prejuízo ao município.",
+      "Dano qualificado, em razão da natureza do patrimônio.",
+      "Dano simples, pois não houve violência.",
+      "Estelionato, independentemente de fraude.",
+      "Dano culposo."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não houve subtração.",
+      "O art. 163, parágrafo único, III, contempla patrimônio municipal.",
+      "A qualificadora do inciso III independe de violência.",
+      "Falta fraude e disposição patrimonial.",
+      "A conduta foi dolosa."
+    ],
+    "source": "CP, art. 163."
+  },
+  {
+    "mode": "caso",
+    "q": "Em um negócio de venda, comprova-se que o vendedor, desde o início, induziu o comprador em erro sobre a existência do bem e recebeu o pagamento, causando-lhe prejuízo. Sem outras circunstâncias, qual enquadramento?",
+    "options": [
+      "Mero inadimplemento civil necessariamente.",
+      "Furto mediante fraude, pois houve pagamento.",
+      "Estelionato consumado, demonstrados os elementos do caput.",
+      "Receptação, sem prova de crime antecedente.",
+      "Extorsão, ainda que ausente ameaça."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A fraude antecedente e o dolo demonstrados permitem responsabilidade penal.",
+      "A vítima dispôs do patrimônio em erro.",
+      "Estão presentes fraude, erro, vantagem e prejuízo.",
+      "Não se descreve aquisição de produto de crime.",
+      "Não houve constrangimento por violência ou grave ameaça."
+    ],
+    "source": "CP, art. 171."
+  },
+  {
+    "mode": "caso",
+    "q": "Após a vigência da Lei 15.397/2026, comprova-se que um investigado adquiriu em proveito próprio bem que sabia ser produto de crime. O autor da infração antecedente ainda não foi identificado. Qual conclusão?",
+    "options": [
+      "A receptação pode ser punida mesmo sem identificar o autor antecedente, desde que provada a procedência criminosa.",
+      "A condenação pelo crime antecedente é requisito obrigatório.",
+      "A receptação é necessariamente culposa.",
+      "A coisa se torna lícita pela falta de identificação.",
+      "A conduta é sempre estelionato."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a regra do § 4º, preservada a exigência de prova.",
+      "O § 4º afasta esse requisito.",
+      "O conhecimento demonstrado aponta dolo.",
+      "A procedência não depende da identidade do autor.",
+      "Não há fraude patrimonial narrada."
+    ],
+    "source": "CP, art. 180, § 4º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa mantém comércio clandestino em residência e expõe à venda bens de procedência criminosa cuja origem conhece. Demonstrados os demais elementos da figura comercial, assinale.",
+    "options": [
+      "Aplica-se apenas o caput porque não há estabelecimento registrado.",
+      "A conduta é atípica pela falta de registro comercial.",
+      "A receptação é culposa necessariamente.",
+      "Pode incidir a receptação qualificada, pois o § 2º equipara comércio clandestino residencial à atividade comercial.",
+      "O caso constitui dano, porque os bens são alheios."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O § 2º contempla o comércio irregular.",
+      "A clandestinidade não exclui o tipo.",
+      "Há conhecimento da origem.",
+      "A equiparação legal resolve a questão.",
+      "Não se descreve destruição, inutilização ou deterioração."
+    ],
+    "source": "CP, art. 180, §§ 1º e 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um agente pratica furto sem violência em prejuízo de seu ascendente com 60 anos completos. Comprovados os elementos do crime, qual consequência decorre da idade da vítima?",
+    "options": [
+      "A isenção do art. 181 é obrigatória em razão do parentesco.",
+      "A representação é sempre exigida pelo art. 182.",
+      "O fato se torna roubo pela idade.",
+      "A idade somente importa se for superior a 60 anos.",
+      "O art. 183, III, impede aplicar as regras dos arts. 181 e 182, ainda que exista parentesco."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O art. 183 excepciona o parentesco nesse caso.",
+      "O art. 183 afasta ambas as regras.",
+      "A idade não substitui a violência do roubo.",
+      "A norma diz igual ou superior a sessenta anos.",
+      "É a exceção legal aplicável."
+    ],
+    "source": "CP, art. 183, III."
+  }
+]){const q=qa('penal',"Crimes contra o patrimônio: dano, estelionato e receptação",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:30";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
