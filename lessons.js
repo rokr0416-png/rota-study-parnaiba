@@ -16471,3 +16471,273 @@ for(const item of [
     "source": "Lei 8.072, art. 1º"
   }
 ]){const q=qa('penal',"Estatuto do Desarmamento — porte funcional e crimes",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:23";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V50 — Maria da Penha */
+LESSONS["penal:24"]={
+  "id": "penal:24",
+  "title": "Lei Maria da Penha — violência doméstica e proteção de urgência",
+  "subtitle": "Lei 11.340/2006 · proteção e alterações de 2026",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir âmbito, formas de violência, competências, medidas protetivas e descumprimento, com alterações de 2026.",
+  "chapters": [
+    {
+      "title": "1. Âmbito de incidência e formas de violência",
+      "paras": [
+        "A Lei 11.340/2006 concretiza a proteção dos direitos humanos das mulheres. O art. 5º abrange unidade doméstica, família e relações íntimas de afeto atuais ou anteriores, sem exigir residência comum. O art. 40-A impede restringir a proteção apenas pela motivação do ato ou pela condição das pessoas envolvidas nas situações do art. 5º.",
+        "O art. 7º enumera violência física, psicológica, sexual, patrimonial e moral, além da violência vicária introduzida em 2026 pela Lei 15.384. Esta última consiste em atingir a mulher por violência contra pessoas de suas relações ou rede de apoio. A lista é aberta; a caracterização de uma forma de violência não equivale, por si, à configuração de um tipo penal autônomo.",
+        "Violência patrimonial envolve, por exemplo, retenção indevida de documentos ou bens; moral compreende calúnia, difamação e injúria. Formas diferentes podem coexistir. Vicaricídio do CP exige morte e os elementos específicos do art. 121-B; violência vicária tem alcance protetivo mais amplo."
+      ]
+    },
+    {
+      "title": "2. Atendimento e afastamento emergencial",
+      "paras": [
+        "A autoridade policial deve adotar as providências do art. 12, incluindo encaminhar o pedido de medidas ao juiz em até 48 horas. O atendimento deve preservar a segurança, a privacidade e a não revitimização; a vítima não precisa aguardar a classificação penal definitiva para receber proteção.",
+        "O art. 12-C, alterado pela Lei 15.411/2026, ampliou expressamente os bens protegidos pelo afastamento emergencial: vida e integridade física, sexual, psicológica, moral ou patrimonial. A autoridade judicial pode aplicá-lo; o delegado pode fazê-lo se o município não for sede de comarca; o policial, nessa situação e se não houver delegado disponível. A autorização excepcional não deve ser generalizada para qualquer agente ou circunstância.",
+        "O art. 12-D, incluído em 2026, prevê monitoração eletrônica diante do risco descrito, determinada pelo juiz ou pelo delegado em município que não seja sede de comarca. Diferentemente do art. 12-C, não contém hipótese de aplicação pelo policial sem delegado. Nos casos excepcionais de decisão não judicial indicados, comunica-se o juiz em até 24 horas, que decide em igual prazo, com ciência ao MP."
+      ]
+    },
+    {
+      "title": "3. Concessão e duração das medidas",
+      "paras": [
+        "O art. 19 autoriza a concessão imediata, a pedido da ofendida ou requerimento do MP, sem audiência prévia das partes nem manifestação anterior do MP, que deve ser comunicado. As medidas podem ser isoladas, cumulativas ou substituídas conforme a necessidade de proteção.",
+        "Os §§ 4º a 6º, incluídos em 2023, estabelecem cognição sumária a partir da narrativa da ofendida e autonomia das medidas protetivas em relação ao processo penal ou cível. Não se exige boletim de ocorrência, inquérito ou ação ajuizada. A duração está vinculada à persistência do risco, sem prazo máximo abstrato previsto no § 6º.",
+        "A medida pode ser revista quando necessária; a avaliação do risco não se reduz à passagem do tempo ou à ausência de condenação. A proteção e a apuração da responsabilidade criminal têm fundamentos e finalidades diferentes."
+      ]
+    },
+    {
+      "title": "4. Medidas contra o agressor e alterações de 2026",
+      "paras": [
+        "O art. 22 inclui restrição do porte, afastamento, proibições de aproximação e contato, restrições de visitas, alimentos provisórios, reeducação e acompanhamento psicossocial. A lei permite aplicação conjunta ou separada e outras providências necessárias. O § 2º determina comunicação à instituição e responsabilidade do superior imediato pelo cumprimento da restrição judicial do porte na hipótese legal.",
+        "A Lei 15.383/2026 inseriu monitoração eletrônica como inciso VIII, com dispositivo de alerta à vítima. A medida recebe prioridade nas situações do § 6º, e sua não aplicação nesses casos exige motivação expressa (§ 9º). O § 8º exige alerta à vítima e à unidade policial mais próxima nas circunstâncias legais.",
+        "A Lei 15.412/2026 atualizou a tutela do § 4º e acrescentou o § 10: medidas protetivas de natureza cível são títulos executivos judiciais de pleno direito, dispensando ação principal. Não confunda esse efeito com a apuração de crime ou com a necessidade de observar o conteúdo da decisão judicial."
+      ]
+    },
+    {
+      "title": "5. Descumprimento e regime processual",
+      "paras": [
+        "O art. 24-A pune o descumprimento de decisão judicial de medida protetiva. A pena vigente é reclusão de dois a cinco anos e multa, após a Lei 14.994/2024. O tipo independe de o juízo que concedeu a medida ser cível ou criminal; deve-se comprovar a decisão, ciência e descumprimento doloso.",
+        "Em flagrante pelo art. 24-A, somente autoridade judicial pode conceder fiança. O § 4º, acrescentado em 2026, aumenta a pena de um terço até metade quando presentes as formas de violação do monitoramento definidas na lei. A sanção não exclui outras cabíveis.",
+        "O art. 41 afasta a Lei 9.099/1995 para crimes de violência doméstica e familiar contra a mulher. A ação penal da lesão corporal nesse contexto é pública incondicionada, conforme STF ADI 4424 e STJ Súmula 542. Isso não torna automaticamente incondicionada toda infração abrangida pela lei; examine a norma do delito."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual forma de violência entrou no art. 7º em 2026?",
+    "Qual prazo de comunicação judicial do afastamento excepcional?",
+    "Quando cessam as medidas protetivas?",
+    "Qual fundamento da prioridade de monitoração?",
+    "Qual a pena do art. 24-A?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Lei consolidada",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:24"]=[["Coabitação é requisito da relação íntima de afeto?","Não."],["O art. 12-D contém a mesma hipótese do art. 12-C, III?","Não. O art. 12-D não prevê decisão pelo policial na ausência de delegado."],["Medida protetiva depende de inquérito instaurado?","Não, art. 19, § 5º."],["Medidas cíveis dependem de ação principal para serem títulos executivos?","Não, conforme art. 22, § 10."],["Quem concede fiança no flagrante do art. 24-A?","Somente a autoridade judicial."]];
+FINAL_RECALL_ANSWERS["penal:24"]=["Violência vicária.","24 horas, com decisão em igual prazo.","Quando deixa de persistir o risco, mediante avaliação pertinente.","Descumprimento anterior ou risco iminente à integridade física ou psicológica.","Reclusão de dois a cinco anos e multa."];
+LAW_NOTES["penal:24"]=[{"id":"penal-24-note-0","chapter":0,"article":"Lei 11.340, arts. 5, 6, 7, 40-A","title":"Âmbito de incidência e formas de violência","comment":"Não.","trap":"A violência vicária é a sexta forma expressa desde 2026.","source":"Câmara — Lei Maria da Penha consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"},{"id":"penal-24-note-1","chapter":1,"article":"Lei 11.340, arts. 12-C, 12-D","title":"Atendimento e afastamento emergencial","comment":"Não. O art. 12-D não prevê decisão pelo policial na ausência de delegado.","trap":"Diferencie competências e bens jurídicos dos arts. 12-C e 12-D.","source":"Câmara — Lei Maria da Penha consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"},{"id":"penal-24-note-2","chapter":2,"article":"Lei 11.340, arts. 19","title":"Concessão e duração das medidas","comment":"Não, art. 19, § 5º.","trap":"A duração depende do risco, não de prazo fixo genérico.","source":"Câmara — Lei Maria da Penha consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"},{"id":"penal-24-note-3","chapter":3,"article":"Lei 11.340, arts. 22","title":"Medidas contra o agressor e alterações de 2026","comment":"Não, conforme art. 22, § 10.","trap":"Monitoração eletrônica agora consta do inciso VIII, não do revogado § 5º.","source":"Câmara — Lei Maria da Penha consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"},{"id":"penal-24-note-4","chapter":4,"article":"Lei 11.340, arts. 24-A, 41","title":"Descumprimento e regime processual","comment":"Somente a autoridade judicial.","trap":"Não use a antiga pena de detenção de três meses a dois anos.","source":"Câmara — Lei Maria da Penha consolidada","url":"https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. A relação íntima de afeto independe de coabitação. II. A violência vicária integra o art. 7º. III. O rol do art. 7º é taxativo. Está correto:",
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é correta.",
+      "I e II correspondem à lei; III contraria a expressão entre outras.",
+      "III é falsa.",
+      "III é falsa.",
+      "O rol não é fechado."
+    ],
+    "source": "Lei 11.340 — Arts. 5º e 7º"
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme art. 19, § 5º, a concessão de medida protetiva:",
+    "options": [
+      "Exige denúncia oferecida.",
+      "Depende de ação cível.",
+      "Independe de boletim de ocorrência, inquérito ou ação penal ou cível.",
+      "Depende de condenação definitiva.",
+      "Exige audiência prévia das partes."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não é requisito.",
+      "Não é requisito.",
+      "É a autonomia legal da medida.",
+      "Não é requisito.",
+      "O § 1º permite concessão imediata."
+    ],
+    "source": "Lei 11.340 — Art. 19"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 12-D autoriza monitoração eletrônica emergencial por:",
+    "options": [
+      "Autoridade judicial ou delegado quando o município não for sede de comarca.",
+      "Qualquer servidor municipal.",
+      "Policial sempre que não houver delegado, mesmo em sede de comarca.",
+      "Somente o Ministério Público.",
+      "Exclusivamente a ofendida."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a competência prevista.",
+      "Não existe autorização genérica.",
+      "Confunde a hipótese do art. 12-C, III.",
+      "O MP não é a autoridade indicada.",
+      "A medida não é decretada pela vítima."
+    ],
+    "source": "Lei 11.340 — Art. 12-D"
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo art. 22, § 10, incluído em 2026, medidas protetivas cíveis:",
+    "options": [
+      "Dependem sempre de ação principal.",
+      "São simples recomendações administrativas.",
+      "Não podem envolver alimentos.",
+      "Constituem título executivo judicial de pleno direito, dispensada ação principal.",
+      "Exigem condenação criminal para execução."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A lei dispensa ação principal.",
+      "São medidas judiciais executáveis.",
+      "Alimentos estão expressamente abrangidos.",
+      "É a inovação legal.",
+      "Não há essa exigência."
+    ],
+    "source": "Lei 11.340 — Art. 22, § 10"
+  },
+  {
+    "mode": "lei",
+    "q": "A pena vigente do art. 24-A e a autoridade competente para conceder fiança no flagrante são, respectivamente:",
+    "options": [
+      "Detenção de três meses a dois anos; delegado.",
+      "Reclusão de um a quatro anos; delegado.",
+      "Multa; Ministério Público.",
+      "Reclusão de dois a cinco anos; qualquer autoridade policial.",
+      "Reclusão de dois a cinco anos e multa; autoridade judicial."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Faixa antiga e competência incorreta.",
+      "Não é a pena vigente.",
+      "Não é a sanção ou competência.",
+      "Omite multa e erra competência.",
+      "Corresponde ao caput e § 2º."
+    ],
+    "source": "Lei 11.340 — Art. 24-A"
+  },
+  {
+    "mode": "caso",
+    "q": "Uma mulher relata violência de antigo parceiro com quem nunca coabitou. Comprovada relação íntima de afeto e o contexto do art. 5º, assinale.",
+    "options": [
+      "A falta de residência comum exclui a lei.",
+      "A falta de coabitação não exclui a proteção legal.",
+      "A lei só alcança casamento vigente.",
+      "A proteção depende de união estável registrada.",
+      "A violência deve ter ocorrido no domicílio comum."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A lei dispensa coabitação.",
+      "O inciso III inclui relações anteriores e sem coabitação.",
+      "Não é requisito.",
+      "Não é requisito.",
+      "O local não é determinante nessa hipótese."
+    ],
+    "source": "Lei 11.340 — Art. 5º"
+  },
+  {
+    "mode": "caso",
+    "q": "Mulher pede proteção urgente sem boletim de ocorrência; a avaliação sumária indica risco atual. Qual solução compatível com art. 19?",
+    "options": [
+      "Exigir boletim antes de decidir.",
+      "Exigir oferecimento de denúncia.",
+      "É possível conceder medida imediatamente e comunicar o MP.",
+      "Aguardar audiência obrigatória do agressor.",
+      "Indeferir pela ausência de ação cível."
+    ],
+    "correct": 2,
+    "explanations": [
+      "§ 5º afasta essa condição.",
+      "Não é requisito.",
+      "§§ 1º e 5º autorizam essa solução.",
+      "Audiência prévia é dispensável.",
+      "A medida é autônoma."
+    ],
+    "source": "Lei 11.340 — Art. 19"
+  },
+  {
+    "mode": "caso",
+    "q": "Após descumprimento de medida anterior, juiz deixa de aplicar monitoração eletrônica sem explicar sua opção. À luz da redação de 2026:",
+    "options": [
+      "A ausência de fundamentação específica contraria o art. 22, § 9º.",
+      "O § 9º é revogado.",
+      "A monitoração é proibida nesses casos.",
+      "A decisão dispensa motivação.",
+      "A vítima deve impor a medida por conta própria."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A hipótese do § 6º exige fundamentação expressa para não aplicação.",
+      "Está vigente.",
+      "Há prioridade.",
+      "A lei exige motivação.",
+      "Compete à autoridade, não à vítima."
+    ],
+    "source": "Lei 11.340 — Art. 22, §§ 6º e 9º"
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor superior é comunicado de decisão judicial que restringe o porte de subordinado nas condições do art. 22, § 2º. Afirma não possuir responsabilidade pelo cumprimento. Assinale.",
+    "options": [
+      "A comunicação é dispensável.",
+      "O porte funcional impede a medida.",
+      "Somente o subordinado tem dever legal.",
+      "O superior imediato responde pelo cumprimento, nos termos do § 2º.",
+      "A decisão deve aguardar exoneração."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A comunicação é prevista.",
+      "O dispositivo trata justamente dessa situação.",
+      "O superior tem dever expresso.",
+      "É a regra legal, com apuração individual de eventual infração.",
+      "Exoneração não é requisito."
+    ],
+    "source": "Lei 11.340 — Art. 22, § 2º"
+  },
+  {
+    "mode": "caso",
+    "q": "Após a vigência da Lei 15.383/2026, comprovado descumprimento doloso de medida judicial com a circunstância de violação da monitoração descrita no § 4º, qual consequência abstrata?",
+    "options": [
+      "Redução de metade.",
+      "Pena de detenção obrigatória.",
+      "Apenas sanção administrativa.",
+      "Aumento fixo de dois terços.",
+      "Aumento de um terço até metade sobre a pena aplicável."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A regra é de aumento.",
+      "O tipo prevê reclusão.",
+      "Existe tipo penal.",
+      "A fração é diversa.",
+      "É a majorante introduzida em 2026."
+    ],
+    "source": "Lei 11.340 — Art. 24-A, § 4º"
+  }
+]){const q=qa('penal',"Lei Maria da Penha — violência doméstica e proteção de urgência",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:24";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
