@@ -14804,3 +14804,281 @@ for(const item of [
     "source": "CP, art. 333."
   }
 ]){const q=qa('penal',"Crimes contra a Administração Pública: resistência, desobediência e desacato",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:19";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V48 — dignidade sexual. */
+LESSONS["penal:16"]={
+  "id": "penal:16",
+  "title": "Crimes contra a dignidade sexual: liberdade, intimidade e vulnerabilidade",
+  "subtitle": "CP, arts. 213, 215, 215-A, 216-A, 216-B, 217-A, 218-C e 225",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os crimes de liberdade e intimidade sexual previstos no edital, com atualização da proteção de vulneráveis e das penas.",
+  "chapters": [
+    {
+      "title": "1. Liberdade sexual e constrangimento",
+      "paras": [
+        "A tutela penal da dignidade sexual protege a autonomia e a liberdade de decisão. O art. 213 tipifica constrangimento mediante violência ou grave ameaça, com pena básica de seis a dez anos de reclusão. A proteção não depende do sexo da vítima, de vínculo afetivo com o autor ou de resistência física efetiva. A apuração deve concentrar-se na conduta e nos elementos do tipo, sem responsabilizar a vítima.",
+        "O § 1º estabelece faixa de oito a doze anos nas hipóteses de lesão grave e faixa etária especial; o § 2º estabelece doze a trinta anos quando resulta morte. A redação literal da faixa etária no texto consolidado emprega a conjunção ou, mas sua interpretação sistemática não transforma toda vítima adulta em hipótese qualificada: deve-se distinguir a faixa adolescente protegida da figura autônoma do art. 217-A.",
+        "O art. 215 trata de violação sexual mediante fraude ou outro meio que impeça ou dificulte manifestação livre da vontade. A pena é de dois a seis anos de reclusão, com multa adicional quando houver finalidade econômica. Na classificação, diferencie fraude, violência ou grave ameaça e vulnerabilidade legal; a ausência de violência não implica automaticamente importunação."
+      ]
+    },
+    {
+      "title": "2. Importunação e assédio sexual",
+      "paras": [
+        "A importunação sexual exige ato libidinoso sem anuência da vítima, com finalidade de satisfação sexual própria ou alheia. O art. 215-A prevê reclusão de um a cinco anos e subsidiariedade expressa em relação a crime mais grave. A configuração não depende de relação anterior entre autor e vítima nem de hierarquia funcional.",
+        "O assédio sexual do art. 216-A exige constrangimento com intuito de obter vantagem ou favorecimento sexual, prevalecendo-se o autor de superioridade hierárquica ou ascendência decorrente de emprego, cargo ou função. A obtenção efetiva do favorecimento não é indispensável. O contexto profissional ou funcional deve ser demonstrado, não presumido pela mera convivência.",
+        "A pena do assédio é detenção de um a dois anos, aumentada em até um terço quando a vítima é menor de dezoito anos. Nem toda conduta socialmente caracterizada como assédio se enquadra nesse tipo penal específico. Outros delitos e responsabilidades administrativas podem ser pertinentes, conforme as circunstâncias."
+      ]
+    },
+    {
+      "title": "3. Registro e divulgação não autorizados",
+      "paras": [
+        "O art. 216-B protege a intimidade contra a produção ou registro não autorizado de conteúdo íntimo e privado. A pena é detenção de seis meses a um ano e multa. Não é necessário que o conteúdo seja divulgado para que a figura de registro se configure. A autorização deve ser examinada em relação ao ato realizado.",
+        "O parágrafo único inclui montagens com a finalidade de inserir pessoa em conteúdo íntimo. O art. 218-C, por sua vez, disciplina atos de circulação de registros definidos pelo tipo. A Lei 15.280/2025 elevou sua pena para quatro a dez anos de reclusão e multa, ressalvado crime mais grave. Autorizar um registro não significa autorizar sua divulgação.",
+        "O § 1º do art. 218-C prevê aumento de um terço a dois terços por relação íntima atual ou anterior, ou finalidade de vingança ou humilhação. O § 2º prevê hipótese específica de publicação de natureza informativa, científica, cultural ou acadêmica mediante proteção da identidade nos termos legais. A preservação da intimidade e a não revitimização devem orientar a atuação funcional."
+      ]
+    },
+    {
+      "title": "4. Vulnerabilidade e alterações legislativas",
+      "paras": [
+        "O art. 217-A tutela vítimas em situação de vulnerabilidade legal. O caput adota o limite etário inferior a quatorze anos. O § 1º abrange ausência de discernimento em razão das condições especificadas ou impossibilidade de resistência por outra causa. Não basta presumir ausência de discernimento exclusivamente a partir de um diagnóstico; a hipótese concreta do § 1º deve ser demonstrada.",
+        "A Lei 15.280/2025 elevou as penas do art. 217-A: dez a dezoito anos na figura básica, doze a vinte e quatro em caso de lesão grave e vinte a quarenta quando resulta morte, todas com multa. Em questões de aplicação da lei no tempo, considere a vedação de retroatividade da lei penal mais gravosa.",
+        "A Lei 15.353/2026 introduziu o § 4º-A, que afirma a presunção absoluta de vulnerabilidade, e alterou o § 5º, reforçando a irrelevância do consentimento, experiência anterior ou gravidez nos termos do artigo. A análise não deve transferir à vítima responsabilidade pelo delito. Esses elementos não afastam a proteção penal."
+      ]
+    },
+    {
+      "title": "5. Ação penal e análise integrada",
+      "paras": [
+        "O art. 225 prevê ação penal pública incondicionada para os crimes dos Capítulos I e II do Título VI. Isso significa que o Ministério Público não depende de representação para promover a ação penal nesses delitos. Para o art. 216-B, situado no Capítulo I-A, a ação pública incondicionada decorre da regra geral, pois inexiste disposição especial em contrário.",
+        "A aplicação correta dos tipos exige observar a conduta efetiva e o meio empregado, a existência de ascendência funcional, os elementos da vulnerabilidade e a distinção entre registrar e divulgar. A condição de funcionário público do autor ou o local da ocorrência não define, isoladamente, o delito.",
+        "Em ocorrências envolvendo violência sexual, é fundamental resguardar a privacidade, oferecer encaminhamento à rede de proteção e evitar exposição desnecessária das informações. O registro deve descrever fatos relevantes com linguagem objetiva, preservando a atribuição das autoridades responsáveis pela investigação e a presunção de inocência."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a pena básica do art. 213?",
+    "Qual a cláusula final do art. 215-A?",
+    "Qual a fração do aumento do assédio contra vítima menor de 18 anos?",
+    "Qual a pena vigente do art. 218-C?",
+    "Qual a inovação do art. 217-A, § 4º-A?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "Planalto — Lei 15.280/2025",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm"
+    },
+    {
+      "label": "Planalto — Lei 15.353/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15353.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:16"]=[["Qual meio distingue o art. 213 do art. 215?","Violência ou grave ameaça no art. 213; fraude ou outro meio impeditivo ou dificultador da livre vontade no art. 215."],["Qual elemento especial do assédio sexual penal?","Prevalecimento da superioridade hierárquica ou ascendência inerente a emprego, cargo ou função."],["A divulgação é requisito do art. 216-B?","Não. A produção ou registro não autorizado pode consumar o tipo independentemente de divulgação."],["Qual a pena básica atual do art. 217-A?","Reclusão de dez a dezoito anos e multa."],["Os crimes dos Capítulos I e II exigem representação?","Não. O art. 225 estabelece ação pública incondicionada."]];
+FINAL_RECALL_ANSWERS["penal:16"]=["Reclusão de seis a dez anos.","Incide se o ato não constitui crime mais grave.","Até um terço.","Reclusão de quatro a dez anos e multa, se não constituir crime mais grave.","Presunção absoluta de vulnerabilidade, inadmissível relativização."];
+LAW_NOTES["penal:16"]=[{"id":"penal-16-note-0","chapter":0,"article":"CP, arts. 213, 215","title":"Liberdade sexual e constrangimento","comment":"Violência ou grave ameaça no art. 213; fraude ou outro meio impeditivo ou dificultador da livre vontade no art. 215.","trap":"Não classifique exclusivamente pelo resultado físico.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-16-note-1","chapter":1,"article":"CP, arts. 215-A, 216-A","title":"Importunação e assédio sexual","comment":"Prevalecimento da superioridade hierárquica ou ascendência inerente a emprego, cargo ou função.","trap":"Não confunda ascendência funcional com qualquer diferença de idade ou influência social.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-16-note-2","chapter":2,"article":"CP, arts. 216-B, 218-C","title":"Registro e divulgação não autorizados","comment":"Não. A produção ou registro não autorizado pode consumar o tipo independentemente de divulgação.","trap":"Separe autorização para registrar de autorização para divulgar.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-16-note-3","chapter":3,"article":"CP, arts. 217-A","title":"Vulnerabilidade e alterações legislativas","comment":"Reclusão de dez a dezoito anos e multa.","trap":"Não utilizar a pena anterior de oito a quinze anos.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-16-note-4","chapter":4,"article":"CP, arts. 225, 213, 215-A, 216-A, 216-B","title":"Ação penal e análise integrada","comment":"Não. O art. 225 estabelece ação pública incondicionada.","trap":"O art. 225 menciona os Capítulos I e II; a regra geral rege o art. 216-B.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise: I. O art. 215-A exige ausência de anuência. II. O art. 216-A pressupõe prevalecimento de superioridade hierárquica ou ascendência funcional. III. O art. 216-B exige publicação do registro. Está correto:",
+    "options": [
+      "I, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também corresponde ao tipo.",
+      "I e II corretas; III introduz requisito inexistente.",
+      "III é incorreta e I é correta.",
+      "III é incorreta.",
+      "O art. 216-B não exige divulgação."
+    ],
+    "source": "CP, arts. 215-A, 216-A e 216-B."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando a Lei 15.280/2025, qual é a pena básica atual do art. 217-A?",
+    "options": [
+      "Oito a quinze anos, sem multa.",
+      "Seis a dez anos e multa.",
+      "Dez a dezoito anos de reclusão e multa.",
+      "Doze a vinte e quatro anos de reclusão, sem multa.",
+      "Vinte a quarenta anos, necessariamente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "É a antiga faixa básica.",
+      "Não é a faixa do dispositivo.",
+      "Corresponde ao caput vigente.",
+      "A faixa de doze a vinte e quatro anos corresponde ao § 3º, com multa.",
+      "A faixa do § 4º refere-se ao resultado morte."
+    ],
+    "source": "CP, art. 217-A."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o assédio sexual do art. 216-A, assinale a alternativa correta.",
+    "options": [
+      "A pena de detenção de um a dois anos é aumentada em até um terço se a vítima é menor de dezoito anos.",
+      "A pena é sempre de reclusão.",
+      "O crime exige efetiva obtenção do favorecimento.",
+      "O tipo prescinde de ascendência funcional.",
+      "A majorante é de metade, necessariamente."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Corresponde ao caput e ao § 2º.",
+      "A pena básica é detenção.",
+      "A obtenção não é requisito do constrangimento típico.",
+      "A hierarquia ou ascendência inerente ao emprego, cargo ou função integra o tipo.",
+      "A fração é de até um terço."
+    ],
+    "source": "CP, art. 216-A."
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 225 estabelece, para os crimes dos Capítulos I e II do Título VI:",
+    "options": [
+      "Ação penal privada exclusiva.",
+      "Representação em qualquer hipótese.",
+      "Ação privada subsidiária como regra.",
+      "Ação penal pública incondicionada.",
+      "Autorização judicial prévia da vítima como requisito."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A ação é pública.",
+      "A regra não exige representação.",
+      "Não é a regra do artigo.",
+      "Corresponde ao dispositivo vigente.",
+      "Não há tal requisito."
+    ],
+    "source": "CP, art. 225."
+  },
+  {
+    "mode": "lei",
+    "q": "Após a Lei 15.353/2026, o § 4º-A do art. 217-A afirma expressamente:",
+    "options": [
+      "Presunção relativa de vulnerabilidade.",
+      "Possibilidade de afastamento da vulnerabilidade pelo consentimento.",
+      "Necessidade de resultado lesivo grave em todas as modalidades.",
+      "Extinção do crime pela experiência anterior da vítima.",
+      "Presunção absoluta de vulnerabilidade, inadmissível sua relativização."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O texto afirma o contrário.",
+      "Consentimento não afasta a regra.",
+      "O caput não exige lesão grave.",
+      "O § 5º afasta esse critério.",
+      "É a inovação expressa do § 4º-A."
+    ],
+    "source": "CP, art. 217-A, § 4º-A."
+  },
+  {
+    "mode": "caso",
+    "q": "No registro de ocorrência em evento público, apura-se prática de ato libidinoso contra pessoa adulta sem anuência, com finalidade de satisfação sexual, sem violência ou grave ameaça e sem elementos de crime mais grave. Qual tipo se ajusta aos fatos descritos?",
+    "options": [
+      "Assédio sexual, independentemente de hierarquia.",
+      "Importunação sexual.",
+      "Estupro de vulnerável em qualquer ocorrência.",
+      "Registro não autorizado da intimidade.",
+      "Fato atípico por ausência de vínculo funcional."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não há ascendência funcional narrada.",
+      "Os elementos correspondem ao art. 215-A.",
+      "Não se descreve vulnerabilidade legal.",
+      "Não houve registro de conteúdo.",
+      "O art. 215-A independe de vínculo funcional."
+    ],
+    "source": "CP, art. 215-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Um superior hierárquico constrange subordinada adulta buscando favorecimento sexual, valendo-se da autoridade do cargo. O favorecimento é recusado. Presentes os demais elementos do art. 216-A, assinale.",
+    "options": [
+      "Tentativa necessariamente, por falta de obtenção do favorecimento.",
+      "Fato atípico por ausência de contato físico.",
+      "Assédio sexual, sem exigência de obtenção efetiva do favorecimento.",
+      "Importunação necessariamente, sem ato libidinoso descrito.",
+      "Registro não autorizado, mesmo sem registro."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O constrangimento típico não exige o resultado pretendido.",
+      "Contato físico não é requisito do tipo.",
+      "O prevalecimento funcional e a finalidade específica estão descritos.",
+      "Falta a conduta típica do art. 215-A.",
+      "Não houve registro."
+    ],
+    "source": "CP, art. 216-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa adulta autoriza a produção de um registro íntimo, mas não sua divulgação. Posteriormente, antigo parceiro publica o registro sem autorização, para humilhá-la. Não há crime mais grave. Qual análise é adequada?",
+    "options": [
+      "Pode incidir o art. 218-C com o aumento previsto no § 1º.",
+      "A autorização do registro abrange necessariamente a publicação.",
+      "Incide apenas o art. 216-B porque o registro original foi autorizado.",
+      "A relação íntima anterior exclui o crime.",
+      "A publicação só é punível se houver vantagem econômica."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A divulgação não consentida e a finalidade de humilhação se ajustam à norma.",
+      "São autorizações distintas.",
+      "O registro autorizado não é a conduta em análise.",
+      "A relação anterior pode fundamentar a majorante.",
+      "Lucro não é requisito do caput."
+    ],
+    "source": "CP, art. 218-C."
+  },
+  {
+    "mode": "caso",
+    "q": "Em investigação de crime sexual contra pessoa adulta, comprova-se fraude que impediu a livre manifestação da vontade, sem violência ou grave ameaça e sem as hipóteses de vulnerabilidade do art. 217-A. Qual dispositivo deve ser examinado?",
+    "options": [
+      "Art. 213, apenas pela natureza sexual da conduta.",
+      "Art. 216-A, independentemente de hierarquia.",
+      "Art. 216-B, sem registro de conteúdo.",
+      "Art. 215, diante do meio fraudulento e dos demais elementos.",
+      "Art. 218-C, sem circulação de registro."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O enunciado afasta os meios típicos do art. 213.",
+      "Não se descreve ascendência funcional.",
+      "Não há produção de registro.",
+      "O meio e a restrição à livre vontade correspondem ao art. 215.",
+      "Não se narra divulgação."
+    ],
+    "source": "CP, art. 215."
+  },
+  {
+    "mode": "caso",
+    "q": "Em questão sobre fato posterior à vigência da Lei 15.353/2026, comprovados os elementos do art. 217-A por idade inferior ao limite legal, a defesa sustenta consentimento para afastar a tipicidade. Assinale.",
+    "options": [
+      "O consentimento afasta necessariamente a vulnerabilidade.",
+      "É indispensável provar violência física.",
+      "A pena aplicável é sempre a anterior à Lei 15.280/2025.",
+      "A autorização de terceiro substitui o requisito de proteção.",
+      "A alegação não afasta a vulnerabilidade legal, conforme §§ 4º-A e 5º."
+    ],
+    "correct": 4,
+    "explanations": [
+      "A presunção é absoluta.",
+      "Violência não integra o caput.",
+      "Considera-se a lei vigente ao tempo do fato.",
+      "A proteção não pode ser afastada dessa forma.",
+      "O texto vigente expressamente afasta essa relativização."
+    ],
+    "source": "CP, art. 217-A."
+  }
+]){const q=qa('penal',"Crimes contra a dignidade sexual: liberdade, intimidade e vulnerabilidade",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:16";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
