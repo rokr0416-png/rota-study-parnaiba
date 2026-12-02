@@ -11906,3 +11906,705 @@ for(const item of [
     "source": "CP, art. 13, § 1º."
   }
 ]){const q=qa('penal',"Teoria do crime: fato típico, ilicitude e culpabilidade",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:1";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V41 — Código Penal: justificantes e concursos. */
+LESSONS["penal:2"]={
+  "id": "penal:2",
+  "title": "Excludentes de ilicitude e excesso punível",
+  "subtitle": "CP, arts. 20, 22 a 25 · necessidade, legítima defesa, dever legal e exercício regular de direito",
+  "minutes": 80,
+  "updated": "02/12/2026",
+  "objective": "Identificar as causas de justificação e seus limites, distinguindo a exclusão da ilicitude do erro, da inexigibilidade de conduta diversa e da responsabilização por excesso.",
+  "chapters": [
+    {
+      "title": "1. Ilicitude e estrutura das justificantes",
+      "paras": [
+        "Na concepção tripartida, a ilicitude é a contrariedade do fato típico ao ordenamento jurídico. A realização dos elementos de um tipo penal é um ponto de partida, não a conclusão automática de que existe crime: uma causa de justificação pode tornar lícita aquela conduta nas circunstâncias concretas. Um dano causado para salvar uma pessoa de perigo inevitável, por exemplo, precisa ser analisado à luz do estado de necessidade.",
+        "O art. 23 do Código Penal reúne quatro hipóteses: estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito. As duas últimas aparecem no mesmo inciso, mas possuem fundamentos distintos. Na análise de uma ocorrência, a justificante deve corresponder aos fatos efetivamente demonstrados; a simples alegação de que o agente cumpria sua função não basta.",
+        "Diferencie a justificação real da chamada descriminante putativa, na qual o agente supõe equivocadamente uma situação que tornaria lícito o fato. Também não confunda ilicitude com culpabilidade: coação moral irresistível ou obediência à ordem não manifestamente ilegal de superior hierárquico, nos termos do art. 22, são estudadas no plano da exigibilidade de conduta diversa."
+      ]
+    },
+    {
+      "title": "2. Estado de necessidade",
+      "paras": [
+        "O art. 24 disciplina a situação em que o agente pratica o fato para proteger direito próprio ou alheio de um perigo atual, que não provocou voluntariamente e que não podia evitar por outra via. O sacrifício do direito ameaçado não deve ser razoavelmente exigível nas circunstâncias. O perigo pode decorrer de fenômeno natural, acidente ou conduta humana; não precisa constituir uma agressão injusta.",
+        "Imagine que uma pessoa, diante de inundação súbita, danifique uma porta para retirar alguém de local isolado, sem alternativa viável de salvamento. O conflito entre a preservação da vida e o patrimônio deve ser examinado à luz dos requisitos legais. A conclusão muda se havia um meio igualmente eficaz que não exigia lesionar o bem alheio ou se o perigo já havia desaparecido.",
+        "O § 1º impede a alegação por quem tinha dever legal de enfrentar o perigo. Isso não autoriza afirmar que todo agente público deve sacrificar a própria vida em qualquer situação: é necessário examinar o alcance concreto do dever. Pelo § 2º, se era razoável exigir o sacrifício do direito ameaçado, a pena poderá ser reduzida de um a dois terços, em vez de se reconhecer automaticamente a exclusão da ilicitude."
+      ]
+    },
+    {
+      "title": "3. Legítima defesa e limites temporais",
+      "paras": [
+        "A legítima defesa exige agressão injusta atual ou iminente, dirigida a direito próprio ou alheio, além de reação mediante meios necessários empregados moderadamente. A atualidade significa que a agressão está acontecendo; a iminência diz respeito à sua proximidade concreta. Uma ameaça remota ou uma agressão já encerrada não justifica represália posterior.",
+        "A necessidade do meio e a moderação de seu emprego são requisitos distintos. A escolha deve ser avaliada diante das alternativas realmente disponíveis para repelir a agressão; a intensidade e a duração da reação devem permanecer vinculadas à finalidade defensiva. Não se decide a questão apenas comparando abstratamente os objetos usados por agressor e defensor.",
+        "O parágrafo único do art. 25, introduzido pela Lei nº 13.964/2019, contempla o agente de segurança pública que repele agressão ou risco de agressão a vítima mantida refém durante crime. O próprio dispositivo mantém os requisitos do caput. Ele não institui autorização irrestrita de uso da força nem elimina a análise de necessidade e moderação."
+      ]
+    },
+    {
+      "title": "4. Dever legal e exercício regular de direito",
+      "paras": [
+        "O estrito cumprimento de dever legal se fundamenta em uma obrigação imposta pelo ordenamento. A conduta precisa permanecer dentro da competência, da finalidade e dos limites da norma que a exige. Um agente que executa medida legalmente determinada não está autorizado, por esse motivo, a praticar atos adicionais sem fundamento.",
+        "O exercício regular de direito protege condutas autorizadas pelo ordenamento, ainda que não sejam obrigatórias. A diferença principal está na natureza da autorização: no dever legal existe uma obrigação de agir; no exercício regular, a pessoa atua dentro de uma faculdade jurídica. Em ambos, a regularidade desaparece quando o comportamento extrapola os limites legais.",
+        "Não é suficiente que o agente receba uma ordem administrativa. A legalidade objetiva da conduta deve ser analisada separadamente da eventual incidência do art. 22, que trata da estrita obediência a ordem não manifestamente ilegal. Uma ordem evidentemente ilícita não produz, por si só, causa de justificação ou exclusão de culpabilidade."
+      ]
+    },
+    {
+      "title": "5. Excesso e erro sobre a situação justificante",
+      "paras": [
+        "O parágrafo único do art. 23 prevê responsabilidade pelo excesso doloso ou culposo em qualquer das justificantes. O excesso pode surgir porque a ação defensiva ultrapassa a intensidade necessária ou porque continua após cessar a situação que a justificava. A parte legítima da reação e o comportamento excedente devem ser examinados separadamente.",
+        "A punição do excesso culposo depende de o tipo penal admitir modalidade culposa, conforme art. 18, parágrafo único. O excesso doloso pressupõe dolo quanto à conduta excedente. Não se deve presumir uma ou outra modalidade exclusivamente com base no resultado lesivo; os fatos e o elemento subjetivo são determinantes.",
+        "No art. 20, § 1º, o erro plenamente justificado pelas circunstâncias sobre uma situação de fato que, se verdadeira, legitimaria a ação pode isentar de pena. Se o erro resultar de culpa e o fato admitir punição culposa, não há isenção. Diferentemente, o equívoco sobre a existência ou os limites jurídicos de uma justificante é estudado como erro de proibição indireto, sujeito à análise do art. 21."
+      ]
+    }
+  ],
+  "recall": [
+    "Quais são as quatro justificantes do art. 23?",
+    "Qual efeito pode ter o art. 24, § 2º?",
+    "A regra da vítima refém dispensa a moderação?",
+    "Como distinguir justificante real de putativa?",
+    "O art. 22 trata de qual elemento da culpabilidade?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara dos Deputados — Código Penal atualizado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "Planalto — Código Penal consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:2"]=[
+  [
+    "Qual é a função de uma causa de justificação?",
+    "Afastar a ilicitude do fato típico quando presentes os seus pressupostos."
+  ],
+  [
+    "O perigo do estado de necessidade pode ser apenas remoto?",
+    "Não. O art. 24 exige perigo atual, inevitável por outro meio e os demais requisitos."
+  ],
+  [
+    "A agressão cessada autoriza legítima defesa?",
+    "Não. A agressão deve ser atual ou iminente; represália posterior não é defesa."
+  ],
+  [
+    "Qual a diferença entre dever legal e exercício regular?",
+    "O primeiro decorre de obrigação jurídica; o segundo de faculdade autorizada, ambos dentro de limites legais."
+  ],
+  [
+    "Quando o excesso culposo pode ser punido?",
+    "Quando demonstrada culpa e existir modalidade culposa prevista para o fato."
+  ]
+];
+FINAL_RECALL_ANSWERS["penal:2"]=[
+  "Estado de necessidade, legítima defesa, estrito cumprimento de dever legal e exercício regular de direito.",
+  "Redução de pena de um a dois terços, quando razoável exigir o sacrifício do direito ameaçado.",
+  "Não. O parágrafo único do art. 25 mantém os requisitos do caput.",
+  "Na real, os pressupostos existem; na putativa, o agente supõe equivocadamente situação justificante.",
+  "Exigibilidade de conduta diversa."
+];
+LAW_NOTES["penal:2"]=[
+  {
+    "id": "penal-2-note-0",
+    "chapter": 0,
+    "article": "CP, arts. 23, 22",
+    "title": "Justificação e culpabilidade",
+    "comment": "O art. 23 reúne justificantes; o art. 22 disciplina coação irresistível e obediência hierárquica.",
+    "trap": "Não confunda exclusão de ilicitude com inexigibilidade de conduta diversa.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-2-note-1",
+    "chapter": 1,
+    "article": "CP, arts. 24",
+    "title": "Conflito de bens jurídicos",
+    "comment": "Perigo atual, inevitabilidade e inexigibilidade do sacrifício devem coexistir.",
+    "trap": "A redução do § 2º não equivale à exclusão da ilicitude.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-2-note-2",
+    "chapter": 2,
+    "article": "CP, arts. 25",
+    "title": "Reação defensiva",
+    "comment": "A agressão deve ser injusta, atual ou iminente; os meios, necessários e moderados.",
+    "trap": "O parágrafo único não dispensa os requisitos do caput.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-2-note-3",
+    "chapter": 3,
+    "article": "CP, arts. 23, III",
+    "title": "Autorização e obrigação",
+    "comment": "Dever legal e exercício regular de direito pressupõem atuação nos limites do ordenamento.",
+    "trap": "Cargo público ou ordem superior não tornam todo ato lícito.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-2-note-4",
+    "chapter": 4,
+    "article": "CP, arts. 18, 20, 21 e 23",
+    "title": "Excesso e erro",
+    "comment": "O excesso é imputado de acordo com dolo ou culpa; o erro fático justificante segue o art. 20, § 1º.",
+    "trap": "Excesso culposo exige previsão de modalidade culposa.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "À luz do art. 23 do Código Penal, analise: I. O exercício regular de direito é causa de exclusão da ilicitude. II. A obediência a ordem não manifestamente ilegal está expressamente no rol do art. 23. III. O excesso doloso ou culposo pode ocorrer em qualquer das hipóteses desse artigo. Está correto o que se afirma em:",
+    "options": [
+      "I, apenas.",
+      "II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "A III também corresponde ao parágrafo único.",
+      "A II pertence ao art. 22, não ao art. 23.",
+      "I e III refletem o inciso III e o parágrafo único; II confunde institutos.",
+      "II está incorreta e I está correta.",
+      "II não integra o rol do art. 23."
+    ],
+    "source": "CP, arts. 23 e 22."
+  },
+  {
+    "mode": "lei",
+    "q": "Considerando o estado de necessidade previsto no art. 24, assinale a alternativa correta.",
+    "options": [
+      "Exige perigo atual, não evitável por outro meio, não provocado voluntariamente pelo agente e direito cujo sacrifício não era razoável exigir.",
+      "Basta perigo iminente, ainda que exista alternativa eficaz.",
+      "Somente admite proteção de direito próprio.",
+      "Quem tem dever legal de enfrentar o perigo sempre pode invocá-lo.",
+      "Quando razoável exigir o sacrifício, a pena deve ser afastada integralmente."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Reúne os requisitos do caput.",
+      "O dispositivo exige perigo atual e inevitabilidade por outro meio.",
+      "Também protege direito alheio.",
+      "O § 1º dispõe em sentido contrário.",
+      "O § 2º admite redução, não isenção automática."
+    ],
+    "source": "CP, arts. 24."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito da legítima defesa, assinale a alternativa que preserva todos os requisitos do art. 25.",
+    "options": [
+      "Reação a perigo abstrato, desde que exista receio subjetivo.",
+      "Repulsa a agressão passada, desde que injusta.",
+      "Defesa exclusiva de direito do próprio agente.",
+      "Repulsa moderada, por meios necessários, a agressão injusta atual ou iminente contra direito próprio ou alheio.",
+      "Uso ilimitado de meios por agente de segurança pública em ocorrência com refém."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Receio abstrato não satisfaz atualidade ou iminência.",
+      "Agressão passada não legitima retaliação.",
+      "O art. 25 admite defesa de terceiro.",
+      "É a combinação exigida pelo caput.",
+      "O parágrafo único preserva os requisitos do caput."
+    ],
+    "source": "CP, arts. 25."
+  },
+  {
+    "mode": "lei",
+    "q": "No tocante ao excesso punível e à modalidade culposa, marque a alternativa correta.",
+    "options": [
+      "O excesso só é punível quando doloso.",
+      "A culpa pode fundamentar punição pelo excesso se o fato for punível nessa modalidade.",
+      "A previsão do art. 23 restringe-se ao excesso em legítima defesa.",
+      "O resultado grave permite presumir dolo.",
+      "A existência inicial de justificante impede toda punição posterior."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O parágrafo único inclui dolo e culpa.",
+      "A regra conjunta dos arts. 18 e 23 exige previsão de crime culposo.",
+      "A norma abrange todas as hipóteses do artigo.",
+      "A gravidade isolada não demonstra dolo.",
+      "A justificante não abrange automaticamente o excesso."
+    ],
+    "source": "CP, arts. 18 e 23."
+  },
+  {
+    "mode": "lei",
+    "q": "O § 1º do art. 20 do Código Penal prevê hipótese de erro sobre situação fática justificante. Assinale.",
+    "options": [
+      "Qualquer erro alegado torna a conduta lícita.",
+      "O erro culposo sempre isenta de pena.",
+      "A regra trata exclusivamente de ignorância da lei.",
+      "Exige que a situação justificante realmente exista.",
+      "O erro plenamente justificado pode isentar; se deriva de culpa e o fato é punível culposamente, não há isenção."
+    ],
+    "correct": 4,
+    "explanations": [
+      "É necessário erro plenamente justificado, ressalvada a hipótese culposa.",
+      "A lei exclui a isenção na hipótese culposa prevista.",
+      "Trata-se de situação de fato, não mero desconhecimento da norma.",
+      "A situação é suposta, não necessariamente real.",
+      "Reproduz os dois efeitos previstos no § 1º."
+    ],
+    "source": "CP, arts. 20, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante o atendimento a uma inundação, uma moradora danifica a fechadura de um imóvel vazio para retirar uma criança de perigo atual. Não provocou a inundação, não havia alternativa eficaz e não era razoável exigir o sacrifício da vida. Qual instituto melhor se ajusta?",
+    "options": [
+      "Exercício regular de direito, pois toda pessoa pode danificar patrimônio alheio.",
+      "Legítima defesa, pois a água constitui agressão injusta.",
+      "Estado de necessidade, em razão do conflito inevitável de bens.",
+      "Erro de proibição, porque a moradora desconhecia a lei.",
+      "Estrito cumprimento de dever legal, por obrigação profissional."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não existe autorização genérica para danificar patrimônio.",
+      "O cenário descreve perigo natural, não agressão injusta.",
+      "Os fatos atendem aos pressupostos do art. 24.",
+      "Não há erro sobre a ilicitude narrado.",
+      "Não foi descrito dever funcional específico."
+    ],
+    "source": "CP, arts. 24."
+  },
+  {
+    "mode": "caso",
+    "q": "Em uma situação de agressão injusta, um cidadão intervém moderadamente para proteger terceiro. Encerrada a agressão, ele deliberadamente volta a agredir o antigo agressor por vingança. Sobre a segunda conduta:",
+    "options": [
+      "Não está abrangida pela legítima defesa e exige apuração própria do fato doloso.",
+      "Está justificada pela agressão anterior, sem limite temporal.",
+      "É necessariamente excesso culposo.",
+      "É estado de necessidade por perigo futuro.",
+      "O direito de defender terceiro exclui qualquer responsabilidade."
+    ],
+    "correct": 0,
+    "explanations": [
+      "O ataque posterior não repele agressão atual ou iminente.",
+      "A legítima defesa não cobre vingança.",
+      "O enunciado aponta deliberação, não culpa.",
+      "Não há perigo atual.",
+      "A defesa de terceiro também possui limites."
+    ],
+    "source": "CP, arts. 23 e 25."
+  },
+  {
+    "mode": "caso",
+    "q": "Um servidor cumpre medida determinada por norma válida, dentro de suas atribuições, mas outro agente, em situação distinta, executa ordem manifestamente ilegal alegando disciplina hierárquica. Qual análise é correta?",
+    "options": [
+      "Ambos estão necessariamente protegidos pelo art. 23.",
+      "A primeira conduta é exercício regular de direito; a segunda, estado de necessidade.",
+      "A hierarquia torna a segunda conduta objetivamente lícita.",
+      "A primeira pode configurar estrito cumprimento de dever legal; a segunda não recebe automaticamente proteção dos arts. 22 ou 23.",
+      "A primeira só será lícita se resultar de ordem judicial."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A ordem manifestamente ilegal não justifica o segundo fato.",
+      "O primeiro cenário descreve obrigação; o segundo não descreve perigo.",
+      "A hierarquia não supera a legalidade.",
+      "Distingue obrigação jurídica regular de obediência a ordem evidentemente ilegal.",
+      "O dever pode decorrer de norma válida, não apenas de ordem judicial."
+    ],
+    "source": "CP, arts. 22 e 23."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa, por circunstâncias plenamente justificadas, acredita estar sofrendo agressão injusta iminente, mas a agressão não existe. Se a situação imaginada, caso real, legitimaria sua reação, o enquadramento adequado é:",
+    "options": [
+      "Legítima defesa real, pois a crença comprova a agressão.",
+      "Descriminante putativa por erro de fato, examinada pelo art. 20, § 1º.",
+      "Erro de proibição inevitável em qualquer hipótese.",
+      "Estado de necessidade real.",
+      "Excesso doloso necessariamente."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A agressão não existia.",
+      "O equívoco recai sobre a situação fática justificante.",
+      "Erro sobre fatos não equivale necessariamente a erro sobre ilicitude.",
+      "Não havia perigo atual real descrito.",
+      "Não há demonstração necessária de excesso doloso."
+    ],
+    "source": "CP, arts. 20, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um agente repele agressão atual dentro dos limites inicialmente necessários. Em seguida, por imprudência comprovada, ultrapassa a intensidade defensiva e produz resultado previsto também em tipo culposo. Qual conclusão?",
+    "options": [
+      "O exercício inicial da defesa elimina a análise do excesso.",
+      "Todo resultado excedente é doloso.",
+      "O art. 23 só admite punição se não houver justificante inicial.",
+      "A conduta deve ser tratada como erro de proibição inevitável.",
+      "A reação inicial pode ser justificada, mas o excesso culposo pode ser punível, conforme a modalidade prevista."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O parágrafo único exige examinar o excesso.",
+      "Imprudência comprovada não implica dolo.",
+      "O excesso pressupõe justamente extrapolação da justificante.",
+      "O caso não descreve erro sobre a ilicitude.",
+      "Distingue a reação lícita da parcela excedente e respeita a previsão culposa."
+    ],
+    "source": "CP, arts. 18 e 23."
+  }
+]){const q=qa('penal',"Excludentes de ilicitude e excesso punível",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:2";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+LESSONS["penal:12"]={
+  "id": "penal:12",
+  "title": "Concurso de pessoas e concurso de crimes",
+  "subtitle": "CP, arts. 29 a 31 e 69 a 72 · autoria, participação, concurso material, formal e continuidade delitiva",
+  "minutes": 85,
+  "updated": "02/12/2026",
+  "objective": "Distinguir a contribuição individual para o delito das hipóteses de pluralidade de crimes, aplicando as regras de imputação e cálculo de pena previstas no Código Penal.",
+  "chapters": [
+    {
+      "title": "1. Autoria, coautoria e participação",
+      "paras": [
+        "O concurso de pessoas trata da colaboração de dois ou mais sujeitos para a realização de um delito. A análise não se limita ao número de presentes: é necessário verificar a contribuição relevante de cada pessoa, o vínculo subjetivo entre as condutas e a prática de uma infração comum, ressalvadas as hipóteses legais de tipos distintos.",
+        "A coautoria envolve atuação conjunta na realização do delito, conforme a divisão de tarefas e a teoria de autoria adotada. A participação pode consistir em induzir, instigar ou prestar auxílio relevante à conduta principal. O art. 29 estabelece a imputação na medida da culpabilidade de cada concorrente: não exige penas finais idênticas.",
+        "A mera presença no local ou a amizade com o autor não provam participação. Se duas pessoas realizam condutas independentes sem consciência de colaboração, a situação pode configurar autoria colateral, exigindo apuração causal e individual. O vínculo subjetivo não depende necessariamente de ajuste escrito ou de combinação formal prévia."
+      ]
+    },
+    {
+      "title": "2. Participação de menor importância e cooperação distinta",
+      "paras": [
+        "O § 1º do art. 29 permite diminuir a pena de um sexto a um terço quando a participação for de menor importância. O reconhecimento depende da relevância concreta da contribuição e não se confunde com a inexistência de participação punível. Uma ajuda essencial não se torna menor apenas porque o colaborador não realizou pessoalmente o núcleo do tipo.",
+        "O § 2º disciplina a cooperação dolosamente distinta. Se um concorrente pretendia participar de crime menos grave e outro pratica crime mais grave, aplica-se ao primeiro a pena do crime que quis praticar, com aumento de até metade quando o resultado mais grave era previsível. A previsão da possibilidade do resultado deve ser distinguida da efetiva adesão dolosa à infração mais grave.",
+        "Nos casos concretos, deve-se reconstruir o alcance do vínculo subjetivo. Não basta afirmar que todos os envolvidos responderão pelo delito mais grave por estarem juntos. A solução depende do crime pretendido por cada um, da previsibilidade e da eventual aceitação do resultado mais grave."
+      ]
+    },
+    {
+      "title": "3. Comunicabilidade e punibilidade da participação",
+      "paras": [
+        "O art. 30 determina que circunstâncias e condições pessoais não se comunicam, salvo quando constituem elementares do crime. Elementar é um componente necessário do tipo penal: sua ausência altera a configuração típica. Uma qualidade pessoal que apenas influencia a pena não se confunde com a qualidade exigida pela própria descrição do delito.",
+        "Nos crimes funcionais, a qualidade de funcionário público pode ser elementar. Um particular que, sabendo da condição funcional do autor, colabora dolosamente para o delito pode responder pelo crime funcional correspondente, desde que presentes seus demais requisitos. Não se trata de transformar o particular em servidor, mas de comunicar a elementar típica na imputação.",
+        "De acordo com o art. 31, ajuste, determinação, instigação e auxílio em regra não são puníveis se o delito não chega ao menos à tentativa, salvo disposição legal em contrário. A reserva legal é importante: determinados atos preparatórios podem constituir infrações autônomas. A ausência de início da execução do crime principal não garante impunidade por qualquer outro tipo eventualmente configurado."
+      ]
+    },
+    {
+      "title": "4. Concurso material e formal",
+      "paras": [
+        "O concurso material do art. 69 ocorre quando mais de uma ação ou omissão produz dois ou mais crimes, iguais ou diferentes, com aplicação cumulativa das penas privativas de liberdade. Se houver reclusão e detenção cumuladas, executa-se primeiro a reclusão. A pluralidade de ações é um elemento de distinção em relação ao concurso formal.",
+        "O concurso formal próprio do art. 70 envolve uma só ação ou omissão que produz dois ou mais crimes. Aplica-se a pena mais grave, ou uma delas se iguais, com aumento de um sexto até metade. Na hipótese de ação dolosa com crimes resultantes de desígnios autônomos, há concurso formal impróprio, com cumulação das penas conforme o art. 69.",
+        "Pelo parágrafo único do art. 70, o resultado da exasperação não pode superar o que seria cabível pelo concurso material. Se as penas individualizadas fossem seis anos e seis meses, uma exasperação de um sexto sobre seis anos geraria sete anos, acima da soma de seis anos e seis meses. Nesse exemplo, aplica-se o limite mais favorável, sem confundir a regra com a cumulação do concurso formal impróprio."
+      ]
+    },
+    {
+      "title": "5. Crime continuado e consequências do concurso",
+      "paras": [
+        "A continuidade delitiva do art. 71 pressupõe mais de uma ação ou omissão, dois ou mais crimes da mesma espécie e circunstâncias semelhantes de tempo, lugar, modo de execução e outras condições que permitam considerar os posteriores como continuação do primeiro. A jurisprudência também examina o vínculo entre as condutas; a simples repetição de crimes não basta.",
+        "Na regra geral, aplica-se a pena de um dos crimes se idênticas, ou a mais grave se diferentes, aumentada de um sexto a dois terços. O parágrafo único admite aumento até o triplo em crimes dolosos contra vítimas diferentes cometidos com violência ou grave ameaça à pessoa, observados os requisitos e limites expressos. Não se deve aplicar essa fração excepcional a qualquer continuidade delitiva.",
+        "O art. 72 estabelece aplicação distinta e integral das multas no concurso de crimes. Para a prova de literalidade, preserve essa regra expressa. Ao resolver casos, comece pela quantidade de ações, depois verifique o número e a espécie de crimes e, por fim, os requisitos de continuidade ou desígnios autônomos. Concurso de pessoas e concurso de crimes não são excludentes: uma mesma ocorrência pode envolver os dois institutos."
+      ]
+    }
+  ],
+  "recall": [
+    "A pena dos concorrentes é necessariamente igual?",
+    "O que prevê o art. 29, § 2º, se o resultado mais grave era previsível?",
+    "Em regra, auxílio sem início de tentativa do delito é punível?",
+    "Qual limite do aumento no concurso formal próprio?",
+    "Qual fração geral do crime continuado?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara dos Deputados — Código Penal atualizado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "Planalto — Código Penal consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:12"]=[
+  [
+    "O que exige o concurso de pessoas além da pluralidade de agentes?",
+    "Contribuição relevante, vínculo subjetivo e infração comum, observadas as exceções legais."
+  ],
+  [
+    "Qual é a fração da participação de menor importância?",
+    "Diminuição facultativa de um sexto a um terço, art. 29, § 1º."
+  ],
+  [
+    "Quando condições pessoais se comunicam?",
+    "Quando constituem elementares do crime, observada a ciência do concorrente."
+  ],
+  [
+    "Qual a diferença básica entre concurso material e formal?",
+    "Pluralidade de ações no material; unidade de ação no formal, com dois ou mais crimes em ambos."
+  ],
+  [
+    "A mera repetição de crimes configura continuidade?",
+    "Não. São exigidos crimes da mesma espécie e condições de continuidade do art. 71."
+  ]
+];
+FINAL_RECALL_ANSWERS["penal:12"]=[
+  "Não. O art. 29 individualiza conforme a culpabilidade.",
+  "Pena do crime menos grave pretendido, aumentada até metade.",
+  "Não, salvo disposição expressa em contrário, art. 31.",
+  "De um sexto até metade, limitado ao resultado cabível pelo concurso material.",
+  "De um sexto a dois terços, art. 71, caput."
+];
+LAW_NOTES["penal:12"]=[
+  {
+    "id": "penal-12-note-0",
+    "chapter": 0,
+    "article": "CP, arts. 29",
+    "title": "Individualização dos concorrentes",
+    "comment": "A contribuição relevante e o vínculo subjetivo fundamentam a imputação.",
+    "trap": "Mera presença não prova participação.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-12-note-1",
+    "chapter": 1,
+    "article": "CP, arts. 29, §§ 1º e 2º",
+    "title": "Participação e crime diverso",
+    "comment": "Menor importância admite redução; cooperação dolosamente distinta aplica pena do crime pretendido, com possível aumento.",
+    "trap": "Não confunda redução de um sexto a um terço com aumento até metade.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-12-note-2",
+    "chapter": 2,
+    "article": "CP, arts. 30 e 31",
+    "title": "Elementares e início de execução",
+    "comment": "Condições pessoais só se comunicam quando elementares; participação sem tentativa em regra não é punível.",
+    "trap": "Há ressalva de disposição expressa em contrário.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-12-note-3",
+    "chapter": 3,
+    "article": "CP, arts. 69 e 70",
+    "title": "Cálculo no concurso",
+    "comment": "Material cumula; formal próprio exaspera, respeitado o teto do material; desígnios autônomos geram cumulação.",
+    "trap": "Uma única ação não implica necessariamente exasperação.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  },
+  {
+    "id": "penal-12-note-4",
+    "chapter": 4,
+    "article": "CP, arts. 71 e 72",
+    "title": "Continuidade e multas",
+    "comment": "Continuidade exige condições semelhantes e crimes da mesma espécie; a lei estabelece regra própria de multas.",
+    "trap": "O aumento até o triplo exige os pressupostos especiais do parágrafo único.",
+    "source": "Câmara — Código Penal",
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+  }
+];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Em relação ao art. 29, considere: I. A pena é individualizada na medida da culpabilidade. II. A participação de menor importância permite redução de um sexto a um terço. III. O concorrente que quis crime menos grave sempre responde pelo mais grave. Assinale.",
+    "options": [
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 0,
+    "explanations": [
+      "I e II correspondem ao caput e § 1º; III contraria o § 2º.",
+      "III é incorreta e II correta.",
+      "III é incorreta e I correta.",
+      "III é incorreta.",
+      "O § 2º afasta a imputação automática do mais grave."
+    ],
+    "source": "CP, arts. 29."
+  },
+  {
+    "mode": "lei",
+    "q": "Nos termos do art. 30 do CP, as circunstâncias e condições de caráter pessoal:",
+    "options": [
+      "Comunicam-se sempre que conhecidas pelo outro agente.",
+      "Nunca se comunicam, mesmo que elementares.",
+      "Não se comunicam, salvo quando elementares do crime.",
+      "Comunicam-se apenas nos crimes culposos.",
+      "Comunicam-se somente quando agravantes."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Conhecimento sozinho não torna condição pessoal comunicável.",
+      "A lei ressalva as elementares.",
+      "É a regra expressa do art. 30.",
+      "A lei não estabelece esse critério.",
+      "Agravante pessoal não se confunde com elementar."
+    ],
+    "source": "CP, arts. 30."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à punibilidade do ajuste, determinação, instigação ou auxílio, assinale a regra do art. 31.",
+    "options": [
+      "São sempre puníveis desde a combinação inicial.",
+      "Exigem consumação do crime principal, sem exceção.",
+      "Só são puníveis quando houver associação estável.",
+      "Em regra não são puníveis se o crime não chega ao menos à tentativa, salvo disposição expressa em contrário.",
+      "A tentativa do crime principal é insuficiente."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O ajuste isolado não basta pela regra geral.",
+      "A tentativa pode satisfazer o requisito.",
+      "Estabilidade não é requisito do dispositivo.",
+      "Preserva a regra e a exceção expressa.",
+      "O dispositivo admite a tentativa."
+    ],
+    "source": "CP, arts. 31."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o concurso formal, marque a alternativa correta.",
+    "options": [
+      "Exige necessariamente várias ações.",
+      "Em regra aplica a pena mais grave ou uma das iguais, aumentada de um sexto até metade; havendo desígnios autônomos na ação dolosa, as penas são cumuladas.",
+      "Aplica a pena mais leve sem aumento.",
+      "A exasperação pode sempre superar a soma das penas.",
+      "Desígnios autônomos não influenciam o cálculo."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O art. 70 exige uma só ação ou omissão.",
+      "Contempla as formas própria e imprópria.",
+      "A pena de referência é a mais grave ou uma das iguais.",
+      "O parágrafo único limita a pena ao concurso material.",
+      "A autonomia dos desígnios muda a regra de cálculo."
+    ],
+    "source": "CP, arts. 70."
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à regra geral da continuidade delitiva, assinale.",
+    "options": [
+      "Qualquer pluralidade de crimes de espécies diferentes basta.",
+      "A pena é sempre somada integralmente.",
+      "Uma ação única é requisito indispensável.",
+      "O aumento geral é de metade até o triplo.",
+      "Exige crimes da mesma espécie e condições de continuidade, com aumento de um sexto a dois terços."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O caput exige mesma espécie e condições semelhantes.",
+      "O caput usa exasperação.",
+      "Pressupõe mais de uma ação ou omissão.",
+      "O triplo é hipótese especial do parágrafo único.",
+      "Reúne requisitos e frações do caput."
+    ],
+    "source": "CP, arts. 71."
+  },
+  {
+    "mode": "caso",
+    "q": "Dois investigados atuam em tarefas previamente combinadas, contribuindo conscientemente para o mesmo delito. Um não executa pessoalmente o núcleo do tipo, mas sua ajuda é essencial. Qual análise é adequada?",
+    "options": [
+      "Só pode responder quem realizou o núcleo do tipo.",
+      "A contribuição externa é necessariamente de menor importância.",
+      "A contribuição relevante pode fundamentar coautoria ou participação, segundo a atuação concreta, sem redução automática.",
+      "A divisão de tarefas exclui vínculo subjetivo.",
+      "Ambos devem receber penas necessariamente iguais."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O concurso admite contribuições diversas.",
+      "A essencialidade impede presumir menor relevância.",
+      "A imputação depende da contribuição e culpabilidade, não apenas da execução direta.",
+      "O ajuste indica vínculo subjetivo.",
+      "O art. 29 individualiza as penas."
+    ],
+    "source": "CP, arts. 29."
+  },
+  {
+    "mode": "caso",
+    "q": "Em uma atuação conjunta, um concorrente adere apenas a crime menos grave. O outro extrapola o plano e pratica delito mais grave; fica demonstrado que o resultado mais grave era previsível ao primeiro, sem adesão dolosa a ele. Qual consequência do art. 29, § 2º?",
+    "options": [
+      "Pena do delito menos grave pretendido, aumentada até metade.",
+      "Pena do delito mais grave necessariamente.",
+      "Impunidade integral do primeiro.",
+      "Redução obrigatória de um a dois terços.",
+      "Pena do delito menos grave sem possibilidade de aumento."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A previsibilidade aciona o aumento de até metade.",
+      "A adesão ao delito mais grave não foi demonstrada.",
+      "O primeiro concorreu para crime menos grave.",
+      "Essa fração não é a regra do § 2º.",
+      "O dispositivo prevê aumento quando previsível."
+    ],
+    "source": "CP, arts. 29, § 2º."
+  },
+  {
+    "mode": "caso",
+    "q": "Um particular, conhecendo a qualidade funcional de um servidor, presta auxílio doloso indispensável a crime cujo tipo exige essa condição. Presentes os demais elementos, a qualidade funcional:",
+    "options": [
+      "Nunca se comunica por ser condição pessoal.",
+      "Transforma o particular em funcionário público para todos os fins.",
+      "Só se comunica se o particular tiver vínculo administrativo.",
+      "Pode comunicar-se por constituir elementar do crime, considerada a ciência do particular.",
+      "Só se comunica para fins de responsabilidade civil."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O art. 30 ressalva elementares.",
+      "A comunicabilidade limita-se à imputação penal do tipo.",
+      "Não é necessário vínculo administrativo próprio.",
+      "Aplica a exceção legal à elementar conhecida.",
+      "A regra é penal."
+    ],
+    "source": "CP, arts. 30."
+  },
+  {
+    "mode": "caso",
+    "q": "Em duas situações independentes: I. o agente pratica dois crimes em ações separadas, sem continuidade; II. uma única ação culposa produz dois crimes. Qual classificação, respectivamente?",
+    "options": [
+      "Formal próprio e material.",
+      "Material e formal próprio.",
+      "Continuado e formal impróprio.",
+      "Formal impróprio e continuado.",
+      "Material e material necessariamente."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Inverte os critérios de pluralidade e unidade de ações.",
+      "I segue o art. 69; II pode seguir a exasperação do art. 70.",
+      "Não há continuidade em I nem desígnios autônomos dolosos em II.",
+      "I tem ações separadas; II é ação única.",
+      "A ação única culposa pode configurar formal próprio."
+    ],
+    "source": "CP, arts. 69 e 70."
+  },
+  {
+    "mode": "caso",
+    "q": "No concurso formal próprio, as penas concretas isoladas seriam seis anos e seis meses (seis anos por um delito e seis meses por outro). O aumento de um sexto sobre a mais grave produziria sete anos. Conforme art. 70, parágrafo único, a pena:",
+    "options": [
+      "Deverá ser sete anos, sem limite.",
+      "Será sempre seis anos, sem exasperação.",
+      "Deverá ser reduzida a seis meses.",
+      "Deverá ser oito anos por pluralidade de resultados.",
+      "Não poderá exceder seis anos e seis meses, que seria a soma pelo concurso material."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Ignora o teto legal.",
+      "O teto não corresponde necessariamente à pena isolada.",
+      "O parâmetro é a soma material, não a menor pena.",
+      "Não há fundamento para esse cálculo.",
+      "A soma de seis anos e seis meses limita a exasperação de sete anos."
+    ],
+    "source": "CP, arts. 70, parágrafo único."
+  }
+]){const q=qa('penal',"Concurso de pessoas e concurso de crimes",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:12";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
