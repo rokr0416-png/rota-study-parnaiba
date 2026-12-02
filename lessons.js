@@ -15916,3 +15916,285 @@ for(const item of [
     "source": "Art. 2º; CPP"
   }
 ]){const q=qa('penal',"Crimes hediondos — Lei 8.072/1990",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:21";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V49 — tortura */
+LESSONS["penal:22"]={
+  "id": "penal:22",
+  "title": "Lei de Tortura — Lei 9.455/1997",
+  "subtitle": "Lei 9.455/1997, Lei 15.410/2026 e jurisprudência",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir modalidades de tortura, omissão, qualificadoras, consequências funcionais e extraterritorialidade.",
+  "chapters": [
+    {
+      "title": "1. Tortura: modalidades e elementos do tipo",
+      "paras": [
+        "A Constituição proíbe a tortura e o tratamento desumano ou degradante (art. 5º, III), além de prever tratamento penal especial no inciso XLIII. A Lei 9.455/1997 define modalidades distintas. Nem todo abuso, violência ou tratamento degradante corresponde automaticamente a um crime dessa lei: é indispensável examinar os elementos da hipótese concreta. A proteção da pessoa e a interrupção da violência não dependem da classificação definitiva.",
+        "O art. 1º, I, exige constrangimento por violência ou grave ameaça, sofrimento físico ou mental e uma das finalidades ou motivações indicadas nas alíneas: obtenção de informação, declaração ou confissão; provocar ação ou omissão criminosa; discriminação racial ou religiosa. Não exige que a informação ou confissão seja efetivamente obtida. Também não limita o autor a servidor público.",
+        "O inciso II descreve a tortura-castigo: exige vínculo de guarda, poder ou autoridade sobre a vítima, violência ou grave ameaça, intenso sofrimento físico ou mental e finalidade de castigo pessoal ou medida preventiva. Distingue-se da modalidade do inciso I pelo vínculo e pelos elementos específicos. A pena básica é reclusão de dois a oito anos."
+      ]
+    },
+    {
+      "title": "2. Tortura doméstica e pessoa sob custódia",
+      "paras": [
+        "A Lei 15.410/2026 acrescentou o inciso III ao art. 1º. A nova modalidade exige submissão reiterada da mulher a intenso sofrimento físico ou mental em contexto de violência doméstica e familiar. O texto não repete expressamente os requisitos de violência ou grave ameaça dos incisos I e II. Devem ser examinados os elementos próprios do inciso III.",
+        "A nova figura tem a mesma pena básica de dois a oito anos e ressalva as penas correspondentes às demais infrações penais. A reiteração e a intensidade do sofrimento são elementos relevantes; não se presume a tortura a partir de todo conflito doméstico. A norma incriminadora mais gravosa não retroage para fatos anteriores à sua vigência.",
+        "O § 1º descreve a submissão de pessoa presa ou sujeita a medida de segurança a sofrimento físico ou mental mediante ato não previsto em lei ou não decorrente de medida legal. Não se exige nesse dispositivo a finalidade de obter confissão. Agentes de segurança devem preservar a integridade de pessoas custodiadas e comunicar irregularidades."
+      ]
+    },
+    {
+      "title": "3. Omissão e dever de evitar ou apurar",
+      "paras": [
+        "O § 2º prevê modalidade omissiva própria para quem tinha o dever de evitar ou apurar as condutas de tortura e se omite. Não se exige que o omitente execute pessoalmente a violência. A responsabilidade depende do dever concreto, da possibilidade de atuação e dos elementos subjetivos exigidos, não da simples presença no local.",
+        "A pena da omissão é detenção de um a quatro anos, diferente da reclusão de dois a oito anos das formas comissivas básicas. O § 7º exclui expressamente essa modalidade da previsão legal de início em regime fechado. A modalidade omissiva tem tratamento diferenciado e não deve ser automaticamente equiparada às formas comissivas para todos os efeitos.",
+        "Na atuação funcional, o agente deve adotar as providências compatíveis com suas atribuições para proteger a vítima e encaminhar o fato à autoridade competente. A ordem de superior não torna lícita a tortura. O registro objetivo de fatos e a preservação de evidências ajudam a garantir apuração e responsabilização."
+      ]
+    },
+    {
+      "title": "4. Resultados qualificadores, majorantes e perda do cargo",
+      "paras": [
+        "O § 3º estabelece reclusão de quatro a dez anos quando resulta lesão grave ou gravíssima e de oito a dezesseis anos quando resulta morte. O enquadramento pelo resultado exige nexo causal e imputação subjetiva; não se presume que toda morte no contexto corresponda à tortura qualificada.",
+        "As causas de aumento do § 4º variam de um sexto a um terço. Incidem nas hipóteses de autor agente público, vítima criança, gestante, pessoa com deficiência, adolescente ou maior de sessenta anos e prática mediante sequestro. A idade literal do dispositivo é maior de 60, não igual ou superior a 60. A qualidade funcional é circunstância especial, não elementar de todas as modalidades.",
+        "O § 5º prevê perda do cargo, função ou emprego público e interdição do seu exercício pelo dobro do prazo da pena aplicada. O STJ reconhece esse efeito como automático na condenação por tortura. Compare com os arts. 16 e 18 da Lei 7.716/1989, nos quais a perda funcional exige declaração motivada. Não confunda as duas leis."
+      ]
+    },
+    {
+      "title": "5. Efeitos penais, regime e aplicação fora do Brasil",
+      "paras": [
+        "O § 6º da Lei de Tortura afirma inafiançabilidade e insuscetibilidade de graça ou anistia. O art. 2º da Lei 8.072 inclui também indulto no regime dos crimes hediondos e equiparados. Para prova, observe se a pergunta pede exclusivamente a literalidade da Lei 9.455 ou o regime jurídico integrado.",
+        "O § 7º traz previsão de regime inicial fechado, ressalvada a omissão. A jurisprudência constitucional sobre crimes hediondos e equiparados (Tema 972 do STF) impede que o regime inicial mais rigoroso seja fixado automaticamente apenas em razão dessa classificação. A análise individualizada continua necessária; texto legal e interpretação constitucional devem ser diferenciados.",
+        "O art. 2º prevê aplicação da lei mesmo fora do território brasileiro se a vítima for brasileira ou o autor estiver em local sob jurisdição brasileira. São condições alternativas, não cumulativas. Não se confunde essa hipótese especial de extraterritorialidade com competência automática de qualquer órgão brasileiro para investigar no exterior."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a pena das modalidades comissivas básicas?",
+    "O inciso III exige prática reiterada?",
+    "O omitente precisa ter dever de agir?",
+    "Qual a fração da majorante por agente público?",
+    "O art. 2º exige simultaneamente vítima brasileira e agente em jurisdição brasileira?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Lei 9.455 consolidada",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"
+    },
+    {
+      "label": "Planalto — Lei 15.410/2026",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15410.htm"
+    },
+    {
+      "label": "STJ — perda de cargo na tortura",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2019/Restabelecida-perda-de-cargo-publico-a-policial-condenado-por-tortura-em-Cuiaba.aspx"
+    },
+    {
+      "label": "STF — Tema 972",
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=972"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:22"]=[["Tortura só pode ser praticada por agente público?","Não. A qualidade de agente público é causa de aumento, não requisito geral."],["Qual a inovação da Lei 15.410/2026?","Tortura reiterada da mulher em contexto de violência doméstica e familiar, com intenso sofrimento físico ou mental."],["Qual a pena da omissão do § 2º?","Detenção de um a quatro anos."],["Qual a duração da interdição funcional do § 5º?","Dobro do prazo da pena aplicada."],["Quais condições alternativas do art. 2º?","Vítima brasileira ou agente em local sob jurisdição brasileira."]];
+FINAL_RECALL_ANSWERS["penal:22"]=["Reclusão de dois a oito anos.","Sim, além de intenso sofrimento e contexto de violência doméstica e familiar.","Sim, dever de evitar ou apurar.","Um sexto até um terço.","Não. As condições são alternativas."];
+LAW_NOTES["penal:22"]=[{"id":"penal-22-note-0","chapter":0,"article":"Lei 9.455, arts. 1","title":"Tortura: modalidades e elementos do tipo","comment":"Não. A qualidade de agente público é causa de aumento, não requisito geral.","trap":"Não confunda as finalidades do inciso I com o vínculo exigido no inciso II.","source":"Planalto — Lei 9.455 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},{"id":"penal-22-note-1","chapter":1,"article":"Lei 9.455, arts. 1","title":"Tortura doméstica e pessoa sob custódia","comment":"Tortura reiterada da mulher em contexto de violência doméstica e familiar, com intenso sofrimento físico ou mental.","trap":"Reiteração e contexto doméstico são requisitos da nova figura.","source":"Planalto — Lei 9.455 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},{"id":"penal-22-note-2","chapter":2,"article":"Lei 9.455, arts. 1","title":"Omissão e dever de evitar ou apurar","comment":"Detenção de um a quatro anos.","trap":"Dever de evitar ou apurar é elemento essencial.","source":"Planalto — Lei 9.455 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},{"id":"penal-22-note-3","chapter":3,"article":"Lei 9.455, arts. 1","title":"Resultados qualificadores, majorantes e perda do cargo","comment":"Dobro do prazo da pena aplicada.","trap":"Perda de cargo na tortura não segue a mesma regra da Lei de Racismo.","source":"Planalto — Lei 9.455 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"},{"id":"penal-22-note-4","chapter":4,"article":"Lei 9.455, arts. 1, 2","title":"Efeitos penais, regime e aplicação fora do Brasil","comment":"Vítima brasileira ou agente em local sob jurisdição brasileira.","trap":"A literalidade do § 7º e a jurisprudência sobre regime inicial não são idênticas.","source":"Planalto — Lei 9.455 consolidada","url":"https://www.planalto.gov.br/ccivil_03/leis/l9455.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "I. A tortura-castigo exige relação de guarda, poder ou autoridade. II. A omissão do § 2º é punida com detenção. III. A condição de agente público é requisito de todas as formas de tortura. Está correto:",
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é correta.",
+      "I e II são corretas; III confunde majorante com elementar.",
+      "III é falsa e I verdadeira.",
+      "III é falsa.",
+      "III é falsa."
+    ],
+    "source": "Art. 1º"
+  },
+  {
+    "mode": "lei",
+    "q": "De acordo com a Lei 15.410/2026, a nova modalidade do inciso III exige:",
+    "options": [
+      "Exclusivamente obtenção de confissão.",
+      "Autor necessariamente agente público.",
+      "Submissão reiterada da mulher a intenso sofrimento físico ou mental no contexto de violência doméstica e familiar.",
+      "Relação de custódia estatal obrigatória.",
+      "Resultado morte."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Trata-se de finalidade de outra modalidade.",
+      "O inciso III não exige essa condição.",
+      "É a descrição própria da figura.",
+      "Não é requisito do inciso III.",
+      "Não é resultado exigido."
+    ],
+    "source": "Art. 1º, III"
+  },
+  {
+    "mode": "lei",
+    "q": "O § 2º da Lei 9.455 prevê, para a omissão de quem tinha o dever de evitar ou apurar as condutas:",
+    "options": [
+      "Detenção de um a quatro anos.",
+      "Reclusão de dois a oito anos.",
+      "Detenção de quinze dias a seis meses.",
+      "Multa exclusivamente.",
+      "Reclusão de oito a dezesseis anos."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a sanção expressa.",
+      "Pena básica das figuras comissivas.",
+      "Não é a faixa prevista.",
+      "A pena é privativa de liberdade.",
+      "É a faixa do resultado morte."
+    ],
+    "source": "Art. 1º, § 2º"
+  },
+  {
+    "mode": "lei",
+    "q": "Segundo o § 4º, a causa de aumento decorrente da condição de agente público corresponde a:",
+    "options": [
+      "Metade fixa.",
+      "Um a dois terços.",
+      "Dobro.",
+      "Um sexto até um terço.",
+      "Um terço até metade."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é a fração legal.",
+      "Não é a fração legal.",
+      "Não há duplicação.",
+      "É a faixa expressa.",
+      "Não corresponde à lei."
+    ],
+    "source": "Art. 1º, § 4º"
+  },
+  {
+    "mode": "lei",
+    "q": "Quanto à aplicação extraterritorial específica da Lei 9.455, assinale:",
+    "options": [
+      "Exige nacionalidade brasileira do autor.",
+      "Depende sempre da presença simultânea de vítima brasileira e agente no Brasil.",
+      "Só se aplica se o delito ocorrer no Brasil.",
+      "Exige que autor e vítima sejam brasileiros.",
+      "Aplica-se também fora do território nacional se a vítima for brasileira ou o agente estiver em local sob jurisdição brasileira."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é o critério.",
+      "As condições são alternativas.",
+      "A lei prevê hipótese extraterritorial.",
+      "Não há dupla nacionalidade exigida.",
+      "É o disposto no art. 2º."
+    ],
+    "source": "Art. 2º"
+  },
+  {
+    "mode": "caso",
+    "q": "Em apuração de fato, comprova-se constrangimento por grave ameaça e sofrimento mental, com finalidade de obter confissão. O responsável não ocupa cargo público. Qual conclusão?",
+    "options": [
+      "A ausência de função pública exclui tortura.",
+      "Pode configurar o art. 1º, I, a, mesmo sendo particular.",
+      "É necessariamente tortura-castigo.",
+      "O resultado confissão é indispensável.",
+      "Só pode haver crime se resultar lesão grave."
+    ],
+    "correct": 1,
+    "explanations": [
+      "A condição funcional não é elementar geral.",
+      "Os elementos correspondem à alínea a.",
+      "O vínculo e a finalidade de castigo não foram narrados.",
+      "A obtenção efetiva não é exigida.",
+      "O tipo admite sofrimento mental."
+    ],
+    "source": "Art. 1º, I, a"
+  },
+  {
+    "mode": "caso",
+    "q": "Servidor, ciente da prática de tortura e obrigado a apurá-la, deliberadamente deixa de encaminhar qualquer providência, embora pudesse fazê-lo. Não participa da execução. Presentes os demais elementos, assinale.",
+    "options": [
+      "Não há tipo omissivo na lei.",
+      "Apenas a execução direta pode ser punida.",
+      "Pode incidir o § 2º, com pena de detenção de um a quatro anos.",
+      "A omissão é sempre punida com oito a dezesseis anos.",
+      "O dever de apurar é irrelevante."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O § 2º prevê omissão.",
+      "A lei pune também a omissão própria.",
+      "O dever e a possibilidade estão descritos.",
+      "Não é a pena legal.",
+      "É elemento do tipo."
+    ],
+    "source": "Art. 1º, § 2º"
+  },
+  {
+    "mode": "caso",
+    "q": "Em fato posterior à Lei 15.410/2026, demonstra-se submissão reiterada de mulher a intenso sofrimento mental em contexto de violência doméstica e familiar. A investigação também identifica infração penal distinta. Assinale.",
+    "options": [
+      "Deve ser examinada a figura do inciso III, sem prejuízo das penas correspondentes a outras infrações, nos termos legais.",
+      "O inciso III exige confissão efetivamente obtida.",
+      "A reiteração torna a conduta atípica.",
+      "A lei exclui necessariamente a responsabilidade por todo outro crime.",
+      "A figura só existe quando a vítima está presa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Corresponde ao texto e exige análise dos elementos.",
+      "Não é requisito dessa modalidade.",
+      "A reiteração integra o tipo.",
+      "A lei ressalva outras infrações.",
+      "Não exige custódia estatal."
+    ],
+    "source": "Art. 1º, III"
+  },
+  {
+    "mode": "caso",
+    "q": "Agente público é condenado pela prática de tortura a quatro anos de pena. Quanto ao efeito funcional previsto no § 5º, conforme entendimento do STJ:",
+    "options": [
+      "A perda do cargo depende exclusivamente de processo administrativo.",
+      "A interdição tem duração de dois anos.",
+      "A condenação não produz efeito funcional.",
+      "A perda do cargo é efeito da condenação e a interdição para exercício dura oito anos.",
+      "A interdição dura quatro anos."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O § 5º prevê efeito penal próprio.",
+      "É o dobro da pena aplicada.",
+      "A lei prevê perda e interdição.",
+      "Aplica-se o dobro de quatro anos.",
+      "Não é prazo simples."
+    ],
+    "source": "Art. 1º, § 5º; STJ"
+  },
+  {
+    "mode": "caso",
+    "q": "Em questão de prova, a autoridade sustenta que toda condenação por tortura comissiva deve começar em regime fechado exclusivamente por ser equiparada a hediondo, sem exame individual. Considerando a jurisprudência constitucional, assinale.",
+    "options": [
+      "O regime fechado é automático em todos os casos.",
+      "A única regra constitucional é o regime aberto.",
+      "A natureza do crime torna dispensável fundamentação.",
+      "A jurisprudência elimina todas as penas privativas de liberdade.",
+      "A classificação do delito, isoladamente, não basta para impor regime inicial fechado de forma automática."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O automatismo é incompatível com a individualização.",
+      "O regime depende dos critérios legais.",
+      "Exige-se fundamentação individualizada.",
+      "A jurisprudência não elimina a pena.",
+      "Distingue a previsão literal da interpretação constitucional."
+    ],
+    "source": "STF, Tema 972; art. 1º, § 7º"
+  }
+]){const q=qa('penal',"Lei de Tortura — Lei 9.455/1997",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:22";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
