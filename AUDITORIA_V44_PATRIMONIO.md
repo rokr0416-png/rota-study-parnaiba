@@ -1,0 +1,3 @@
+# V44 — Patrimônio
+
+Bloco penal:15: cinco capítulos e dez questões inéditas, cinco de lei e cinco de casos. Dez flashcards. Artigos 155, 157, 158 e 159 com redação consolidada consultada na Câmara em 02/12/2026, incluindo Leis 15.397 e 15.517/2026. Aulas anteriores preservadas. Tópicos amplos penal:3 e penal:13 vinculados aos blocos relacionados, sem renomear IDs. A associação não representa cobertura integral. Pendentes dano, estelionato, receptação, outros crimes contra a vida e periclitação. Sintaxe e integridade dos vínculos validadas; não foi realizado teste visual ou revisão independente.

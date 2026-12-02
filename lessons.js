@@ -13426,3 +13426,285 @@ for(const item of [
     "source": "CP, art. 121-A."
   }
 ]){const q=qa('penal',"Crimes contra a vida e lesões corporais",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:3";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V44 — patrimônio: furto, roubo e extorsão. */
+LESSONS["penal:15"]={
+  "id": "penal:15",
+  "title": "Crimes contra o patrimônio: furto, roubo e extorsão",
+  "subtitle": "CP, arts. 155, 157 a 159 · alterações de 2025 e 2026",
+  "minutes": 90,
+  "updated": "02/12/2026",
+  "objective": "Distinguir furto, roubo, extorsão e extorsão mediante sequestro, aplicando os tipos e penas vigentes. Dano, estelionato e receptação serão complementados em bloco próprio.",
+  "chapters": [
+    {
+      "title": "1. Furto simples, privilégio e repouso noturno",
+      "paras": [
+        "O furto do art. 155 consiste na subtração de coisa móvel alheia para si ou terceiro, sem violência ou grave ameaça à pessoa. A Lei 15.397/2026 elevou o máximo da pena básica para seis anos de reclusão, mantendo o mínimo de um ano e a multa. A pena do repouso noturno passou a ser aumentada de metade. A lei penal mais grave não retroage para alcançar fato anterior à sua vigência.",
+        "O privilégio do § 2º exige cumulativamente primariedade e pequeno valor da coisa. O juiz pode substituir reclusão por detenção, diminuir a pena de um a dois terços ou aplicar somente multa. Não confunda privilégio, que pressupõe o crime, com princípio da insignificância, que depende da análise da tipicidade material e não se resume a um valor monetário fixo.",
+        "O § 3º equipara a coisa móvel a energia elétrica ou outra com valor econômico. Quanto à consumação, a jurisprudência adota a inversão da posse, ainda que por breve período. A recuperação imediata do bem, por si só, não transforma um furto consumado em tentativa."
+      ]
+    },
+    {
+      "title": "2. Furto qualificado e alterações de 2026",
+      "paras": [
+        "O § 4º contém qualificadoras ligadas ao modo de execução e ao concurso de agentes, além da hipótese relativa ao comprometimento do funcionamento de órgãos e serviços essenciais. A pena dessa figura é de dois a oito anos e multa. O furto mediante fraude distingue-se do estelionato: no furto, a fraude permite a subtração sem disposição patrimonial voluntária; no estelionato, o erro induz a vítima a realizar a disposição.",
+        "O § 4º-B, alterado em 2026, estabelece quatro a dez anos de reclusão e multa para a figura de furto eletrônico fraudulento, observadas as condições do tipo. O § 4º-C prevê aumentos quando usado servidor no exterior ou quando a vítima é idosa ou vulnerável. O ambiente digital, por si só, não determina a classificação.",
+        "A Lei 15.397/2026 incluiu no § 6º a subtração de aparelho celular e dispositivos semelhantes, além de atualizar outras hipóteses. A Lei 15.517/2026 acrescentou os §§ 10 a 12, relativos a combustíveis nas condições expressamente estabelecidas. Distinga a faixa específica de quatro a dez anos do § 10 das causas de aumento de um terço (§ 11) e de dois terços (§ 12)."
+      ]
+    },
+    {
+      "title": "3. Roubo próprio, impróprio e majorantes",
+      "paras": [
+        "O roubo exige subtração associada a violência ou grave ameaça contra pessoa, ou redução da capacidade de resistência. A pena do caput passou a seis a dez anos de reclusão e multa em 2026. No roubo impróprio, § 1º, a violência ou grave ameaça é posterior à subtração e visa assegurar a impunidade ou a detenção da coisa. A finalidade e o momento distinguem as figuras.",
+        "O § 1º-A prevê pena de seis a doze anos e multa para a hipótese legal relativa a bens que comprometam o funcionamento de órgãos ou serviços públicos essenciais. As hipóteses do § 2º, incluindo concurso de pessoas e restrição da liberdade da vítima, têm aumento de um terço até metade. Não confunda qualificadora, que modifica a faixa abstrata, com causa de aumento, aplicada sobre a pena.",
+        "O § 2º-A prevê aumento de dois terços nas situações nele previstas, enquanto o § 2º-B estabelece regra própria de duplicação. As Leis 15.397 e 15.517/2026 incluíram novos objetos materiais e consequências específicas. Leia o inciso correspondente antes de calcular a pena, sem somar automaticamente frações pelo mesmo fundamento."
+      ]
+    },
+    {
+      "title": "4. Roubo com resultado grave e extorsão",
+      "paras": [
+        "Se da violência do roubo resulta lesão grave, o § 3º, I, prevê reclusão de sete a dezoito anos e multa; se resulta morte, o inciso II prevê, desde 2026, vinte e quatro a trinta anos e multa. O latrocínio permanece classificado entre os crimes patrimoniais. Os §§ 4º e 5º estabelecem regras específicas para o contexto de criminalidade organizada definido em lei.",
+        "A extorsão do art. 158 exige constrangimento mediante violência ou grave ameaça, com intuito de obter vantagem econômica indevida. A distinção em relação ao roubo está, em regra, na indispensabilidade do comportamento imposto à vítima para a obtenção da vantagem na extorsão. A Súmula 96 do STJ esclarece que a extorsão se consuma independentemente da obtenção da vantagem indevida.",
+        "Na figura do § 3º, a restrição da liberdade deve ser necessária à obtenção da vantagem econômica. Sua pena básica é de seis a doze anos e multa, com remissão ao art. 159 em caso de lesão grave ou morte. Não basta a simples restrição da liberdade para distinguir extorsão de roubo: examine a finalidade e o comportamento exigido da vítima."
+      ]
+    },
+    {
+      "title": "5. Extorsão mediante sequestro e distinções",
+      "paras": [
+        "O art. 159 prevê sequestro de pessoa com finalidade de obtenção de vantagem como condição ou preço do resgate. A figura básica tem reclusão de oito a quinze anos. O delito é permanente e se consuma com a privação da liberdade orientada à finalidade especial, independentemente do efetivo pagamento do resgate.",
+        "O § 1º estabelece reclusão de doze a vinte anos em caso de duração superior a vinte e quatro horas, vítima menor de dezoito ou maior de sessenta anos, ou crime cometido por bando ou quadrilha. Os §§ 2º e 3º estabelecem faixas específicas para lesão grave e morte. O § 4º prevê redução de um a dois terços para o concorrente que denuncia o crime à autoridade e facilita a libertação.",
+        "O § 5º, introduzido em 2026, prevê aumento de dois terços no contexto especial descrito. Compare o art. 159 com o art. 148, que tutela a liberdade sem exigir finalidade de resgate, e com o art. 158, § 3º, em que a restrição é necessária à obtenção de vantagem econômica mediante o comportamento exigido. A classificação depende do contexto e dos elementos demonstrados."
+      ]
+    }
+  ],
+  "recall": [
+    "Qual a fração atual do repouso noturno?",
+    "Quais requisitos cumulativos para furto privilegiado?",
+    "Qual a pena básica do roubo após a Lei 15.397/2026?",
+    "Qual a pena do roubo com resultado morte fora da hipótese especial do § 5º?",
+    "Qual a redução do concorrente que denuncia extorsão mediante sequestro e facilita libertação?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal consolidado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "label": "Lei 15.397/2026 — alterações",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm"
+    },
+    {
+      "label": "Lei 15.517/2026 — alterações",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-publicacaooriginal-181458-pl.html"
+    },
+    {
+      "label": "STJ — súmulas",
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Informacao-Juridica/Sumulas/Sumulas-do-STJ.aspx"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:15"]=[["Qual a pena atual do furto simples?","Reclusão de um a seis anos e multa."],["Qual a faixa do furto de aparelho celular previsto no § 6º?","Quatro a dez anos de reclusão e multa."],["Quando se configura roubo impróprio?","Violência ou grave ameaça logo após a subtração para garantir impunidade ou detenção da coisa."],["Qual a distinção central entre roubo e extorsão?","Na extorsão, a conduta imposta à vítima é necessária para a vantagem; na subtração por roubo, em regra, não."],["O recebimento do resgate é necessário à consumação do art. 159?","Não. A privação da liberdade com a finalidade especial basta."]];
+FINAL_RECALL_ANSWERS["penal:15"]=["Metade, art. 155, § 1º.","Primariedade e pequeno valor da coisa.","Seis a dez anos de reclusão e multa.","Vinte e quatro a trinta anos de reclusão e multa.","Um a dois terços, art. 159, § 4º."];
+LAW_NOTES["penal:15"]=[{"id":"penal-15-note-0","chapter":0,"article":"CP, art. 155","title":"Furto simples, privilégio e repouso noturno","comment":"Reclusão de um a seis anos e multa.","trap":"Não use a pena anterior nem a antiga fração de um terço para o repouso noturno.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-15-note-1","chapter":1,"article":"CP, art. 155","title":"Furto qualificado e alterações de 2026","comment":"Quatro a dez anos de reclusão e multa.","trap":"O § 6º, II, contém hipótese específica para celulares e dispositivos semelhantes.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-15-note-2","chapter":2,"article":"CP, art. 157","title":"Roubo próprio, impróprio e majorantes","comment":"Violência ou grave ameaça logo após a subtração para garantir impunidade ou detenção da coisa.","trap":"Roubo impróprio pressupõe finalidade legal da violência posterior.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-15-note-3","chapter":3,"article":"CP, arts. 157 e 158","title":"Roubo com resultado grave e extorsão","comment":"Na extorsão, a conduta imposta à vítima é necessária para a vantagem; na subtração por roubo, em regra, não.","trap":"Extorsão não exige efetivo recebimento da vantagem.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-15-note-4","chapter":4,"article":"CP, arts. 159 e 148 e 158","title":"Extorsão mediante sequestro e distinções","comment":"Não. A privação da liberdade com a finalidade especial basta.","trap":"Mais de 24 horas é hipótese qualificada, não requisito da forma simples.","source":"Câmara — Código Penal consolidado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Considerando a redação do art. 155 após a Lei nº 15.397/2026, assinale a alternativa que indica, respectivamente, a pena do furto simples e a fração do repouso noturno.",
+    "options": [
+      "Um a quatro anos e multa; um terço.",
+      "Um a seis anos e multa; metade.",
+      "Dois a oito anos e multa; metade.",
+      "Um a seis anos e multa; dois terços.",
+      "Um a cinco anos e multa; um terço."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Corresponde a parâmetros anteriores à alteração de 2026.",
+      "Corresponde ao caput e ao § 1º vigentes.",
+      "Dois a oito anos é a faixa do § 4º, não do caput.",
+      "A fração do § 1º é metade.",
+      "Não corresponde à redação vigente."
+    ],
+    "source": "CP, art. 155."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre o furto privilegiado, analise: I. Exige primariedade. II. Exige pequeno valor da coisa. III. A única consequência possível é a redução de metade. Assinale.",
+    "options": [
+      "I, apenas.",
+      "II, apenas.",
+      "I e II, apenas.",
+      "II e III, apenas.",
+      "I, II e III."
+    ],
+    "correct": 2,
+    "explanations": [
+      "II também está correta.",
+      "I também está correta.",
+      "O § 2º exige ambas as condições e prevê alternativas à redução.",
+      "III restringe indevidamente as consequências legais.",
+      "III é incorreta."
+    ],
+    "source": "CP, art. 155, § 2º."
+  },
+  {
+    "mode": "lei",
+    "q": "Qual é a pena do roubo simples na redação posterior à Lei 15.397/2026?",
+    "options": [
+      "Reclusão de seis a dez anos e multa.",
+      "Reclusão de quatro a dez anos e multa.",
+      "Reclusão de seis a doze anos e multa.",
+      "Reclusão de sete a dezoito anos e multa.",
+      "Reclusão de vinte e quatro a trinta anos e multa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a faixa atual do caput.",
+      "É a faixa anterior do roubo simples e a atual da extorsão simples.",
+      "É a faixa da figura específica do § 1º-A.",
+      "É a faixa do resultado lesão grave.",
+      "É a faixa do resultado morte no § 3º, II."
+    ],
+    "source": "CP, art. 157."
+  },
+  {
+    "mode": "lei",
+    "q": "No art. 159, a denúncia feita por um concorrente à autoridade, facilitando a libertação do sequestrado, produz qual consequência expressamente prevista?",
+    "options": [
+      "Isenção de pena em qualquer caso.",
+      "Redução de um sexto a um terço.",
+      "Conversão obrigatória em multa.",
+      "Redução de um a dois terços.",
+      "Extinção automática da punibilidade."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A lei prevê diminuição, não isenção.",
+      "A fração é incorreta.",
+      "Não é a consequência do § 4º.",
+      "É a redução expressa no § 4º.",
+      "O dispositivo não estabelece extinção."
+    ],
+    "source": "CP, art. 159, § 4º."
+  },
+  {
+    "mode": "lei",
+    "q": "Sobre a extorsão com restrição da liberdade da vítima, nos termos do art. 158, § 3º, assinale.",
+    "options": [
+      "A restrição deve durar necessariamente mais de vinte e quatro horas.",
+      "O efetivo recebimento da vantagem é elementar expressa.",
+      "A figura dispensa o intuito de vantagem econômica indevida.",
+      "Toda restrição da liberdade configura o § 3º, independentemente da finalidade.",
+      "A restrição deve ser necessária à obtenção da vantagem econômica, com pena básica de seis a doze anos e multa."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não há esse prazo no § 3º.",
+      "A obtenção efetiva não é indispensável à consumação.",
+      "O intuito integra o tipo de extorsão.",
+      "A necessidade da restrição é expressa.",
+      "Reúne o requisito e a pena previstos no dispositivo."
+    ],
+    "source": "CP, art. 158, § 3º."
+  },
+  {
+    "mode": "caso",
+    "q": "Após a entrada em vigor da Lei 15.397/2026, uma pessoa subtrai, sem violência ou grave ameaça, o aparelho celular de terceiro. Presentes os demais elementos e ausentes outras circunstâncias especiais, qual dispositivo específico se aplica?",
+    "options": [
+      "Art. 157, caput, em razão do objeto.",
+      "Art. 155, § 6º, II, com reclusão de quatro a dez anos e multa.",
+      "Art. 155, § 3º, porque o celular utiliza energia.",
+      "Art. 158, caput, independentemente de constrangimento.",
+      "Art. 155, caput, porque o objeto não interfere na classificação."
+    ],
+    "correct": 1,
+    "explanations": [
+      "Não há violência ou grave ameaça.",
+      "O objeto material está expressamente previsto no § 6º, II.",
+      "A equiparação de energia não se aplica ao aparelho como tal.",
+      "Falta constrangimento típico.",
+      "A redação atual contém figura específica."
+    ],
+    "source": "CP, art. 155, § 6º, II."
+  },
+  {
+    "mode": "caso",
+    "q": "Um indivíduo subtrai um objeto sem violência. Logo após, é surpreendido e emprega grave ameaça contra a pessoa que tenta recuperar o bem, exclusivamente para assegurar sua detenção. Qual enquadramento?",
+    "options": [
+      "Furto simples necessariamente, pois a ameaça ocorreu depois.",
+      "Extorsão, porque toda ameaça é extorsão.",
+      "Roubo impróprio, art. 157, § 1º.",
+      "Ameaça autônoma necessariamente, sem repercussão na subtração.",
+      "Cárcere privado."
+    ],
+    "correct": 2,
+    "explanations": [
+      "O § 1º contempla a violência ou ameaça imediatamente posterior com finalidade específica.",
+      "A ameaça visa manter a coisa já subtraída.",
+      "A sequência temporal e a finalidade correspondem ao § 1º.",
+      "A ameaça integra a figura do roubo impróprio no caso.",
+      "Não se descreve privação da liberdade."
+    ],
+    "source": "CP, art. 157, § 1º."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa, sob grave ameaça, é obrigada a realizar uma transferência de valores, ato indispensável para que o agente obtenha a vantagem pretendida. A operação não se completa por bloqueio da instituição financeira. Estando presentes os demais elementos e tendo a vítima praticado o ato exigido, assinale.",
+    "options": [
+      "Extorsão consumada, independentemente do recebimento da vantagem.",
+      "Furto qualificado por fraude necessariamente.",
+      "Fato atípico porque não houve crédito.",
+      "Roubo impróprio, sem subtração prévia.",
+      "Tentativa de extorsão necessariamente, pois faltou recebimento."
+    ],
+    "correct": 0,
+    "explanations": [
+      "O constrangimento típico foi realizado; a vantagem é dispensável para consumação, conforme Súmula 96 do STJ.",
+      "O comportamento foi obtido mediante grave ameaça.",
+      "O não recebimento não torna a conduta atípica.",
+      "Não houve subtração seguida de violência.",
+      "Confunde consumação com exaurimento."
+    ],
+    "source": "CP, art. 158; STJ, Súmula 96."
+  },
+  {
+    "mode": "caso",
+    "q": "O agente priva a liberdade de uma pessoa com finalidade de obter vantagem como preço de seu resgate. A vítima é libertada antes de vinte e quatro horas, sem pagamento e sem outras qualificadoras. Assinale.",
+    "options": [
+      "Cárcere privado obrigatoriamente, porque o resgate não foi pago.",
+      "Tentativa de extorsão mediante sequestro por duração inferior a vinte e quatro horas.",
+      "Roubo simples.",
+      "Extorsão mediante sequestro consumada, na forma básica.",
+      "Fato atípico."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A finalidade especial diferencia os delitos.",
+      "O prazo superior a vinte e quatro horas é qualificadora, não condição de consumação.",
+      "O núcleo é sequestro com finalidade de resgate.",
+      "A privação com finalidade especial consumou o crime.",
+      "O pagamento é desnecessário."
+    ],
+    "source": "CP, art. 159."
+  },
+  {
+    "mode": "caso",
+    "q": "Em ocorrência posterior à vigência da Lei 15.397/2026, a violência empregada no roubo causa a morte da vítima. Ausentes as condições do § 5º, qual a figura e faixa abstrata do art. 157?",
+    "options": [
+      "Homicídio simples, seis a vinte anos, necessariamente.",
+      "Roubo simples, seis a dez anos, sem considerar a morte.",
+      "Roubo com lesão grave, sete a dezoito anos.",
+      "Roubo com resultado morte, vinte a trinta anos, pela redação anterior.",
+      "Roubo com resultado morte, vinte e quatro a trinta anos e multa."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O resultado morte integra a figura patrimonial qualificada quando ligado à violência do roubo.",
+      "A morte altera a classificação.",
+      "O resultado é morte, não lesão grave.",
+      "O mínimo foi elevado em 2026.",
+      "É a faixa do § 3º, II, na redação vigente."
+    ],
+    "source": "CP, art. 157, § 3º, II."
+  }
+]){const q=qa('penal',"Crimes contra o patrimônio: furto, roubo e extorsão",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:15";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
