@@ -16198,3 +16198,276 @@ for(const item of [
     "source": "STF, Tema 972; art. 1º, § 7º"
   }
 ]){const q=qa('penal',"Lei de Tortura — Lei 9.455/1997",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:22";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V50 — desarmamento */
+LESSONS["penal:23"]={
+  "id": "penal:23",
+  "title": "Estatuto do Desarmamento — porte funcional e crimes",
+  "subtitle": "Lei 10.826/2003 · arts. 6º e 12–21-A e jurisprudência",
+  "minutes": 85,
+  "updated": "02/12/2026",
+  "objective": "Distinguir tipos penais, causas de aumento e porte funcional; conferir os dispositivos declarados inconstitucionais.",
+  "chapters": [
+    {
+      "title": "1. Registro, posse e porte funcional",
+      "paras": [
+        "O registro e o porte são institutos distintos. O certificado de registro não autoriza indistintamente a circulação armada em espaços públicos. A regra geral do art. 6º é a proibição do porte, ressalvadas as hipóteses legais; para guardas municipais, também se aplicam o art. 16 da Lei 13.022/2014 e as exigências de habilitação, controle e fiscalização pertinentes.",
+        "Nas ADIs 5538 e 5948 e na ADC 38, o STF afastou as restrições de porte baseadas exclusivamente na população municipal. Não se deve reproduzir os limites demográficos da redação original como se estivessem eficazes. A decisão não dispensa os demais requisitos legais e regulamentares do porte funcional, nem impede sua suspensão nas hipóteses previstas."
+      ]
+    },
+    {
+      "title": "2. Posse irregular e omissão de cautela",
+      "paras": [
+        "O art. 12 trata da posse irregular de objeto de uso permitido na residência ou dependência, ou no local de trabalho quando o agente é titular ou responsável legal. A pena é detenção de um a três anos e multa. Compare a situação espacial e a condição do responsável com a figura do art. 14, cuja pena é de reclusão.",
+        "O art. 13 pune omissão das cautelas para impedir que menor de dezoito anos ou pessoa com deficiência mental se apodere da arma. A pena é detenção de um a dois anos e multa. O parágrafo único prevê dever de registro policial e comunicação à PF em 24 horas pelos responsáveis das empresas indicadas, quando ocorre extravio."
+      ]
+    },
+    {
+      "title": "3. Porte ilegal e disparo",
+      "paras": [
+        "O art. 14 alcança diversas condutas não autorizadas relativas a arma, acessório ou munição de uso permitido, com reclusão de dois a quatro anos e multa. O art. 15 trata de disparo nas circunstâncias espaciais legais e contém cláusula de subsidiariedade expressa: a finalidade de praticar outro crime exige análise do delito correspondente.",
+        "A ADI 3112 declarou inconstitucionais os parágrafos únicos dos arts. 14 e 15, que estabeleciam restrições de fiança. A presença desses textos na compilação não significa que continuem eficazes. O enquadramento penal e a avaliação de medidas cautelares são decisões distintas."
+      ]
+    },
+    {
+      "title": "4. Uso restrito, comércio e tráfico internacional",
+      "paras": [
+        "O art. 16, caput, prevê reclusão de três a seis anos e multa para condutas relativas a objeto de uso restrito. O § 1º contém figuras equiparadas e o § 2º prevê reclusão de quatro a doze anos se as condutas envolverem arma de uso proibido. A classificação depende da norma técnica aplicável, não da impressão subjetiva do agente.",
+        "O art. 17 disciplina comércio ilegal no contexto comercial ou industrial, incluindo comércio clandestino residencial, com reclusão de seis a doze anos e multa. O art. 18 trata do tráfico internacional sem autorização, com reclusão de oito a dezesseis anos e multa. A Lei 8.072 inclui os crimes dos arts. 17 e 18 e a posse ou porte ilegal de arma de uso proibido, não todo art. 16 indistintamente."
+      ]
+    },
+    {
+      "title": "5. Majorantes e efeitos processuais",
+      "paras": [
+        "O art. 19 prevê aumento de metade nos arts. 17 e 18 quando o objeto é de uso proibido ou restrito. O art. 20 aumenta de metade a pena dos arts. 14 a 18 quando praticados por integrantes das instituições ou empresas especificadas ou por reincidente específico. Não estenda essas causas automaticamente ao art. 12.",
+        "O art. 21 foi declarado inconstitucional na ADI 3112: não se impõe prisão cautelar exclusivamente pela classificação nos arts. 16, 17 ou 18. O art. 21-A, incluído pela Lei 15.358/2026, prevê aumento de dois terços nas hipóteses legais de conexão com delitos da Lei de Drogas, para os arts. 12, 14 e 16. A aplicação depende da lei vigente ao tempo do fato e dos requisitos concretos."
+      ]
+    }
+  ],
+  "recall": [
+    "Registro equivale a porte?",
+    "Qual prazo do art. 13, parágrafo único?",
+    "Qual a pena do art. 14?",
+    "Qual a pena do art. 18?",
+    "O art. 21 permite prisão cautelar automática?"
+  ],
+  "sources": [
+    {
+      "label": "Planalto — Estatuto consolidado",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm"
+    },
+    {
+      "label": "STF — ADI 3112",
+      "url": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-supremo-julga-inconstitucional-a-proibicao-de-fianca-e-da-liberdade-provisoria-no-estatuto-do-desarmamento/"
+    },
+    {
+      "label": "STF — porte das guardas municipais",
+      "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461415&ori=1."
+    }
+  ]
+};
+CHAPTER_RECALL["penal:23"]=[["O tamanho da população municipal, sozinho, impede o porte funcional?","Não, conforme as ADIs 5538 e 5948 e ADC 38."],["Qual a pena do art. 12?","Detenção de um a três anos e multa."],["Qual cláusula de subsidiariedade consta do art. 15?","A conduta não deve ter por finalidade a prática de outro crime."],["Qual a pena do comércio ilegal?","Reclusão de seis a doze anos e multa."],["Qual a fração do art. 20?","Metade."]];
+FINAL_RECALL_ANSWERS["penal:23"]=["Não.","24 horas.","Reclusão de dois a quatro anos e multa.","Reclusão de oito a dezesseis anos e multa.","Não, foi declarado inconstitucional."];
+LAW_NOTES["penal:23"]=[{"id":"penal-23-note-0","chapter":0,"article":"Lei 13.022, art. 16; ADIs 5538 e 5948","title":"Registro, posse e porte funcional","comment":"Não, conforme as ADIs 5538 e 5948 e ADC 38.","trap":"O reconhecimento do direito não equivale à dispensa de requisitos.","source":"Planalto — Estatuto do Desarmamento","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm"},{"id":"penal-23-note-1","chapter":1,"article":"Lei 10.826, arts. 12, 13","title":"Posse irregular e omissão de cautela","comment":"Detenção de um a três anos e multa.","trap":"O simples fato de trabalhar no local não satisfaz a condição especial do art. 12.","source":"Planalto — Estatuto do Desarmamento","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm"},{"id":"penal-23-note-2","chapter":2,"article":"Lei 10.826, arts. 14, 15","title":"Porte ilegal e disparo","comment":"A conduta não deve ter por finalidade a prática de outro crime.","trap":"Os parágrafos únicos dos arts. 14 e 15 foram declarados inconstitucionais.","source":"Planalto — Estatuto do Desarmamento","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm"},{"id":"penal-23-note-3","chapter":3,"article":"Lei 8.072, art. 1º; Lei 10.826, arts. 16–18","title":"Uso restrito, comércio e tráfico internacional","comment":"Reclusão de seis a doze anos e multa.","trap":"Uso restrito e proibido não são categorias equivalentes.","source":"Planalto — Estatuto do Desarmamento","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm"},{"id":"penal-23-note-4","chapter":4,"article":"Lei 10.826, arts. 19, 20, 21, 21-A","title":"Majorantes e efeitos processuais","comment":"Metade.","trap":"Art. 21-A é uma previsão nova; não retroage se prejudicial.","source":"Planalto — Estatuto do Desarmamento","url":"https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Analise: I. O art. 12 prevê detenção. II. O art. 14 prevê reclusão. III. O art. 13 prevê pena exclusivamente de multa. Está correto:",
+    "options": [
+      "I apenas.",
+      "I e II apenas.",
+      "II e III apenas.",
+      "I e III apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II também é correta.",
+      "I e II corretas; III omite detenção.",
+      "III é falsa.",
+      "III é falsa.",
+      "O art. 13 também prevê detenção."
+    ],
+    "source": "Lei 10.826 — Arts. 12 a 14"
+  },
+  {
+    "mode": "lei",
+    "q": "No art. 13, parágrafo único, o prazo para as comunicações legalmente previstas é:",
+    "options": [
+      "12 horas.",
+      "48 horas.",
+      "24 horas.",
+      "72 horas.",
+      "Cinco dias."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não é o prazo legal.",
+      "Excede o prazo.",
+      "É o prazo expresso.",
+      "Excede o prazo.",
+      "Não corresponde à lei."
+    ],
+    "source": "Lei 10.826 — Art. 13"
+  },
+  {
+    "mode": "lei",
+    "q": "Qual a pena abstrata do art. 17, caput?",
+    "options": [
+      "Reclusão de seis a doze anos e multa.",
+      "Detenção de um a três anos e multa.",
+      "Reclusão de dois a quatro anos e multa.",
+      "Reclusão de oito a dezesseis anos e multa.",
+      "Reclusão de três a seis anos e multa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "É a pena vigente.",
+      "Faixa do art. 12.",
+      "Faixa do art. 14.",
+      "Faixa do art. 18.",
+      "Faixa do art. 16, caput."
+    ],
+    "source": "Lei 10.826 — Art. 17"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 20 prevê aumento de metade nos arts. 14 a 18 quando:",
+    "options": [
+      "O agente é necessariamente primário.",
+      "O objeto é sempre de uso permitido.",
+      "O fato ocorre no interior de residência, apenas.",
+      "O agente pertence aos órgãos ou empresas indicados ou é reincidente específico.",
+      "O agente confessa espontaneamente."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Não é hipótese da norma.",
+      "Não constitui requisito geral da majorante.",
+      "O local não é a hipótese prevista.",
+      "Corresponde aos incisos I e II.",
+      "Confissão não é causa de aumento."
+    ],
+    "source": "Lei 10.826 — Art. 20"
+  },
+  {
+    "mode": "lei",
+    "q": "O art. 21-A, incluído em 2026, prevê qual fração de aumento?",
+    "options": [
+      "Um sexto.",
+      "Um terço.",
+      "Metade.",
+      "Dobro.",
+      "Dois terços."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Não é a fração.",
+      "Não é a fração.",
+      "Corresponde a outras majorantes.",
+      "Não é a fração legal.",
+      "É a fração expressa."
+    ],
+    "source": "Lei 10.826 — Art. 21-A"
+  },
+  {
+    "mode": "caso",
+    "q": "Um guarda de município pequeno tem pedido de porte funcional negado exclusivamente pelo número de habitantes. À luz das ADIs 5538 e 5948, assinale.",
+    "options": [
+      "A população é critério suficiente.",
+      "A restrição exclusivamente demográfica foi afastada, mantidas outras exigências legais.",
+      "Nenhuma guarda pode ter porte.",
+      "A decisão dispensa toda habilitação.",
+      "Somente capitais são beneficiadas."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O STF afastou tal critério.",
+      "Distingue decisão e requisitos restantes.",
+      "Contraria o julgamento.",
+      "A decisão não elimina requisitos.",
+      "Não é o alcance do julgamento."
+    ],
+    "source": "STF, ADIs 5538 e 5948"
+  },
+  {
+    "mode": "caso",
+    "q": "Pessoa mantém objeto de uso permitido irregularmente em sua própria residência. Comprovados os demais elementos e ausente circunstância especial, qual tipo?",
+    "options": [
+      "Art. 17.",
+      "Art. 18.",
+      "Art. 12.",
+      "Art. 15.",
+      "Art. 13 necessariamente."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não se descreve comércio.",
+      "Não há transnacionalidade.",
+      "A situação espacial e os elementos correspondem à posse irregular.",
+      "Não se descreve disparo.",
+      "Não se descreve omissão de cautela."
+    ],
+    "source": "Lei 10.826 — Art. 12"
+  },
+  {
+    "mode": "caso",
+    "q": "Um comerciante desenvolve atividade clandestina residencial envolvendo venda ilegal de armas. Comprovados os elementos do art. 17, qual consequência da falta de registro comercial?",
+    "options": [
+      "A clandestinidade não afasta o tipo comercial, conforme § 1º.",
+      "O comércio fica automaticamente lícito.",
+      "Somente art. 12 pode incidir.",
+      "É indispensável estabelecimento formal.",
+      "É sempre tráfico internacional."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A equiparação é expressa.",
+      "Falta de registro não legaliza a atividade.",
+      "O contexto comercial é relevante.",
+      "A lei equipara comércio clandestino.",
+      "Não foi descrito elemento internacional."
+    ],
+    "source": "Lei 10.826 — Art. 17"
+  },
+  {
+    "mode": "caso",
+    "q": "Juiz mantém prisão apenas invocando a proibição literal do art. 21. Qual conclusão segundo ADI 3112?",
+    "options": [
+      "A prisão é obrigatória.",
+      "A decisão não exige motivação.",
+      "O art. 21 foi integralmente preservado.",
+      "A vedação automática foi declarada inconstitucional; é preciso avaliar os requisitos cautelares.",
+      "Todo investigado deve ser solto independentemente dos fatos."
+    ],
+    "correct": 3,
+    "explanations": [
+      "Contraria a ADI.",
+      "Custódia exige fundamentação.",
+      "O artigo foi invalidado.",
+      "É a conclusão do julgamento.",
+      "A análise deve ser individual."
+    ],
+    "source": "STF, ADI 3112"
+  },
+  {
+    "mode": "caso",
+    "q": "Em prova, um candidato afirma que todo crime do art. 16 é hediondo, inclusive a posse de arma de uso restrito sem outra circunstância. Qual avaliação?",
+    "options": [
+      "Correto, sem ressalvas.",
+      "Correto por analogia.",
+      "Todo delito da lei é hediondo.",
+      "Nenhum delito da lei integra o rol.",
+      "Incorreto: a Lei 8.072 especifica posse ou porte ilegal de arma de uso proibido e outros tipos determinados."
+    ],
+    "correct": 4,
+    "explanations": [
+      "Generaliza o rol.",
+      "Analogia prejudicial não cria hediondez.",
+      "O rol é taxativo.",
+      "Há hipóteses expressas.",
+      "É a distinção prevista."
+    ],
+    "source": "Lei 8.072, art. 1º"
+  }
+]){const q=qa('penal',"Estatuto do Desarmamento — porte funcional e crimes",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:23";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
