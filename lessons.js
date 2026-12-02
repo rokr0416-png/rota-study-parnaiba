@@ -12882,3 +12882,273 @@ for(const item of [
     "source": "CP, art. 132."
   }
 ]){const q=qa('penal',"Crimes contra a pessoa: perigo, abandono, omissão, maus-tratos e rixa",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:13";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}
+
+/* V43 — liberdade pessoal. */
+LESSONS["penal:14"]={
+  "id": "penal:14",
+  "title": "Crimes contra a liberdade pessoal: constrangimento, ameaça, perseguição e cárcere privado",
+  "subtitle": "CP, arts. 146 a 148 · crimes contra a liberdade pessoal, bloco parcial",
+  "minutes": 80,
+  "updated": "02/12/2026",
+  "objective": "Distinguir os tipos penais de coação, intimidação sistemática, ameaça, perseguição, violência psicológica e privação de liberdade. Estudar as alterações legais de 2024 a 2026. Os demais crimes contra a liberdade individual permanecem em bloco posterior.",
+  "chapters": [
+    {
+      "title": "1. Constrangimento ilegal e limites da coação",
+      "paras": [
+        "A liberdade pessoal compreende a possibilidade de agir de acordo com a própria vontade, dentro dos limites jurídicos. No constrangimento ilegal (art. 146), o agente procura impor comportamento à vítima: impedi-la de fazer algo permitido pela lei ou obrigá-la a fazer algo que a lei não exige. A violência, a grave ameaça ou a redução da resistência constituem os meios previstos no tipo.",
+        "Diferentemente da ameaça isolada, a coação do art. 146 está orientada a obter uma ação ou omissão determinada da vítima. O § 1º prevê aplicação cumulativa e em dobro das penas quando mais de três pessoas se reúnem para executar o crime ou há emprego de armas. Não confunda mais de três com três ou mais. As penas correspondentes à violência também são aplicadas.",
+        "O § 3º exclui do alcance do artigo a intervenção médica ou cirúrgica sem consentimento justificada por iminente perigo de vida e a coação para impedir suicídio. Isso não constitui autorização genérica para restringir escolhas pessoais. No atendimento de ocorrências, é preciso identificar a finalidade da medida, a base jurídica e os limites concretos da atuação."
+      ]
+    },
+    {
+      "title": "2. Intimidação sistemática presencial e digital",
+      "paras": [
+        "A Lei 14.811/2024 introduziu o art. 146-A. O tipo de intimidação sistemática pressupõe condutas intencionais e repetitivas, mediante violência física ou psicológica, sem motivação evidente, dirigidas a uma ou mais pessoas. Pode envolver humilhações, discriminação e diferentes formas de intimidação. Não basta um episódio isolado para preencher o requisito da repetição.",
+        "Na forma básica, a pena prevista é multa, desde que a conduta não configure crime mais grave. O parágrafo único prevê a modalidade virtual, incluindo redes sociais, aplicativos, jogos on-line, outros ambientes digitais e transmissão em tempo real. A pena passa a ser reclusão de dois a quatro anos e multa, mantida a cláusula de subsidiariedade.",
+        "Na prova, diferencie a intimidação sistemática da perseguição. Embora ambas possam envolver repetição e ambientes virtuais, cada tipo possui elementos próprios. O enquadramento não depende apenas do meio utilizado, mas da natureza dos atos e dos requisitos legais demonstrados."
+      ]
+    },
+    {
+      "title": "3. Ameaça comum, violência de gênero e contexto de crime organizado",
+      "paras": [
+        "A ameaça do art. 147 é a comunicação de um mal injusto e grave por palavras, escrita, gestos ou outros meios simbólicos. Não exige a efetiva realização do mal anunciado. Deve ser distinguida de desentendimento genérico, de aviso sobre consequência legítima e de constrangimento empregado para impor uma ação determinada.",
+        "A Lei 14.994/2024 alterou o tratamento da ameaça contra mulher por razões da condição do sexo feminino. Nessa hipótese, a pena do art. 147 é dobrada e não se exige representação. Para as demais hipóteses do artigo, permanece a regra da representação. A exceção depende do contexto legal de gênero, não apenas do sexo da vítima.",
+        "O art. 147-C, incluído pela Lei 15.358/2026, prevê figura própria de ameaça relacionada à atuação ou à consecução das condutas do art. 2º do marco legal de combate ao crime organizado. A pena prevista é reclusão de um a três anos. A mera gravidade da ameaça não basta para aplicar esse artigo: é indispensável o contexto normativo específico."
+      ]
+    },
+    {
+      "title": "4. Perseguição reiterada e violência psicológica",
+      "paras": [
+        "O art. 147-A exige perseguição reiterada por qualquer meio, com ameaça à integridade física ou psicológica, restrição da locomoção ou invasão ou perturbação da liberdade ou privacidade. Não se exige exclusivamente contato presencial: atos virtuais podem preencher o tipo quando reunidos seus elementos.",
+        "A pena da perseguição é aumentada de metade nas hipóteses do § 1º, que incluem vítima criança, adolescente ou idosa e concurso de duas ou mais pessoas ou emprego de arma. O inciso II conserva no texto oficial referência ao antigo § 2º-A do art. 121, apesar da reorganização do feminicídio em 2024; não se deve substituir silenciosamente essa referência ao citar a lei seca. O § 3º exige representação.",
+        "O art. 147-B protege a saúde psicológica e a autodeterminação da mulher, exigindo dano emocional nos termos do tipo. A norma abrange ameaça, humilhação, manipulação, isolamento e outras formas de controle ou prejuízo psicológico. Desde a Lei 15.123/2025, o emprego de IA ou recurso tecnológico que altere imagem ou som da vítima eleva a pena de metade. A figura é subsidiária se configurado crime mais grave."
+      ]
+    },
+    {
+      "title": "5. Sequestro e cárcere privado",
+      "paras": [
+        "O art. 148 tutela a liberdade de locomoção. A privação indevida dessa liberdade, por sequestro ou cárcere privado, constitui o núcleo do delito. A forma simples não exige duração mínima de quinze dias; a privação superior a quinze dias constitui hipótese qualificada. A permanência da privação é relevante para a análise da consumação e do flagrante.",
+        "O § 1º estabelece reclusão de dois a cinco anos em situações como vítima menor de dezoito anos, maior de sessenta anos, determinados vínculos familiares, internação em estabelecimento de saúde, duração superior a quinze dias ou finalidade libidinosa. O § 2º prevê reclusão de dois a oito anos quando decorre grave sofrimento físico ou moral em razão de maus-tratos ou da natureza da detenção.",
+        "A Lei 15.358/2026 acrescentou o § 3º, que prevê reclusão de doze a vinte anos na hipótese específica de integrante de organização criminosa ultraviolenta, grupo paramilitar ou milícia privada, no contexto descrito pelo marco legal. A norma não deve ser aplicada automaticamente a todo sequestro em grupo. Ao estudar a atuação da guarda, diferencie a privação ilícita de liberdade das hipóteses legais de prisão e condução."
+      ]
+    }
+  ],
+  "recall": [
+    "Quantas pessoas reunidas acionam a hipótese do art. 146, § 1º?",
+    "Qual pena é prevista para cyberbullying?",
+    "Que elemento distingue o art. 147-C da ameaça comum?",
+    "Qual requisito temporal é indispensável à perseguição?",
+    "Quando incide o art. 148, § 2º?"
+  ],
+  "sources": [
+    {
+      "label": "Câmara — Código Penal atualizado",
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    }
+  ]
+};
+CHAPTER_RECALL["penal:14"]=[["Qual é a finalidade do constrangimento ilegal?","Impor ação ou omissão contrária à liberdade de agir nos termos da lei, mediante os meios previstos no art. 146."],["O bullying exige repetição?","Sim, intimidação sistemática, intencional e repetitiva, além dos demais elementos do art. 146-A."],["Quando a ameaça do art. 147 dispensa representação?","Na hipótese do § 1º: contra mulher por razões da condição do sexo feminino."],["Qual a majorante tecnológica do art. 147-B?","Aumento de metade se cometido mediante IA ou recurso tecnológico que altere imagem ou som da vítima."],["A privação por mais de quinze dias é requisito da forma básica do cárcere privado?","Não; é hipótese qualificada do art. 148, § 1º, III."]];
+FINAL_RECALL_ANSWERS["penal:14"]=["Mais de três, ou alternativamente emprego de armas.","Reclusão de dois a quatro anos e multa, se não constituir crime mais grave.","O contexto da atuação ou consecução das condutas do art. 2º do marco legal de combate ao crime organizado.","Reiteração das condutas.","Quando a vítima sofre grave sofrimento físico ou moral em razão de maus-tratos ou da natureza da detenção."];
+LAW_NOTES["penal:14"]=[{"id":"penal-14-note-0","chapter":0,"article":"CP, art. 146","title":"Constrangimento ilegal e limites da coação","comment":"Impor ação ou omissão contrária à liberdade de agir nos termos da lei, mediante os meios previstos no art. 146.","trap":"A hipótese coletiva exige mais de três pessoas.","source":"Câmara dos Deputados — Código Penal atualizado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-14-note-1","chapter":1,"article":"CP, art. 146-A","title":"Intimidação sistemática presencial e digital","comment":"Sim, intimidação sistemática, intencional e repetitiva, além dos demais elementos do art. 146-A.","trap":"Episódio isolado não satisfaz a repetição.","source":"Câmara dos Deputados — Código Penal atualizado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-14-note-2","chapter":2,"article":"CP, arts. 147 e 147-C","title":"Ameaça comum, violência de gênero e contexto de crime organizado","comment":"Na hipótese do § 1º: contra mulher por razões da condição do sexo feminino.","trap":"A exceção à representação não alcança automaticamente toda vítima mulher.","source":"Câmara dos Deputados — Código Penal atualizado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-14-note-3","chapter":3,"article":"CP, arts. 147-A e 147-B","title":"Perseguição reiterada e violência psicológica","comment":"Aumento de metade se cometido mediante IA ou recurso tecnológico que altere imagem ou som da vítima.","trap":"O art. 147-A conserva referência legislativa antiga no inciso II; consulte a redação original.","source":"Câmara dos Deputados — Código Penal atualizado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"},{"id":"penal-14-note-4","chapter":4,"article":"CP, art. 148","title":"Sequestro e cárcere privado","comment":"Não; é hipótese qualificada do art. 148, § 1º, III.","trap":"Mais de quinze dias não é requisito da figura simples.","source":"Câmara dos Deputados — Código Penal atualizado","url":"https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"}];
+for(const item of [
+  {
+    "mode": "lei",
+    "q": "Sobre o constrangimento ilegal, analise: I. A reunião de mais de três pessoas para a execução implica aplicação cumulativa e em dobro das penas. II. A intervenção médica sem consentimento, justificada por iminente perigo de vida, está compreendida no tipo. III. Às penas cominadas somam-se as correspondentes à violência. Está correto:",
+    "options": [
+      "I e II, apenas.",
+      "I e III, apenas.",
+      "II e III, apenas.",
+      "II, apenas.",
+      "I, II e III."
+    ],
+    "correct": 1,
+    "explanations": [
+      "II contraria o § 3º.",
+      "I e III reproduzem os §§ 1º e 2º; II é falsa.",
+      "II é falsa e I é verdadeira.",
+      "II está incorreta.",
+      "A II contraria a exceção legal."
+    ],
+    "source": "CP, art. 146."
+  },
+  {
+    "mode": "lei",
+    "q": "No crime de intimidação sistemática virtual, o Código Penal estabelece, quando a conduta não constitui crime mais grave:",
+    "options": [
+      "Detenção de um a seis meses.",
+      "Multa exclusivamente.",
+      "Reclusão de dois a quatro anos e multa.",
+      "Reclusão de um a três anos.",
+      "Reclusão de seis meses a dois anos e multa."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Não corresponde ao art. 146-A, parágrafo único.",
+      "A multa isolada é a pena da forma básica.",
+      "É a pena legal da modalidade virtual.",
+      "Não corresponde à figura.",
+      "É faixa prevista em outros tipos."
+    ],
+    "source": "CP, art. 146-A."
+  },
+  {
+    "mode": "lei",
+    "q": "Conforme o art. 147, §§ 1º e 2º, assinale a alternativa correta.",
+    "options": [
+      "Quando a ameaça é cometida contra mulher por razões da condição do sexo feminino, aplica-se a pena em dobro e dispensa-se representação.",
+      "Toda ameaça exige representação, sem exceções.",
+      "A ameaça contra mulher sempre tem pena triplicada.",
+      "A vítima precisa ser cônjuge do agente para haver exceção.",
+      "O art. 147 deixou de prever multa."
+    ],
+    "correct": 0,
+    "explanations": [
+      "Correta: combina a majorante e a exceção à representação.",
+      "O § 2º ressalva a hipótese do § 1º.",
+      "A pena é dobrada quando presentes as razões legais.",
+      "O tipo não restringe a exceção ao casamento.",
+      "A multa continua prevista no caput."
+    ],
+    "source": "CP, art. 147."
+  },
+  {
+    "mode": "lei",
+    "q": "A respeito dos arts. 147-A e 147-B, assinale.",
+    "options": [
+      "A perseguição admite apenas atos presenciais.",
+      "A perseguição é punível mesmo sem reiteração.",
+      "A violência psicológica contra a mulher não pode ocorrer por meios tecnológicos.",
+      "O art. 147-B prevê aumento de metade pelo uso de IA ou recurso que altere imagem ou som da vítima.",
+      "O art. 147-A prescinde de representação."
+    ],
+    "correct": 3,
+    "explanations": [
+      "O tipo admite qualquer meio.",
+      "A reiteração é elementar.",
+      "O parágrafo único contempla recursos tecnológicos.",
+      "Corresponde ao parágrafo único incluído em 2025.",
+      "O § 3º exige representação."
+    ],
+    "source": "CP, art. 147-A e 147-B."
+  },
+  {
+    "mode": "lei",
+    "q": "No art. 148, configura hipótese qualificada do § 1º, e não requisito da figura básica:",
+    "options": [
+      "A privação da liberdade por qualquer duração.",
+      "O deslocamento físico obrigatório para outro município.",
+      "A mera presença de duas pessoas.",
+      "A comunicação de ameaça sem privação de liberdade.",
+      "A privação da liberdade por mais de quinze dias."
+    ],
+    "correct": 4,
+    "explanations": [
+      "É o núcleo básico, quando ilícita.",
+      "O tipo não exige deslocamento intermunicipal.",
+      "Não é qualificadora prevista nesse parágrafo.",
+      "Não satisfaz o núcleo de privar liberdade.",
+      "É a previsão expressa do inciso III."
+    ],
+    "source": "CP, art. 148."
+  },
+  {
+    "mode": "caso",
+    "q": "Em uma escola, uma equipe apura sucessivos episódios de humilhação intencional de um estudante, por meio de um grupo de mensagens. Considerados presentes os demais elementos legais da intimidação sistemática e ausente crime mais grave, a conduta caracteriza:",
+    "options": [
+      "Apenas a figura presencial do art. 146-A.",
+      "Intimidação sistemática virtual, com a pena do parágrafo único do art. 146-A.",
+      "Constrangimento ilegal qualificado necessariamente.",
+      "Cárcere privado.",
+      "Fato atípico porque ocorreu na internet."
+    ],
+    "correct": 1,
+    "explanations": [
+      "O meio digital conduz à modalidade específica.",
+      "O enunciado contém reiteração e ambiente digital, além dos demais elementos.",
+      "Não foi descrita imposição de conduta nos termos do art. 146.",
+      "Não há privação de liberdade de locomoção.",
+      "O ambiente digital está expressamente previsto."
+    ],
+    "source": "CP, art. 146-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa comunica à vítima a intenção de causar mal injusto e grave. Não a obriga a executar ato nem a priva de liberdade. Comprovadas razões da condição do sexo feminino e ausente contexto do art. 147-C, a hipótese é:",
+    "options": [
+      "Constrangimento ilegal, obrigatoriamente.",
+      "Perseguição, ainda que se trate de episódio único.",
+      "Ameaça do art. 147, § 1º, com pena dobrada e sem exigência de representação.",
+      "Cárcere privado.",
+      "Ameaça comum sujeita necessariamente a representação."
+    ],
+    "correct": 2,
+    "explanations": [
+      "Falta a imposição de comportamento do art. 146.",
+      "Não se descreve reiteração.",
+      "A narrativa reúne os pressupostos do § 1º e a exceção do § 2º.",
+      "Não há privação da liberdade.",
+      "A exceção legal afasta representação na hipótese descrita."
+    ],
+    "source": "CP, art. 147."
+  },
+  {
+    "mode": "caso",
+    "q": "Durante semanas, um indivíduo acompanha reiteradamente os deslocamentos de outra pessoa e invade sua esfera de privacidade, restringindo sua locomoção. Demonstrados os elementos típicos, mas sem privação física da liberdade, a figura mais diretamente relacionada é:",
+    "options": [
+      "Perseguição, prevista no art. 147-A.",
+      "Cárcere privado necessariamente.",
+      "Ameaça do art. 147-C independentemente de contexto.",
+      "Bullying virtual obrigatoriamente.",
+      "Constrangimento ilegal pela mera repetição."
+    ],
+    "correct": 0,
+    "explanations": [
+      "A reiteração e a perturbação da liberdade correspondem ao tipo.",
+      "Não se descreve privação nos termos do art. 148.",
+      "Falta o contexto específico.",
+      "O enunciado não traz os demais elementos do bullying virtual.",
+      "A repetição isolada não caracteriza o art. 146."
+    ],
+    "source": "CP, art. 147-A."
+  },
+  {
+    "mode": "caso",
+    "q": "Em investigação de violência psicológica contra mulher, apura-se dano emocional e controle de decisões mediante manipulação, com uso de recurso de IA que alterou o som da vítima. Presentes os demais elementos e ausente crime mais grave, aplica-se:",
+    "options": [
+      "Apenas ameaça simples.",
+      "Atenuante pela utilização de meio digital.",
+      "Exclusivamente o art. 146-A.",
+      "Art. 147-B com aumento de metade.",
+      "Art. 148, § 3º, automaticamente."
+    ],
+    "correct": 3,
+    "explanations": [
+      "A situação descreve dano emocional nos termos do art. 147-B.",
+      "A lei prevê aumento, não atenuante.",
+      "Não é suficiente reduzir o caso ao meio digital.",
+      "Aplica-se a figura e a majorante tecnológica.",
+      "Não se descreve privação de liberdade nem o contexto específico."
+    ],
+    "source": "CP, art. 147-B."
+  },
+  {
+    "mode": "caso",
+    "q": "Uma pessoa é mantida contra sua vontade em um cômodo por dezesseis dias. Não existe grave sofrimento além da privação, nem vínculo familiar ou contexto de organização criminosa. Qual enquadramento em tese, considerando exclusivamente o prazo?",
+    "options": [
+      "Art. 148, caput, pois o prazo não interfere.",
+      "Art. 148, § 2º, necessariamente.",
+      "Art. 147-A, por ser conduta duradoura.",
+      "Art. 146-A, por ser repetitiva.",
+      "Art. 148, § 1º, III, porque a privação superou quinze dias."
+    ],
+    "correct": 4,
+    "explanations": [
+      "O prazo qualifica o delito.",
+      "O § 2º exige grave sofrimento físico ou moral nas condições legais.",
+      "O núcleo narrado é privar a liberdade.",
+      "Não se descreve intimidação sistemática.",
+      "Dezesseis dias ultrapassam o limite do inciso III."
+    ],
+    "source": "CP, art. 148."
+  }
+]){const q=qa('penal',"Crimes contra a liberdade pessoal: constrangimento, ameaça, perseguição e cárcere privado",item.q,item.options,item.correct,item.explanations);q.lessonId="penal:14";q.mode=item.mode;q.source=item.source;QUIZ_BANK.push(q);}

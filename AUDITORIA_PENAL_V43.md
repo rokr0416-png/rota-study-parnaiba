@@ -1,0 +1,3 @@
+# V43 — Direito Penal: liberdade pessoal
+
+Bloco parcial penal:14. Cinco capítulos; dez questões inéditas (cinco de lei, cinco de casos), dez flashcards. Sete dispositivos vinculados; redação da Câmara dos Deputados conferida em 02/12/2026. Atualizações de 2024, 2025 e 2026 registradas. Mantida a referência antiga do art. 147-A, § 1º, II, tal como no texto oficial. Provas públicas IGEDUC consultadas como referência de estilo, sem cópia de questões. Ainda pendentes outros crimes contra liberdade individual, patrimônio, homicídio, lesões e demais crimes de perigo. Sintaxe e integridade dos vínculos validadas; teste visual e ponta a ponta pendentes.
