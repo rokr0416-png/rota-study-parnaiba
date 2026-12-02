@@ -473,3 +473,26 @@ body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,
 .snip-item blockquote{margin:8px 0;font-size:.84rem;line-height:1.55;color:var(--text);white-space:pre-wrap}
 .snip-item p{margin:0}
 @media(max-width:1099px){.snip-toolbar{right:12px;bottom:calc(76px + env(safe-area-inset-bottom,0px));width:calc(100vw - 24px)}#law-reader .snip-toolbar{bottom:calc(14px + env(safe-area-inset-bottom,0px));max-height:60dvh}.snip-swatch{width:44px;height:44px}}
+
+/* V40 — three study modes, all within the existing reader */
+.study-mode{max-width:var(--reader-measure,70ch);margin:0 auto 26px;padding:12px;border:1px solid var(--line);border-radius:10px;background:var(--panel-2)}
+.study-mode-label{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:9px}
+.study-mode-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:4px}
+.study-mode-button{font:inherit;font-size:.8rem;font-weight:650;line-height:1.35;min-height:40px;cursor:pointer;padding:8px 6px;color:var(--muted);background:transparent;border:1px solid transparent;border-radius:6px}
+.study-mode-button[aria-pressed=true]{background:var(--glow);color:var(--text);border-color:var(--accent)}
+.study-mode-button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.study-mode>p{margin:9px 0 0;line-height:1.5}
+.study-mode-intro,.study-mode-notice{border:1px solid var(--line);border-radius:10px;padding:14px;margin:12px 0 22px;background:var(--panel-2)}
+.reader-page .study-mode-intro p,.reader-page .study-mode-notice p{margin:7px 0 0;font-size:.9rem;line-height:1.6}
+.study-law-group{margin:24px 0}
+.study-law-group>h3,.study-mode-notice>h3{font-size:1rem;margin:0 0 10px}
+.study-law-item .law-original{border-left:0;margin:10px 0;padding:12px}
+.study-law-item .law-verbatim p{overflow-wrap:anywhere}
+.study-mode-notice ul{font-size:.85rem;padding-left:22px;margin:8px 0}
+.study-review-card{border:1px solid var(--line);border-radius:10px;padding:15px;margin:12px 0;background:var(--panel)}
+.study-review-meta h3,.study-review-card>h3{font-size:1rem;margin:5px 0 8px}
+.reader-page .study-review-card p{font-size:var(--reader-size);line-height:var(--reader-leading);margin:8px 0}
+.study-review-trap{padding:10px 12px;background:var(--panel-2);border-left:3px solid var(--accent);border-radius:5px;margin:10px 0}
+.study-review-card .law-reader-link{margin-top:8px}
+.study-mode-end{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+@media(max-width:520px){.study-mode{padding:9px}.study-mode-button{font-size:.72rem;min-height:44px;padding:6px 3px}.study-mode-label .caption{font-size:.65rem}.study-law-item .law-original{padding:9px}.study-review-card{padding:12px}}
