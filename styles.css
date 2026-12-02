@@ -614,3 +614,7 @@ body:not(.light)[data-dark-preset] .btn:not(.secondary):not(.ghost):hover:not(:d
  .reader-focus .reader-focus-actions .btn{min-height:44px}
 }
 @media(prefers-reduced-motion:reduce){.reader-page *{scroll-behavior:auto!important;transition:none!important}}
+@media(max-width:1099px){
+ .reader-workspace .reader-page[data-law-open=true] .workspace-tools{display:block!important;height:0;padding:0;margin:0;border:0;overflow:visible}
+ .reader-page[data-law-open=true] #workspace-tools>:not(.law-reader-dialog){display:none!important}
+}

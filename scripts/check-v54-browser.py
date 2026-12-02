@@ -31,10 +31,12 @@ with sync_playwright() as p:
  page.evaluate('activeLesson="ctb:0";view="lesson";state.readingPositions[activeLesson]=0;render();')
  assert page.locator('.reader-callout-example').count()>0
  # Legal consultation must remain usable while tools are collapsed.
+ page.evaluate('setReadingPage(4)')
  links=page.locator('#reader-content [data-action="law-reader-open"]')
- if links.count():
-  links.first.click();assert page.locator('#law-reader').is_visible()
-  page.locator('#law-reader [data-action="law-reader-close"]').click()
+ assert links.count()>0
+ links.first.click();assert page.locator('#law-reader').is_visible()
+ page.locator('#law-reader [data-action="law-reader-close"]').click()
+ page.evaluate('setReadingPage(0)')
  for mode in ['law','review','theory']:
   page.locator('#reader-content [data-action="study-mode"][data-mode="'+mode+'"]').first.click()
   assert page.locator('[data-study-mode="'+mode+'"]').is_visible()
@@ -70,7 +72,7 @@ with sync_playwright() as p:
  assert page.evaluate('quizStats().correct')==total
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller !== null')
- page.wait_for_function('caches.has("rota-study-v54-leitor-1")')
+ page.wait_for_function('caches.has("rota-study-v54-leitor-2")')
  context.set_offline(True);page.reload();page.wait_for_function('state !== null')
  assert page.locator('meta[name="application-version"]').get_attribute('content')=='V54'
  assert page.evaluate('state.reader.lessons["ctb:0"].notes[0]')=='Anotação de teste V54'

@@ -13,6 +13,6 @@ Revisão de 02/12/2026. O leitor foi ajustado para as 54 aulas atuais e será ut
 
 ## Compatibilidade e verificação
 
-Nenhuma aula, questão, gabarito, capítulo ou índice de parágrafo foi alterado. Chave de armazenamento e domínio continuam os mesmos. `verify-v52.cjs` e `verify-v53.cjs` conferem a compatibilidade dos conteúdos. `check-v54-browser.py` percorre as 54 aulas em celular e verifica índice, anotações persistentes, posição após recarga, conclusão de capítulo, modos de estudo, marcação de parágrafo, consulta legal, diferentes larguras, temas e modo foco. O cache foi atualizado para `rota-study-v54-leitor-1`.
+Nenhuma aula, questão, gabarito, capítulo ou índice de parágrafo foi alterado. Chave de armazenamento e domínio continuam os mesmos. `verify-v52.cjs` e `verify-v53.cjs` conferem a compatibilidade dos conteúdos. `check-v54-browser.py` percorre as 54 aulas em celular e verifica índice, anotações persistentes, posição após recarga, conclusão de capítulo, modos de estudo, marcação de parágrafo, consulta legal, diferentes larguras, temas e modo foco. O cache foi atualizado para `rota-study-v54-leitor-2`.
 
 O padrão foi incorporado ao `PADRAO_EDITORIAL.md`. Os destaques dependem da identificação editorial explícita; esta entrega não reescreve o conteúdo das demais disciplinas nem adiciona questões por capítulo.
