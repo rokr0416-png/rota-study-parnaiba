@@ -4,7 +4,7 @@ const root=require('path').resolve(__dirname,'..');
 const ctx=vm.createContext({console});
 for(const[,file]of fs.readFileSync(root+'/index.html','utf8').matchAll(/<script src="([^"]+)" defer/g))if(file!=='app.js'&&!file.startsWith('revisao-')&&file!=='geografia-v58.js')vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),ctx,{filename:file});
 const baseline=JSON.parse(vm.runInContext('JSON.stringify({LESSONS,QUIZ_BANK,CHAPTER_RECALL,FINAL_RECALL_ANSWERS})',ctx));
-for(const file of ['revisao-v58-core.js','revisao-transito-v58.js','revisao-administrativo-v58.js','revisao-constitucional-v58.js','geografia-v58.js'])vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),ctx,{filename:file});
+for(const file of ['revisao-v58-core.js','revisao-transito-v58.js','revisao-administrativo-v58.js','revisao-constitucional-v58.js','revisao-penal-v58.js','geografia-v58.js'])vm.runInContext(fs.readFileSync(root+'/'+file,'utf8'),ctx,{filename:file});
 const revised=JSON.parse(vm.runInContext('JSON.stringify({LESSONS,QUIZ_BANK,CHAPTER_RECALL,FINAL_RECALL_ANSWERS,REVIEW_V58})',ctx));
 const log=revised.REVIEW_V58;
 assert.deepEqual(revised.CHAPTER_RECALL,baseline.CHAPTER_RECALL,'Cartões alterados');
