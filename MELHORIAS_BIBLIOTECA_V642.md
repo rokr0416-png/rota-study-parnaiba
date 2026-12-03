@@ -1,0 +1,5 @@
+# V64.2 — Biblioteca Focus
+
+Biblioteca reconstruída sobre V64.1. Progresso geral por capítulos lidos (494) e aulas concluídas (101), com questões temáticas em indicador separado. Retomada da última aula realmente aberta, filtro por disciplina/situação/favoritas, busca sem acentos, contagem de resultados, grupos expansíveis, progresso e ações diretas por aula. Favoritar/desfavoritar sem entrar no leitor, mantendo os mesmos campos persistidos. A nota de cobertura municipal permanece disponível. Nenhum conteúdo didático alterado; leitura não equivale a domínio.
+
+V64.1: a auditoria confirmou Focus, responsividade em 320/390/768/1440, todos os módulos e fluxo Hoje; a falha restante foi a asserção antiga do cronômetro que procurava .clock-summary622. Atualizada para verificar o valor efetivamente exibido em .today-rhythm641, mantendo os demais testes de tempo. V64.2 acrescenta auditoria de catálogo, favoritos, busca, retomada, persistência e dimensões. Publicação somente após aprovação da auditoria integrada.
