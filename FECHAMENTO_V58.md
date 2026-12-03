@@ -6,7 +6,7 @@ Escopo autorizado: aprofundar correções e aulas, mapear as 572 questões antig
 - [x] Trânsito: 130 questões conferidas e vinculadas; 110 correções reescritas, 64 exemplos nas 11 aulas restantes e 10 questões novas para cobrir os capítulos sem exercício próprio. Verificação funcional integrada ainda ao fim.
 - [x] Administrativo: 100 questões conferidas e vinculadas, 500 comentários reescritos, 60 exemplos resolvidos e 8 questões novas para capítulos sem exercício. Compatibilidade e cobertura estrutural verificadas; publicação integrada pendente.
 - [x] Constitucional: 70 questões conferidas e vinculadas, 350 comentários ampliados, 45 exemplos resolvidos e 4 questões para completar capítulos sem exercício; um enunciado clarificado sem alterar gabarito. Compatibilidade verificada, validação integrada pendente.
-- [ ] Penal: 272 questões com capítulos e revisão das aulas/correções.
+- [x] Penal: 272 questões conferidas e vinculadas; 242 conjuntos de correções ampliados, 121 exemplos nas aulas antigas e 9 exercícios novos para completar cobertura de capítulos. Comentários suficientes das questões complementares preservados. Compatibilidade verificada; validação integrada pendente.
 - [ ] Português, RLM, TIC, Regionais, Municipal e DH: concluir revisão de correspondência, gabaritos e distratores.
 - [ ] Revalidar referências legais, registrar alterações e limites do recorte do edital.
 - [ ] Verificar compatibilidade, testes funcionais, offline e preservação de progresso; publicar e conferir produção.

@@ -23,9 +23,9 @@ for(const old of baseline.QUIZ_BANK){
  const edit=log.statementEdits.find(e=>e.id===old.id);assert.equal(q.q,edit?edit.after:old.q,old.id+':q');if(edit)assert.equal(edit.before,old.q);
 }
 for(const q of revised.QUIZ_BANK){assert.equal(q.options.length,5,q.id);assert.equal(q.explanations.length,5,q.id);assert.ok(q.explanations.every(e=>typeof e==='string'&&e.trim()),q.id);if(q.chapter!==undefined)assert.ok(revised.LESSONS[q.lessonId]?.chapters[q.chapter],q.id);}
-for(const cat of ['ctb','adm','const']){
+for(const cat of ['ctb','adm','const','penal']){
  const checked=log.questions.filter(q=>q.lessonId.startsWith(cat+':'));
- assert.equal(checked.length,({ctb:130,adm:100,const:70})[cat],cat);
+ assert.equal(checked.length,({ctb:130,adm:100,const:70,penal:272})[cat],cat);
  for(const[id,l]of Object.entries(revised.LESSONS).filter(([id])=>id.startsWith(cat+':')))l.chapters.forEach((_,i)=>assert.ok(revised.QUIZ_BANK.some(q=>q.lessonId===id&&q.chapter===i),'Sem exercício '+id+':'+i));
 }
 console.log(JSON.stringify({status:'PASS',scope:'Compatibilidade e estrutura das camadas concluídas; não certifica semântica por contagem',reviewed:log.questions.length,rewritten:log.questions.filter(q=>q.rewritten).length,newQuestions:log.newQuestions.length,workedExamples:log.chapters.length,geographicParagraphs:log.paragraphEdits.length},null,2));
