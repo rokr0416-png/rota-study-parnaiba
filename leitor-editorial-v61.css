@@ -253,3 +253,159 @@ body:not(.light) .document-reader.editorial-reader[data-reader-theme=system] .re
   .editorial-reader .ed-pref-field label{font-size:12px}
  }
 }
+
+/* V61.5 — gramática visual dos componentes de aprendizagem.
+   Paleta semântica discreta; classificação por texto explícito, não por conteúdo inferido. */
+@media screen {
+ .reader-workspace .document-reader.editorial-reader{
+  --ed-caution:#e4c28e;--ed-caution-bg:#2b2722;--ed-caution-line:#ad8754;
+  --ed-example:var(--ed-accent);--ed-example-bg:var(--ed-soft);
+ }
+ body.light .document-reader.editorial-reader[data-reader-theme=system],
+ .reader-workspace .document-reader.editorial-reader[data-reader-theme=light]{
+  --ed-caution:#80531a;--ed-caution-bg:#faf5ec;--ed-caution-line:#af8142;
+ }
+ .reader-workspace .document-reader.editorial-reader[data-reader-theme=sepia]{
+  --ed-caution:#754b19;--ed-caution-bg:#f4e8d2;--ed-caution-line:#a5763a;
+ }
+ .editorial-reader .reader-content .reader-passage.reader-callout{
+  padding:18px 42px 18px 18px;margin:25px 0;border-radius:0;
+ }
+ .editorial-reader .reader-content .reader-passage.reader-callout-warning,
+ .editorial-reader .reader-content .reader-passage.reader-callout-exception,
+ .editorial-reader .reader-content .law-exam,
+ .editorial-reader .reader-content .study-review-trap,
+ .editorial-reader .reader-content .math-lab .math-warning{
+  background:var(--ed-caution-bg);border:0;border-left:2px solid var(--ed-caution-line);border-radius:0;
+ }
+ .editorial-reader .reader-callout-warning .reading-note-label,
+ .editorial-reader .reader-callout-exception .reading-note-label,
+ .editorial-reader .law-exam .law-caption,.editorial-reader .study-review-trap .law-caption,
+ .editorial-reader .math-warning>strong{color:var(--ed-caution)}
+ .editorial-reader .reader-content .reader-callout-comparison{background:transparent;border-left:2px solid var(--ed-line)}
+ .editorial-reader .reader-content .reader-passage .reading-note-label{
+  text-transform:uppercase;font-size:11px;letter-spacing:.065em;
+ }
+ .editorial-reader .reader-content .law-comparison{margin:32px 0}
+ .editorial-reader .reader-content .law-comparison h3,
+ .editorial-reader .reader-content .law-study-head h3,
+ .editorial-reader .reader-content .math-theory-title{
+  font:650 19px/1.4 var(--ed-sans);letter-spacing:-.025em;margin:0 0 12px;
+ }
+ .editorial-reader .reader-content .math-theory-title{margin:34px 0 20px}
+ .editorial-reader .reader-content .law-study-head{margin:32px 0 14px}
+ .editorial-reader .reader-content .law-explanation{margin:22px 0}
+ .editorial-reader .reader-content .law-exam,.editorial-reader .reader-content .study-review-trap{
+  padding:14px 16px;margin:18px 0;
+ }
+ .editorial-reader .reader-content .law-explanation p,
+ .editorial-reader .reader-content .law-exam p,
+ .editorial-reader .reader-content .study-review-trap p{margin:8px 0 0}
+ .editorial-reader .reader-content .law-table-scroll,
+ .editorial-reader .reader-content .math-table-wrap{
+  max-width:100%;border:1px solid var(--ed-line);border-radius:8px;overflow-x:auto;
+  scrollbar-width:thin;scrollbar-color:var(--ed-line) var(--ed-paper);
+ }
+ .editorial-reader .reader-content .law-table-scroll table,
+ .editorial-reader .reader-content .math-table{
+  font-family:var(--ed-sans);font-size:clamp(13px,calc(var(--reader-size) * .78),22px);
+  line-height:1.6;text-align:left;font-variant-numeric:tabular-nums;
+ }
+ .editorial-reader .reader-content .law-table-scroll thead th,
+ .editorial-reader .reader-content .math-table thead th{
+  background:var(--ed-soft);color:var(--ed-ink);font-size:.92em;font-weight:650;
+ }
+ .editorial-reader .reader-content .law-table-scroll th,
+ .editorial-reader .reader-content .law-table-scroll td,
+ .editorial-reader .reader-content .math-table th,
+ .editorial-reader .reader-content .math-table td{
+  padding:12px 14px;border-color:var(--ed-line);overflow-wrap:anywhere;
+ }
+ .editorial-reader .reader-content .math-table tbody th,
+ .editorial-reader .reader-content .law-table-scroll tbody th{font-weight:600}
+ .editorial-reader .reader-content .math-lab{margin:26px 0 32px;padding:24px 0}
+ .editorial-reader .reader-content .math-lab header h3{
+  font:650 clamp(21px,2.1vw,27px)/1.3 var(--ed-sans);letter-spacing:-.025em;margin:10px 0 14px;
+ }
+ .editorial-reader .reader-content .math-lab h4{
+  font:650 18px/1.4 var(--ed-sans);margin:28px 0 18px;
+ }
+ .editorial-reader .reader-content .math-lab .math-flow{gap:8px;margin:26px 0}
+ .editorial-reader .reader-content .math-flow li{
+  flex:1 1 130px;background:var(--ed-soft);border:1px solid var(--ed-line);
+  border-top:2px solid var(--ed-accent);border-radius:7px;padding:14px;
+ }
+ .editorial-reader .reader-content .math-flow li:last-child{
+  background:var(--ed-glow);border-top-color:var(--ed-accent);
+ }
+ .editorial-reader .reader-content .math-flow strong{
+  font:650 clamp(16px,calc(var(--reader-size) * 1.06),30px)/1.45 var(--ed-sans);
+  letter-spacing:-.02em;color:var(--ed-ink);font-variant-numeric:tabular-nums;overflow-wrap:anywhere;
+ }
+ .editorial-reader .reader-content .math-flow span{
+  font:500 12px/1.55 var(--ed-sans);color:var(--ed-muted);margin-top:8px;
+ }
+ .editorial-reader .reader-content .math-fractions{
+  padding:18px;background:var(--ed-soft);border-radius:8px;gap:20px;
+ }
+ .editorial-reader .reader-content .math-fractions strong{
+  font:600 15px/1.5 var(--ed-sans);font-variant-numeric:tabular-nums;
+ }
+ .editorial-reader .reader-content .math-fraction-bar{gap:3px;margin-top:8px}
+ .editorial-reader .reader-content .math-fraction-bar span{height:26px;border-color:var(--ed-line)}
+ .editorial-reader .reader-content .math-fraction-bar .filled{border-color:var(--ed-accent)}
+ .editorial-reader .reader-content .math-plot,
+ .editorial-reader .reader-content .math-venn,
+ .editorial-reader .reader-content .math-dots{
+  background:var(--ed-soft);border-radius:8px;padding:18px;margin:26px 0;
+ }
+ .editorial-reader .reader-content .math-plot svg,
+ .editorial-reader .reader-content .math-venn svg{font-family:var(--ed-sans)}
+ .editorial-reader .reader-content .math-lab figcaption{
+  font:400 13px/1.65 var(--ed-sans);color:var(--ed-muted);margin:14px 0 0;
+ }
+ .editorial-reader .reader-content .math-lab .math-steps{
+  list-style:none;counter-reset:ed-step;padding:0;display:grid;gap:0;margin:0 0 22px;
+ }
+ .editorial-reader .reader-content .math-steps li{
+  counter-increment:ed-step;position:relative;padding:0 0 22px 42px;min-width:0;
+ }
+ .editorial-reader .reader-content .math-steps li:not(:last-child)::after{
+  content:'';position:absolute;left:14px;top:32px;bottom:4px;width:1px;background:var(--ed-line);
+ }
+ .editorial-reader .reader-content .math-steps li::before{
+  content:counter(ed-step,decimal-leading-zero);position:absolute;left:0;top:0;
+  width:29px;height:29px;border:1px solid var(--ed-line);border-radius:50%;
+  display:grid;place-items:center;color:var(--ed-accent);background:var(--ed-paper);
+  font:650 11px/1 var(--ed-sans);font-variant-numeric:tabular-nums;
+ }
+ .editorial-reader .reader-content .math-steps li>strong{font:650 15px/1.5 var(--ed-sans)}
+ .editorial-reader .reader-content .math-steps li>p{margin:7px 0 0}
+ .editorial-reader .reader-content .math-warning{padding:16px 18px}
+ .editorial-reader .reader-content .math-warning>strong{font:650 13px/1.5 var(--ed-sans)}
+ .editorial-reader .reader-content .math-warning p{margin:8px 0 0}
+ .editorial-reader .reader-content .math-practice{
+  border:0;background:var(--ed-soft);border-radius:8px;padding:20px;margin:26px 0 0;
+ }
+ .editorial-reader .reader-content .math-practice summary{
+  list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  min-height:44px;padding:10px 12px;font:600 13px/1.5 var(--ed-sans);
+  background:var(--ed-paper);border:1px solid var(--ed-line);border-radius:6px;
+ }
+ .editorial-reader .reader-content .math-practice summary::-webkit-details-marker{display:none}
+ .editorial-reader .reader-content .math-practice summary::after{content:'+';font-size:18px;color:var(--ed-accent)}
+ .editorial-reader .reader-content .math-practice details[open] summary::after{content:'−'}
+ .editorial-reader .reader-content .math-practice details>p{padding:0;margin:14px 0 0}
+ @media(max-width:700px){
+  .editorial-reader .reader-content .reader-passage.reader-callout{padding:14px 34px 14px 12px}
+  .editorial-reader .reader-content .law-table-scroll th,.editorial-reader .reader-content .law-table-scroll td,
+  .editorial-reader .reader-content .math-table th,.editorial-reader .reader-content .math-table td{padding:9px 8px}
+  .editorial-reader .reader-content .math-flow{flex-direction:column}
+  .editorial-reader .reader-content .math-flow li{flex:auto}
+  .editorial-reader .reader-content .math-fractions,.editorial-reader .reader-content .math-plot,
+  .editorial-reader .reader-content .math-venn,.editorial-reader .reader-content .math-dots,
+  .editorial-reader .reader-content .math-practice{padding:13px}
+  .editorial-reader .reader-content .math-fraction-bar span{height:22px;min-width:0}
+  .editorial-reader .reader-content .math-steps li{padding-left:38px}
+ }
+}

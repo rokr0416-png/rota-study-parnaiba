@@ -30,3 +30,7 @@ Refinamento restrito às três aulas piloto. Ajusta medida e ritmo do texto, hie
 ## V61.4 — personalização de leitura
 
 O menu Aa no cabeçalho concentra aparência, tipografia, tamanho (14–28 px), espaçamento e largura, com amostra e restauração dos padrões. As mudanças atualizam a aparência sem reconstruir o conteúdo ou abrir Ferramentas. A impressão permanece no menu. As preferências existentes continuam salvas pelo mesmo mecanismo; nenhum conteúdo, marcação ou progresso é alterado pelo reset. As três aulas piloto mantêm o novo leitor. Fontes locais com fallback, sem dependência de rede. Testes em navegador pendentes.
+
+## V61.5 — componentes didáticos
+
+Distingue exemplos, comparações e alertas mediante marcadores já escritos no material, sem alterar o texto ou os IDs dos trechos. A cor âmbar suave é reservada a alertas e exceções, e acompanha os temas. Tabelas, fluxos matemáticos, frações, diagramas, etapas numeradas, exercícios de resposta oculta e legislação comentada recebem acabamento editorial e adaptação móvel. Nenhuma alteração em MATH_VISUAL_V59, aulas, banco de questões, textos legais ou armazenamento. Escopo: as três aulas piloto. Testes de navegador pendentes.

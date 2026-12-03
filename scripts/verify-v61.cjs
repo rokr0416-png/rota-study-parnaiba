@@ -18,3 +18,10 @@ assert.ok(app.includes("hasLawStudyMode(l)&&!editorialPilot61(l.id)?studyModeJum
 
 const sizes=JSON.parse(vm.runInContext('JSON.stringify(editorialSizeOptions61(14.4))',c));assert.equal(sizes.length,16);assert.equal(sizes[0][0],'14');assert.equal(sizes.at(-1)[0],'28');assert.ok(sizes.some(x=>x[0]==='14.4'));
 assert.ok(js.includes('editorialPreferences61(p)'));assert.ok(app.includes('syncEditorialPreferences61(el,p)'));assert.ok(app.includes("reader-reset-appearance"));assert.ok(app.includes("reader-text-size"));
+
+for(const [input,expected] of [['Exemplo: caso','example'],['Outro exemplo: caso','example'],['Exemplo resolvido: caso','example'],['Atenção à unidade: metros','warning'],['Pegadinha de prova: caso','warning'],['Exceção: caso','exception'],['Comparação: caso','comparison'],['Uma exceção é possível.',''],['Atenção sem marcador','']]){
+ assert.equal(vm.runInContext('editorialCallout61('+JSON.stringify(input)+')',c),expected,input);
+}
+assert.ok(app.includes('editorialPilot61(l.id)?editorialCallout61(p):'));
+assert.match(css,/\.math-steps li::before/);
+assert.match(css,/\.reader-callout-warning/);

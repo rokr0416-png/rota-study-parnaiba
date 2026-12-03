@@ -44,3 +44,13 @@ if(typeof document!=='undefined'){
   if(menu&&menu.contains(document.activeElement)){e.preventDefault();e.stopPropagation();menu.open=false;menu.querySelector('summary')?.focus({preventScroll:true});}
  },true);
 }
+
+/* V61.5: realce apenas de marcadores explícitos do material, sem reescrever texto. */
+function editorialCallout61(p){
+ const text=String(p||'').trim();
+ if(/^(?:exemplo(?: resolvido| prático)?|outro exemplo)\s*:/i.test(text))return 'example';
+ if(/^(?:atenção(?: à unidade| na prova)?|pegadinha(?: de prova)?|cuidado|distinga cuidadosamente|nos enunciados|leia primeiro o verbo do comando)\s*:/i.test(text))return 'warning';
+ if(/^exceção\s*:/i.test(text))return 'exception';
+ if(/^(?:compare|comparação|compareção)\s*:/i.test(text))return 'comparison';
+ return '';
+}

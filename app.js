@@ -439,7 +439,7 @@ function readerToolPanel(l,page){
 }
 function readerParagraph(l,page,p,i){
  const marked=(lessonReader(l).marks[page]||[]).includes(i);
- const kind=/^Exemplo(?: resolvido)?\s*:/i.test(p)?'example':/^Exceção\s*:/i.test(p)?'exception':/^Compare(?:ção)?\s*:/i.test(p)?'comparison':'';
+ const kind=editorialPilot61(l.id)?editorialCallout61(p):/^Exemplo(?: resolvido)?\s*:/i.test(p)?'example':/^Exceção\s*:/i.test(p)?'exception':/^Compare(?:ção)?\s*:/i.test(p)?'comparison':'';
  return '<div class="reader-passage '+(marked?'is-marked ':'')+(kind?'reader-callout reader-callout-'+kind:'')+'" id="reader-passage-'+i+'"><div class="reader-passage-text">'+'<div '+snipAttrs('t:'+page+':'+i,l.chapters[page].title)+'>'+readingParagraph(p)+'</div>'+lawReaderLinks(l,page,p)+'</div><button class="reader-mark" data-action="reader-mark" data-paragraph="'+i+'" aria-pressed="'+marked+'" aria-label="'+(marked?'Remover destaque':'Destacar parágrafo')+'" title="'+(marked?'Remover destaque':'Destacar parágrafo')+'">'+icon('highlight',15)+'</button></div>';
 }
 function readerRecallCard(l,key,q,answer){
