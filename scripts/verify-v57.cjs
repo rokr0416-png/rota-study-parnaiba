@@ -1,5 +1,6 @@
+// A camada V58 é excluída para reproduzir o escopo histórico; verificar a integração em verify-v58.cjs.
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');const c=vm.createContext({console});
-const files=[...fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"]+)" defer/g)].map(x=>x[1]).filter(f=>!['app.js','auditoria-v57.js'].includes(f));
+const files=[...fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"]+)" defer/g)].map(x=>x[1]).filter(f=>!['app.js','auditoria-v57.js'].includes(f)&&!f.includes('v58'));
 for(const f of files)vm.runInContext(fs.readFileSync(f,'utf8'),c,{filename:f});
 const before=JSON.parse(vm.runInContext('JSON.stringify({LESSONS,QUIZ_BANK,CHAPTER_RECALL,FINAL_RECALL_ANSWERS,LAW_TEXTS})',c));
 vm.runInContext(fs.readFileSync('auditoria-v57.js','utf8'),c);

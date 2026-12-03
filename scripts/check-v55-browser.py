@@ -7,7 +7,7 @@ with sync_playwright() as p:
  context=browser.new_context(viewport={'width':390,'height':844},ignore_https_errors=True)
  page=context.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(url,wait_until='domcontentloaded');page.wait_for_function('state !== null')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V55'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')==(sys.argv[2] if len(sys.argv)>2 else 'V55')
  page.evaluate('''()=>{readerState();state.onboardingDone=true;state.topicState['port:0']=2;state.notes['port:0']='Nota de tópico anterior';state.reader.lessons['ctb:0']={done:[0],favorite:true,notes:{0:'Anotação preservada'},marks:{0:[0]},recall:{c0:'known'},offsets:{},snippets:[],personalCards:[],studyMode:'theory',modeOffsets:{law:{},review:{}}};store();}''')
  page.reload();page.wait_for_function('state !== null')
  assert page.evaluate('state.notes["port:0"]')=='Nota de tópico anterior'
@@ -55,7 +55,7 @@ with sync_playwright() as p:
  assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1')
  page.screenshot(path='/tmp/rota-v55-desktop.png',full_page=True)
  page.evaluate('navigator.serviceWorker.register("./sw.js")');page.wait_for_function('navigator.serviceWorker.controller !== null')
- page.wait_for_function('caches.has("rota-study-v55-portugues-1")')
+ page.wait_for_function('(name)=>caches.has(name)',arg=sys.argv[3] if len(sys.argv)>3 else 'rota-study-v55-portugues-1')
  context.set_offline(True);page.reload();page.wait_for_function('state !== null')
  assert page.evaluate('PORT_V55_CONTENT.length')==10
  assert page.evaluate('QUIZ_BANK.filter(q=>q.id.startsWith("v55-")).length')==100

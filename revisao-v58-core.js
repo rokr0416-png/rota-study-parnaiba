@@ -20,3 +20,9 @@ function addQuestion58(q){
 function clarifyQuestion58(id,text,reason){const q=QUIZ_BANK.find(q=>q.id===id);if(!q)throw Error(id);REVIEW_V58.statementEdits.push({id,before:q.q,after:text,reason});q.q=text;}
 REVIEW_V58.paragraphEdits=[];
 function replaceParagraph58(id,chapter,paragraph,text,reason){const ch=LESSONS[id]?.chapters[chapter];if(!ch||typeof ch.paras[paragraph]!=='string')throw Error('Parágrafo ausente');REVIEW_V58.paragraphEdits.push({id,chapter,paragraph,before:ch.paras[paragraph],after:text,reason});ch.paras[paragraph]=text;}
+REVIEW_V58.distractorEdits=[];
+function refineDistractor58(id,index,option,explanation,reason){
+ const q=QUIZ_BANK.find(q=>q.id===id);if(!q||index===q.correct||!q.options[index]||!option||!explanation)throw Error('Distrator inválido: '+id);
+ REVIEW_V58.distractorEdits.push({id,index,before:q.options[index],after:option,explanationBefore:q.explanations[index],explanationAfter:explanation,reason});
+ q.options[index]=option;q.explanations[index]=explanation;if(new Set(q.options).size!==5)throw Error('Alternativa repetida: '+id);
+}

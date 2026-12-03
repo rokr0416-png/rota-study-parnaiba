@@ -16,5 +16,84 @@
     "bytes": 609477,
     "sha256": "0138e0d16ef7a557ac769acd2ec97293f645ed619a6a1c647a7ec15a8c057b52",
     "consultation": "2026-12-03 UTC / 02-12-2026 America/Fortaleza"
+  },
+  "L7716": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1989/lei-7716-5-janeiro-1989-356354-normaatualizada-pl.pdf",
+    "bytes": 78596,
+    "sha256": "b04cac26e7a8712511c45cf08f14656e9891f4b8822f1c05d3294bb3aa563c71",
+    "contentType": "application/pdf",
+    "consultation": "2026-12-03 UTC"
+  },
+  "L8072": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8072-25-julho-1990-372192-normaatualizada-pl.html",
+    "bytes": 69225,
+    "sha256": "11fa6f8a0c3a4d00d70d947c019e7222af701c228307161b1530eb7d0aeb0f06",
+    "contentType": "text/html; charset=UTF-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "L9455": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9455-7-abril-1997-349431-normaatualizada-pl.html",
+    "bytes": 37187,
+    "sha256": "37cf8a36ffec160a2137ee85b6a6d3a502976edfadd1a3e121edb9fc80d063b1",
+    "contentType": "text/html; charset=UTF-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "L10741": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10741-1-outubro-2003-497511-normaatualizada-pl.html",
+    "bytes": 193201,
+    "sha256": "7cc43d53382f0c87ae103197bb8c41a788aaefe5db440fc7adeb55eb3367cc70",
+    "contentType": "text/html; charset=UTF-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "LEP": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1980-1987/lei-7210-11-julho-1984-356938-normaatualizada-pl.html",
+    "bytes": 320527,
+    "sha256": "980c833062f81f00251cc0d0f12a4fcde36a04c2658b3826b08d571f7a4f85ea",
+    "contentType": "text/html; charset=UTF-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "L13146-original": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-publicacaooriginal-147468-pl.html",
+    "bytes": 175654,
+    "sha256": "f40a8bfaa86a76cd55543b607f4f2d66eb8372598d2c1d56caf1c314bdbdd9db",
+    "contentType": "text/html; charset=UTF-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "ICMBIO": {
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/biodiversidade/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/apa-delta-do-parnaiba/arquivos/plano_de_manejo_da_apa_delta_do_parnaiba.pdf",
+    "error": "HTTP Error 404: Not Found",
+    "consultation": "2026-12-03 UTC"
+  },
+  "STJ575": {
+    "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=575.num.",
+    "bytes": 614,
+    "sha256": "ba2c51f35b0951558c4a23d3677704c42aebe9c45f27f797c7e871af4bcc81b9",
+    "contentType": "text/html",
+    "consultation": "2026-12-03 UTC",
+    "usableBody": false,
+    "verification": "Página bloqueou coleta direta; enunciado conferido no Informativo 585 por consulta web à fonte oficial, 03/12/2026 UTC."
+  },
+  "L13146": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/2015/lei-13146-6-julho-2015-781174-normaatualizada-pl.html",
+    "bytes": 282666,
+    "sha256": "a06161b685cea1a9f30d2ad69602cc39af8188e0c9d2a374e948275b8784865f",
+    "contentType": "text/html; charset=UTF-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "ICMBIO_VISITA": {
+    "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/apa-delta-do-parnaiba/informacoes-sobre-visitacao-apa-delta-do-parnaiba/informacoes-sobre-visitacao-apa-delta-do-parnaiba",
+    "bytes": 222542,
+    "sha256": "9e761fbf607dd7f7d63d7320ace60903f5ccf6294a4c31264a07cd0bd45edc12",
+    "contentType": "text/html;charset=utf-8",
+    "consultation": "2026-12-03 UTC"
+  },
+  "STJ575_INFO": {
+    "url": "https://scon.stj.jus.br/jurisprudencia/externo/informativo/?livre=%40CNOT%3D015931",
+    "bytes": 614,
+    "sha256": "9703d7ad3fa6932bfdc53ff6adb2e99c4e9b6f19f8313f3feeb8b8f766567f76",
+    "contentType": "text/html",
+    "consultation": "2026-12-03 UTC",
+    "usableBody": false,
+    "verification": "Página bloqueou coleta direta; enunciado conferido no Informativo 585 por consulta web à fonte oficial, 03/12/2026 UTC."
   }
 }

@@ -46,7 +46,7 @@ with sync_playwright() as p:
     assert 'SINARM' in page.locator('#reader-content').inner_text().upper()
     assert page.locator('.law-verbatim').count() >= 5
     page.screenshot(path='/tmp/rota-v52-desktop.png', full_page=True)
-    page.locator('[data-action="lesson-quiz"]').first.click()
+    page.locator('[data-action="lesson-quiz"]:visible').first.click()
     page.wait_for_selector('[data-action="quiz-answer"]')
     total = page.evaluate('quiz.ids.length')
     assert total > 10

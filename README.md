@@ -1,10 +1,10 @@
-# Rota Study — V57
+# Rota Study — V58
 
 Plataforma de estudo para o concurso de Guarda Civil Municipal de Parnaíba (PI), baseada no edital IGEDUC nº 001/2026. A versão publicada está em [GitHub Pages](https://rokr0416-png.github.io/rota-study-parnaiba/). O material é independente, com aulas e questões autorais; não reproduz questões oficiais da banca.
 
 ## Nesta versão
 
-A V57 registra a [auditoria geral e seus limites](AUDITORIA_GERAL_V57.md). A varredura funcional passou pelas 101 aulas, 494 capítulos e 831 questões. O fechamento didático ainda exige aprofundamento dos blocos antigos e reposição de fonte em Geografia. A versão acrescenta retorno do gabarito ao capítulo já identificado, fontes oficiais alternativas e sinalização dos trechos regionais com documentação pendente.
+A V58 conclui o aprofundamento e a reposição de fontes apontados na auditoria: 572 questões antigas vinculadas a capítulos, 523 conjuntos de comentários ampliados, 290 exemplos resolvidos e 31 questões novas. O curso reúne 101 aulas, 494 capítulos e 862 questões (842 temáticas e 20 introdutórias). A Lei Municipal nº 1.366/1992 permanece adiada. Veja o [fechamento da revisão, fontes e testes](AUDITORIA_FECHAMENTO_V58.md).
 
 A V56 acrescenta 37 aulas nas cinco disciplinas restantes, com 128 capítulos, 139 questões comentadas e 256 cartões de recordação. O bloco da Lei nº 1.366/1992 foi adiado pelo usuário e permanece sinalizado em Legislação Municipal. Consulte a [entrega e suas verificações](ENTREGA_DISCIPLINAS_V56.md).
 
@@ -14,7 +14,7 @@ A V54 aplica o novo ambiente de leitura a todas as disciplinas: cabeçalho compa
 
 A V53 inicia o aprofundamento didático de Legislação de Trânsito por **Fundamentos do CTB** (`ctb:9`) e **Sistema Nacional de Trânsito e competências** (`ctb:0`). Os 12 capítulos dessas aulas receberam casos resolvidos que identificam fatos, regra aplicável e diferença decisiva entre situações próximas. As justificativas das cinco alternativas das 20 questões vinculadas foram reescritas para explicar o raciocínio, preservando enunciados, alternativas, gabaritos, IDs e índices. A conferência normativa usou o [CTB consolidado divulgado pela ANTT](https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997), consultado em 02/12/2026. O escopo e a validação estão em [REVISAO_TRANSITO_V53.md](REVISAO_TRANSITO_V53.md).
 
-A V52 ampliou Direito Penal com 24 capítulos e 32 questões e concluiu a [revisão jurídica interna dos acréscimos](REVISAO_JURIDICA_V52.md). As demais disciplinas e os outros módulos de Trânsito continuam em expansão; o aplicativo não certifica cobertura integral de todo o edital. Os simulados mistos ainda são demonstrativos.
+A V52 ampliou Direito Penal com 24 capítulos e 32 questões e concluiu a [revisão jurídica interna dos acréscimos](REVISAO_JURIDICA_V52.md). Os aprofundamentos posteriores estão registrados nas entregas V53 a V58. O aplicativo não declara cobertura dos tópicos municipais expressamente adiados. Os simulados mistos ainda são demonstrativos.
 
 ## Desenvolvimento e publicação
 

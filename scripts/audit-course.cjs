@@ -12,6 +12,7 @@ for(const s of d.SUBJECTS){const ls=Object.values(d.LESSONS).filter(l=>l.id.star
 for(const [id,notes]of Object.entries(d.LAW_NOTES))for(const n of notes){issue(!!d.LESSONS[id]?.chapters[n.chapter],['noteChapter',id,n.id]);for(const [key,num]of d.LAW_ARTICLE_LINKS[n.id]||[])issue(!!d.LAW_TEXTS[key]?.articles[num]?.text,['lawReference',n.id,key,num])}
 issue(result.uncovered.every(t=>d.V56_DEFERRED_TOPICS.includes(t.id)),['unexpectedUncovered',result.uncovered]);
 issue(result.structuralIssues.length===0,['integrity']);
-if(process.argv.includes('--write'))fs.writeFileSync('scripts/course-audit-v57.json',JSON.stringify(result,null,2)+'\n');
+const outputArg=process.argv.find(arg=>arg.startsWith('--output='));
+if(outputArg||process.argv.includes('--write'))fs.writeFileSync(outputArg?outputArg.slice('--output='.length):'scripts/course-audit-v57.json',JSON.stringify(result,null,2)+'\n');
 console.log(JSON.stringify({totals:result.totals,structuralIssues:result.structuralIssues,uncovered:result.uncovered.map(x=>x.id),triage:{questionsWithoutChapter:result.triage.unmappedQuestions.length,questionsWithShortExplanation:new Set(result.triage.shortExplanations.map(x=>x.question)).size,shortExplanations:result.triage.shortExplanations.length,chaptersWithoutExplicitExampleMarker:result.triage.chaptersWithoutExplicitExampleMarker.length}},null,2));
 assert.equal(result.structuralIssues.length,0);

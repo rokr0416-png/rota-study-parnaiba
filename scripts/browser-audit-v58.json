@@ -1,0 +1,19 @@
+{
+  "lessons": 101,
+  "chapters": 494,
+  "modes": 1362,
+  "questions": 842,
+  "issues": [],
+  "demo": {
+    "total": 20,
+    "correct": 20
+  },
+  "desktopEntries": 101,
+  "backupRoundTrip": "passed",
+  "keyboardFocus": "passed",
+  "offline": "passed",
+  "geographicSource": "replaced",
+  "officialAlternative": "available",
+  "errors": [],
+  "environment": "Perfil isolado, servidor HTTP local, Chromium; progresso real não acessado."
+}

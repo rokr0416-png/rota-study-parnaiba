@@ -1,4 +1,4 @@
-/* V58 — conferência individual de Administrativo, em andamento. */
+/* V58 — conferência individual de Administrativo. */
 reviewQuestion58('q150',0,[
 'O art. 37 não se limita ao Executivo federal: vincula a administração de todos os Poderes e de todos os entes federativos. Uma prefeitura também deve observá-lo.',
 'O caput do art. 37 reúne Administração direta e indireta e os Poderes da União, Estados, Distrito Federal e Municípios. Identifique conjuntamente quem administra e o ente a que pertence.',

@@ -1,6 +1,7 @@
+// A camada V58 é excluída para reproduzir o escopo histórico; verificar a integração em verify-v58.cjs.
 // V56 scope; the V57 additive bibliography metadata is checked separately by verify-v57.cjs.
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
-const files=[...fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"]+)" defer/g)].map(x=>x[1]).filter(f=>!['app.js','auditoria-v57.js'].includes(f));
+const files=[...fs.readFileSync('index.html','utf8').matchAll(/<script src="([^"]+)" defer/g)].map(x=>x[1]).filter(f=>!['app.js','auditoria-v57.js'].includes(f)&&!f.includes('v58'));
 const c=vm.createContext({console});let before;
 for(const f of files){if(f==='curso-v56-core.js')before=JSON.parse(vm.runInContext('JSON.stringify({LESSONS,QUIZ_BANK,CHAPTER_RECALL,FINAL_RECALL_ANSWERS})',c));vm.runInContext(fs.readFileSync(f,'utf8'),c,{filename:f});}
 const a=JSON.parse(vm.runInContext('JSON.stringify({LESSONS,QUIZ_BANK,CHAPTER_RECALL,FINAL_RECALL_ANSWERS,COURSE_V56,V56_DEFERRED_TOPICS,SUBJECTS,LAW_NOTES,LAW_ARTICLE_LINKS,LAW_TEXTS})',c));

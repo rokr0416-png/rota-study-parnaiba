@@ -1,0 +1,48 @@
+{
+  "method": "Comparação normalizada para apoio à leitura: remove espaços, acentos e notas editoriais de atualização; divergência é triagem, não veredito jurídico automático.",
+  "laws": {
+    "L8072": {
+      "articlesCompared": 4,
+      "differencesForReview": 0,
+      "sourceSha256": "11fa6f8a0c3a4d00d70d947c019e7222af701c228307161b1530eb7d0aeb0f06",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    },
+    "L9455": {
+      "articlesCompared": 4,
+      "differencesForReview": 0,
+      "sourceSha256": "37cf8a36ffec160a2137ee85b6a6d3a502976edfadd1a3e121edb9fc80d063b1",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    },
+    "L10741": {
+      "articlesCompared": 16,
+      "differencesForReview": 0,
+      "sourceSha256": "7cc43d53382f0c87ae103197bb8c41a788aaefe5db440fc7adeb55eb3367cc70",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    },
+    "L13146": {
+      "articlesCompared": 4,
+      "differencesForReview": 0,
+      "sourceSha256": "a06161b685cea1a9f30d2ad69602cc39af8188e0c9d2a374e948275b8784865f",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    },
+    "L10826": {
+      "articlesCompared": 17,
+      "differencesForReview": 0,
+      "sourceSha256": "0e0c435410b964bdc25c4ca876c6d6c9390f16ee59e8264219ede9e4826797ad",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    },
+    "L11340": {
+      "articlesCompared": 11,
+      "differencesForReview": 0,
+      "sourceSha256": "b02420f09f0ce1a4de35f39efe44c79e4d6953a64342d2155813c7485fe92f8a",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    },
+    "L13869": {
+      "articlesCompared": 40,
+      "differencesForReview": 0,
+      "sourceSha256": "a3bc1f3eec945e5e359721b722fc63208975c3e5fb8c661b8ec9cb0638687d03",
+      "result": "Nenhuma divergência substancial identificada na conferência."
+    }
+  },
+  "totalArticles": 96
+}

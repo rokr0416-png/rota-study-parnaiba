@@ -72,9 +72,9 @@ with sync_playwright() as p:
  assert page.evaluate('quizStats().correct')==total
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller !== null')
- page.wait_for_function('caches.has("rota-study-v54-leitor-2")')
+ page.wait_for_function('(name)=>caches.has(name)',arg=sys.argv[3] if len(sys.argv)>3 else 'rota-study-v54-leitor-2')
  context.set_offline(True);page.reload();page.wait_for_function('state !== null')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V54'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')==(sys.argv[2] if len(sys.argv)>2 else 'V54')
  assert page.evaluate('state.reader.lessons["ctb:0"].notes[0]')=='Anotação de teste V54'
  assert not errors,errors
  print(json.dumps({'lessons':len(ids),'mobile':'passed','desktop':'passed','notes_and_position':'preserved','errors':errors}))
