@@ -22,3 +22,7 @@ Nas aulas piloto, a barra de modos apresenta somente Teoria completa e Revisão 
 ## V61.2 — consulta no fluxo da aula
 
 Os botões de dispositivos citados agora expandem o texto legal diretamente abaixo da referência no conteúdo central, em todas as aulas. Não abrem Ferramentas nem diálogo, não alteram preferências dos painéis e não usam rolagem interna. A consulta pode ser fechada no topo, no fim ou pelo botão de origem. Textos, fontes, marcações e flashcards continuam usando a base local e os mesmos identificadores. Foram adicionadas asserções de integração; execução em navegador pendente.
+
+## V61.3 — acabamento editorial
+
+Refinamento restrito às três aulas piloto. Ajusta medida e ritmo do texto, hierarquia do título, abas, índice, estado ativo das ferramentas, legislação contextual sem molduras redundantes, revisão e recordação ativa. Mantém a consulta jurídica integrada ao conteúdo e a paleta aprovada. Preserva as opções de tamanho, fonte, espaçamento, largura e tema. Nenhum conteúdo ou banco foi alterado. Validação visual e testes de navegador ainda pendentes.
