@@ -1,0 +1,16 @@
+# Leitor editorial V61 — piloto
+
+A branch mantém a V60 nas outras 98 aulas e aplica uma camada editorial independente a:
+- const:1 — Direitos e garantias fundamentais;
+- rlm:0 — Operações, frações e porcentagens;
+- port:0 — Interpretação e compreensão textual.
+
+A nova estrutura usa cabeçalho sem ícone de documento, progresso linear, índice lateral integrado, área de leitura sem moldura/sombra, modos como abas tipográficas, paletas neutras, exemplos com hierarquia discreta e controles de marcação contextuais. Mantém os IDs, ações, navegação, fontes, notas, seleção, questões e dados das aulas. A preferência opcional font (serif/sans) usa a normalização existente. As famílias Inter e Source Serif 4 usam fallback do sistema porque nenhum arquivo de fonte foi incorporado; a leitura não depende de rede externa. O cache inclui ambos os arquivos V61.
+
+## Validação necessária antes do merge
+- Executar node scripts/verify-v60.cjs e os verificadores de conteúdo existentes.
+- Abrir as três aulas piloto em 320, 375, 768, 1280 e 1440 px; testar tema do aplicativo, claro, escuro e sépia, tamanhos e espaçamento.
+- Testar índice, pesquisa, anotações, seleção de trechos, marcação, modo foco, lei seca, exemplos, recordação, conclusão, retomada, impressão e uso offline.
+- Confirmar que as demais aulas mantêm V60, e que backups e dados existentes continuam válidos.
+
+Esta é uma implementação piloto submetida para revisão. Testes de navegador e aprovação visual pendentes; não publicar na main antes deles.
