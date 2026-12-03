@@ -33,3 +33,13 @@
 .error-area :focus-visible,.error-nav :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:760px){.error-area .error-filter{grid-template-columns:1fr 1fr}.error-nav{gap:4px}.error-nav .error-tab{font-size:.78rem;padding:9px}.error-list-heading .btn{min-height:44px}.error-history-row .btn{min-height:44px}.error-field select,.error-field input{font-size:16px}}
 @media(max-width:380px){.error-area .error-filter{grid-template-columns:1fr}.error-nav .error-tab{padding:7px;font-size:.72rem}}
+.error-filter-disclosure{margin:16px 0;border-block:1px solid var(--line);padding:10px 0}
+.error-filter-disclosure>summary{cursor:pointer;font-size:13px;font-weight:650;min-height:44px;padding:12px 4px}
+.error-filter-disclosure>.caption:empty{display:none}
+.error-filter-disclosure .error-filter{margin-top:12px}
+.error-progress{display:block;font-size:11px;color:var(--muted);font-weight:650;margin:8px 0}
+.error-overview{margin:14px 0;padding:10px 0;border-bottom:1px solid var(--line)}
+.error-overview summary{cursor:pointer;min-height:44px;padding:12px 0;font-size:13px;font-weight:650}
+.error-overview p{font-size:13px;line-height:1.65}
+@media(max-width:700px){.error-heading .section-title{font-size:26px}.error-heading .lead{font-size:13px}.error-filter-disclosure{margin:12px 0}.error-list-heading{gap:10px}.error-list-heading .caption{font-size:11px}.error-list-heading .btn{min-height:44px}.error-area .error-entry{margin-top:12px}}
+@media(max-width:700px){.error-area .error-heading{margin-bottom:12px}.error-list-heading{margin:16px 0 12px}.error-area .error-heading .lead{margin-bottom:12px}.error-progress{font-weight:500}.error-disclosure>summary{padding-top:14px}}

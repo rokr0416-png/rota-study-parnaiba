@@ -28,6 +28,7 @@ with sync_playwright() as p:
  page.evaluate('''()=>{const q=QUIZ_BANK.find(q=>!state.flashcards[quizFlashId(q)]);rateFlashcard(quizFlashId(q),"again");store();render()}''')
  assert page.locator('.error-entry').count()==2
  assert 'não registradas' in page.locator('.error-area').inner_text()
+ page.locator('.error-filter-disclosure').evaluate('el=>el.open=true')
  page.locator('[data-action="errors-filter"][data-key="date"]').fill(page.evaluate('todayKey()'))
  assert page.locator('.error-entry').count()==1
  page.locator('[data-action="errors-reset"]').click()
@@ -46,7 +47,7 @@ with sync_playwright() as p:
  assert page.locator('[data-action="errors-history-open"]').count()==2
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v621-erros-1");return !!(await c.match("./caderno-erros-v621.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v63-estudo-1");return !!(await c.match("./caderno-erros-v621.js"))}')
  ctx.set_offline(True);page.reload();page.wait_for_function('state!==null')
  page.evaluate('navigate("questions")')
  page.locator('[data-tab="history"]').click()

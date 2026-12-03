@@ -34,7 +34,7 @@ function documentAction60(act,b){
   const chapter=Number(b.dataset.chapter),paragraph=b.dataset.paragraph;
   if(!Number.isInteger(chapter)||!l.chapters[chapter])return;
   lessonReader(l).studyMode='theory';setReadingPage(chapter);
-  requestAnimationFrame(()=>{const target=paragraph==='visual'?document.querySelector('.math-lab'):paragraph==='title'?document.querySelector('.reader-chapter'):document.getElementById('reader-passage-'+Number(paragraph));target?.scrollIntoView({block:'start'});if(target){target.classList.add('document-search-hit');target.tabIndex=-1;target.focus({preventScroll:true});setTimeout(()=>target.classList.remove('document-search-hit'),2500);}});
+  requestAnimationFrame(()=>{const target=paragraph==='visual'?document.querySelector('.math-lab'):paragraph==='title'?document.querySelector('.reader-chapter'):document.getElementById('reader-passage-'+Number(paragraph));target?.scrollIntoView({block:'start'});if(target){highlightSearch63(target,documentSearch60);target.classList.add('document-search-hit');target.tabIndex=-1;target.focus({preventScroll:true});setTimeout(()=>target.classList.remove('document-search-hit'),2500);}});
  }
 }
 if(typeof document!=='undefined'){
@@ -81,3 +81,10 @@ if(typeof document!=='undefined')document.addEventListener('keydown',event=>{
 });
 
 if(typeof window!=='undefined')window.addEventListener('scroll',()=>{const header=document.querySelector('.document-header');if(header)header.classList.toggle('is-reading',window.scrollY>160);},{passive:true});
+
+function highlightSearch63(target,query){
+ document.querySelectorAll('mark.search-term63').forEach(mark=>mark.replaceWith(document.createTextNode(mark.textContent)));
+ const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),term=fold(query.trim());if(!term)return;
+ const walker=document.createTreeWalker(target,NodeFilter.SHOW_TEXT),nodes=[];while(walker.nextNode())if(!walker.currentNode.parentElement.closest('button,svg,textarea,input,script,style'))nodes.push(walker.currentNode);
+ for(const node of nodes){const text=node.textContent,normalized=fold(text);let start=0,pos=normalized.indexOf(term);if(pos<0)continue;const fragment=document.createDocumentFragment();while(pos>=0){fragment.append(document.createTextNode(text.slice(start,pos)));const mark=document.createElement('mark');mark.className='search-term63';mark.textContent=text.slice(pos,pos+term.length);fragment.append(mark);start=pos+term.length;pos=normalized.indexOf(term,start);}fragment.append(document.createTextNode(text.slice(start)));node.replaceWith(fragment);}
+}

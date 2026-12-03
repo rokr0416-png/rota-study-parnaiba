@@ -608,3 +608,20 @@ body:not(.light) .document-reader.editorial-reader[data-reader-theme=system] .re
   .editorial-reader .reader-content .law-inline-heading>div{min-width:0}
  }
 }
+/* V63 — leitura próxima do índice e percurso de estudo explícito. */
+@media screen and (min-width:1100px){
+ .reader-workspace .document-reader.editorial-reader[data-reader-left=true] .reader-content{margin-left:0;margin-right:auto;padding-left:clamp(24px,3vw,44px)}
+ .reader-workspace .document-reader.editorial-reader .reader-content>.reader-chapter,.reader-workspace .document-reader.editorial-reader .reader-content>.study-mode,.reader-workspace .document-reader.editorial-reader .reader-content>.reader-objective{margin-left:0}
+}
+.editorial-reader .chapter-next63{max-width:var(--ed-reading-measure);margin:32px 0 0;padding-top:22px;border-top:1px solid var(--ed-line);font-family:var(--ed-sans)}
+.editorial-reader .chapter-next63 h3{font-size:17px;margin:0 0 14px}
+.editorial-reader .chapter-next63 .btn{white-space:normal;min-height:44px;font-size:12px;margin-bottom:8px}
+.editorial-reader .chapter-next63 .caption{font-family:var(--ed-sans);font-size:12px}
+mark.search-term63{background:#ffe590;color:#342900;border-radius:2px;padding:0 1px}
+@media(max-width:700px){
+ .reader-workspace .document-reader.editorial-reader .reader-content{padding-top:20px}
+ .editorial-reader .reader-content .study-mode{margin-bottom:20px}
+ .editorial-reader .reader-content .reader-chapter h2{font-size:clamp(24px,6.5vw,28px);line-height:1.25;margin-bottom:22px;text-wrap:pretty}
+ .editorial-reader .chapter-next63{margin-top:24px}
+}
+@media screen and (min-width:1100px){.reader-workspace .document-reader.editorial-reader[data-reader-left=true] .reader-content{justify-self:start}}
