@@ -10,5 +10,5 @@ vm.runInContext(fs.readFileSync('leitor-editorial-v61.js','utf8'),c);
 assert.equal(snapshot(),before);
 const result=JSON.parse(vm.runInContext('JSON.stringify({lessons:Object.keys(LESSONS).length,chapters:Object.values(LESSONS).reduce((s,l)=>s+l.chapters.length,0),enabled:Object.keys(LESSONS).filter(editorialPilot61).length,unknown:editorialPilot61("__missing__")})',c));
 assert.deepEqual(result,{lessons:101,chapters:494,enabled:101,unknown:false});
-assert.ok(fs.readFileSync('sw.js','utf8').includes('rota-study-v62-editorial-1'));
+assert.ok(fs.readFileSync('sw.js','utf8').includes('rota-study-v621-erros-1'));
 console.log(JSON.stringify({status:'PASS',...result,content:'unchanged'}));
