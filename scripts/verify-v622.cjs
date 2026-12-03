@@ -1,0 +1,12 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
+const c=vm.createContext({console});vm.runInContext(fs.readFileSync('tempo-estudo-v622.js','utf8'),c);
+const run=x=>JSON.parse(vm.runInContext('JSON.stringify('+x+')',c));
+assert.equal(run('clockElapsed622(1000,2000,1000,300000,true)'),1000);
+assert.equal(run('clockElapsed622(1000,2000,1000,300000,false)'),0);
+assert.equal(run('clockElapsed622(1000,9000,1000,300000,true)'),0);
+assert.equal(run('clockElapsed622(299900,300100,0,300000,true)'),100);
+assert.deepEqual(run('normalizeClockPrefs622({idle:999,show:false})'),{idle:5,show:false});
+assert.deepEqual(run('clockMerge622({"2026-12-03":{"lesson|const:1|0":1000}},{"2026-12-03":{"lesson|const:1|0":3000}})'),{'2026-12-03':{'lesson|const:1|0':3000}});
+assert.equal(run('clockFormat622(3661000,true)'),'1:01:01');
+assert.deepEqual(run('normalizeClockData622({"bad":{"lesson|const:1|0":1000},"2026-12-03":{"lesson|const:1|0":-1}})'),{});
+console.log('V62.2 time contracts PASS');

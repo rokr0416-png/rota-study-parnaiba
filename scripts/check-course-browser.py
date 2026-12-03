@@ -6,7 +6,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path=shutil.which('chromium'),headless=True,args=['--no-sandbox','--ignore-certificate-errors'])
  c=b.new_context(viewport={'width':320,'height':844},ignore_https_errors=True);page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:3011');page.wait_for_function('state!==null');page.evaluate('state.onboardingDone=true;store()')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V62.1'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')=='V62.2'
  ids=page.evaluate('Object.keys(LESSONS)');out={'lessons':len(ids),'chapters':0,'modes':0,'questions':0,'issues':[]}
  for id in ids:
   result=page.evaluate('''id=>{const l=LESSONS[id],issues=[];let modes=0;activeLesson=id;view='lesson';readerMobilePanel='';for(let n=0;n<l.chapters.length;n++){state.readingPositions[id]=n;for(const mode of (hasLawStudyMode(l)&&!editorialPilot61(l.id)?['theory','law','review']:['theory','review'])){lessonReader(l).studyMode=mode;render();modes++;if(!document.querySelector('#reader-content'))issues.push([id,n,mode,'missing']);if(!document.querySelector('.editorial-reader'))issues.push([id,n,mode,'editorialMissing']);if(document.querySelector('[data-action="study-mode"][data-mode="law"]'))issues.push([id,n,mode,'duplicateLawTab']);if(studyMode(l)!==mode)issues.push([id,n,mode,'wrongMode']);if(document.documentElement.scrollWidth>innerWidth+1)issues.push([id,n,mode,'overflow']);if(document.querySelector('#reader-content').innerText.includes('undefined'))issues.push([id,n,mode,'undefined']);}}return {chapters:l.chapters.length,modes,issues}}''',id)
@@ -53,7 +53,7 @@ with sync_playwright() as p:
  assert page.locator('[data-action="study-mode"][data-mode="law"]').count()==0
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v621-erros-1");return !!(await c.match("./revisao-demais-v58.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v622-tempo-1");return !!(await c.match("./revisao-demais-v58.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.evaluate('Object.keys(LESSONS).length')==101
  assert page.evaluate("state.reader.lessons['ctb:0'].notes[0]")=='Nota de auditoria — preservação de dados'
