@@ -70,7 +70,7 @@ function syncDocumentPanels60(el){
 if(typeof document!=='undefined')document.addEventListener('keydown',event=>{
  if(event.key!=='Tab'||view!=='lesson'||!readerMobilePanel||!window.matchMedia('(max-width:1099px)').matches||document.querySelector('#law-reader[open]'))return;
  const panel=document.getElementById(readerMobilePanel==='left'?'workspace-index':'workspace-tools');
- const items=[...panel.querySelectorAll('button,input,select,textarea,a[href],[tabindex="0"]')].filter(el=>!el.disabled&&el.getClientRects().length&&!el.closest('[inert]'));
+ const items=[...panel.querySelectorAll('button,input,select,textarea,a[href],summary,[tabindex="0"]')].filter(el=>!el.disabled&&el.getClientRects().length&&!el.closest('[inert]'));
  const first=items[0],last=items.at(-1);if(!first)return;
  if(!panel.contains(document.activeElement)||(event.shiftKey&&document.activeElement===first)){event.preventDefault();(event.shiftKey?last:first).focus();}
  else if(!event.shiftKey&&document.activeElement===last){event.preventDefault();first.focus();}

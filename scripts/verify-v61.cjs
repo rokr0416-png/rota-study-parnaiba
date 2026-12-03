@@ -34,3 +34,10 @@ assert.equal(append('x'.repeat(12000),'Trecho','Fonte').status,'limit');
 assert.equal(append('Minha nota','  ','Fonte').status,'empty');
 assert.ok(app.includes("act==='snip-note'&&editorialPilot61(l.id)"));
 assert.ok(app.includes('snipMerge(r.snippets,draft,color,snipId(r.snippets))'));
+
+assert.equal(vm.runInContext('editorialMobileFocusSelector61("notes")',c),'.editorial-header .reader-quick-note');
+assert.equal(vm.runInContext('editorialMobileFocusSelector61("search")',c),'.editorial-header .document-search-button');
+assert.equal(vm.runInContext('editorialMobileFocusSelector61("left")',c),'.editorial-header .workspace-panel-controls [data-side="left"]');
+assert.equal(vm.runInContext('editorialMobileFocusSelector61("right")',c),'.editorial-header .workspace-panel-controls [data-side="right"]');
+assert.match(css,/grid-template-columns:repeat\(6,minmax\(0,1fr\)\)/);
+assert.ok(app.includes('editorialToggleMobilePanel61(side)'));

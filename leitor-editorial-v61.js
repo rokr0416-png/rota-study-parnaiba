@@ -9,7 +9,7 @@ function renderEditorialHeader61(l,page,labels){
  const position=page<l.chapters.length?'Capítulo '+(page+1)+' de '+l.chapters.length:labels[page];
  const step=(delta,label,ico)=>'<button type="button" class="btn ghost small document-step" data-action="reading-page" data-page="'+(page+delta)+'" aria-label="'+label+'" title="'+label+'" '+(page+delta<0||page+delta>=labels.length?'disabled':'')+'>'+icon(ico,17)+'</button>';
  const p=readerState().prefs;
- return '<div class="document-header editorial-header"><header class="reader-normal-header reader-compact-header"><button type="button" class="btn ghost small document-back" data-action="navigate" data-view="lessons" aria-label="Voltar às aulas" title="Voltar às aulas">'+icon('back',18)+'</button><div class="document-title"><p class="editorial-subject">'+e(subject)+'</p><h1 title="'+e(l.title)+'">'+e(l.title)+'</h1><details class="document-full-title"><summary>Título completo</summary><p>'+e(l.title)+'</p></details></div><button id="reader-enter-focus" class="btn ghost small" data-action="reader-focus-enter" title="Modo foco" aria-label="Modo foco">'+icon('expand',17)+'<span> Foco</span></button><button id="reader-exit-focus" class="btn ghost small" data-action="reader-focus-exit" aria-label="Sair do foco">'+icon('collapse',17)+'<span> Sair do foco</span></button><button id="reader-fullscreen" class="btn ghost small" data-action="reader-fullscreen" aria-pressed="false" '+(readerCanFullscreen()?'':'hidden')+'>Tela cheia</button>'+editorialPreferences61(p)+'</header><div class="workspace-normal-bar document-toolbar" aria-label="Navegação e ferramentas da aula">'+workspaceControls()+'<div class="document-navigation" role="group" aria-label="Navegação da aula">'+step(-1,'Seção anterior','back')+'<button class="btn ghost small document-position" data-action="document-index" aria-label="Abrir índice da aula">'+e(position)+'</button>'+step(1,'Próxima seção','arrow')+'</div><div class="document-actions"><button class="btn ghost small document-search-button" data-action="reader-tool" data-tool="search" aria-expanded="'+(readerTools==='search')+'" aria-label="Buscar nesta aula" title="Buscar nesta aula">'+icon('search',17)+'</button><button class="btn ghost small reader-quick-note" data-action="reader-tool" data-tool="notes" aria-expanded="'+(readerTools==='notes')+'" aria-label="Anotar neste capítulo" title="Anotar neste capítulo">'+icon('note',17)+'</button></div></div><div class="editorial-progress" role="progressbar" aria-label="Progresso de leitura" aria-valuemin="0" aria-valuemax="'+l.chapters.length+'" aria-valuenow="'+readerDone(l)+'"><span style="width:'+scorePct(readerDone(l),l.chapters.length)+'%"></span></div></div>';
+ return '<div class="document-header editorial-header"><header class="reader-normal-header reader-compact-header"><button type="button" class="btn ghost small document-back" data-action="navigate" data-view="lessons" aria-label="Voltar às aulas" title="Voltar às aulas">'+icon('back',18)+'</button><div class="document-title"><p class="editorial-subject">'+e(subject)+'</p><h1 title="'+e(l.title)+'">'+e(l.title)+'</h1><span class="ed-mobile-position">'+e(position)+'</span><details class="document-full-title"><summary>Título completo</summary><p>'+e(l.title)+'</p></details></div><button id="reader-enter-focus" class="btn ghost small" data-action="reader-focus-enter" title="Modo foco" aria-label="Modo foco">'+icon('expand',17)+'<span> Foco</span></button><button id="reader-exit-focus" class="btn ghost small" data-action="reader-focus-exit" aria-label="Sair do foco">'+icon('collapse',17)+'<span> Sair do foco</span></button><button id="reader-fullscreen" class="btn ghost small" data-action="reader-fullscreen" aria-pressed="false" '+(readerCanFullscreen()?'':'hidden')+'>Tela cheia</button>'+editorialPreferences61(p)+'</header><div class="workspace-normal-bar document-toolbar" aria-label="Navegação e ferramentas da aula">'+workspaceControls()+'<div class="document-navigation" role="group" aria-label="Navegação da aula">'+step(-1,'Seção anterior','back')+'<button class="btn ghost small document-position" data-action="document-index" aria-label="Abrir índice da aula">'+e(position)+'</button>'+step(1,'Próxima seção','arrow')+'</div><div class="document-actions"><button class="btn ghost small document-search-button" data-action="reader-tool" data-tool="search" aria-expanded="'+(readerTools==='search')+'" aria-label="Buscar nesta aula" title="Buscar nesta aula">'+icon('search',17)+'</button><button class="btn ghost small reader-quick-note" data-action="reader-tool" data-tool="notes" aria-expanded="'+(readerTools==='notes')+'" aria-label="Anotar neste capítulo" title="Anotar neste capítulo">'+icon('note',17)+'</button></div></div><div class="editorial-progress" role="progressbar" aria-label="Progresso de leitura" aria-valuemin="0" aria-valuemax="'+l.chapters.length+'" aria-valuenow="'+readerDone(l)+'"><span style="width:'+scorePct(readerDone(l),l.chapters.length)+'%"></span></div></div>';
 }
 
 /* V61.4 — preferências diretamente no cabeçalho; o conteúdo não é reconstruído. */
@@ -94,4 +94,35 @@ if(typeof document!=='undefined'){
   const bar=document.querySelector('.ed-snip-toolbar');if(!bar||snipEditing)return;
   const sel=window.getSelection();if(sel&&!sel.isCollapsed&&sel.rangeCount===1)positionEditorialSnip61(bar,sel.getRangeAt(0));else bar.classList.remove('ed-snip-anchored');
  });
+}
+
+
+/* V61.7 — os painéis móveis não precisam reconstruir a aula nem mudar o desktop. */
+let editorialPanelOrigin61='';
+function editorialMobileFocusSelector61(origin){
+ if(origin==='notes')return '.editorial-header .reader-quick-note';
+ if(origin==='search')return '.editorial-header .document-search-button';
+ return '.editorial-header .workspace-panel-controls [data-side="'+(origin==='left'?'left':'right')+'"]';
+}
+function editorialToggleMobilePanel61(side){
+ if(!['left','right'].includes(side))return;
+ const open=readerMobilePanel!==side;
+ if(open){editorialPanelOrigin61=side;snipClear();window.getSelection?.()?.removeAllRanges();}
+ readerMobilePanel=open?side:'';
+ syncWorkspacePanels();
+ if(open){
+  const panel=document.getElementById(side==='left'?'workspace-index':'workspace-tools');
+  panel?.querySelector('.workspace-close')?.focus({preventScroll:true});
+ }else{
+  document.querySelector(editorialMobileFocusSelector61(editorialPanelOrigin61||side))?.focus({preventScroll:true});
+  editorialPanelOrigin61='';
+ }
+}
+if(typeof document!=='undefined'){
+ document.addEventListener('toggle',e=>{
+  if(e.target.matches?.('.editorial-reader .document-full-title')){
+   const el=document.querySelector('.editorial-reader');
+   el?.style.setProperty('--document-header-height',readerTopInset60()+'px');
+  }
+ },true);
 }
