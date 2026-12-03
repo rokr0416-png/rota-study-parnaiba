@@ -51,7 +51,7 @@ with sync_playwright() as p:
  assert page.locator('.reader-source-link').filter(has_text='Fonte oficial alternativa').count()>0
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v60-documento-2");return !!(await c.match("./revisao-demais-v58.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v60-documento-3");return !!(await c.match("./revisao-demais-v58.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.evaluate('Object.keys(LESSONS).length')==101
  assert page.evaluate("state.reader.lessons['ctb:0'].notes[0]")=='Nota de auditoria — preservação de dados'

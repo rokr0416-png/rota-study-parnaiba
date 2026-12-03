@@ -28,18 +28,22 @@ with sync_playwright() as p:
  assert page.locator('#document-search-results img').count()==0
  page.locator('#document-search').fill('zzzzsemresultado');assert '0 resultados' in page.locator('#document-search-results').inner_text()
  page.locator('.workspace-normal-bar [data-side="right"]').click()
- # Section navigation, invalid input, and content zoom.
- field=page.locator('#document-section');field.fill('3');field.press('Enter')
+ # Chapter navigation uses the index; supporting sections have descriptive labels.
+ if not page.locator('#workspace-index').is_visible(): page.locator('.document-position').click()
+ page.locator('#workspace-index [data-page="2"]').click()
  assert page.evaluate('readingPage(LESSONS[activeLesson])')==2
- field=page.locator('#document-section');field.fill('999');field.press('Tab')
- assert field.input_value()=='3'
+ assert page.locator('.document-position').inner_text()=='Capítulo 3 de 4'
+ page.locator('.document-options').evaluate('el=>el.open=true')
  page.locator('#document-zoom').select_option('22.5')
  assert page.evaluate('readerState().prefs.size')==22.5
  assert page.locator('.reader-chapter p').first.evaluate('el=>getComputedStyle(el).fontSize')=='22.5px'
+ page.locator('.document-options').evaluate('el=>el.open=true')
  page.locator('.document-zoom [data-delta="2"]').click()
  assert page.evaluate('document.activeElement.dataset.delta')=='2'
  assert page.evaluate('readerState().prefs.size')==24.5
+ page.locator('.document-options').evaluate('el=>el.open=true')
  page.locator('[data-action="document-fit"]').click();assert page.evaluate('readerState().prefs.width')=='wide'
+ page.locator('.document-options').evaluate('el=>el.open=true')
  page.locator('[data-action="document-fit"]').click();assert page.evaluate('readerState().prefs.width')=='normal'
  page.locator('.document-step[aria-label="Seção anterior"]').click();assert page.evaluate('readingPage(LESSONS[activeLesson])')==1
  page.locator('.reader-quick-note').click();page.locator('#reader-note').fill('Anotação no leitor V60')
@@ -67,6 +71,7 @@ with sync_playwright() as p:
   page.locator('#reader-exit-focus').click();assert page.locator('#reader-enter-focus').is_visible()
  # Native print action and print-only layout.
  page.evaluate('window.print=()=>{window.__printed60=true}')
+ page.locator('.document-options').evaluate('el=>el.open=true')
  page.locator('[data-action="document-print"]').click();assert page.evaluate('window.__printed60')
  page.emulate_media(media='print');assert not page.locator('.document-header').is_visible();assert page.locator('#reader-content').is_visible()
  page.pdf(path='/tmp/reader-v60-section.pdf',format='A4',print_background=True);page.emulate_media(media='screen')
@@ -86,7 +91,7 @@ with sync_playwright() as p:
  page.evaluate("state.theme='dark';render();window.scrollTo(0,0)");page.screenshot(path='/tmp/document-v60-dark.png')
  # Offline and persisted preferences, notes and marks.
  page.evaluate('navigator.serviceWorker.register("./sw.js")');page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v60-documento-2");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v60-documento-3");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null');lesson('rlm:0',1)
  assert page.locator('.document-header').is_visible()
  assert page.evaluate("lessonReader(LESSONS['rlm:0']).notes[1]")=='Anotação no leitor V60'

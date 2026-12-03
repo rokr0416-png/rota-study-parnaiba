@@ -24,3 +24,7 @@ A versão não modifica os objetos de aulas, questões, transcrições legais ou
 - Sintaxe JavaScript e `git diff --check`.
 
 Resultados locais: `scripts/document-audit-v60.json` e `scripts/browser-audit-v60.json`. Na publicação, conferir os arquivos servidos e repetir os testes na URL pública.
+
+## Refinamento após análise de uso
+
+Navegação identifica capítulos pelo mesmo total da aula; recordação e fontes têm nomes próprios. O índice abre pelo indicador do capítulo. Zoom, largura e impressão ficam em Opções, que permanece aberto durante os ajustes. No celular, busca e anotações têm rótulos; o título completo pode ser expandido, e a barra recolhe ações secundárias durante a leitura. Foram retiradas caixas redundantes e reduzidas margens internas, aproximando o índice da folha no computador. Os testes do leitor foram adaptados à navegação pelo índice.
