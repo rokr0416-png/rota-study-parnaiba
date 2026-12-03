@@ -1,7 +1,7 @@
 name: Auditoria do leitor editorial
 on:
   push:
-    branches: [main, release/v62-editorial, release/v621-erros, release/v631-percurso]
+    branches: [main, release/v62-editorial, release/v621-erros, release/v631-percurso, release/v64-focus]
   workflow_dispatch:
 permissions:
   contents: read
@@ -34,7 +34,7 @@ jobs:
           for i in {1..20}; do curl -fsS http://127.0.0.1:3010/ >/dev/null && break; sleep 1; done
           status=0
           mkdir -p audit-logs
-          for script in check-editorial-v61 check-didactic-v61 check-interactions-v61 check-mobile-v617 check-regressions-v618 check-course-browser check-errors-v621 check-study-v63 check-time-v622 check-percurso-v631; do
+          for script in check-editorial-v61 check-didactic-v61 check-interactions-v61 check-mobile-v617 check-regressions-v618 check-course-browser check-errors-v621 check-study-v63 check-time-v622 check-percurso-v631 check-design-v64; do
             python "scripts/$script.py" http://127.0.0.1:3010 >"audit-logs/$script.log" 2>&1 || status=1
             cat "audit-logs/$script.log"
           done
