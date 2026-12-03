@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "visualLessons": 9,
+  "visualChapters": 31,
+  "renderings": 279,
+  "widths": [
+    320,
+    768,
+    1440
+  ],
+  "themes": [
+    "light",
+    "sepia",
+    "dark"
+  ],
+  "fontSize": 28,
+  "keyboardReveal": "passed",
+  "existingNotesAndMarks": "preserved",
+  "offline": "passed",
+  "errors": []
+}

@@ -64,3 +64,9 @@ Verificar telas estreitas, teclado, foco, contraste nos temas de leitura, abertu
 ## Disciplinas não jurídicas
 
 Usar `referenceType: 'study'` nas aulas sem estudo de dispositivos legais. O leitor oferece teoria, revisão e fontes de estudo sem exibir “Lei seca”. Cada questão nova deve indicar o capítulo de fundamento e explicar as cinco alternativas. A organização de tópicos por aula deve ser explícita, sem renomear IDs de estudo existentes.
+
+## Matemática e Raciocínio Lógico — formato visual da V59
+
+Nos capítulos dessa disciplina, apresentar uma representação do conceito antes do aprofundamento em prosa: barras para partes de um todo, diagramas para relações entre conjuntos, gráficos e retas para raízes e sinais, tabelas-verdade para conectivos e quadros de transformação para cálculos. A representação precisa mostrar uma relação matemática; não usar imagens apenas decorativas.
+
+Explicar cada etapa da resolução, explicitar as hipóteses do modelo e destacar o detalhe que altera a resposta. Acrescentar uma aplicação curta com dados diferentes e resposta inicialmente recolhida, acessível por teclado. Manter texto equivalente para diagramas, indicar escalas ilustrativas e não depender apenas de cores. Preservar os parágrafos originais e seus índices para compatibilidade com notas e destaques.

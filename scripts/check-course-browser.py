@@ -6,7 +6,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path=shutil.which('chromium'),headless=True,args=['--no-sandbox','--ignore-certificate-errors'])
  c=b.new_context(viewport={'width':320,'height':844},ignore_https_errors=True);page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:3011');page.wait_for_function('state!==null');page.evaluate('state.onboardingDone=true;store()')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V58'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')=='V59'
  ids=page.evaluate('Object.keys(LESSONS)');out={'lessons':len(ids),'chapters':0,'modes':0,'questions':0,'issues':[]}
  for id in ids:
   result=page.evaluate('''id=>{const l=LESSONS[id],issues=[];let modes=0;activeLesson=id;view='lesson';readerMobilePanel='';for(let n=0;n<l.chapters.length;n++){state.readingPositions[id]=n;for(const mode of (hasLawStudyMode(l)?['theory','law','review']:['theory','review'])){lessonReader(l).studyMode=mode;render();modes++;if(!document.querySelector('#reader-content'))issues.push([id,n,mode,'missing']);if(document.documentElement.scrollWidth>innerWidth+1)issues.push([id,n,mode,'overflow']);if(document.querySelector('#reader-content').innerText.includes('undefined'))issues.push([id,n,mode,'undefined']);}}return {chapters:l.chapters.length,modes,issues}}''',id)
@@ -31,10 +31,10 @@ with sync_playwright() as p:
  page.keyboard.press('Escape')
  page.evaluate("lessonReader(LESSONS['ctb:0']).marks[0]=[0];state.topicState['penal:26']=2;store();navigate('settings')")
  with page.expect_download() as download:page.locator('[data-action="export"]').click()
- download.value.save_as('/tmp/rota-audit-backup-v58.json')
+ download.value.save_as('/tmp/rota-audit-backup-v59.json')
  page.evaluate("lessonReader(LESSONS['ctb:0']).notes[0]='alterada para testar restauração';store()")
  page.on('dialog',lambda d:d.accept())
- page.locator('#import-file').set_input_files('/tmp/rota-audit-backup-v58.json')
+ page.locator('#import-file').set_input_files('/tmp/rota-audit-backup-v59.json')
  page.wait_for_function("state.reader.lessons['ctb:0'].notes[0]==='Nota de auditoria — preservação de dados'")
  assert page.evaluate("state.reader.lessons['ctb:0'].marks[0]")==[0]
  assert page.evaluate("state.topicState['penal:26']")==2
@@ -51,7 +51,7 @@ with sync_playwright() as p:
  assert page.locator('.reader-source-link').filter(has_text='Fonte oficial alternativa').count()>0
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v58-fechamento-1");return !!(await c.match("./revisao-demais-v58.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v59-matematica-1");return !!(await c.match("./revisao-demais-v58.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.evaluate('Object.keys(LESSONS).length')==101
  assert page.evaluate("state.reader.lessons['ctb:0'].notes[0]")=='Nota de auditoria — preservação de dados'
@@ -59,6 +59,6 @@ with sync_playwright() as p:
  assert out['questions']==842,out['questions']
  assert out['demo']=={'total':20,'correct':20}
  out['errors']=errors
- Path('/tmp/rota-audit-browser-v58.json').write_text(json.dumps(out,ensure_ascii=False,indent=2));assert not out['issues'],out['issues']
+ Path('/tmp/rota-audit-browser-v59.json').write_text(json.dumps(out,ensure_ascii=False,indent=2));assert not out['issues'],out['issues']
  assert not errors,errors
  print(json.dumps(out,ensure_ascii=False));b.close()

@@ -1,0 +1,181 @@
+{
+  "method": "Censo estrutural integral; métricas de texto são somente triagem. Não validam semanticamente gabaritos.",
+  "totals": {
+    "lessons": 101,
+    "chapters": 494,
+    "thematicQuestions": 842,
+    "demonstrativeQuestions": 20,
+    "topics": 189
+  },
+  "subjects": [
+    {
+      "id": "port",
+      "name": "Língua Portuguesa",
+      "topics": 16,
+      "lessons": 10,
+      "chapters": 40,
+      "questions": 100,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "rlm",
+      "name": "Raciocínio Lógico e Matemático",
+      "topics": 15,
+      "lessons": 9,
+      "chapters": 31,
+      "questions": 42,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "tic",
+      "name": "Conhecimentos de Tecnologia da Informação e Comunicação",
+      "topics": 20,
+      "lessons": 7,
+      "chapters": 28,
+      "questions": 28,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 1
+    },
+    {
+      "id": "reg",
+      "name": "Conhecimentos Regionais de Parnaíba",
+      "topics": 13,
+      "lessons": 7,
+      "chapters": 21,
+      "questions": 21,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "mun",
+      "name": "Legislação Municipal",
+      "topics": 14,
+      "lessons": 4,
+      "chapters": 15,
+      "questions": 15,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "ctb",
+      "name": "Legislação de Trânsito",
+      "topics": 22,
+      "lessons": 13,
+      "chapters": 76,
+      "questions": 140,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "adm",
+      "name": "Direito Administrativo",
+      "topics": 17,
+      "lessons": 10,
+      "chapters": 60,
+      "questions": 108,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "const",
+      "name": "Direito Constitucional",
+      "topics": 17,
+      "lessons": 7,
+      "chapters": 45,
+      "questions": 74,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "penal",
+      "name": "Direito Penal",
+      "topics": 32,
+      "lessons": 24,
+      "chapters": 145,
+      "questions": 281,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 5
+    },
+    {
+      "id": "dh",
+      "name": "Direitos Humanos",
+      "topics": 23,
+      "lessons": 10,
+      "chapters": 33,
+      "questions": 33,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 1
+    }
+  ],
+  "structuralIssues": [],
+  "uncovered": [
+    {
+      "id": "mun:3",
+      "title": "Estatuto e regime dos servidores",
+      "lessons": []
+    },
+    {
+      "id": "mun:4",
+      "title": "Deveres, proibições e responsabilidades",
+      "lessons": []
+    },
+    {
+      "id": "mun:12",
+      "title": "Lei nº 1.366/1992: deveres, proibições e responsabilidade do servidor",
+      "lessons": []
+    },
+    {
+      "id": "mun:13",
+      "title": "Lei nº 1.366/1992: procedimento e regime disciplinar",
+      "lessons": []
+    }
+  ],
+  "triage": {
+    "unmappedQuestions": [],
+    "shortExplanations": [
+      {
+        "question": "q513",
+        "option": 2,
+        "text": "O art. 38 também está fora do recorte."
+      },
+      {
+        "question": "v52-eca-custodia",
+        "option": 0,
+        "text": "O art. 233 está revogado."
+      },
+      {
+        "question": "v52-eca-entrega",
+        "option": 4,
+        "text": "O tipo não exige essa espécie de moeda."
+      },
+      {
+        "question": "v52-abuso-bloqueio",
+        "option": 2,
+        "text": "O art. 1º, § 1º, continua aplicável."
+      },
+      {
+        "question": "v52-abuso-pedido",
+        "option": 0,
+        "text": "Esse fato não está descrito no caso."
+      },
+      {
+        "question": "v52-abuso-pedido",
+        "option": 1,
+        "text": "O art. 11 está vetado."
+      },
+      {
+        "question": "v56-tic-6-2",
+        "option": 0,
+        "text": "Essa é a definição de falso negativo."
+      },
+      {
+        "question": "v56-dh-21-3",
+        "option": 1,
+        "text": "O artigo afasta esse efeito."
+      }
+    ],
+    "chaptersWithoutExplicitExampleMarker": []
+  }
+}
