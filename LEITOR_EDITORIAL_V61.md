@@ -14,3 +14,7 @@ A nova estrutura usa cabeçalho sem ícone de documento, progresso linear, índi
 - Confirmar que as demais aulas mantêm V60, e que backups e dados existentes continuam válidos.
 
 Esta é uma implementação piloto submetida para revisão. Testes de navegador e aprovação visual pendentes; não publicar na main antes deles.
+
+## Refinamento V61.1 — consulta jurídica contextual
+
+Nas aulas piloto, a barra de modos apresenta somente Teoria completa e Revisão rápida. A lei seca permanece no conteúdo do capítulo, nos cartões de legislação comentada, dispositivos citados e referências. O modo antigo de lei seca, se salvo, retorna à teoria no piloto, sem apagar posições, notas ou marcações. As aulas V60 mantêm o comportamento anterior até a migração editorial. O cache foi incrementado. Testes de navegador pendentes.

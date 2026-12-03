@@ -884,7 +884,7 @@ function normalizeModeOffsets(raw,chapterCount){
  return out;
 }
 function hasLawStudyMode(l){return l.referenceType!=='study';}
-function studyMode(l,page=readingPage(l)){const mode=page<l.chapters.length?normalizeStudyMode(lessonReader(l).studyMode):'theory';return mode==='law'&&!hasLawStudyMode(l)?'theory':mode;}
+function studyMode(l,page=readingPage(l)){const mode=page<l.chapters.length?normalizeStudyMode(lessonReader(l).studyMode):'theory';return mode==='law'&&(!hasLawStudyMode(l)||editorialPilot61(l.id))?'theory':mode;}
 function studyOffsets(l,page){
  const r=lessonReader(l),mode=studyMode(l,page);
  if(mode==='theory')return r.offsets;
@@ -895,11 +895,11 @@ function renderStudyMode(l,page){
  if(page>=l.chapters.length)return '';
  const mode=studyMode(l,page);
  const descriptions={theory:'Explicações completas, exemplos e legislação comentada.',law:'Dispositivos vinculados ao capítulo, com jurisprudência separada e fonte identificada.',review:'Pontos essenciais extraídos dos comentários e alertas da aula.'};
- return '<section class="study-mode" aria-label="Modo de estudo"><div class="study-mode-label"><span class="kicker">MODO DE ESTUDO</span><span class="caption">Posição salva por modo</span></div><div class="study-mode-options" role="group" aria-label="Escolha como estudar">'+Object.entries(STUDY_MODES).filter(([k])=>k!=='law'||hasLawStudyMode(l)).map(([k,label])=>'<button type="button" class="study-mode-button" data-action="study-mode" data-mode="'+k+'" aria-pressed="'+(mode===k)+'">'+escapeHtml(label)+'</button>').join('')+'</div><p class="caption">'+escapeHtml(descriptions[mode])+'</p></section>';
+ return '<section class="study-mode" aria-label="Modo de estudo"><div class="study-mode-label"><span class="kicker">MODO DE ESTUDO</span><span class="caption">Posição salva por modo</span></div><div class="study-mode-options" role="group" aria-label="Escolha como estudar">'+Object.entries(STUDY_MODES).filter(([k])=>k!=='law'||(hasLawStudyMode(l)&&!editorialPilot61(l.id))).map(([k,label])=>'<button type="button" class="study-mode-button" data-action="study-mode" data-mode="'+k+'" aria-pressed="'+(mode===k)+'">'+escapeHtml(label)+'</button>').join('')+'</div><p class="caption">'+escapeHtml(descriptions[mode])+'</p></section>';
 }
 function switchStudyMode(mode){
  const l=lessonForTopic(activeLesson);
- if(view!=='lesson'||!l||readingPage(l)>=l.chapters.length||!Object.hasOwn(STUDY_MODES,mode)||(mode==='law'&&!hasLawStudyMode(l))||studyMode(l)===mode)return;
+ if(view!=='lesson'||!l||readingPage(l)>=l.chapters.length||!Object.hasOwn(STUDY_MODES,mode)||(mode==='law'&&(!hasLawStudyMode(l)||editorialPilot61(l.id)))||studyMode(l)===mode)return;
  captureReaderOffset();clearTimeout(readerScrollTimer);
  lessonReader(l).studyMode=mode;store();render();
  const el=$('#reader-content'),btn=el?.querySelector('[data-action="study-mode"][data-mode="'+mode+'"]');
@@ -935,7 +935,7 @@ function renderStudyReview(l,page){
  // If there is no commentary, use the existing recall answer as a labelled review point.
  // No invented rules or extraction of isolated sentences from the legal text.
  const fallback=!useful.length?(recall?.[1]?'<article class="study-review-card"><span class="kicker">PONTO DE RECORDAÇÃO</span><h3>'+escapeHtml(recall[0])+'</h3><p>'+readingText(recall[1])+'</p></article>':'<article class="study-review-card"><span class="kicker">TRECHO ORIGINAL DA TEORIA</span>'+readingParagraph(chapter.paras[0]||'')+'</article>'):'';
- return '<div class="study-mode-intro"><span class="kicker">REVISÃO DO CAPÍTULO</span><p>Retome os pontos de fixação do material original. Esta é uma revisão auxiliar, não substitui a aula completa.</p></div>'+cards+fallback+renderLawComparison(l,page)+(useful.length?readerChapterRecall(l,page):'')+'<div class="study-mode-end">'+studyModeJump('theory','Rever teoria completa')+(hasLawStudyMode(l)?studyModeJump('law','Consultar lei seca'):'')+'</div>';
+ return '<div class="study-mode-intro"><span class="kicker">REVISÃO DO CAPÍTULO</span><p>Retome os pontos de fixação do material original. Esta é uma revisão auxiliar, não substitui a aula completa.</p></div>'+cards+fallback+renderLawComparison(l,page)+(useful.length?readerChapterRecall(l,page):'')+'<div class="study-mode-end">'+studyModeJump('theory','Rever teoria completa')+(hasLawStudyMode(l)&&!editorialPilot61(l.id)?studyModeJump('law','Consultar lei seca'):'')+'</div>';
 }
 function renderStudyChapter(l,page){
  const ch=l.chapters[page],mode=studyMode(l,page);

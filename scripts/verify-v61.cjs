@@ -10,3 +10,8 @@ assert.match(app,/readerFont=p.font/);
 assert.match(css,/\.document-reader\.editorial-reader/);
 for(const f of ['leitor-editorial-v61.js','leitor-editorial-v61.css']){assert.ok(html.includes(f));assert.ok(sw.includes("'./"+f+"'"))}
 console.log('V61 pilot contract PASS (static only)');
+
+assert.ok(app.includes("k!=='law'||(hasLawStudyMode(l)&&!editorialPilot61(l.id))"),'No piloto, a lei seca não deve ser uma aba');
+assert.ok(app.includes("mode==='law'&&(!hasLawStudyMode(l)||editorialPilot61(l.id))"),'Modo legado deve retornar à teoria no piloto');
+assert.ok(app.includes('renderLawNotes(l,page)+readerChapterRecall(l,page)'),'Legislação comentada continua no capítulo');
+assert.ok(app.includes("hasLawStudyMode(l)&&!editorialPilot61(l.id)?studyModeJump('law','Consultar lei seca')"),'Sem atalho redundante na revisão piloto');
