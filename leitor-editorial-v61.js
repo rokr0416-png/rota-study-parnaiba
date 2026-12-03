@@ -1,6 +1,7 @@
 /* V61: experiência editorial piloto, sem alterações nos dados de conteúdo. */
 const EDITORIAL_PILOTS61 = Object.freeze(['const:1','rlm:0','port:0']);
-function editorialPilot61(id){return EDITORIAL_PILOTS61.includes(id);}
+/* V62: usa o mesmo leitor em todo o catálogo, inclusive futuras aulas registradas. */
+function editorialPilot61(id){return typeof LESSONS!=='undefined'&&Object.hasOwn(LESSONS,id);}
 function editorialFontControl61(p){
  return '<div class="reader-pref-row"><label for="reader-font">Tipografia</label><select id="reader-font" data-action="reader-font"><option value="serif" '+(p.font!=='sans'?'selected':'')+'>Editorial (com serifa)</option><option value="sans" '+(p.font==='sans'?'selected':'')+'>Sem serifa</option></select></div>';
 }
