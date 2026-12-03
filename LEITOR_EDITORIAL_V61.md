@@ -18,3 +18,7 @@ Esta é uma implementação piloto submetida para revisão. Testes de navegador 
 ## Refinamento V61.1 — consulta jurídica contextual
 
 Nas aulas piloto, a barra de modos apresenta somente Teoria completa e Revisão rápida. A lei seca permanece no conteúdo do capítulo, nos cartões de legislação comentada, dispositivos citados e referências. O modo antigo de lei seca, se salvo, retorna à teoria no piloto, sem apagar posições, notas ou marcações. As aulas V60 mantêm o comportamento anterior até a migração editorial. O cache foi incrementado. Testes de navegador pendentes.
+
+## V61.2 — consulta no fluxo da aula
+
+Os botões de dispositivos citados agora expandem o texto legal diretamente abaixo da referência no conteúdo central, em todas as aulas. Não abrem Ferramentas nem diálogo, não alteram preferências dos painéis e não usam rolagem interna. A consulta pode ser fechada no topo, no fim ou pelo botão de origem. Textos, fontes, marcações e flashcards continuam usando a base local e os mesmos identificadores. Foram adicionadas asserções de integração; execução em navegador pendente.

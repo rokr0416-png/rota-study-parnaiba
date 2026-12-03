@@ -35,6 +35,9 @@ with sync_playwright() as p:
  links=page.locator('#reader-content [data-action="law-reader-open"]')
  assert links.count()>0
  links.first.click();assert page.locator('#law-reader').is_visible()
+ assert page.locator('#reader-content #law-reader').is_visible()
+ assert not page.locator('#workspace-tools #law-reader').count()
+ assert page.locator('.reader-page').get_attribute('data-law-open') is None
  page.locator('#law-reader [data-action="law-reader-close"]').click()
  page.evaluate('setReadingPage(0)')
  for mode in ['law','review','theory']:

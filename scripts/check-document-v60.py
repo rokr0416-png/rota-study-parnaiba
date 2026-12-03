@@ -78,6 +78,9 @@ with sync_playwright() as p:
  # Mobile legal consultation and modal panel dismissal.
  page.set_viewport_size({'width':390,'height':844});lesson('ctb:0',4)
  page.locator('#reader-content [data-action="law-reader-open"]').first.click();assert page.locator('#law-reader').is_visible()
+ assert page.locator('#reader-content #law-reader').is_visible()
+ assert not page.locator('#workspace-tools #law-reader').count()
+ assert page.locator('.reader-page').get_attribute('data-law-open') is None
  page.locator('#law-reader [data-action="law-reader-close"]').click()
  page.locator('.workspace-normal-bar [data-side="left"]').click();assert page.locator('#workspace-index').get_attribute('aria-modal')=='true'
  page.locator('#workspace-index [data-page="2"]').click();assert page.evaluate('readingPage(LESSONS[activeLesson])')==2
