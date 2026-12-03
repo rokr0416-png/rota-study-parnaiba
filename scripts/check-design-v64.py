@@ -23,8 +23,11 @@ with sync_playwright() as p:
   page.evaluate("navigate('questions');beginQuiz(5)")
   page.locator('[data-action="quiz-answer"]').first.click()
   assert page.locator('.opt.active').count()==1
-  page.evaluate("quiz.ids.forEach((j,i)=>quiz.answers[i]=QUIZ_BANK[j].correct);finishQuiz();quiz.wrongOnly=false;render()")
+  page.evaluate("quiz.ids.forEach((j,i)=>quiz.answers[i]=i===0?(QUIZ_BANK[j].correct+1)%5:QUIZ_BANK[j].correct);finishQuiz();quiz.wrongOnly=false;render()")
   assert page.locator('.correction.good').count()==5
+  assert page.locator('.correction[data-result="incorrect"]').count()==1
+  assert 'Sua resposta' in page.locator('.correction[data-result="incorrect"]').inner_text()
+  assert page.locator('.correction[data-result="incorrect"]').evaluate("(el)=>getComputedStyle(el).borderTopColor")==('rgb(157, 64, 73)' if theme=='light' else 'rgb(240, 168, 176)')
   assert page.locator('.correction.good').first.evaluate("(el)=>getComputedStyle(el).borderTopColor")==('rgb(49, 93, 145)' if theme=='light' else 'rgb(169, 200, 240)')
  page.evaluate("state.theme='dark';state.darkPreset='nord';activeLesson='const:1';view='lesson';readerState().prefs.theme='system';render()")
  assert page.locator('.editorial-reader').evaluate("(el)=>getComputedStyle(el).getPropertyValue('--ed-accent').trim().toLowerCase()")=='#9fc3dd'

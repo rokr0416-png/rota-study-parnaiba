@@ -102,3 +102,8 @@ body :is(button,a,input,select,textarea,summary):focus-visible{outline:2px solid
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 @media print{body .editorial-reader .ed-brand631,body .study-clock622{display:none!important}}
+
+/* Focus: current answer must be identifiable even when colors are not perceived. */
+body .correction[data-result="incorrect"]{border-color:var(--rs-error)}
+body .opt.active{outline:1px solid var(--rs-accent);outline-offset:-2px}
+body .reader-content .reader-answer{padding-top:12px;padding-bottom:12px}
