@@ -401,3 +401,488 @@ reviewQuestion58('q369',0,[
 'Três pessoas se agridem reciprocamente e uma quarta entra apenas para separá-las. O art. 137 ressalva essa quarta atuação. Morte ou lesão grave qualifica a participação na rixa, mas não prova autoria individual do resultado por todos.'
 ]]
 ].forEach(([id,cases])=>{cases.forEach((text,chapter)=>reviewChapter58(id,chapter,'Exemplo resolvido: '+text));REVIEW_V58.checkedLessons.push(id);});
+reviewQuestion58('q370',0,[
+'I é verdadeira, mas II contraria a exclusão do § 3º para intervenção médica justificada por iminente perigo de vida. III também deve ser incluída.',
+'I reproduz o § 1º e III preserva as penas da violência pelo § 2º. II é falsa: a intervenção médica nas condições indicadas está excluída do alcance do artigo.',
+'III é verdadeira, mas II ignora a exceção médica expressa. I também é correta, observando que o texto exige mais de três pessoas.',
+'II é falsa pela exclusão do § 3º. Não basta apontar falta de consentimento sem considerar o iminente perigo de vida previsto na lei.',
+'A segunda assertiva impede marcar todas. A exceção médica não é licença genérica: depende da justificativa específica de iminente perigo de vida.'
+]);
+reviewQuestion58('q371',1,[
+'O parágrafo único do art. 146-A prevê reclusão de dois a quatro anos e multa. A pena proposta não corresponde à modalidade virtual.',
+'Multa isolada pertence à forma básica, se não houver crime mais grave. A modalidade virtual tem pena privativa de liberdade cumulada com multa.',
+'Intimidação sistemática virtual tem reclusão de dois a quatro anos e multa, ressalvado crime mais grave. O ambiente digital muda a figura, mas não dispensa repetição e demais elementos.',
+'Um a três anos não é a faixa do parágrafo único. Não confunda com outros crimes próximos, como figuras de ameaça previstas no Código.',
+'Seis meses a dois anos não corresponde à pena dessa figura. É necessário identificar o tipo e sua modalidade, em vez de escolher pena de delito semelhante.'
+]);
+reviewQuestion58('q372',2,[
+'O § 1º dobra a pena na ameaça contra mulher por razões da condição do sexo feminino. O § 2º excepciona essa hipótese da representação, sem exigir vínculo conjugal em todos os casos.',
+'O § 2º contém exceção para a hipótese do § 1º. A regra de representação não pode ser apresentada como absoluta após a alteração.',
+'A lei prevê dobro, não triplo, e exige razões da condição do sexo feminino. Ser mulher, isoladamente, não basta para toda ameaça receber a majorante.',
+'A exceção não se limita a casamento. Devem ser demonstradas as razões legais de gênero, que não dependem sempre de relação conjugal.',
+'A multa permanece no caput como alternativa à detenção. A alteração de 2024 não a eliminou integralmente do artigo.'
+]);
+reviewQuestion58('q373',3,[
+'O art. 147-A admite perseguição por qualquer meio. Condutas digitais podem configurar o tipo quando presentes reiteração e os demais elementos.',
+'Reiteração é elementar da perseguição. Episódio único não a satisfaz apenas por ser grave, sem prejuízo de outro enquadramento.',
+'O art. 147-B contempla majorante tecnológica. Meios digitais não afastam o crime quando há dano emocional e demais requisitos.',
+'O parágrafo único do art. 147-B aumenta de metade por IA ou recurso tecnológico que altere imagem ou som da vítima, na hipótese legal. O meio não substitui os elementos da violência psicológica.',
+'O art. 147-A, § 3º, exige representação. Não transfira automaticamente a exceção da ameaça de gênero para todo tipo próximo.'
+]);
+reviewQuestion58('q374',4,[
+'A privação ilícita da liberdade é núcleo da figura básica. Não depende de durar mais de quinze dias para ser crime.',
+'Não se exige levar a vítima a outro Município. A privação pode ocorrer no mesmo local, sem deslocamento intermunicipal.',
+'Mera presença de duas pessoas não é a hipótese qualificada pedida no § 1º. A questão exige identificar uma circunstância expressa desse parágrafo.',
+'Ameaçar sem privar a liberdade não preenche, por si, o núcleo do art. 148. Pode haver outro crime, conforme seus elementos.',
+'Privação superior a quinze dias é qualificadora do § 1º, III. O prazo agrava a figura, sem ser condição mínima do sequestro ou cárcere privado básico.'
+]);
+reviewQuestion58('q375',1,[
+'O uso de grupo de mensagens situa a conduta no ambiente virtual. A figura específica não deve ser tratada apenas como modalidade presencial.',
+'O caso reúne repetição, intenção, ambiente digital e afirma os demais elementos legais. Aplica-se a modalidade virtual do art. 146-A, subsidiária se houver crime mais grave.',
+'Constrangimento ilegal exige coação para impor ação ou omissão determinada pelos meios do art. 146. O enunciado aponta humilhação sistemática virtual, sem tornar aquele tipo obrigatório.',
+'Cárcere privado exige privação da liberdade de locomoção. Humilhação por mensagens não demonstra automaticamente esse núcleo.',
+'O parágrafo único inclui expressamente ambientes digitais. A internet não torna atípica uma conduta que satisfaz os requisitos legais.'
+]);
+reviewQuestion58('q376',2,[
+'No art. 146, a violência ou ameaça é dirigida a impor comportamento. O caso descreve anúncio de mal injusto e grave, sem essa finalidade de coação determinada.',
+'Perseguição exige reiteração. Um anúncio isolado de mal pode ser ameaça, sem realizar automaticamente o art. 147-A.',
+'As razões de gênero estão comprovadas, com exclusão do contexto específico do art. 147-C. Incidem o dobro do § 1º e a dispensa de representação do § 2º do art. 147.',
+'O enunciado exclui privação de liberdade. Anunciar mal não equivale, por si, a manter alguém em sequestro ou cárcere privado.',
+'A ameaça de gênero descrita está na exceção à representação. Não se pode aplicar apenas a regra comum ignorando o contexto expressamente demonstrado.'
+]);
+reviewQuestion58('q377',3,[
+'A perseguição reiterada com perturbação de privacidade e restrição de locomoção corresponde ao art. 147-A. A análise depende dos elementos afirmados, não de haver prisão física da vítima.',
+'Cárcere privado envolve privar liberdade. O caso delimita perseguição e interferência na esfera pessoal, sem a privação física narrada para o art. 148.',
+'O art. 147-C exige contexto específico de criminalidade organizada. Gravidade ou duração da conduta não permitem dispensar esse vínculo normativo.',
+'Não basta repetição para classificar obrigatoriamente como bullying virtual. O caso não afirma o meio digital nem todos os elementos próprios do art. 146-A.',
+'Repetição não é, sozinha, o núcleo do constrangimento ilegal. O art. 146 exige os meios e a imposição de comportamento previstos no tipo.'
+]);
+reviewQuestion58('q378',3,[
+'Dano emocional e controle da autodeterminação apontam ao art. 147-B nas condições dadas. Reduzir a ameaça simples ignora os elementos adicionais comprovados.',
+'O uso tecnológico previsto aumenta de metade; não atenua a pena. A alternativa inverte o efeito da alteração legal.',
+'Utilizar ambiente digital não torna todo fato bullying. A narrativa destaca os requisitos da violência psicológica contra mulher e sua majorante própria.',
+'Há dano emocional e manipulação com recurso de IA alterando som da vítima. Presentes os demais elementos e a subsidiariedade, aplica-se art. 147-B com aumento de metade.',
+'O art. 148, § 3º, pressupõe privação de liberdade e contexto próprio. Esses elementos não podem ser presumidos apenas pelo uso de IA.'
+]);
+reviewQuestion58('q379',4,[
+'O prazo interfere: dezesseis dias superam quinze e realizam a hipótese qualificada. A figura básica não é a resposta exclusiva sob esse dado.',
+'O § 2º exige grave sofrimento físico ou moral pelas condições legais. O enunciado o exclui e pergunta apenas sobre a duração.',
+'Duração prolongada não substitui o núcleo do art. 148. Manter alguém confinado contra sua vontade não se reduz à perseguição reiterada.',
+'Não há narrativa de intimidação sistemática com os elementos do art. 146-A. A conduta central é privar liberdade continuamente.',
+'Dezesseis é superior a quinze: incide o § 1º, III, quanto ao prazo. Compare “mais de quinze” com “quinze ou mais”, expressões que não são idênticas.'
+]);
+reviewQuestion58('v52-domicilio',5,[
+'O caput prevê entrar ou permanecer nas condições típicas, sem exigir arrombamento. Uma permanência contra a vontade pode bastar com os demais requisitos.',
+'Quarto de hotel ocupado não demonstra lugar ermo. Não se pode acrescentar qualificadora geográfica que o caso não informa.',
+'O aposento ocupado de habitação coletiva é casa para o § 4º. Retirado o consentimento, a permanência sem outra causa legal pode preencher o caput mesmo com ingresso inicialmente autorizado.',
+'Consentimento inicial não concede permanência indefinida. O art. 150 também tutela a vontade de quem pode determinar a saída.',
+'A proteção não exige ser proprietário do hotel. O conceito penal resguarda o espaço ocupado legitimamente, não apenas domínio imobiliário formal.'
+]);
+reviewQuestion58('v52-domicilio-lei',5,[
+'O § 4º abrange espaços além de imóvel residencial próprio. Registro de propriedade não é condição universal do conceito penal de casa.',
+'O texto não exige empresa pertencente a pessoa física. O critério da hipótese é compartimento não aberto ao público onde se exerce profissão ou atividade.',
+'Numeração municipal e escritura não são requisitos dessa definição. A proteção penal não depende apenas de documentação imobiliária.',
+'O § 4º, III, inclui compartimento não aberto ao público de exercício profissional ou de atividade. A distinção de acesso impede confundi-lo com toda área comercial livremente acessível.',
+'Área comercial aberta ao público não se equipara indiscriminadamente ao compartimento reservado. A alternativa apaga a condição expressa “não aberto ao público”.'
+]);
+reviewQuestion58('q380',0,[
+'I é verdadeira e III também: o § 1º admite relevante valor moral e redução de um sexto a um terço. A combinação está incompleta.',
+'I e III correspondem ao privilégio. II é falsa porque a via emocional exige domínio de violenta emoção logo após injusta provocação, não mera influência sem requisito temporal.',
+'III é verdadeira, mas II elimina domínio e imediatidade. I também deve ser incluída pelo relevante valor moral.',
+'II é falsa: emoção não satisfaz o privilégio de qualquer modo ou em qualquer tempo. A lei exige condições específicas.',
+'A segunda assertiva impede marcar todas. O privilégio reduz pena e não exclui ilicitude nem transforma automaticamente o dolo em culpa.'
+]);
+reviewQuestion58('q381',0,[
+'Parentesco pode ser circunstância do caso, mas não é requisito expresso nem suficiente. O dispositivo exige consequências tão graves ao próprio agente que tornem a sanção desnecessária.',
+'Primariedade isolada não realiza o perdão judicial do § 5º. É necessário o impacto excepcional das consequências da infração.',
+'O § 5º permite perdão judicial no homicídio culposo quando as consequências atingem gravemente o próprio agente e tornam a sanção desnecessária. A avaliação é concreta, sem automatismo por parentesco.',
+'A hipótese legal é de homicídio culposo. Invocar emoção em fato doloso não transfere automaticamente o perdão para ele.',
+'Reconciliação entre familiares não é o pressuposto expresso. O foco legal está nas consequências para o próprio agente e na desnecessidade da sanção.'
+]);
+reviewQuestion58('q382',2,[
+'O § 1º considera violência doméstica e familiar ou menosprezo ou discriminação à condição de mulher. As vias são alternativas e exigem demonstração dos elementos no caso.',
+'Casamento vigente não é condição exclusiva. A lei admite razões de gênero fora de vínculo conjugal, como menosprezo ou discriminação.',
+'Motivo econômico não basta por si. Pode coexistir com o contexto legal de gênero, mas não o substitui automaticamente.',
+'Morte de mulher não é sempre feminicídio. É preciso provar a razão da condição do sexo feminino nas hipóteses do § 1º.',
+'Presença de descendente ou ascendente pode aumentar pena, mas não define sozinha a elementar de gênero. Primeiro é necessário configurar feminicídio.'
+]);
+reviewQuestion58('q383',3,[
+'Aceleração de parto está no § 1º, IV, como lesão grave. Aborto integra outro resultado, no § 2º.',
+'Perigo de vida é hipótese do § 1º, II. Não se confunde com resultado de incapacidade permanente para o trabalho.',
+'Debilidade permanente de sentido está no § 1º, III. Perda ou inutilização de sentido tem gravidade e localização normativa distintas.',
+'Incapacidade permanente para o trabalho pertence ao § 2º, I. Diferencie permanência desse resultado de incapacidade por mais de trinta dias para ocupações habituais do § 1º.',
+'Incapacidade para ocupações habituais por mais de trinta dias é lesão grave do § 1º, I. O § 2º exige resultados diferentes, como incapacidade permanente para o trabalho.'
+]);
+reviewQuestion58('q384',4,[
+'A alteração não incluiu toda relação comercial. O acréscimo foi específico para relações de trabalho doméstico, sem autorizar extensão indiscriminada.',
+'O § 9º já abrange relações além do casamento vigente. A resposta não pode reduzir o rol nem ignorar a inclusão de 2026.',
+'Local público não determina a hipótese do § 9º. O tipo considera vínculos e contextos legalmente enumerados.',
+'O nexo de proteção funcional é disciplinado em outra previsão. A alteração perguntada não se limita ao fato de o agente ser servidor.',
+'A Lei 15.455/2026 incluiu relações de trabalho doméstico no § 9º. Identifique o vínculo concreto, sem converter toda relação de trabalho ou comércio nessa hipótese.'
+]);
+reviewQuestion58('q385',0,[
+'Injusta provocação não é necessariamente agressão injusta atual ou iminente. O caso exclui justificação e descreve requisitos do privilégio, não defesa automática.',
+'Domínio de violenta emoção logo após injusta provocação permite o privilégio do § 1º. A consequência é redução de um sexto a um terço, sem excluir o crime.',
+'Não há erro sobre elemento típico narrado. A emoção descrita não equivale a falsa percepção dos fatos.',
+'A emoção não elimina necessariamente vontade de matar. O enunciado aponta homicídio privilegiado, que continua doloso.',
+'Privilégio não é perdão judicial. O caso autoriza redução legal, e não dispensa obrigatória de toda pena.'
+]);
+reviewQuestion58('q386',2,[
+'O caso afirma morte dolosa. Não se pode classificá-la como culposa ignorando o elemento subjetivo demonstrado.',
+'Lesão seguida de morte pressupõe morte não desejada nem assumida. Aqui a vítima é morta dolosamente com finalidade específica.',
+'O art. 121-B exige relação enumerada com a mulher, contexto doméstico e finalidade de causar sofrimento, punição ou controle. A morte do dependente para puni-la, com os demais elementos dados, corresponde ao vicaricídio.',
+'A mulher está viva e é destinatária do sofrimento pretendido, não a vítima direta do homicídio narrado. O art. 121-B possui estrutura própria.',
+'O caso informa morte efetiva, não apenas anúncio de mal injusto e grave. A ameaça não descreve o resultado central.'
+]);
+reviewQuestion58('q387',3,[
+'Quarenta dias excedem trinta para ocupações habituais, realizando lesão grave do § 1º, I. A recuperação posterior não apaga o período de incapacidade.',
+'A premissa informa recuperação integral, sem incapacidade permanente. Não se pode transformar duração superior a trinta dias em permanência.',
+'A recuperação não exclui a lesão grave se o prazo legal foi ultrapassado. O critério é o resultado concretamente produzido, não apenas o estado final.',
+'A duração da incapacidade não define dolo ou culpa. O elemento subjetivo exige apuração própria e não é inferido só pela classificação do resultado.',
+'Sem morte não há lesão seguida de morte. O enunciado limita os resultados à incapacidade temporária informada.'
+]);
+reviewQuestion58('q388',3,[
+'Homicídio doloso exige vontade de matar ou assunção desse risco. A narrativa exclui ambos e mantém dolo de lesão.',
+'Classificar apenas homicídio culposo ignora o antecedente doloso de lesionar. A estrutura preterdolosa possui tipo específico no art. 129, § 3º.',
+'Tentativa de homicídio exige dolo de matar e ausência de consumação. O caso informa morte ocorrida sem aquele dolo.',
+'Dolo de lesionar e morte causada culposamente correspondem à lesão seguida de morte. A ausência de contexto especial mantém a análise no § 3º solicitado.',
+'O óbito imputável ao menos por culpa não pode ser simplesmente ignorado. Ele qualifica o resultado na estrutura do tipo indicado.'
+]);
+reviewQuestion58('q389',2,[
+'Menosprezo à condição de mulher é razão legal de feminicídio independentemente de casamento. Ausência de vínculo conjugal não reduz automaticamente a homicídio simples.',
+'Feminicídio é autônomo no art. 121-A desde a Lei 14.994/2024. O antigo inciso VI do § 2º não deve ser ensinado como sua classificação atual.',
+'O § 2º, III, inclui presença física ou virtual. A modalidade remota da presença não afasta o aumento previsto.',
+'Vicaricídio exige outra estrutura de vítima direta e finalidade especial de atingir a mulher por meio da morte de pessoa relacionada. Aqui a própria mulher é morta por menosprezo.',
+'Há feminicídio pela razão de gênero demonstrada e presença virtual de ascendente expressamente contemplada no § 2º, III. O dado virtual é suficiente para não excluir essa causa de aumento.'
+]);
+reviewQuestion58('q390',0,[
+'Um a quatro anos e aumento de um terço reproduzem parâmetros anteriores. O enunciado exige a redação após a Lei 15.397/2026, sem autorizar retroatividade gravosa.',
+'O caput atual prevê um a seis anos e multa; o § 1º aumenta de metade pelo repouso noturno. Identifique a versão temporal e não aplique automaticamente a antiga faixa.',
+'Dois a oito anos é a faixa qualificada do § 4º, não a básica. A fração noturna correta não corrige a troca da figura.',
+'A pena básica está correta, mas o aumento noturno é metade, não dois terços. A pergunta exige acertar os dois elementos.',
+'Nenhum dos parâmetros corresponde à combinação atual pedida. A redação indicada utiliza um a seis anos e aumento de metade.'
+]);
+reviewQuestion58('q391',0,[
+'I é verdadeira, mas II também é requisito cumulativo. Primariedade sem pequeno valor da coisa não realiza sozinha o privilégio do § 2º.',
+'II é verdadeira, mas I também: pequeno valor não dispensa primariedade. O privilégio não se confunde com insignificância.',
+'I e II são os requisitos cumulativos. III é falsa porque a lei admite substituir reclusão por detenção, reduzir de um a dois terços ou aplicar somente multa.',
+'II é verdadeira, mas III restringe indevidamente as consequências e I também deve ser incluída. A lei não estabelece redução única e fixa de metade.',
+'A terceira assertiva impede marcar todas. O § 2º oferece alternativas e faixa de redução, sem limitar o juiz à metade.'
+]);
+reviewQuestion58('q392',2,[
+'O caput vigente após a alteração indicada prevê reclusão de seis a dez anos e multa. A data do fato importa porque o aumento mais gravoso não retroage.',
+'Quatro a dez anos é a antiga pena do roubo simples e não a redação cobrada. Essa faixa também aparece na extorsão básica, que possui elementos distintos.',
+'Seis a doze anos correspondem à hipótese específica do § 1º-A. Não se devem aplicar seus limites a todo roubo simples.',
+'Sete a dezoito anos pertencem ao roubo com lesão grave. O caput básico não exige esse resultado.',
+'Vinte e quatro a trinta anos correspondem ao resultado morte no § 3º, II. A pergunta não apresenta latrocínio.'
+]);
+reviewQuestion58('q393',4,[
+'O § 4º prevê redução, não isenção geral. Colaborar na libertação não apaga automaticamente o crime cometido.',
+'A fração desse dispositivo é de um a dois terços. Um sexto a um terço pertence a outras hipóteses de diminuição.',
+'Não há conversão obrigatória em multa no § 4º. O benefício altera a quantidade da pena nas condições legais.',
+'O concorrente que denuncia à autoridade e facilita a libertação pode receber redução de um a dois terços. A colaboração deve ter o efeito indicado, sem bastar uma denúncia inócua.',
+'A consequência expressa é diminuir pena, não extinguir automaticamente a punibilidade. É necessário respeitar o alcance do benefício.'
+]);
+reviewQuestion58('q394',3,[
+'O prazo superior a 24 horas é relevante para qualificadora do art. 159. Não é requisito temporal expresso do art. 158, § 3º.',
+'A extorsão se consuma independentemente do recebimento efetivo da vantagem, conforme Súmula 96. Não confunda vantagem pretendida com exaurimento.',
+'O intuito de obter vantagem econômica indevida integra o art. 158. Restringir liberdade não substitui esse elemento.',
+'A restrição deve ser necessária para obter a vantagem. Sem examinar essa finalidade, não se pode classificar toda privação como a figura do § 3º.',
+'O § 3º exige restrição necessária à vantagem econômica e prevê seis a doze anos e multa na forma básica. Compare com resgate do art. 159 e privação sem essa finalidade do art. 148.'
+]);
+reviewQuestion58('q395',1,[
+'O objeto celular não cria violência ou grave ameaça. Sem esses meios, não se converte automaticamente a subtração em roubo.',
+'A redação indicada inclui celular e dispositivos semelhantes no art. 155, § 6º, II, com quatro a dez anos e multa. O caso delimita fato posterior à vigência e afasta outras circunstâncias especiais.',
+'O § 3º equipara energia com valor econômico a coisa móvel. Um aparelho que usa energia não passa, por isso, a ser a própria energia subtraída.',
+'Extorsão exige constrangimento típico por violência ou grave ameaça. O enunciado descreve subtração sem esses meios.',
+'O objeto interfere porque a lei criou figura específica. Aplicar apenas o caput ignoraria o § 6º, II, temporalmente pertinente.'
+]);
+reviewQuestion58('q396',2,[
+'O § 1º abrange ameaça imediatamente posterior à subtração para assegurar impunidade ou detenção da coisa. A posterioridade, nessas condições, caracteriza roubo impróprio em vez de garantir furto.',
+'Nem toda ameaça é extorsão. Aqui o agente já subtraiu e ameaça para conservar a coisa, sem comportamento indispensável da vítima para obter vantagem.',
+'A subtração veio antes e a grave ameaça logo após visa manter o bem. Essa sequência e finalidade correspondem ao roubo impróprio do § 1º.',
+'A ameaça está funcionalmente ligada à detenção da coisa já subtraída. Não deve ser isolada obrigatoriamente como delito autônomo ignorando o § 1º.',
+'O caso não descreve privação de liberdade. A ameaça para manter o bem não realiza automaticamente cárcere privado.'
+]);
+reviewQuestion58('q397',3,[
+'A vítima realizou o comportamento imposto e os demais elementos estão presentes. Pela Súmula 96, o bloqueio do crédito não impede a consumação da extorsão: receber a vantagem é exaurimento.',
+'A entrega decorreu de grave ameaça, não de engano que facilitasse subtração. O comportamento indispensável da vítima aponta extorsão.',
+'A ausência de crédito não afasta automaticamente o crime. A extorsão não exige recebimento da vantagem para consumar-se.',
+'Roubo impróprio pressupõe subtração seguida da violência ou ameaça para finalidades próprias. Não é a dinâmica da transferência imposta.',
+'O recebimento efetivo é dispensável para consumação segundo a súmula. A premissa de que a vítima já praticou o ato impede classificá-la necessariamente como tentativa por falta do crédito.'
+]);
+reviewQuestion58('q398',4,[
+'A finalidade de resgate distingue o art. 159 do cárcere privado comum. Não receber o pagamento não elimina essa finalidade nem exige reclassificação.',
+'Privação acima de 24 horas qualifica o art. 159, mas não é mínimo para consumação básica. Libertação anterior não significa necessariamente tentativa.',
+'O núcleo é privar liberdade para cobrar resgate, não subtrair coisa mediante violência. A estrutura típica corresponde ao art. 159.',
+'O sequestro com finalidade de vantagem como preço do resgate consuma a figura básica. Sem outras qualificadoras e antes de 24 horas, não se exige pagamento para reconhecer a consumação.',
+'O tipo protege contra privação com finalidade de resgate. Falta de pagamento não torna a conduta atípica.'
+]);
+reviewQuestion58('q399',3,[
+'A morte ligada à violência do roubo integra o delito patrimonial qualificado pelo resultado. Não se impõe homicídio simples ignorando essa conexão.',
+'O resultado morte não pode ser desprezado para manter somente a pena do roubo básico. Ele altera a figura e os limites abstratos.',
+'O resultado informado é morte, não lesão grave. A faixa do inciso I não corresponde ao caso.',
+'O mínimo antigo de vinte anos não corresponde à redação posterior cobrada. A alteração elevou-o para vinte e quatro, sem retroatividade gravosa.',
+'O art. 157, § 3º, II, prevê vinte e quatro a trinta anos e multa na redação indicada. O caso exclui a hipótese especial do § 5º e delimita a vigência da nova lei.'
+]);
+reviewQuestion58('q400',0,[
+'I é verdadeira, mas II também: dano simples procede mediante queixa pelo art. 167. A alternativa deixa de incluir uma regra correta.',
+'O patrimônio municipal fundamenta qualificadora e o dano simples depende de queixa. III é falsa: o art. 167 não exige queixa indistintamente em todas as qualificadoras.',
+'II é verdadeira, mas III generaliza a ação privada. I também deve ser incluída pela proteção qualificada do patrimônio municipal.',
+'I é verdadeira, mas III amplia indevidamente o art. 167. II corresponde à regra expressa para dano simples.',
+'A terceira assertiva impede marcar todas. A figura do inciso IV está no art. 167, mas isso não transforma todo dano qualificado em ação privada.'
+]);
+reviewQuestion58('q401',2,[
+'A alteração não tornou fraude eletrônica culposa. Os elementos subjetivos do estelionato não são dispensados pelo meio digital.',
+'Quatro a oito anos é a faixa da fraude eletrônica do § 2º-A. O caput permanece com pena própria de um a cinco anos e multa.',
+'A Lei 15.397 revogou o § 5º e sua regra especial geral de representação. O enunciado delimita fatos novos; situações anteriores exigem análise intertemporal e permanecem normas específicas, como art. 182.',
+'Primariedade pode integrar privilégio com os demais requisitos, mas não elimina automaticamente tipicidade. Privilégio e insignificância são análises distintas.',
+'O § 2º-A mantém reclusão e multa. Não houve conversão geral da fraude eletrônica em sanção exclusivamente pecuniária.'
+]);
+reviewQuestion58('q402',3,[
+'O caput passou a prever dois a seis anos e multa. A data da alteração deve ser observada para não aplicar retroativamente uma pena mais grave.',
+'Um a quatro anos é a faixa anterior da receptação simples. Não corresponde à redação temporalmente solicitada.',
+'Três a oito anos é a faixa qualificada comercial ou industrial, não a básica. A atividade específica exige seus elementos próprios.',
+'A detenção indicada se aproxima da forma culposa, que tem multa alternativa ou cumulativa conforme o texto. Não é a reclusão do caput doloso.',
+'Quatro a oito anos não é a pena do caput. Não se deve transportar faixa de outro delito patrimonial para a receptação simples.'
+]);
+reviewQuestion58('q403',4,[
+'O art. 181 enumera relações específicas e não abrange todo parentesco. É preciso conferir vínculo e exceções, sem generalizar a escusa.',
+'O art. 182 cuida de representação em situações determinadas. Não estabelece isenção geral de pena para qualquer irmão.',
+'O art. 183 exclui roubo, extorsão e, em geral, violência ou grave ameaça à pessoa das regras familiares. O vínculo não afasta essas exceções.',
+'Vítima com idade igual ou superior a sessenta anos afasta os arts. 181 e 182 pelo art. 183, III. Sessenta anos completos já satisfazem o marco.',
+'A exceção do art. 183, II, impede comunicar a escusa ao estranho participante. Parentesco de outro concorrente não o beneficia automaticamente.'
+]);
+reviewQuestion58('q404',4,[
+'O tipo não se limita a bovinos. A redação abrange semovente domesticável de produção e animal doméstico nas condições previstas.',
+'A pena é de três a oito anos de reclusão e multa, não a detenção indicada. A forma especial tem faixa própria.',
+'A finalidade de produção ou comercialização integra a descrição. Não pode ser removida apenas porque o objeto é animal.',
+'O texto inclui semovente mesmo abatido ou dividido em partes. A condição de estar vivo não é requisito universal.',
+'O art. 180-A abrange os objetos e a finalidade indicados, com os demais elementos típicos. Não basta identificar um animal: origem criminosa e elemento subjetivo também precisam ser examinados.'
+]);
+reviewQuestion58('q405',0,[
+'Furto exige subtração para si ou terceiro. O caso informa deterioração deliberada, sem apropriação, orientando ao dano.',
+'O patrimônio municipal está na qualificadora do art. 163, parágrafo único, III. Não é necessário somar violência contra pessoa para essa hipótese específica.',
+'Violência é apenas uma das qualificadoras. Sua ausência não elimina a qualificação fundada na titularidade municipal do equipamento.',
+'Estelionato exige fraude que provoque erro e disposição patrimonial com vantagem e prejuízo. A depredação não apresenta essa dinâmica.',
+'A conduta é deliberada, portanto não corresponde à culpa. O art. 163 também não prevê forma culposa apenas pelo prejuízo patrimonial.'
+]);
+reviewQuestion58('q406',1,[
+'O enunciado comprova fraude e dolo desde o início, além de vantagem e prejuízo. Não é possível reduzi-lo necessariamente a mero descumprimento contratual.',
+'A vítima dispôs do dinheiro por erro provocado. No furto mediante fraude, a fraude facilita subtração sem essa disposição patrimonial voluntária.',
+'Fraude antecedente induziu erro, pagamento e prejuízo com vantagem ilícita. Esses dados preenchem a dinâmica consumada do estelionato básico, sem presumir crime em toda dívida não paga.',
+'Não se trata de adquirir ou receber coisa de origem criminosa. O caso apresenta fraude praticada diretamente contra o comprador.',
+'Extorsão exige violência ou grave ameaça para constranger comportamento. O engano patrimonial narrado não fornece esses meios.'
+]);
+reviewQuestion58('q407',3,[
+'O § 4º não exige identificar ou condenar o autor antecedente. Deve-se, porém, provar que a coisa veio de crime e os elementos da receptação; autor desconhecido não equivale a origem não demonstrada.',
+'A condenação antecedente não é requisito obrigatório do § 4º. A procedência criminosa pode ser demonstrada na própria apuração pertinente.',
+'O caso afirma conhecimento de que a coisa era produto de crime. Essa premissa aponta modalidade dolosa, não culpa necessária.',
+'A identidade desconhecida do autor não transforma em lícita uma origem criminosa comprovada. São elementos de prova diferentes.',
+'Não há fraude para obter disposição patrimonial da vítima. Aquisição consciente de produto de crime corresponde à receptação nas condições dadas.'
+]);
+reviewQuestion58('q408',3,[
+'O § 2º equipara comércio irregular ou clandestino, inclusive residencial, à atividade comercial. Falta de registro não obriga aplicar apenas o caput.',
+'Clandestinidade não afasta a tipicidade e está expressamente contemplada na equiparação. A figura comercial não depende de estabelecimento formalmente regular.',
+'O enunciado afirma ciência da origem criminosa. A atividade clandestina não transforma automaticamente dolo em culpa.',
+'A equiparação do § 2º alcança comércio clandestino na residência. Presentes os demais elementos do § 1º, pode incidir a modalidade qualificada mesmo sem empresa registrada.',
+'Dano exige destruir, inutilizar ou deteriorar. Expor produto de crime à venda, nas condições narradas, tem dinâmica distinta.'
+]);
+reviewQuestion58('q409',4,[
+'O parentesco com ascendente não prevalece sobre a exceção etária do art. 183, III. As escusas devem ser lidas conjuntamente com seus limites.',
+'O art. 183 afasta tanto a isenção do art. 181 quanto a regra do art. 182 nessa hipótese. Não cria representação obrigatória geral só pelo vínculo familiar.',
+'Roubo exige violência ou grave ameaça, não apenas vítima idosa. A idade pode afetar regras específicas sem substituir os meios típicos.',
+'A norma inclui idade igual a sessenta, não apenas superior. Sessenta anos completos já acionam a exceção legal.',
+'A vítima completou sessenta anos: o art. 183, III, impede aplicar as regras dos arts. 181 e 182. O vínculo com o ascendente não autoriza ignorar essa exceção.'
+]);
+reviewQuestion58('v52-apropriacao',5,null);
+reviewQuestion58('v52-apropriacao-lei',5,null);
+reviewQuestion58('q410',0,[
+'O caput possui pena própria sem exigir morte. Os resultados mais graves integram figuras específicas, e não condição universal do tipo básico.',
+'O art. 122 distingue a conduta básica dos resultados dos §§ 1º e 2º. Induzir, instigar ou auxiliar materialmente exige análise dos elementos, sem esperar necessariamente morte para toda figura.',
+'O § 5º recebeu nova redação em 2024. Não se pode tratar atualização de conteúdo como revogação integral da previsão.',
+'Idade e capacidade da vítima são relevantes aos §§ 6º e 7º, que podem determinar enquadramento em outros artigos. Não aplique mecanicamente o art. 122 a toda vulnerabilidade.',
+'As causas de aumento possuem frações e hipóteses diferentes. Reduzi-las a metade fixa elimina distinções expressas entre duplicação e aumento até o dobro.'
+]);
+reviewQuestion58('q411',1,[
+'Maternidade e morte não bastam: é necessária influência do estado puerperal e a relação temporal durante o parto ou logo após.',
+'O art. 123 não estabelece prazo fixo de trinta dias. A expressão logo após depende das circunstâncias e da influência puerperal demonstrada.',
+'O tipo exige a mãe matar o próprio filho durante o parto ou logo após sob influência do estado puerperal. As elementares devem coexistir; maternidade isolada não define infanticídio.',
+'Estado puerperal não se confunde obrigatoriamente com doença mental incapacitante do art. 26. O tipo possui pressupostos próprios.',
+'Relevante valor social é hipótese ligada ao homicídio privilegiado, não elementar exigida pelo art. 123. Não misture fundamentos de tipos distintos.'
+]);
+reviewQuestion58('q412',2,[
+'O art. 127 remete aos arts. 125 e 126: lesão grave aumenta um terço e morte duplica a pena. O resultado precisa decorrer do aborto ou dos meios empregados, com os pressupostos de imputação.',
+'A expressão “dois artigos anteriores” aponta arts. 125 e 126, não apenas o art. 124. A gestante e o terceiro possuem figuras próprias.',
+'A regra pede lesão grave, não toda lesão leve. Também não determina duplicação nesse resultado, mas aumento de um terço.',
+'Morte determina duplicação, enquanto um terço pertence à lesão grave. A alternativa troca o efeito de cada resultado.',
+'O art. 127 não estabelece triplicação geral. Seu texto diferencia aumento de um terço e duplicação nas condições legais.'
+]);
+reviewQuestion58('q413',3,[
+'Gravidez indesejada isolada não é a hipótese expressa do inciso II. A pergunta delimita a literalidade do art. 128, sem ampliar seus pressupostos.',
+'O inciso II exige consentimento da gestante ou de representante legal se incapaz. Ausência desse requisito não corresponde à hipótese descrita.',
+'O agente de segurança não recebe competência para decidir unilateralmente pelo procedimento. A norma trata de atuação médica e consentimento na forma legal.',
+'O inciso II abrange aborto praticado por médico em gravidez resultante de estupro, com consentimento pertinente. Não acrescenta condenação definitiva do autor do estupro como requisito.',
+'O texto não exige condenação penal definitiva do autor. Inserir esse requisito restringiria a hipótese legal por condição que o dispositivo não prevê.'
+]);
+reviewQuestion58('q414',4,[
+'Vantagem patrimonial não é a finalidade específica do art. 134. Sua ausência não resolve a incidência do tipo de abandono especial.',
+'Punir terceiro por rivalidade não corresponde ao especial fim previsto. O tipo exige ocultar desonra própria.',
+'Descumprir dever funcional não é a finalidade elementar desse artigo. O caso deve ser comparado aos tipos concretamente aplicáveis, sem trocar suas descrições.',
+'Evitar investigação administrativa não consta como especial finalidade do art. 134. Uma intenção diferente não pode ser presumida equivalente.',
+'O tipo exige ocultar desonra própria ao expor ou abandonar recém-nascido. Esse elemento diferencia o art. 134 do abandono de incapaz comum do art. 133.'
+]);
+reviewQuestion58('q415',1,[
+'O caso descreve matar sob as elementares especiais do art. 123. Não afirma violação culposa de cuidado que permita reduzir a homicídio culposo.',
+'Mãe, próprio filho, influência puerperal e momento logo após o parto estão dados. A combinação corresponde ao infanticídio, sem depender apenas do vínculo materno.',
+'Abandono e morte dolosa sob influência puerperal não são núcleos equivalentes. A hipótese informa diretamente a ação de matar nas condições especiais.',
+'O fato se passa logo após o parto e envolve morte do próprio filho. Não é a interrupção da gestação por terceiro sem consentimento.',
+'Lesão seguida de morte exige dolo de lesionar e morte culposa. Não substitui o tipo especial de matar nas elementares do infanticídio.'
+]);
+reviewQuestion58('q416',2,[
+'O art. 124 tipifica conduta da gestante, não esgota a responsabilidade do terceiro. É necessário examinar o regime do consentimento na figura deste.',
+'Não há fato médico de inexistência de outro meio para salvar a vida. A grave ameaça não cria a hipótese de aborto necessário.',
+'O parágrafo único do art. 126 remete à pena do art. 125 quando o consentimento é obtido mediante grave ameaça. Anuência aparente não é consentimento válido nessa disciplina.',
+'Aplicar o caput ignorando a grave ameaça eliminaria a regra expressa do parágrafo único. A validade do consentimento modifica o tratamento penal.',
+'O art. 127 exige resultado agravador nas condições legais. Não se pode aplicá-lo automaticamente sem lesão grave ou morte da gestante narrada.'
+]);
+reviewQuestion58('q417',3,[
+'A ADPF 54 afastou a interpretação criminalizadora da interrupção de gestação de feto anencéfalo. A conclusão é constitucional e delimitada, sem revogação geral dos tipos de aborto.',
+'O STF fixou interpretação constitucional, não escreveu um novo inciso no art. 128. Diferencie jurisprudência e redação literal do Código.',
+'O julgamento não aboliu todos os crimes de aborto. Sua hipótese específica não pode ser generalizada para qualquer interrupção.',
+'Condenação criminal prévia de terceiro não é condição estabelecida para a hipótese de anencefalia. A alternativa introduz requisito estranho ao objeto.',
+'O objeto da ADPF foi a gestação de feto anencéfalo, não apenas a hipótese já escrita de salvar a vida da gestante no inciso I.'
+]);
+reviewQuestion58('q418',4,[
+'O § 2º exige representação, que é condição de ação pública, não queixa de ação privada. Os instrumentos não são sinônimos.',
+'O art. 130 é de perigo e não exige sempre lesão corporal consumada. A apuração deve reconhecer seus elementos próprios.',
+'O § 2º impede classificar a ação como incondicionada em todos os casos. Deve-se observar a representação expressamente prevista.',
+'O art. 130, § 2º, determina representação. Identifique o tipo específico: regras de outros crimes de perigo ou lesão não substituem essa condição.',
+'A ausência de lesão não apaga automaticamente delito de perigo. O caput possui elementos próprios que o enunciado declara demonstrados.'
+]);
+reviewQuestion58('q419',4,[
+'Sem finalidade de ocultar desonra própria, falta elementar do art. 134. Não se pode presumi-la só por a vítima ser recém-nascida.',
+'A ausência de elemento de um tipo não torna necessariamente todo fato lícito. Outros delitos podem abranger o abandono conforme seus requisitos.',
+'Infanticídio exige matar o próprio filho sob influência puerperal durante o parto ou logo após. Esses elementos não foram dados no caso.',
+'A tipificação exige examinar individualmente as condições de cada artigo. Falhar um elemento especial não dispensa analisar as demais figuras pertinentes.',
+'Não se presume o art. 134 sem sua finalidade específica. O vínculo de guarda e a incapacidade podem orientar o exame do art. 133 e de outros tipos segundo os fatos demonstrados.'
+]);
+reviewQuestion58('v52-emergencia',5,null);
+reviewQuestion58('q420',0,[
+'O art. 327 inclui função transitória ou não remunerada. Limitar a servidor efetivo remunerado reduziria indevidamente o conceito penal.',
+'O exercício de cargo, emprego ou função pública pode ser transitório e sem remuneração. O conceito penal não coincide apenas com vínculo estatutário permanente.',
+'Estabilidade não é requisito do caput nem da equiparação legal. A natureza da função e as condições do § 1º devem ser examinadas.',
+'O § 1º exige situações específicas, inclusive atividade típica da Administração na empresa contratada ou conveniada. Nem todo prestador ao Estado é equiparado indistintamente.',
+'O § 2º se dirige aos cargos e funções enumerados. Não autoriza aumentar a pena de todo agente público apenas por seu vínculo.'
+]);
+reviewQuestion58('q421',1,[
+'I é verdadeira, mas III também: o § 2º prevê contribuição culposa para crime de outra pessoa. A alternativa omite uma hipótese legal.',
+'II é falsa porque o § 1º disciplina subtração sem posse prévia, mediante facilidade funcional. Posse em razão do cargo pertence ao caput.',
+'I é verdadeira: bem particular pode estar sob posse funcional. III também é correta pelo peculato culposo. II confunde a modalidade furto com a apropriação ou desvio do caput.',
+'III é verdadeira, mas II impõe posse prévia que o § 1º não exige. I deve ser incluída por o caput abranger bem público ou particular.',
+'A segunda assertiva impede marcar todas. O ponto de distinção é posse funcional anterior no caput e facilidade funcional para subtração no § 1º.'
+]);
+reviewQuestion58('q422',2,[
+'No peculato culposo, reparação antes da sentença irrecorrível extingue punibilidade; depois, reduz metade da pena imposta. O regime especial não deve ser estendido automaticamente ao peculato doloso.',
+'O marco não é recebimento da denúncia. O § 3º utiliza sentença irrecorrível, permitindo efeito extintivo no período anterior a ela.',
+'A consequência posterior é reduzir pela metade, não faixa de um a dois terços em qualquer momento. O momento modifica o efeito.',
+'O § 3º refere-se à modalidade do § 2º, culposa. Não concede extinção geral e atemporal para todo peculato doloso reparado.',
+'A reparação tem efeitos penais expressos nesse regime. Negá-los ignora tanto a extinção tempestiva quanto a redução posterior.'
+]);
+reviewQuestion58('q423',3,[
+'Exigir vantagem indevida caracteriza concussão. A corrupção passiva do art. 317 utiliza solicitar, receber ou aceitar promessa, com distinção de imposição e pedido.',
+'Apropriar-se ou desviar bem sob posse funcional são núcleos do peculato. Não são os verbos do caput do art. 317.',
+'Retardo ou omissão para interesse ou sentimento pessoal apontam prevaricação, se presentes os requisitos. A pergunta pede as modalidades de vantagem indevida.',
+'O caput do art. 317 prevê solicitar, receber ou aceitar promessa de vantagem indevida em razão da função. São verbos alternativos; solicitação não depende de recebimento para toda consumação.',
+'Subtrair aproveitando facilidade funcional corresponde ao peculato-furto. Não se confunde com a troca indevida ligada à corrupção passiva.'
+]);
+reviewQuestion58('q424',4,[
+'Vantagem financeira não é requisito necessário de prevaricação. O tipo exige satisfazer interesse ou sentimento pessoal na conduta funcional indevida.',
+'Ceder a pedido ou influência de outro corresponde à corrupção passiva privilegiada nas condições do art. 317, § 2º. A finalidade da prevaricação é diferente.',
+'Apropriação de utilidade recebida por erro de terceiro é art. 313. Não descreve a especial finalidade do art. 319.',
+'Desviar bem sob posse funcional orienta o peculato. Prevaricação se relaciona ao ato de ofício indevidamente praticado, retardado ou omitido pela motivação exigida.',
+'O art. 319 exige satisfazer interesse ou sentimento pessoal. Falha administrativa sem essa finalidade comprovada não configura automaticamente prevaricação.'
+]);
+reviewQuestion58('q425',1,[
+'O art. 312 pode ter objeto particular sob posse em razão do cargo. A titularidade privada não converte necessariamente a apropriação em furto comum.',
+'O servidor já detinha o equipamento em razão da função e passa a agir como dono. Essa posse funcional seguida de apropriação dolosa aponta peculato-apropriação, mesmo sendo o bem particular.',
+'Concussão exige exigir vantagem indevida. O caso não apresenta exigência dirigida a terceiro, mas apropriação de bem já sob guarda funcional.',
+'A apropriação descrita é intencional. Peculato culposo exige contribuição por culpa para crime de outra pessoa, com estrutura distinta.',
+'Não há ceder a pedido ou influência externa. O núcleo narrado é apropriar-se de bem sob posse funcional.'
+]);
+reviewQuestion58('q426',1,[
+'O art. 313 exige receber por erro de outrem durante o cargo e apropriar-se. Aqui há subtração facilitada pelo acesso funcional.',
+'A subtração é dolosa, sem a contribuição negligente para crime alheio do § 2º. O elemento subjetivo impede a classificação culposa proposta.',
+'O § 1º contempla subtrair sem posse anterior aproveitando facilidade da função. Esse nexo funcional diferencia a figura de uma subtração comum praticada apenas por alguém que é servidor.',
+'Dano exige destruir, inutilizar ou deteriorar. O agente retirou o bem, não apenas comprometeu sua integridade.',
+'Concussão exige imposição de vantagem indevida. Não há exigência a terceiro na subtração narrada.'
+]);
+reviewQuestion58('q427',3,[
+'O art. 316 inclui exigência antes de assumir a função, desde que em razão dela. A consumação pela exigência não depende do efetivo pagamento.',
+'Pagamento é dispensável à consumação da concussão. A falta de entrega da vantagem não torna necessariamente o delito tentado.',
+'Exigir distingue concussão da solicitação típica da corrupção passiva. Não se deve trocar os tipos apenas porque ambos envolvem vantagem indevida.',
+'O texto abrange expressamente a situação anterior à assunção em razão da função. O vínculo funcional relevante não exige exercício efetivo naquele instante.',
+'Não houve recebimento por erro nem apropriação posterior. A imposição de vantagem possui outra descrição típica.'
+]);
+reviewQuestion58('q428',3,[
+'Solicitar não equivale a exigir. O caso delimita pedido de vantagem e aponta modalidade autônoma da corrupção passiva.',
+'A solicitação de vantagem indevida em razão do cargo satisfaz verbo do art. 317. Não deve ser reduzida exclusivamente a interesse pessoal sem vantagem da prevaricação.',
+'Não existe desvio de bem que o agente possuía em razão da função. O comportamento é pedir vantagem indevida.',
+'O art. 317 prevê solicitar como modalidade autônoma. Com os elementos comprovados, não é necessário receber a vantagem para essa consumação, inclusive quando destinada a terceiro.',
+'Receber é outra modalidade do mesmo tipo. Sua ausência não afasta a solicitação já realizada e comprovada.'
+]);
+reviewQuestion58('q429',4,[
+'Não há exigir vantagem nem apropriar-se de bem. A comparação está na motivação do ato funcional indevido.',
+'As premissas não descrevem exigência ou vantagem indevida típica comum. A precisa classificação depende do sentimento pessoal ou da influência de outro.',
+'A motivação de B é ceder à influência, hipótese do art. 317, § 2º. Não se pode tratar automaticamente ambas como prevaricação.',
+'A não contribuiu culposamente para crime alheio: retardou ato por vingança. B cedeu à influência, sem a motivação pessoal afirmada em A.',
+'A satisfaz sentimento pessoal, apontando prevaricação; B cede à influência, apontando corrupção passiva privilegiada. Os demais requisitos foram dados, permitindo distinguir pela motivação.'
+]);
+reviewQuestion58('v52-condescendencia',5,null);
+reviewQuestion58('v52-advocacia',6,null);
+reviewQuestion58('v52-violencia',7,null);
+reviewQuestion58('v52-concurso-elementar',0,null);
+[
+['penal:14',[
+'Quatro pessoas se reúnem para executar constrangimento ilegal. Isso atende a “mais de três” do § 1º; exatamente três não atenderia a esse fundamento. O crime exige imposição de comportamento pelos meios típicos, sem confundir toda ameaça com constrangimento.',
+'Episódios intencionais e repetidos de humilhação ocorrem em grupo de mensagens, com os demais elementos legais. Aponta-se intimidação sistemática virtual, subsidiária a crime mais grave. Episódio isolado ou simples uso de internet não substitui todos os requisitos.',
+'Ameaça contra mulher ocorre por razões legais de gênero. No art. 147, essa condição implica dobro e exceção à representação. Não aplique automaticamente a exceção a toda vítima mulher ou a outro tipo próximo.',
+'O investigado persegue reiteradamente a vítima e perturba sua privacidade. O art. 147-A não exige contato presencial exclusivo. Já dano emocional com controle da mulher por IA que altera sua imagem ou som deve ser comparado ao art. 147-B e sua majorante.',
+'Pessoa fica confinada por dezesseis dias. O crime básico não exige esperar quinze dias, mas superar esse prazo realiza a qualificadora do § 1º, III. Duração não permite presumir grave sofrimento especial do § 2º ou contexto organizado do § 3º.'
+]],
+['penal:3',[
+'Homicídio doloso ocorre sob domínio de violenta emoção imediatamente após injusta provocação. Pode haver privilégio, não automática legítima defesa ou isenção. Mera influência emocional e provocação remota não satisfazem a mesma hipótese.',
+'A vítima é agente público de uma categoria protegida e o fato tem vínculo funcional demonstrado. A qualificadora exige os elementos legais e o nexo, não apenas a profissão. Verifique também quais familiares e graus estão no inciso aplicável, sem generalizar relações diferentes.',
+'Uma mulher é morta por menosprezo à condição feminina na presença virtual de ascendente. Há art. 121-A e exame da majorante expressa de presença virtual. No vicaricídio, a estrutura envolve morte de pessoa relacionada para atingir a mulher com a finalidade especial legal.',
+'A vítima fica quarenta dias sem exercer ocupações habituais e depois se recupera. O resultado é grave pelo prazo, sem equivaler à incapacidade permanente para o trabalho da figura gravíssima. Morte culposa após lesão dolosa tem outra estrutura, a do § 3º.',
+'Uma lesão ocorre em relação de trabalho doméstico na vigência da alteração de 2026. Esse vínculo foi incluído no § 9º, sem significar que toda relação comercial seja doméstica. Primeiro identifique relação e resultado para avaliar a norma especial e eventual aumento.'
+]],
+['penal:15',[
+'O furto ocorreu antes de lei que elevou a pena. A redação atual precisa ser estudada, mas o aumento não retroage por ser mais grave. Primariedade e pequeno valor podem levar ao privilégio, que não é sinônimo de inexistência de tipicidade material.',
+'Após a alteração indicada, alguém subtrai celular sem violência. O objeto está em figura específica do art. 155, § 6º, II; não se vira roubo apenas por ser aparelho. Em fraude, examine se houve subtração ou disposição patrimonial da vítima induzida em erro.',
+'O autor subtrai sem ameaça e logo após ameaça quem tenta recuperar o bem para manter sua detenção. A sequência descreve roubo impróprio. A posterioridade da ameaça não garante manutenção do enquadramento como furto.',
+'A vítima faz transferência indispensável sob grave ameaça, mas o banco impede o crédito. Com o constrangimento e os demais elementos realizados, a Súmula 96 dispensa recebimento para consumação da extorsão. O bloqueio da vantagem não resolve sozinho o estágio do delito.',
+'O sequestrador exige resgate e a vítima é libertada em menos de 24 horas sem pagamento. A finalidade e a privação podem consumar o art. 159 básico. Mais de 24 horas é qualificadora, não tempo mínimo para que exista o crime.'
+]],
+['penal:30',[
+'Pessoa deteriora deliberadamente equipamento municipal sem subtraí-lo. O patrimônio público pode qualificar dano mesmo sem violência à pessoa. O art. 167 não exige queixa para toda figura qualificada, devendo-se identificar o inciso.',
+'Vendedor inventa desde o início a existência de produto e recebe dinheiro do comprador enganado. Há fraude, erro, disposição patrimonial, vantagem e prejuízo, diferentemente de simples atraso contratual sem dolo fraudulento demonstrado.',
+'O fato de estelionato ocorre após revogação do § 5º em 2026. Não se usa a antiga regra especial geral de representação para fatos novos, preservadas normas específicas. Para fatos anteriores, é indispensável análise intertemporal, sem retroatividade gravosa automática.',
+'Comprador sabe que o bem é produto de crime, mas o autor antecedente é desconhecido. O § 4º permite punir receptação com procedência criminosa comprovada sem identificar esse autor. Falta de identidade não significa falta de prova da origem.',
+'Filho furta ascendente que já completou sessenta anos. A exceção do art. 183, III, afasta as regras dos arts. 181 e 182. “Igual ou superior” inclui exatamente sessenta, sem converter furto em roubo pela idade.'
+]],
+['penal:31',[
+'A pergunta afirma que o art. 122 só existe se ocorrer morte. O caput possui pena própria, enquanto resultados graves têm figuras específicas. A vulnerabilidade pode ainda levar a outro enquadramento pelos §§ 6º e 7º, exigindo leitura cuidadosa.',
+'Mãe mata o próprio filho logo após o parto sob influência puerperal comprovada. Esses elementos apontam infanticídio. A simples maternidade não basta, e “logo após” não é prazo fixo de trinta dias inventado pelo intérprete.',
+'Terceiro provoca aborto com anuência obtida por grave ameaça. O parágrafo único do art. 126 remete à pena do art. 125 porque o consentimento é inválido. Lesão grave ou morte da gestante ainda exigem exame dos requisitos do art. 127.',
+'A prova pergunta a ADPF 54 sobre anencefalia. A resposta distingue interpretação constitucional que afasta criminalização nessa hipótese de alteração escrita no art. 128. Não é revogação geral de todos os crimes de aborto.',
+'Recém-nascido é abandonado, mas não se comprova finalidade de ocultar desonra própria. Falta a elementar especial do art. 134, sem tornar automaticamente todo fato lícito. Deve-se comparar art. 133 e demais tipos conforme vínculo e riscos demonstrados.'
+]],
+['penal:18',[
+'Pessoa exerce função pública sem salário durante curto período. Pode integrar o conceito penal do art. 327; efetividade e remuneração não são exigências universais. Já equiparação de contratado deve respeitar os requisitos próprios do § 1º.',
+'Servidor guarda bem particular apreendido e o incorpora ao seu patrimônio. Pode haver peculato porque a posse decorre do cargo, apesar de o bem ser privado. Sem posse anterior, mas com subtração por facilidade funcional, examina-se o § 1º.',
+'Funcionário contribui culposamente para crime de outro e repara antes da sentença irrecorrível. O § 3º pode extinguir a punibilidade nessa modalidade culposa. Não confunda o prazo com recebimento da denúncia nem amplie o benefício automaticamente ao peculato doloso.',
+'O funcionário exige vantagem e a vítima não paga. A concussão pode estar consumada pela exigência; solicitar é verbo da corrupção passiva. O momento anterior à assunção da função também pode estar no art. 316 quando a exigência se faz em razão dela.',
+'A retarda ato por vingança; B cede à influência de alguém, sem vantagem indevida. Com os demais elementos, a primeira situação aponta prevaricação e a segunda corrupção passiva privilegiada. A motivação concreta impede classificar toda falha funcional do mesmo modo.'
+]]
+].forEach(([id,cases])=>{cases.forEach((text,chapter)=>reviewChapter58(id,chapter,'Exemplo resolvido: '+text));REVIEW_V58.checkedLessons.push(id);});
