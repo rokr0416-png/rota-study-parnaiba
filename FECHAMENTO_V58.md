@@ -4,7 +4,7 @@ Escopo autorizado: aprofundar correções e aulas, mapear as 572 questões antig
 
 - [x] Geografia: limites conferidos visualmente no mapa IBGE 2022; diagnóstico físico oficial CPRM 2004 obtido pelo repositório SGB e identificado como leitura complementar datada. Os trechos foram ajustados, sem projetar números históricos para 2026, e o endereço inacessível foi retirado. A restrição de fontes das questões regionais continua vigente.
 - [x] Trânsito: 130 questões conferidas e vinculadas; 110 correções reescritas, 64 exemplos nas 11 aulas restantes e 10 questões novas para cobrir os capítulos sem exercício próprio. Verificação funcional integrada ainda ao fim.
-- [ ] Administrativo: 100 questões com capítulos e revisão das aulas/correções.
+- [x] Administrativo: 100 questões conferidas e vinculadas, 500 comentários reescritos, 60 exemplos resolvidos e 8 questões novas para capítulos sem exercício. Compatibilidade e cobertura estrutural verificadas; publicação integrada pendente.
 - [ ] Constitucional: 70 questões com capítulos e revisão das aulas/correções.
 - [ ] Penal: 272 questões com capítulos e revisão das aulas/correções.
 - [ ] Português, RLM, TIC, Regionais, Municipal e DH: concluir revisão de correspondência, gabaritos e distratores.
