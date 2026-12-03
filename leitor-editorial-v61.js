@@ -126,3 +126,28 @@ if(typeof document!=='undefined'){
   }
  },true);
 }
+
+
+/* V61.8 — preservar as consultas e as expansões em renderizações da mesma aula. */
+function editorialSelectionSignature61(d){
+ return JSON.stringify([d.lesson,d.segment,d.start,d.end,d.hash,d.quote]);
+}
+function editorialDisclosureSnapshot61(content){
+ if(!content)return null;
+ const outside=(selector)=>Array.from(content.querySelectorAll(selector)).filter(el=>!el.closest('#law-reader'));
+ const links=outside('[data-action="law-reader-open"]'),details=outside('details');
+ const law=content.querySelector('#law-reader');
+ const trigger=law?links.findIndex(el=>el.getAttribute('aria-controls')==='law-reader'&&el.getAttribute('aria-expanded')==='true'):-1;
+ return {open:details.map((el,i)=>el.open?i:-1).filter(i=>i>=0),trigger,inlineOpen:law?Array.from(law.querySelectorAll('details')).map(el=>el.open):[]};
+}
+function editorialRestoreDisclosure61(content,snapshot){
+ if(!content||!snapshot)return;
+ const details=Array.from(content.querySelectorAll('details'));
+ for(const i of snapshot.open)if(details[i])details[i].open=true;
+ const links=Array.from(content.querySelectorAll('[data-action="law-reader-open"]'));
+ if(snapshot.trigger>=0&&links[snapshot.trigger]){
+  lawReaderOpen(links[snapshot.trigger],false);
+  const law=content.querySelector('#law-reader');
+  if(law)Array.from(law.querySelectorAll('details')).forEach((el,i)=>{if(i<snapshot.inlineOpen.length)el.open=snapshot.inlineOpen[i];});
+ }
+}

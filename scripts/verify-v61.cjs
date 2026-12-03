@@ -41,3 +41,10 @@ assert.equal(vm.runInContext('editorialMobileFocusSelector61("left")',c),'.edito
 assert.equal(vm.runInContext('editorialMobileFocusSelector61("right")',c),'.editorial-header .workspace-panel-controls [data-side="right"]');
 assert.match(css,/grid-template-columns:repeat\(6,minmax\(0,1fr\)\)/);
 assert.ok(app.includes('editorialToggleMobilePanel61(side)'));
+
+const signature=(d)=>vm.runInContext('editorialSelectionSignature61('+JSON.stringify(d)+')',c);
+const draft={lesson:'const:1',segment:'t:0:0',start:0,end:5,hash:'abc',quote:'texto'};
+assert.equal(signature(draft),signature({...draft}));
+assert.notEqual(signature(draft),signature({...draft,start:1,end:6}));
+assert.ok(app.includes('editorialDisclosureSnapshot61(el)'));
+assert.ok(app.includes('editorialRestoreDisclosure61(next,snapshot)'));

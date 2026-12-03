@@ -591,3 +591,20 @@ body:not(.light) .document-reader.editorial-reader[data-reader-theme=system] .re
   .editorial-reader .editorial-preferences .document-options-body{max-height:calc(100dvh - var(--document-header-height,90px) - 10px)}
  }
 }
+
+/* V61.8 — auditoria: o tema de leitura também controla painéis e estado selecionado. */
+@media screen{
+ .editorial-reader .document-header,.editorial-reader .reader-index,.editorial-reader .workspace-tools{
+  --text:var(--ed-ink);--muted:var(--ed-muted);--muted2:var(--ed-muted);
+  --panel:var(--ed-bg);--panel-2:var(--ed-soft);--line:var(--ed-line);
+  --line2:var(--ed-line);--accent:var(--ed-accent);--accent-ink:var(--ed-accent-ink);--glow:var(--ed-glow);
+ }
+ .editorial-reader .reader-index-item.selected{background:var(--ed-glow);color:var(--ed-strong)}
+ .editorial-reader .document-search-result:focus-visible{outline-offset:2px}
+ .editorial-reader .document-options-body,.editorial-reader .reader-content .law-inline-reader{scrollbar-color:var(--ed-line) var(--ed-paper)}
+ .reader-workspace .document-reader.editorial-reader .reader-content{min-width:0}
+ @media(max-width:700px){
+  .editorial-reader .reader-content .reader-controls .btn{white-space:normal;overflow-wrap:anywhere}
+  .editorial-reader .reader-content .law-inline-heading>div{min-width:0}
+ }
+}

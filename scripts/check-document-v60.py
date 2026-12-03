@@ -7,7 +7,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path=shutil.which('chromium'),headless=True,args=['--no-sandbox','--ignore-certificate-errors'])
  c=b.new_context(viewport={'width':1440,'height':1000},ignore_https_errors=True);page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(url);page.wait_for_function('state!==null');page.evaluate('state.onboardingDone=true;store()')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V60'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')=='V61.8'
  assert page.locator('link[href="leitor-documento-v60.css"]').count()==1
  def lesson(id,n=0):
   page.evaluate('''([id,n])=>{activeLesson=id;view='lesson';readerMobilePanel='';state.readingPositions[id]=n;lessonReader(LESSONS[id]).studyMode='theory';render();window.scrollTo(0,0)}''',[id,n])
@@ -34,17 +34,14 @@ with sync_playwright() as p:
  assert page.evaluate('readingPage(LESSONS[activeLesson])')==2
  assert page.locator('.document-position').inner_text()=='Capítulo 3 de 4'
  page.locator('.document-options').evaluate('el=>el.open=true')
- page.locator('#document-zoom').select_option('22.5')
- assert page.evaluate('readerState().prefs.size')==22.5
- assert page.locator('.reader-chapter p').first.evaluate('el=>getComputedStyle(el).fontSize')=='22.5px'
- page.locator('.document-options').evaluate('el=>el.open=true')
- page.locator('.document-zoom [data-delta="2"]').click()
- assert page.evaluate('document.activeElement.dataset.delta')=='2'
- assert page.evaluate('readerState().prefs.size')==24.5
- page.locator('.document-options').evaluate('el=>el.open=true')
- page.locator('[data-action="document-fit"]').click();assert page.evaluate('readerState().prefs.width')=='wide'
- page.locator('.document-options').evaluate('el=>el.open=true')
- page.locator('[data-action="document-fit"]').click();assert page.evaluate('readerState().prefs.width')=='normal'
+ page.locator('#ed-pref-text-size').select_option('22')
+ assert page.evaluate('readerState().prefs.size')==22
+ assert page.locator('.reader-chapter p').first.evaluate('el=>getComputedStyle(el).fontSize')=='22px'
+ page.locator('#ed-pref-text-size').select_option('24')
+ assert page.evaluate('readerState().prefs.size')==24
+ page.locator('#ed-pref-width').select_option('wide');assert page.evaluate('readerState().prefs.width')=='wide'
+ page.locator('#ed-pref-width').select_option('normal');assert page.evaluate('readerState().prefs.width')=='normal'
+ page.locator('.editorial-preferences summary').click()
  page.locator('.document-step[aria-label="Seção anterior"]').click();assert page.evaluate('readingPage(LESSONS[activeLesson])')==1
  page.locator('.reader-quick-note').click();page.locator('#reader-note').fill('Anotação no leitor V60')
  page.evaluate("lessonReader(LESSONS['rlm:0']).marks[1]=[0];store()")
@@ -94,7 +91,7 @@ with sync_playwright() as p:
  page.evaluate("state.theme='dark';render();window.scrollTo(0,0)");page.screenshot(path='/tmp/document-v60-dark.png')
  # Offline and persisted preferences, notes and marks.
  page.evaluate('navigator.serviceWorker.register("./sw.js")');page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v60-documento-3");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v61-editorial-piloto-9");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null');lesson('rlm:0',1)
  assert page.locator('.document-header').is_visible()
  assert page.evaluate("lessonReader(LESSONS['rlm:0']).notes[1]")=='Anotação no leitor V60'

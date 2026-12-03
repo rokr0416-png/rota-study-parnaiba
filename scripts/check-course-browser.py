@@ -6,10 +6,10 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path=shutil.which('chromium'),headless=True,args=['--no-sandbox','--ignore-certificate-errors'])
  c=b.new_context(viewport={'width':320,'height':844},ignore_https_errors=True);page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:3011');page.wait_for_function('state!==null');page.evaluate('state.onboardingDone=true;store()')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V60'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')=='V61.8'
  ids=page.evaluate('Object.keys(LESSONS)');out={'lessons':len(ids),'chapters':0,'modes':0,'questions':0,'issues':[]}
  for id in ids:
-  result=page.evaluate('''id=>{const l=LESSONS[id],issues=[];let modes=0;activeLesson=id;view='lesson';readerMobilePanel='';for(let n=0;n<l.chapters.length;n++){state.readingPositions[id]=n;for(const mode of (hasLawStudyMode(l)?['theory','law','review']:['theory','review'])){lessonReader(l).studyMode=mode;render();modes++;if(!document.querySelector('#reader-content'))issues.push([id,n,mode,'missing']);if(document.documentElement.scrollWidth>innerWidth+1)issues.push([id,n,mode,'overflow']);if(document.querySelector('#reader-content').innerText.includes('undefined'))issues.push([id,n,mode,'undefined']);}}return {chapters:l.chapters.length,modes,issues}}''',id)
+  result=page.evaluate('''id=>{const l=LESSONS[id],issues=[];let modes=0;activeLesson=id;view='lesson';readerMobilePanel='';for(let n=0;n<l.chapters.length;n++){state.readingPositions[id]=n;for(const mode of (hasLawStudyMode(l)&&!editorialPilot61(l.id)?['theory','law','review']:['theory','review'])){lessonReader(l).studyMode=mode;render();modes++;if(!document.querySelector('#reader-content'))issues.push([id,n,mode,'missing']);if(document.documentElement.scrollWidth>innerWidth+1)issues.push([id,n,mode,'overflow']);if(document.querySelector('#reader-content').innerText.includes('undefined'))issues.push([id,n,mode,'undefined']);}}return {chapters:l.chapters.length,modes,issues}}''',id)
   for key in ['chapters','modes']:out[key]+=result[key]
   out['issues']+=result['issues']
   result=page.evaluate('''id=>{startLessonQuiz(id);const total=quiz.ids.length;for(let i=0;i<total;i++){const q=QUIZ_BANK[quiz.ids[i]],answer=i===0?(q.correct+1)%5:q.correct;document.querySelector('[data-action="quiz-answer"][data-index="'+answer+'"]').click();document.querySelector(i<total-1?'[data-action="quiz-next"]':'[data-action="quiz-finish"]').click();}const got=quizStats().correct,issues=[];if(got!==total-1)issues.push([id,'score',got,total]);document.querySelector('[data-action="quiz-wrong-only"]').click();if(document.querySelectorAll('.correction').length!==total*5)issues.push([id,'corrections']);const direct=document.querySelector('[data-action="open-lesson"][data-chapter]');if(direct){const expected=Number(direct.dataset.chapter);direct.click();if(activeLesson!==id||readingPage(LESSONS[id])!==expected||studyMode(LESSONS[id])!=='theory')issues.push([id,'foundationRoute'])}quiz=null;return {total,issues}}''',id)
@@ -51,7 +51,7 @@ with sync_playwright() as p:
  assert page.locator('.reader-source-link').filter(has_text='Fonte oficial alternativa').count()>0
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v60-documento-3");return !!(await c.match("./revisao-demais-v58.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v61-editorial-piloto-9");return !!(await c.match("./revisao-demais-v58.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.evaluate('Object.keys(LESSONS).length')==101
  assert page.evaluate("state.reader.lessons['ctb:0'].notes[0]")=='Nota de auditoria — preservação de dados'
