@@ -886,3 +886,1015 @@ reviewQuestion58('v52-concurso-elementar',0,null);
 'A retarda ato por vingança; B cede à influência de alguém, sem vantagem indevida. Com os demais elementos, a primeira situação aponta prevaricação e a segunda corrupção passiva privilegiada. A motivação concreta impede classificar toda falha funcional do mesmo modo.'
 ]]
 ].forEach(([id,cases])=>{cases.forEach((text,chapter)=>reviewChapter58(id,chapter,'Exemplo resolvido: '+text));REVIEW_V58.checkedLessons.push(id);});
+reviewQuestion58('q430',1,[
+'I é verdadeira, mas II também: o art. 329 protege quem auxilia o funcionário competente. A alternativa está incompleta.',
+'I qualifica usurpação pela vantagem obtida; II inclui o auxiliar na resistência. III é falsa: frustrar a execução por causa da resistência pertence ao § 1º, não é requisito da básica.',
+'II é verdadeira, mas III exige indevidamente frustração na forma simples. I também corresponde ao resultado qualificador da usurpação.',
+'I é verdadeira, mas III confunde caput e figura qualificada. II deve ser incluída porque a ameaça ou violência pode atingir o auxiliar.',
+'A terceira assertiva impede marcar todas. Ato legal executado apesar da oposição ainda pode permitir resistência básica.'
+]);
+reviewQuestion58('q431',1,[
+'Um a três anos de reclusão correspondem ao § 1º, por não execução causada pela resistência. O caput prevê detenção de dois meses a dois anos.',
+'O caput inclui pessoa que presta auxílio ao funcionário competente. Não restringe toda ameaça ao próprio servidor.',
+'O § 1º exige que a resistência cause a não execução do ato e prevê reclusão de um a três anos. A simples existência de violência ou ameaça já integra a básica, sem essa consequência necessária.',
+'O § 2º ressalva as penas correspondentes à violência. Não há absorção obrigatória de todo crime violento pela resistência.',
+'Legalidade do ato e competência do executor são requisitos. Oposição a ato ilegal não preenche automaticamente a resistência do art. 329.'
+]);
+reviewQuestion58('q432',2,[
+'O art. 330 combina detenção e multa; o art. 331 prevê detenção ou multa. A conjunção distingue sanção cumulativa de alternativa, além das faixas próprias.',
+'Os dois artigos preveem detenção, não reclusão. A alternativa também apaga a natureza alternativa da multa no desacato.',
+'No art. 330, a multa é cumulativa: o texto usa “e”. Não se pode transportar o “ou” do desacato para ambos.',
+'Desobediência prevê detenção de quinze dias a seis meses e multa. Não é sanção apenas pecuniária.',
+'No desacato, o texto usa “ou multa”. Não exige necessariamente somar prisão e multa nessa pena abstrata.'
+]);
+reviewQuestion58('q433',4,[
+'O parágrafo único do art. 332 estabelece majorante, não faixa qualificada de seis a doze anos. A pena básica tem limites próprios.',
+'A alegação de destinação ao funcionário aumenta a pena. Não produz a redução de um terço indicada.',
+'A fração é metade, não dois terços. A existência da causa de aumento não permite escolher fração de outro crime.',
+'O parágrafo único aumenta de metade se o agente alega ou insinua que a vantagem também se destina ao funcionário. Não é necessário provar participação real deste para esse elemento de pretexto.',
+'Um sexto não é a fração prevista. Relacione a majorante específica à insinuação de repasse ao funcionário.'
+]);
+reviewQuestion58('q434',4,[
+'Conhecer oferta pode integrar a consumação básica quando presentes os elementos. A majorante exige consequência funcional efetiva descrita no parágrafo único.',
+'O número de ofertantes não é a causa expressa do parágrafo único. É preciso a atuação funcional decorrente da vantagem ou promessa.',
+'Ser particular não é, por si, majorante. A pergunta pede efeito da corrupção sobre a prática do ato de ofício.',
+'Recusa imediata sem a consequência funcional não satisfaz o aumento. Pode subsistir corrupção ativa básica pela oferta típica.',
+'Aumenta-se um terço se, em razão da vantagem ou promessa, há retardo, omissão ou prática de ato com infração de dever. Diferencie consumação pela oferta e agravamento pelo efeito funcional.'
+]);
+reviewQuestion58('q435',1,[
+'Ameaça para impedir ato legal é meio da resistência. A conclusão da medida não a converte automaticamente em simples desobediência.',
+'O caput protege também quem auxilia e não exige impedir o ato. Como a equipe concluiu a execução, não se apresenta a consequência qualificadora do § 1º.',
+'Ameaça integra a figura básica. A qualificada exige que o ato deixe de ser executado em razão da resistência, o que o caso exclui.',
+'A finalidade é oposição à execução mediante ameaça. Desacato exige menosprezo funcional próprio, sem equivalência automática entre os tipos.',
+'O auxiliar é expressamente abrangido pelo art. 329. Não precisa ser funcionário para estar protegido nessa condição.'
+]);
+reviewQuestion58('q436',2,[
+'Resistência exige violência ou ameaça, ausentes na premissa. Recusa deliberada de ordem legal pode ter enquadramento diverso.',
+'Não há ofensa à função narrada, apenas descumprimento de ordem. Insatisfação subjetiva do agente não prova desacato.',
+'O Tema 1060 reconhece desobediência à ordem de parada no policiamento ostensivo de prevenção e repressão criminal. O contexto, legalidade e recusa deliberada estão dados, sem tornar toda infração de trânsito esse crime.',
+'O art. 330 não exige violência. Sua ausência afasta esse meio da resistência, sem tornar todo descumprimento de ordem atípico.',
+'Não foi oferecida ou prometida vantagem indevida. A conduta é não cumprir ordem, e não tentar corromper funcionário.'
+]);
+reviewQuestion58('q437',3,[
+'A ADPF 496 preservou desacato com interpretação restritiva. Crítica firme e reclamação sem os elementos de grave menosprezo funcional não autorizam presumir o crime.',
+'Agente público está sujeito a crítica e fiscalização social. Contestação legítima durante o expediente não é automaticamente desacato.',
+'O STF manteve a compatibilidade da tipificação, sem revogar o art. 331. Isso convive com proteção à crítica legítima.',
+'Não há oposição mediante violência ou ameaça à execução de ato legal. Pedir explicações não supre os elementos da resistência.',
+'Pedir identificação para reclamar não é recusar ordem legal. A alternativa inventa o núcleo de desobediência ausente dos fatos.'
+]);
+reviewQuestion58('q438',4,[
+'O fiscal não exige vantagem e desconhece a negociação. Não se pode imputar concussão a ele apenas pela alegação de terceiro.',
+'A responsabilidade penal exige conduta e elemento subjetivo do funcionário. O fiscal alheio à negociação não realiza automaticamente corrupção passiva.',
+'O particular negocia a pretexto de influenciar, sem oferta direta ao funcionário narrada. Essa dinâmica deve ser distinguida da corrupção ativa.',
+'O art. 332 abrange a vantagem solicitada a pretexto de influência. A insinuação de que parte irá ao fiscal aciona a majorante de metade, sem exigir sua participação real.',
+'A mera alegação de influência não demonstra exercício indevido de função pública. Usurpação exige atuação inerente à função, além de afirmar conexões.'
+]);
+reviewQuestion58('q439',4,[
+'Concussão pressupõe exigência pelo funcionário. O caso informa iniciativa do particular e recusa do agente.',
+'O servidor recusou e agiu regularmente, sem solicitar, receber ou aceitar promessa. Não se pode atribuir-lhe corrupção passiva por ato exclusivo do ofertante.',
+'A oferta típica conhecida pode consumar corrupção ativa mesmo recusada. Aceitação não é requisito universal dessa modalidade.',
+'O aumento exige efeito funcional decorrente da vantagem ou promessa. A recusa e o ato regular afastam a consequência majoradora narrada.',
+'O particular ofereceu vantagem para impedir ato de ofício, e a recusa não exclui a consumação básica. A responsabilidade do ofertante não depende de o servidor aderir à corrupção.'
+]);
+reviewQuestion58('q440',1,[
+'I é verdadeira, mas II também: assédio penal exige prevalecer-se de hierarquia ou ascendência funcional. A alternativa omite requisito corretamente descrito.',
+'I e II correspondem aos tipos; III é falsa porque registro não autorizado pode configurar art. 216-B sem publicação. Produzir e divulgar são condutas distintas.',
+'II é verdadeira, mas III acrescenta divulgação ao registro. I também está correta pela ausência de anuência da importunação.',
+'I é verdadeira, mas III não corresponde ao art. 216-B. II deveria ser incluída pela especial ascendência do assédio sexual.',
+'A terceira assertiva impede marcar todas. A publicação pode ensejar exame do art. 218-C, sem ser condição necessária do registro não autorizado.'
+]);
+reviewQuestion58('q441',3,[
+'Oito a quinze anos é a antiga faixa básica. O enunciado pede a redação após Lei 15.280/2025, sem afastar análise temporal para fatos anteriores.',
+'Seis a dez anos não corresponde ao caput do art. 217-A vigente. A comparação deve considerar o tipo autônomo de vulnerável.',
+'O caput prevê dez a dezoito anos de reclusão e multa na redação indicada. Não confunda pena básica com as figuras de lesão grave ou morte.',
+'Doze a vinte e quatro anos é a figura de lesão grave e também possui multa. A alternativa troca modalidade e omite sanção.',
+'Vinte a quarenta anos corresponde ao resultado morte do § 4º. Não é faixa necessária da forma básica sem esse resultado.'
+]);
+reviewQuestion58('q442',1,[
+'O caput prevê detenção de um a dois anos; o § 2º aumenta em até um terço para vítima menor de dezoito. “Até” não significa fração fixa em todo caso.',
+'A pena básica é detenção, não reclusão. O nome genérico da infração não autoriza trocar a espécie de prisão prevista.',
+'O constrangimento com finalidade específica e prevalecimento funcional não exige obter o favorecimento. A recusa não elimina automaticamente a consumação.',
+'A relação de hierarquia ou ascendência inerente a emprego, cargo ou função integra o tipo. Conduta indevida sem esse elemento pode exigir outro enquadramento.',
+'O aumento é de até um terço. A alternativa altera a fração e ainda a torna obrigatoriamente fixa.'
+]);
+reviewQuestion58('q443',4,[
+'O art. 225 prevê ação pública, não privada exclusiva. A intimidade do bem protegido não transforma automaticamente a titularidade da ação.',
+'A redação vigente prevê ação pública incondicionada nos capítulos indicados. Não exige representação geral da vítima.',
+'Ação privada subsidiária tem pressupostos próprios e não é a regra expressa do art. 225. O dispositivo atribui ação pública incondicionada.',
+'O art. 225 determina ação penal pública incondicionada para esses capítulos. Isso dispensa representação como condição da persecução, preservando os direitos e a proteção da vítima.',
+'Não há autorização judicial prévia da vítima como condição geral. A alternativa cria requisito que o dispositivo não prevê.'
+]);
+reviewQuestion58('q444',3,[
+'O § 4º-A afirma presunção absoluta, não relativa. A alternativa altera expressamente a natureza da proteção legal.',
+'O consentimento não afasta a regra de vulnerabilidade nas condições do artigo. A alteração reforça essa impossibilidade de relativização.',
+'A figura básica não exige lesão grave. Esse resultado pertence à modalidade agravada específica, não a todos os casos.',
+'Experiência anterior não extingue o crime, conforme § 5º. Não se deve transferir à vítima responsabilidade pela proteção penal.',
+'O § 4º-A enuncia presunção absoluta de vulnerabilidade, inadmissível sua relativização. Leia com o caput e o § 5º, sem substituir os elementos legais por avaliações sobre experiência da vítima.'
+]);
+reviewQuestion58('q445',1,[
+'Assédio sexual do art. 216-A exige ascendência funcional ou hierarquia da qual o autor se prevalece. O caso não apresenta esse vínculo.',
+'Ato libidinoso sem anuência e com finalidade sexual corresponde ao art. 215-A nas condições dadas. A subsidiariedade exige afastar crime mais grave, como o próprio enunciado faz.',
+'Não há vulnerabilidade legal descrita. A natureza sexual da conduta não permite aplicar automaticamente o art. 217-A a toda pessoa adulta.',
+'O art. 216-B exige produção ou registro não autorizado de conteúdo íntimo. O caso descreve ato libidinoso, sem registro.',
+'Importunação não exige vínculo funcional. A ausência de hierarquia não torna atípico o ato que preenche seus elementos.'
+]);
+reviewQuestion58('q446',1,[
+'O tipo não exige sucesso na obtenção do favorecimento. A recusa não impõe necessariamente tentativa se o constrangimento típico foi realizado.',
+'Contato físico não é requisito expresso do art. 216-A. O constrangimento funcional pode ocorrer sem esse contato.',
+'Hierarquia, prevalecimento e finalidade sexual estão afirmados. O assédio pode configurar-se sem obter o favorecimento, que é a finalidade pretendida e não resultado indispensável.',
+'Não há ato libidinoso executado descrito para o art. 215-A. A situação destaca constrangimento com abuso de autoridade funcional.',
+'Sem produção de conteúdo íntimo, não se apresenta o núcleo do art. 216-B. Não basta a matéria ser sexual para aplicar qualquer tipo do grupo.'
+]);
+reviewQuestion58('q447',2,[
+'A autorização para registrar não autoriza divulgação. A publicação não consentida com humilhação pode realizar art. 218-C e sua majorante, observados os demais elementos e ausência de crime mais grave.',
+'Consentimento deve ser relativo a cada ato. Permitir produção de conteúdo não concede automaticamente circulação pública.',
+'O registro original foi consentido; a conduta em análise é divulgar sem autorização. O art. 216-B não substitui necessariamente a disciplina da publicação.',
+'A relação íntima anterior pode fundamentar aumento pelo § 1º. Não é imunidade para divulgar o conteúdo sem anuência.',
+'O lucro não é requisito geral do caput do art. 218-C. A finalidade de humilhar é relevante à causa de aumento, sem exigir vantagem econômica.'
+]);
+reviewQuestion58('q448',0,[
+'O art. 213 exige violência ou grave ameaça, afastadas pelo caso. A natureza sexual isolada não supre seus meios típicos.',
+'O art. 216-A exige prevalecimento funcional ou hierárquico, não narrado. A fraude não substitui automaticamente esse vínculo.',
+'Não há produção de registro íntimo. O art. 216-B possui núcleo distinto da violação sexual mediante fraude.',
+'O art. 215 trata da fraude ou meio que impeça ou dificulte a livre manifestação da vontade. O enunciado afasta violência e vulnerabilidade legal para permitir essa distinção.',
+'O art. 218-C envolve circulação de registros definidos pelo tipo. Não se pode aplicá-lo sem divulgação ou outra conduta típica correspondente.'
+]);
+reviewQuestion58('q449',3,[
+'O § 4º-A estabelece presunção absoluta na hipótese legal. Consentimento não é via para relativizá-la no caso descrito.',
+'O caput do art. 217-A não exige violência física para a hipótese etária. A proteção decorre da vulnerabilidade legal e dos demais elementos.',
+'O fato é posterior às alterações indicadas. Não se aplica necessariamente a pena anterior por preferência, embora fatos antigos exijam vedação de retroatividade gravosa.',
+'Autorização de terceiro não elimina vulnerabilidade nem torna disponível a proteção penal. Os elementos não podem ser afastados dessa maneira.',
+'Os §§ 4º-A e 5º afastam essa relativização pelo consentimento. Demonstrada idade inferior ao limite e os demais elementos, a alegação não exclui a tipicidade pela razão proposta.'
+]);
+reviewQuestion58('q450',0,[
+'I é verdadeira, mas II também corresponde ao art. 298. As equiparações penais não dependem apenas da classificação civil do documento.',
+'Testamento particular é equiparado a público no art. 297; cartão de crédito ou débito, a particular no art. 298. III erra a fração funcional, que é um sexto.',
+'II é verdadeira, mas III troca um sexto por metade. I também está expressamente abrangida pela equiparação legal.',
+'I é verdadeira, mas III aumenta indevidamente a fração. II deve ser incluída pelo parágrafo único do art. 298.',
+'A terceira assertiva impede marcar todas. Prevalecer-se do cargo no art. 297, § 1º, aumenta um sexto, não metade.'
+]);
+reviewQuestion58('q451',1,[
+'O art. 299 abrange documento público e particular, com penas distintas. A natureza privada não afasta a falsidade ideológica.',
+'A pena muda conforme a natureza: um a cinco anos no público, um a três no particular, ambas com multa. Não há identidade de faixas.',
+'O tipo exige uma das finalidades indicadas sobre fato juridicamente relevante. Nem toda inexatidão constitui falsidade ideológica sem dolo e especial fim demonstrados.',
+'A informação precisa ter relevância jurídica e os demais elementos do tipo. Erro irrelevante ou involuntário não satisfaz automaticamente a previsão.',
+'Omitir declaração que deveria constar é modalidade expressa. O tipo não se limita a inserir ativamente declaração falsa.'
+]);
+reviewQuestion58('q452',1,[
+'O art. 304 remete à pena da falsificação ou alteração correspondente entre os documentos indicados. Identificar a falsidade de origem é necessário para determinar a sanção.',
+'Não existe essa faixa uniforme para todo uso de documento falso. A sanção depende da remissão legal.',
+'Dois a seis anos podem corresponder a determinada falsificação, mas não a todos os documentos. A natureza e o artigo de origem importam.',
+'A lei não estabelece somente multa como regra geral. Ela utiliza a pena da falsidade correspondente.',
+'O art. 307 trata de falsa identidade, enquanto o art. 304 remete aos arts. 297 a 302. Não se pode substituir essa referência indiscriminadamente.'
+]);
+reviewQuestion58('q453',4,[
+'O caput exige três ou mais pessoas. Quatro é o mínimo de outra figura associativa, não desta previsão.',
+'O § 1º usa hipóteses alternativas. Não é necessário reunir simultaneamente associação armada e participação de criança ou adolescente para o aumento.',
+'O § 2º prevê aplicação da pena do caput ao solicitante ou contratante nas condições legais. Não estabelece redução obrigatória.',
+'A figura equiparada alcança solicitar ou contratar crime a integrante de associação criminosa. Ela não exige necessariamente ingresso estável do solicitante no grupo, sem dispensar seus próprios elementos.',
+'O caput permanece e disciplina a associação básica. A inclusão de hipótese equiparada não o revogou.'
+]);
+reviewQuestion58('q454',3,[
+'Associação estável de três pessoas pertence ao art. 288. Incitação e apologia têm elementos próprios e não exigem essa estrutura.',
+'A publicidade é expressa no art. 286. Manifestação não pública não preenche automaticamente a figura apenas por seu conteúdo.',
+'O art. 287 prevê detenção de três a seis meses ou multa. Quatro a oito anos de reclusão não é a sanção desse tipo.',
+'Não é necessário que terceiro efetivamente consume o crime estimulado. A incitação pública tem consumação própria, observados seus elementos.',
+'Incitar estimula a prática; fazer apologia exalta publicamente fato criminoso ou autor. Debate sobre mudança de lei e crítica legítima devem ser distinguidos dessas condutas.'
+]);
+reviewQuestion58('q455',1,[
+'Fiscalização municipal não altera a natureza particular do documento. Também não há falsificação material informada.',
+'O documento é formalmente autêntico, mas seu conteúdo foi falseado com finalidade jurídica típica. Isso orienta ao art. 299 para documento particular, sem exigir adulteração física.',
+'A premissa exclui criação ou alteração material. O defeito está na veracidade da declaração, distinção central da falsidade ideológica.',
+'Não se descreve atribuir identidade falsa a alguém. Declaração ideologicamente falsa não se reduz automaticamente ao art. 307.',
+'Não há exercício indevido de função pública. A fiscalização do documento por órgão público não transforma o declarante em usurpador.'
+]);
+reviewQuestion58('q456',2,[
+'O art. 307 não exige apresentar documento. Atribuir nome falso pode preencher o tipo com a finalidade específica demonstrada.',
+'Sem documento utilizado, não se apresenta o núcleo do art. 304. Falsa identidade e uso de documento falso são figuras distintas.',
+'A Súmula 522 mantém tipicidade da falsa identidade perante autoridade policial mesmo sob alegação de autodefesa. Direito ao silêncio não equivale a autorização para criar identidade falsa.',
+'A conduta tem descrição específica no art. 307. Não se substitui necessariamente por desobediência sem examinar os elementos próprios.',
+'Não houve falsificação de documento. Fornecer verbalmente identidade falsa não cria automaticamente uma adulteração material.'
+]);
+reviewQuestion58('q457',2,[
+'O art. 308 contempla usar como próprio documento de identidade verdadeiro de outra pessoa. O dolo e a ausência de crime mais grave estão dados, diferenciando de documento materialmente falso.',
+'A autenticidade do documento exclui a premissa de falsificação material narrada. O uso indevido de documento alheio possui tipo próprio.',
+'O art. 304 exige documento falsificado ou alterado nas hipóteses referidas. Aqui o documento é verdadeiro e pertence a outra pessoa.',
+'Não se relata inserção de declaração falsa em documento. A conduta consiste em apresentar documento verdadeiro de terceiro como próprio.',
+'Autenticidade não elimina o uso indevido. É justamente a hipótese específica do art. 308 nas condições informadas.'
+]);
+reviewQuestion58('q458',4,[
+'Número de pessoas não basta para vínculo associativo estável. O enunciado limita o ajuste a fato isolado e exclui a figura equiparada.',
+'Milícia particular possui elementos próprios de constituição, organização e finalidade. Uma reunião eventual não os satisfaz automaticamente.',
+'O art. 29 admite colaboração de vários agentes, sem limite de três. Quatro participantes não impedem concurso de pessoas.',
+'O ajuste eventual pode gerar concurso, mas não prova estabilidade e permanência da associação básica. A quantidade de participantes é necessária, sem ser suficiente.',
+'O § 1º pressupõe a associação pertinente e a circunstância de aumento. Reunião eventual não supre a estrutura básica nem aciona automaticamente a majorante.'
+]);
+reviewQuestion58('q459',4,[
+'O § 2º contém figura equiparada, sem exigir adesão estável do solicitante ao grupo. Essa exigência confundiria sua conduta com integrar a associação básica.',
+'A remissão é à pena do caput, de reclusão. Não se trata de sanção exclusivamente de multa.',
+'O solicitante não precisa formar pessoalmente nova associação. A norma descreve solicitar ou contratar crime a integrante da associação existente.',
+'O texto ressalva a pena correspondente ao crime solicitado ou contratado. A figura equiparada não gera imunidade automática para o delito encomendado.',
+'O § 2º aplica a pena do caput na situação descrita, independentemente da pena correspondente ao crime solicitado ou contratado. O enunciado afirma ciência e demais elementos, sem exigir ingresso permanente no grupo.'
+]);
+reviewQuestion58('q460',1,[
+'I é verdadeira pelo art. 1º, mas II também: a pena do art. 2º-A combina reclusão e multa. A alternativa está incompleta.',
+'I e II são legais. III erra a fração: concurso de duas ou mais pessoas na injúria racial aumenta metade, não um terço.',
+'II é verdadeira, mas III usa fração incorreta. I também deve ser incluída porque religião está no rol do art. 1º.',
+'I é verdadeira, porém III troca metade por um terço. II também é correta pela sanção cumulativa da injúria racial.',
+'A terceira assertiva impede marcar todas. Não confunda a majorante de concurso do art. 2º-A com outras faixas de aumento da lei.'
+]);
+reviewQuestion58('q461',3,[
+'O art. 20-B tem alcance específico na Lei 7.716. Não aumenta indiscriminadamente todas as penas do Código Penal praticadas por funcionário.',
+'O dispositivo enumera arts. 2º-A e 20, não apenas art. 3º. É preciso respeitar a referência legal expressa.',
+'A majorante funcional do art. 20-B alcança os crimes dos arts. 2º-A e 20 no exercício da função ou a pretexto dela. Não se estende automaticamente a todos os demais artigos da lei.',
+'O art. 20-A trata de contexto ou intuito recreativo. Ele não é o único crime referido pela majorante funcional do art. 20-B.',
+'Os arts. 5º a 14 não formam a enumeração do art. 20-B. Não basta haver discriminação para aplicar toda majorante indistintamente.'
+]);
+reviewQuestion58('q462',4,[
+'O art. 18 afasta automatismo dos efeitos dos arts. 16 e 17 e exige declaração motivada na sentença. Perda funcional e suspensão precisam ser fundamentadas.',
+'A suspensão do estabelecimento particular tem limite de até três meses, não seis fixos. A sentença deve motivar a incidência.',
+'A perda funcional prevista não é automática. A condenação não dispensa a declaração motivada exigida pelo art. 18.',
+'Há limite legal de até três meses para suspensão. A proteção contra discriminação não permite criar duração ilimitada à margem da lei.',
+'A motivação é expressamente exigida. Não basta acrescentar o efeito na sentença sem explicar seu fundamento e cabimento.'
+]);
+reviewQuestion58('q463',2,[
+'A majorante de metade pertence a outra hipótese da lei, como concurso na injúria racial. No art. 6º, parágrafo único, é um terço.',
+'Dois terços não é a fração dessa recusa de matrícula contra menor de dezoito. A lei prevê um terço.',
+'Um sexto não corresponde ao parágrafo único. Relacione a idade inferior a dezoito à fração específica de um terço.',
+'O art. 6º agrava de um terço quando a vítima é menor de dezoito anos. O tipo protege ingresso e matrícula em estabelecimento de ensino público ou privado.',
+'O dispositivo não duplica a pena. Dobro e aumento de um terço são operações distintas e não podem ser intercambiadas.'
+]);
+reviewQuestion58('q464',4,[
+'O art. 20-D também abrange atos processuais cíveis, sem condicioná-los a reparação já deferida. A alternativa restringe a garantia.',
+'A norma inclui atos criminais e não cria essa autorização judicial adicional. O acompanhamento não se limita à esfera cível.',
+'O texto inclui processos cíveis e criminais. Excluir os atos cíveis contraria o alcance expresso da proteção.',
+'A condição funcional do autor não é requisito dessa garantia. Vítima de racismo tem a proteção nos termos do artigo independentemente desse vínculo.',
+'O art. 20-D assegura acompanhamento por advogado ou defensor público em todos os atos processuais cíveis e criminais. Não se restringe a um resultado favorável ou à profissão do autor.'
+]);
+reviewQuestion58('q465',1,[
+'O caso afirma atuação de dois agentes em concurso. Isso exige considerar o aumento do parágrafo único, em vez de aplicar apenas a forma básica.',
+'Ofensa à dignidade por etnia corresponde ao art. 2º-A e concurso de dois agentes aumenta metade. A vítima determinada é compatível com injúria racial, sem afastar sua natureza.',
+'O art. 20-A depende de contexto ou intuito de diversão, descontração ou recreação, não narrado. Concurso não equivale automaticamente a finalidade recreativa.',
+'O art. 2º-A protege dignidade de pessoa determinada. Individualizar a vítima não torna a ofensa racial atípica.',
+'O art. 3º trata de acesso ou promoção em cargo e situações descritas. Não é a dinâmica da ofensa pessoal narrada.'
+]);
+reviewQuestion58('q466',2,[
+'O art. 8º protege atendimento em restaurantes e similares. Não corresponde ao acesso discriminatório a cargo público.',
+'O art. 6º trata de matrícula ou ingresso em ensino. A condição de candidato a cargo não o transforma em aluno para esse tipo.',
+'O art. 3º descreve impedir acesso de pessoa habilitada a cargo da Administração ou concessionária nas condições legais. O motivo discriminatório por procedência nacional foi demonstrado.',
+'O art. 16 estabelece efeito da condenação e não tipo penal autônomo de impedir acesso. Sanção e conduta típica devem ser distinguidas.',
+'O art. 20-D disciplina acompanhamento processual da vítima. Não tipifica o impedimento discriminatório ao cargo.'
+]);
+reviewQuestion58('q467',3,[
+'Com o crime já configurado, contexto ou intuito de diversão pode aumentar de um terço até metade pelo art. 20-A. A alegação de brincadeira não é excludente automática.',
+'Não existe extinção automática da punibilidade por finalidade recreativa. O próprio contexto pode ter efeito agravador nos termos da lei.',
+'A norma prevê aumento, não redução obrigatória. A alternativa inverte a consequência da finalidade recreativa.',
+'Diversão não elimina necessariamente o dolo. O enunciado já afirma crime configurado e exige examinar sua causa de aumento.',
+'O art. 20-B depende da condição funcional e do vínculo com a função. Recreação não substitui esses requisitos.'
+]);
+reviewQuestion58('q468',2,[
+'O caso descreve recusa de serviço, sem necessariamente ofensa pessoal à dignidade ou decoro. Existe tipo específico para atendimento discriminatório em restaurante.',
+'O art. 3º trata de acesso a cargo e promoção funcional. A relação é entre restaurante e cliente, não provimento de cargo.',
+'O art. 6º protege matrícula e ingresso em ensino. Não se aplica apenas porque qualquer estabelecimento atende público.',
+'O art. 8º tipifica recusa discriminatória de atendimento em restaurante aberto ao público. Identificar o serviço evita confundir injúria e barreira discriminatória de acesso.',
+'O art. 18 exige motivação de efeitos da condenação. Não é o tipo da conduta de recusar atendimento.'
+]);
+reviewQuestion58('q469',4,[
+'O art. 18 impede perda automática e exige declaração motivada. A natureza grave da conduta não apaga esse requisito.',
+'O art. 20-B refere expressamente o art. 2º-A, que tipifica injúria racial. A majorante funcional pode, portanto, alcançá-la nas condições legais.',
+'O art. 20-B não exige três autores. A causa de aumento depende do exercício ou pretexto funcional nos crimes enumerados.',
+'Efeito funcional e pena criminal têm fundamentos próprios e podem coexistir nas condições legais. Um não elimina automaticamente o outro.',
+'A majorante funcional pode incidir sobre a injúria racial, mas perda do cargo exige motivação na sentença. É necessário distinguir cálculo da pena e efeito da condenação.'
+]);
+reviewQuestion58('q470',1,[
+'I é verdadeira, mas II também está expressa no rol após a alteração indicada. A tentativa não é a única assertiva correta.',
+'O rol alcança tentativa e inclui vicaricídio. III é falsa: somente modalidades de roubo legalmente indicadas são hediondas, sem generalização pela gravidade abstrata.',
+'II é verdadeira, mas III amplia indevidamente o rol. I também deve ser incluída porque crimes tentados estão abrangidos.',
+'I é verdadeira, mas III confunde tipos específicos de roubo com toda a categoria. II também corresponde à previsão legal atual.',
+'A terceira assertiva impede marcar todas. Hediondez depende de previsão legal, não de avaliação livre sobre todo roubo.'
+]);
+reviewQuestion58('q471',0,[
+'A lei veda fiança, sem proibir automaticamente toda liberdade provisória. A necessidade cautelar deve ser fundamentada segundo os requisitos próprios.',
+'O art. 2º também inclui anistia, indulto e fiança. Restringir à graça deixa de fora outras vedações expressas.',
+'O art. 2º reúne anistia, graça, indulto e fiança. Não acrescente imprescritibilidade nem prisão automática: são consequências distintas e dependem de outros fundamentos.',
+'Prescrição não integra essa vedação geral. Crimes hediondos não se tornam todos imprescritíveis pela classificação.',
+'A lei não proíbe todo recurso nem declara imprescritíveis todos os fatos. Recurso em liberdade e custódia têm análise motivada própria.'
+]);
+reviewQuestion58('q472',3,[
+'O § 4º prevê 30 dias, prorrogáveis por igual período em extrema e comprovada necessidade. Além do prazo, devem existir os pressupostos da prisão temporária: a classificação não ordena prender automaticamente.',
+'Cinco dias não é o prazo especial dos crimes abrangidos. A alternativa também elimina a prorrogação admitida legalmente.',
+'O prazo não é de quinze dias nem pode ser prorrogado livremente. A extensão exige extrema e comprovada necessidade.',
+'Sessenta pode ser o total de um período de 30 mais uma prorrogação igual. Não são sessenta dias iniciais obrigatórios em toda hipótese.',
+'A prisão temporária possui prazo legal. Indeterminação seria incompatível com a própria disciplina temporal da medida.'
+]);
+reviewQuestion58('q473',4,[
+'O parágrafo único prevê redução de pena, não perdão obrigatório. É necessário que a denúncia possibilite desmantelar o grupo.',
+'O benefício diminui, não aumenta metade. A alternativa inverte o sentido da colaboração eficaz descrita.',
+'A faixa é de um a dois terços, não um sexto. Frações de outros institutos não substituem esse dispositivo.',
+'O art. 8º prevê redução de um a dois terços pela denúncia que possibilite desmantelamento. Não basta comunicar algo sem a eficácia exigida pelo texto.',
+'O dispositivo não cria isenção automática. Sua consequência expressa é diminuição dentro da faixa legal.'
+]);
+reviewQuestion58('q474',4,[
+'Quarenta por cento é parâmetro anterior, não o inciso V na redação indicada. Fatos antigos ainda exigem análise temporal e vedação de retroatividade mais gravosa.',
+'Cinquenta por cento não é a fração geral atual solicitada. É preciso identificar versão legal e hipótese do condenado.',
+'Sessenta por cento não corresponde ao inciso V cobrado. Não se escolhe fração apenas por reconhecer a natureza hedionda.',
+'Oitenta e cinco por cento pertence à hipótese específica de reincidência em crime dessa natureza com morte. O caso é primário e sem hipótese especial.',
+'A redação indicada do art. 112, V, fixa 70% para a hipótese geral de primário. Atingir essa fração não dispensa os demais requisitos e a lei mais severa não retroage.'
+]);
+reviewQuestion58('q475',1,[
+'O art. 1º enumera modalidades específicas. A presença de roubo não torna qualquer circunstância automaticamente hedionda.',
+'Arma branca isolada não está entre as hipóteses de roubo enumeradas. O enunciado exclui outros fundamentos, impedindo ampliar o rol por impressão de gravidade.',
+'Analogia prejudicial não pode acrescentar crime ao rol. A hediondez precisa de fundamento legal específico.',
+'Equiparação à tortura não decorre de utilizar arma branca. São tipos e regimes que exigem seus próprios elementos.',
+'Hediondez não significa imprescritibilidade geral. Mesmo se houvesse hipótese do rol, essa consequência não surgiria automaticamente.'
+]);
+reviewQuestion58('q476',1,[
+'A lei inclui hipótese escolar no inciso I-A, c. Negá-la ignora a alteração temporal expressamente delimitada pelo enunciado.',
+'O rol não se limita ao homicídio em escola. Abrange as lesões específicas indicadas, sem incluir indistintamente todas.',
+'A lesão dolosa gravíssima em dependência de instituição de ensino está na hipótese expressa. A confirmação do § 2º e da data permite distingui-la de lesão leve ou meramente grave.',
+'O inciso não torna toda lesão escolar hedionda. A modalidade e o contexto legal precisam corresponder ao rol.',
+'A alínea não exige arma como requisito adicional universal. Não acrescente condição ausente da hipótese legal perguntada.'
+]);
+reviewQuestion58('q477',3,[
+'O Tema 972 afasta imposição automática pela natureza hedionda. O juiz deve individualizar o regime com fundamentos pertinentes, sem que isso imponha necessariamente regime mais brando.',
+'A obrigatoriedade automática contraria a individualização constitucional. O texto legal deve ser interpretado com o entendimento do STF.',
+'O STF não determinou regime aberto para todo condenado. Regime inicial depende da pena e dos demais critérios concretos aplicáveis.',
+'A decisão não revogou integralmente o art. 2º. As demais regras exigem sua própria análise de validade e aplicação.',
+'Gravidade abstrata isolada não substitui fundamentação concreta. A classificação legal não dispensa individualizar a situação do condenado.'
+]);
+reviewQuestion58('q478',4,[
+'Lei penal mais severa não retroage. A execução não autoriza aplicar indiscriminadamente fração nova mais gravosa a fatos antigos.',
+'O julgador deve observar direito intertemporal, sem escolher livremente o regime que prefira. A garantia constitucional limita a aplicação da lei posterior.',
+'A data do julgamento não elimina a garantia referente ao fato. Alteração na execução com efeito mais gravoso exige análise temporal.',
+'A CF, art. 5º, XL, impede retroatividade penal prejudicial. Se a nova fração é mais severa, não alcança o fato anterior apenas por a progressão ser decidida depois.',
+'A conclusão é conservar o regime temporal cabível, não proibir toda progressão. O benefício continua sujeito aos requisitos aplicáveis.'
+]);
+reviewQuestion58('q479',0,[
+'A natureza hedionda não basta para manutenção automática da custódia. A prisão cautelar exige fundamento e pressupostos próprios.',
+'Liberdade provisória pode ser examinada sem fiança. Inafiançabilidade e impossibilidade absoluta de soltar são conceitos diferentes.',
+'A classificação não exclui por si todas as medidas cautelares diversas. A adequação de cada medida depende da análise legal e concreta.',
+'Investigação não equivale a condenação definitiva. A presunção de inocência convive com medidas cautelares justificadas, sem antecipação automática de pena.',
+'A vedação de fiança não dispensa verificar necessidade, legalidade e fundamentos da custódia. A decisão não pode apoiar-se apenas no nome ou na classificação abstrata do crime.'
+]);
+reviewQuestion58('q480',0,[
+'I é verdadeira, mas II também: a omissão própria do § 2º prevê detenção. A alternativa não inclui todas as assertivas corretas.',
+'I exige o vínculo especial da tortura-castigo; II identifica a espécie de pena da omissão. III é falsa: particulares também podem praticar modalidades de tortura.',
+'II é verdadeira, mas III transforma condição de majorante em requisito universal. I também corresponde ao inciso II.',
+'I é verdadeira, mas III ignora modalidades cujo autor não precisa ser agente público. II deve ser incluída pela sanção omissiva.',
+'A terceira assertiva impede marcar todas. O vínculo especial de algumas figuras e o aumento por agente público não restringem toda a lei a servidores.'
+]);
+reviewQuestion58('q481',1,[
+'Obter confissão é finalidade de modalidade do inciso I. O novo inciso III possui estrutura própria de sofrimento reiterado no contexto doméstico.',
+'O inciso III não exige autor público. O contexto de violência doméstica e os demais elementos precisam ser demonstrados, não o cargo do agente.',
+'A nova figura exige reiteração, intenso sofrimento físico ou mental e contexto doméstico e familiar contra mulher. Não se presume tortura a partir de todo conflito doméstico sem esses elementos.',
+'Custódia estatal não é requisito do inciso III. Pessoa presa possui previsão própria no § 1º, com elementos distintos.',
+'Morte não é indispensável à figura básica. Resultado grave exige exame específico, sem ser condição universal da nova modalidade.'
+]);
+reviewQuestion58('q482',2,[
+'O § 2º prevê detenção de um a quatro anos para omissão de quem devia evitar ou apurar. Não é necessário executar pessoalmente a violência, mas deve existir dever concreto e possibilidade de agir.',
+'Reclusão de dois a oito anos é pena básica das modalidades comissivas. A omissão própria tem sanção diferente.',
+'A faixa de quinze dias a seis meses não pertence ao § 2º. Identifique a sanção especial de um a quatro anos.',
+'A pena não é exclusivamente multa. O tipo omissivo prevê privação de liberdade na modalidade detenção.',
+'Oito a dezesseis anos correspondem ao resultado morte na figura qualificada. Não são pena automática de toda omissão.'
+]);
+reviewQuestion58('q483',3,[
+'O § 4º usa faixa de um sexto a um terço. Não determina metade fixa pelo fato de o autor ser agente público.',
+'Um a dois terços é faixa de outros benefícios e aumentos. Não corresponde à majorante específica da Lei de Tortura.',
+'A lei não duplica a pena por esse fundamento. Dobro não equivale ao acréscimo entre um sexto e um terço.',
+'A condição de agente público aciona aumento de um sexto a um terço no § 4º. Ela agrava quando cabível, sem ser elementar necessária de todas as formas de tortura.',
+'Um terço até metade não é a faixa do dispositivo. A fração inicial correta é um sexto e a final, um terço.'
+]);
+reviewQuestion58('q484',4,[
+'O art. 2º não exige que o autor seja brasileiro. A nacionalidade da vítima ou a presença em local sob jurisdição brasileira são os vínculos legais indicados.',
+'A conjunção é alternativa: vítima brasileira ou agente em local sob jurisdição brasileira. Exigir as duas condições cumulativamente restringe a lei.',
+'O artigo prevê expressamente incidência mesmo fora do território nacional. Não se pode limitar a toda hipótese a fatos internos.',
+'Não se exige dupla nacionalidade brasileira de autor e vítima. A alternativa acrescenta requisito ausente e elimina os vínculos alternativos.',
+'O art. 2º admite fato no exterior com vítima brasileira ou agente em local sob jurisdição brasileira. Incidência da lei penal não concede automaticamente competência investigativa irrestrita a qualquer órgão no exterior.'
+]);
+reviewQuestion58('q485',0,[
+'Agente público não é condição universal da modalidade do inciso I. Um particular pode realizar os elementos do tipo.',
+'Grave ameaça, sofrimento mental e finalidade de obter confissão correspondem ao inciso I, a. A ausência de cargo não afasta essa hipótese, com os demais elementos presentes.',
+'Tortura-castigo exige vínculo e finalidade próprios do inciso II. O caso aponta confissão, sem afirmar guarda, poder ou autoridade para castigo.',
+'O tipo exige finalidade, não sucesso na obtenção da confissão. A vítima resistir e nada confessar não elimina automaticamente a consumação.',
+'Sofrimento mental está expressamente previsto. Não é necessário esperar lesão grave para toda figura básica.'
+]);
+reviewQuestion58('q486',2,[
+'O § 2º tipifica expressamente omissão de quem devia evitar ou apurar. A lei não se limita às condutas de execução direta.',
+'A omissão própria pode ser punida sem participação material na violência. É indispensável examinar dever e possibilidade de agir.',
+'O caso demonstra ciência, dever de apurar, possibilidade e omissão deliberada. Pode incidir o § 2º, com detenção de um a quatro anos, sem confundi-lo automaticamente com execução comissiva.',
+'A omissão própria não recebe sempre a faixa de morte qualificada. Sua pena expressa é diferente e o enquadramento exige seus próprios elementos.',
+'O dever de evitar ou apurar é central ao § 2º. A simples presença não basta, mas o dever concreto demonstrado não pode ser ignorado.'
+]);
+reviewQuestion58('q487',1,[
+'O inciso III contempla sofrimento intenso reiterado no contexto dado e ressalva penas de outras infrações. O caso deve ser examinado conforme os elementos e as regras aplicáveis, sem imunidade nem cumulação fora dos pressupostos legais.',
+'Confissão efetivamente obtida não é requisito dessa modalidade. A alternativa importa finalidade de outra hipótese e ainda exige resultado desnecessário.',
+'Reiteração é elemento do inciso III, não razão de atipicidade. É necessário demonstrar também intensidade e contexto doméstico e familiar.',
+'O texto ressalva outras infrações. Não estabelece absorção automática e universal de todo delito distinto identificado.',
+'Custódia estatal não é requisito da nova figura. Confundi-la com sofrimento imposto a pessoa presa apaga sua hipótese doméstica própria.'
+]);
+reviewQuestion58('q488',3,[
+'O § 5º prevê efeito penal próprio, reconhecido como automático pelo STJ. Não depende exclusivamente de processo administrativo autônomo para existir esse efeito da condenação.',
+'A interdição é pelo dobro da pena aplicada. Com quatro anos, o cálculo resulta em oito, não dois.',
+'A lei prevê perda funcional e interdição. Não se pode negar todo efeito sobre o cargo apenas porque há também pena criminal.',
+'Conforme o entendimento indicado, a perda funcional é efeito da condenação e a interdição corresponde ao dobro: 4 × 2 = 8 anos. Não confunda com a exigência de declaração motivada de outras leis.',
+'Quatro anos repetiriam apenas a pena, enquanto o § 5º determina dobro do prazo para interdição. O resultado é oito.'
+]);
+reviewQuestion58('q489',4,[
+'O regime fechado automático pela classificação contraria a individualização constitucional. A previsão legal deve ser lida com a jurisprudência aplicável.',
+'A ausência de automatismo fechado não obriga regime aberto para todos. O juiz deve aplicar os critérios legais e concretos.',
+'A natureza do crime, isoladamente, não dispensa fundamentação individualizada. A decisão precisa justificar o regime adequado à situação.',
+'A jurisprudência sobre regime inicial não elimina as penas privativas de liberdade. Ela impede imposição automática sem individualização.',
+'A natureza equiparada a hediondo não basta sozinha para impor fechado. Distinga a literalidade do § 7º da aplicação constitucional individualizada exigida pela jurisprudência.'
+]);
+reviewQuestion58('q490',1,[
+'I é verdadeira e II também: posse irregular do art. 12 prevê detenção, enquanto porte do art. 14 prevê reclusão. A combinação está incompleta.',
+'I e II correspondem às espécies legais. III é falsa: omissão de cautela tem detenção de um a dois anos e multa, não exclusivamente sanção pecuniária.',
+'II é verdadeira, mas III omite a detenção do art. 13. I também deve ser incluída pela sanção da posse irregular.',
+'I é verdadeira, porém III contraria a pena do art. 13. II também é correta pelo art. 14.',
+'A terceira assertiva impede marcar todas. Não confunda multa cumulada com multa exclusiva nas figuras do Estatuto.'
+]);
+reviewQuestion58('q491',1,[
+'O parágrafo único fixa 24 horas, não doze. O dever específico recai sobre os responsáveis das empresas indicadas nas condições legais.',
+'Quarenta e oito horas excedem as 24 legais. Esse prazo não pode ser importado de outro procedimento policial.',
+'O art. 13, parágrafo único, exige registro da ocorrência policial e comunicação à Polícia Federal em 24 horas para os responsáveis indicados. Prazo e destinatários devem ser lidos conjuntamente.',
+'Setenta e duas horas não satisfazem o prazo expresso de 24. A demora não é legitimada por inexistir outro resultado narrado.',
+'Cinco dias não é o prazo dessa comunicação. O dispositivo utiliza horas e exige providência em 24.'
+]);
+reviewQuestion58('q492',3,[
+'O art. 17 prevê seis a doze anos de reclusão e multa no comércio ilegal. É necessário contexto comercial ou industrial, inclusive equiparação clandestina legal.',
+'Detenção de um a três anos corresponde à posse irregular do art. 12. Não é a pena da atividade comercial ilegal.',
+'Dois a quatro anos de reclusão é a faixa do art. 14, relativa a uso permitido nas condutas legais. Comércio tem figura e pena próprias.',
+'Oito a dezesseis anos corresponde ao tráfico internacional do art. 18. Elemento internacional não é necessário para todo comércio interno ilegal.',
+'Três a seis anos é a faixa do art. 16, caput, para uso restrito. Não substitui a pena do comércio do art. 17.'
+]);
+reviewQuestion58('q493',4,[
+'Primariedade não é hipótese dessa majorante. O art. 20 indica vínculos institucionais específicos e reincidência específica.',
+'Uso permitido não é condição geral do art. 20. O alcance é definido pelos tipos dos arts. 14 a 18 e pelos sujeitos ou reincidência indicados.',
+'O fato de ocorrer em residência não aciona por si o art. 20. A majorante não é uma regra geral sobre local da conduta.',
+'O art. 20 aumenta metade nos arts. 14 a 18 para os agentes institucionais previstos ou reincidente específico. Não estenda o aumento automaticamente ao art. 12.',
+'Confissão não é a causa de aumento descrita. A alternativa usa um comportamento relacionado a outros efeitos penais, sem correspondência com o artigo.'
+]);
+reviewQuestion58('q494',4,[
+'Um sexto não é a fração do art. 21-A. A nova previsão estabelece aumento de dois terços nas condições específicas.',
+'Um terço não corresponde ao texto. A conexão legal com delitos da Lei de Drogas e os artigos abrangidos precisam ser demonstrados.',
+'Metade pertence a outras majorantes do Estatuto, como arts. 19 e 20. O art. 21-A usa fração distinta.',
+'Dobro não equivale a aumento de dois terços. No dobro a pena é multiplicada por dois; aqui o acréscimo é de dois terços.',
+'O art. 21-A aumenta dois terços nos tipos e conexões que enumera. A fração não permite aplicá-lo a toda infração de armas ou ignorar a vigência da lei.'
+]);
+reviewQuestion58('q495',6,[
+'O STF afastou a barreira exclusivamente populacional. A quantidade de habitantes não basta, sozinha, para negar a possibilidade de porte funcional.',
+'As ADIs afastaram discriminação demográfica, mantendo formação, controle e demais exigências pertinentes. Possibilidade constitucional não equivale a autorização irrestrita de qualquer porte.',
+'O julgamento não proibiu porte para todas as guardas. Reconheceu a inadequação da exclusão baseada apenas na população.',
+'A decisão sobre população não dispensa habilitação. Os requisitos legais e regulamentares de formação e fiscalização permanecem relevantes.',
+'O alcance não se limita às capitais. O critério questionado era a exclusão por população, sem criar dispensa especial de requisitos por ser capital.'
+]);
+reviewQuestion58('q496',1,[
+'Não há atividade comercial ilegal descrita para art. 17. O caso delimita manutenção residencial irregular de uso permitido.',
+'O art. 18 exige conduta de tráfico internacional nas condições legais. A premissa não informa ingresso ou saída internacional.',
+'A manutenção irregular de objeto de uso permitido na própria residência, com os demais elementos, corresponde à posse do art. 12. A localização distingue essa figura de outras condutas do Estatuto.',
+'Não houve disparo narrado. A simples manutenção da arma não supre o núcleo do art. 15.',
+'Omissão de cautela tem dever e situação específicos, como impedir que menor se apodere da arma. Não decorre necessariamente de toda posse irregular.'
+]);
+reviewQuestion58('q497',3,[
+'O art. 17, § 1º, equipara comércio irregular ou clandestino, inclusive residencial. Não possuir registro empresarial não afasta a figura comercial se seus elementos foram demonstrados.',
+'Irregularidade formal não legaliza venda de armas. A lei contempla justamente a atividade clandestina nas condições do tipo.',
+'O contexto comercial impede reduzir necessariamente a posse irregular residencial. A residência pode ser local de comércio equiparado.',
+'Estabelecimento formal não é indispensável por causa da equiparação expressa. O que importa é a atividade comercial típica, com seus demais elementos.',
+'Comércio clandestino não é automaticamente transnacional. O art. 18 exige elementos internacionais que o caso não apresenta.'
+]);
+reviewQuestion58('q498',4,[
+'A ADI 3112 afastou a vedação automática do art. 21. A prisão precisa de fundamento cautelar próprio, não apenas classificação pelo Estatuto.',
+'Custódia exige decisão fundamentada. A referência isolada à proibição invalidada não supre motivação concreta.',
+'O art. 21 foi declarado inconstitucional. Reproduzir sua literalidade sem a nota de controle constitucional induziria a aplicação de vedação inválida.',
+'A vedação automática foi invalidada e devem ser examinados os requisitos cautelares. A decisão não determina liberdade irrestrita nem prisão obrigatória, mas análise jurídica individualizada.',
+'A inconstitucionalidade não elimina toda possibilidade de cautelar. Fatos concretos podem justificar custódia nos pressupostos legais, com motivação.'
+]);
+reviewQuestion58('q499',3,[
+'O rol não abrange indistintamente toda conduta do art. 16. A natureza proibida da arma é delimitação relevante na previsão de posse ou porte.',
+'Analogia prejudicial não pode ampliar hediondez. É necessário corresponder à hipótese legal expressa.',
+'Nem todo delito do Estatuto é hediondo. Posse irregular de uso permitido, por exemplo, não ingressa no rol só por estar na mesma lei.',
+'Há hipóteses expressas, como comércio ilegal e tráfico internacional de armas. Negar todas também contraria a Lei 8.072.',
+'A Lei 8.072 especifica posse ou porte ilegal de arma de uso proibido e outros crimes determinados. Uso restrito e proibido não podem ser tratados como expressões equivalentes para ampliar o rol.'
+]);
+reviewQuestion58('v52-sinarm',5,null);
+reviewQuestion58('v52-porte',6,null);
+reviewQuestion58('v52-registro-caso',5,null);
+reviewQuestion58('q500',0,[
+'I é verdadeira, mas II também consta da redação indicada de 2026. A alternativa exclui uma forma de violência expressamente incorporada.',
+'I dispensa coabitação na relação íntima de afeto; II inclui violência vicária. III é falsa porque o art. 7º usa lista aberta, sem esgotar toda forma de violência.',
+'II é verdadeira, mas III fecha indevidamente o rol. I também corresponde ao art. 5º, III.',
+'I é verdadeira, porém III contraria a enumeração aberta. II também deve ser considerada na versão legal cobrada.',
+'A terceira assertiva impede marcar todas. Reconhecer uma forma protetiva de violência também não significa criar automaticamente um crime autônomo para cada item.'
+]);
+reviewQuestion58('q501',2,[
+'Oferecimento de denúncia não é condição necessária. A medida protetiva possui autonomia diante da apuração penal.',
+'O § 5º dispensa ação cível previamente ajuizada. A proteção não precisa aguardar processo principal para existir.',
+'O art. 19, § 5º, dispensa boletim de ocorrência, inquérito e ação penal ou cível. A concessão depende dos pressupostos de proteção, não desses documentos como condições universais.',
+'Condenação definitiva não é requisito da medida urgente. Esperá-la confundiria proteção preventiva e responsabilização penal.',
+'O § 1º admite concessão imediata sem audiência prévia, comunicando o Ministério Público. Defesa e revisão seguem sua disciplina, sem audiência anterior obrigatória em toda urgência.'
+]);
+reviewQuestion58('q502',1,null);
+reviewQuestion58('q503',3,[
+'O § 10 dispensa ação principal para essas medidas cíveis. A alternativa impõe justamente a exigência afastada pela atualização.',
+'Não são recomendações facultativas. A lei atribui natureza de título executivo judicial às medidas protetivas cíveis.',
+'Alimentos provisórios ou provisionais estão entre as providências do art. 22. A natureza cível não impede tutela alimentar.',
+'O § 10 atribui título executivo judicial de pleno direito, dispensando ação principal. Esse efeito de execução cível não equivale a condenação criminal do destinatário.',
+'Não é necessário aguardar condenação penal para a executividade cível prevista. As finalidades e pressupostos dessas tutelas são distintos.'
+]);
+reviewQuestion58('q504',4,[
+'A faixa antiga não corresponde ao caput atual, e o § 2º reserva fiança no flagrante à autoridade judicial. A alternativa erra os dois elementos.',
+'Um a quatro anos não é a pena indicada do art. 24-A. O delegado também não recebe a competência especial de fiança nessa hipótese.',
+'O tipo prevê reclusão e multa, não multa isolada. A concessão especial de fiança não é atribuição do Ministério Público.',
+'A faixa de reclusão está próxima, mas falta a multa cumulativa e sobra a competência de qualquer autoridade policial. A pergunta exige ambos corretos.',
+'O caput prevê dois a cinco anos de reclusão e multa, e o § 2º reserva fiança à autoridade judicial em flagrante. Distinga essa competência da regra geral de fiança policial.'
+]);
+reviewQuestion58('q505',0,[
+'O art. 5º, III, dispensa coabitação. Não morar junto não exclui por si a relação íntima de afeto protegida.',
+'Relações íntimas atuais ou anteriores podem receber proteção mesmo sem residência comum. O caso afirma o contexto legal, sem fazer da coabitação requisito adicional.',
+'A lei não se restringe a casamento vigente. A relação anterior também pode estar abrangida nas condições do artigo.',
+'Registro formal de união estável não é exigência geral. A relação afetiva concreta e o contexto legal devem ser examinados.',
+'O fato não precisa ocorrer no domicílio comum nessa hipótese. Confundir local da violência e relação protegida restringiria indevidamente a lei.'
+]);
+reviewQuestion58('q506',2,[
+'O § 5º afasta boletim como requisito universal. A autoridade deve avaliar o risco e a proteção, sem impor documento dispensado pela lei.',
+'A medida não depende de denúncia oferecida. Sua autonomia evita condicionar proteção urgente ao início da ação penal.',
+'O art. 19 admite concessão imediata com avaliação sumária e comunicação ao Ministério Público. A ausência de boletim não impede por si a medida protetiva.',
+'Audiência prévia não é obrigatória em toda concessão urgente pelo § 1º. Não se deve inviabilizar proteção imediata por requisito inexistente.',
+'A falta de ação cível não justifica indeferimento automático. A medida protetiva tem autonomia legal perante os processos mencionados.'
+]);
+reviewQuestion58('q507',3,[
+'A hipótese prioritária do § 6º exige motivação expressa para não aplicar monitoração, conforme § 9º. O juiz deve explicar a opção, sem silêncio sobre a prioridade legal.',
+'O § 9º integra a redação cobrada. Não se pode afastar sua exigência alegando revogação inexistente na hipótese.',
+'A lei prevê prioridade nessa situação, não proibição. Eventual não aplicação precisa da fundamentação exigida.',
+'A motivação é expressamente exigida para não aplicar nos casos prioritários. Discricionariedade judicial não equivale a dispensa de razões.',
+'A vítima não deve instalar ou impor autonomamente medida coercitiva. A decisão cabe à autoridade competente com os requisitos legais.'
+]);
+reviewQuestion58('q508',3,[
+'O § 2º prevê comunicação à instituição nas hipóteses legais. O caráter funcional do porte não permite ignorar a ordem de restrição.',
+'A própria norma disciplina restrição de porte e comunicação institucional. Porte funcional não é imunidade contra medida protetiva judicial.',
+'O texto atribui responsabilidade também ao superior imediato pelo cumprimento. Não concentra todo dever exclusivamente no subordinado.',
+'O § 2º impõe ao superior imediato responsabilidade pelo cumprimento na hipótese legal. Eventual responsabilização concreta exige apurar a conduta e seus requisitos, sem ignorar o dever expresso.',
+'A norma não exige exoneração antes de cumprir a restrição. Adiar até a perda do cargo esvaziaria a proteção determinada.'
+]);
+reviewQuestion58('q509',4,[
+'O § 4º estabelece aumento, não redução. O benefício proposto inverte a consequência do descumprimento nas condições agravadas.',
+'O art. 24-A vigente prevê reclusão e multa. A majorante não converte automaticamente essa espécie em detenção.',
+'Existe tipo penal para descumprir decisão judicial de medida protetiva. Não se limita a consequência administrativa quando os elementos estão comprovados.',
+'A fração do § 4º é de um terço até metade, não dois terços fixos. É necessário respeitar a faixa e a circunstância legal.',
+'Comprovada a circunstância específica de violação da monitoração, o § 4º aumenta de um terço até metade. Não basta qualquer irregularidade tecnológica sem correspondência aos elementos legais.'
+]);
+reviewQuestion58('q510',1,[
+'I é verdadeira, mas II também: o caput inclui fornecer gratuitamente. Ausência de venda não afasta todo tráfico.',
+'I reproduz as medidas sem prisão do art. 28 e II a abrangência do art. 33. III é falsa: a redução exige quatro requisitos cumulativos, sem bastar primariedade.',
+'II é verdadeira, mas III omite bons antecedentes e ausência de dedicação ou integração criminosa. I também é correta na literalidade perguntada.',
+'I é verdadeira, porém III transforma requisito necessário em suficiente. II deve ser incluída porque gratuidade não exclui todo fornecimento típico.',
+'A terceira assertiva impede marcar todas. O privilégio não é automático para qualquer primário nem torna o fato consumo pessoal.'
+]);
+reviewQuestion58('q511',2,[
+'O § 4º estabelece faixa variável. Não há redução única de metade para todo condenado que preencha os requisitos.',
+'O limite inicial é um sexto, não um terço. A alternativa de um a dois terços corta parte da faixa legal.',
+'A diminuição varia de um sexto a dois terços, preenchidos cumulativamente os requisitos. A fração concreta deve ser fundamentada, sem presumir máximo ou mínimo automático.',
+'Um terço até metade não é a faixa do § 4º. É necessário diferenciar este benefício de outros intervalos legais.',
+'Dois terços é o máximo, não percentual fixo obrigatório em toda hipótese. O reconhecimento do benefício não dispensa determinar sua fração.'
+]);
+reviewQuestion58('q512',3,[
+'O art. 38 prevê expressamente prescrever ou ministrar culposamente nas condições legais. A exigência de previsão de culpa impede criar modalidade culposa nos demais tipos apenas pela gravidade do fato.',
+'O art. 35 exige vínculo associativo com finalidade específica. Não tem modalidade culposa expressa para simples aproximação negligente.',
+'O financiamento do art. 36 não prevê a forma culposa proposta. É preciso demonstrar seus elementos dolosos.',
+'Colaboração como informante do art. 37 não se converte automaticamente em culpa. O tipo autônomo exige sua contribuição típica.',
+'O caput do art. 33 não prevê tráfico culposo. A modalidade perguntada está especificamente no art. 38.'
+]);
+reviewQuestion58('q513',4,null);
+reviewQuestion58('q514',4,[
+'O art. 40-A é agravador nas condições legais, não causa de isenção. O contexto especial não produz impunidade.',
+'A norma não reduz um terço. A alternativa inverte a consequência do regime especial.',
+'A previsão é aplicação em dobro, não acréscimo fixo de metade. São operações de cálculo diferentes.',
+'A regra não se limita a multa adicional. Seu alcance são as penas dos artigos expressamente enumerados.',
+'O art. 40-A determina dobro das penas dos arts. 33 a 37 no contexto especial referenciado. Pluralidade de agentes, sozinha, não comprova esse contexto nem dispensa análise da lei no tempo.'
+]);
+reviewQuestion58('q515',0,[
+'O STF afastou natureza penal para cannabis destinada ao consumo pessoal. Não se pode aplicar todas as consequências criminais sem considerar a tese constitucional.',
+'O Tema 506 afasta infração penal nessa hipótese, preservando consequências extrapenais definidas pelo STF. Isso não é legalização do comércio nem autorização irrestrita de uso em qualquer circunstância.',
+'O julgamento não legalizou a comercialização. Destinação ao próprio consumo é diferente de fornecimento típico a terceiros.',
+'O alcance é cannabis, não descriminalização indistinta de todas as substâncias. Não se deve ampliar a tese além de seu objeto.',
+'A destinação pessoal é central à hipótese do julgamento. Quantidade e circunstâncias devem ser avaliadas sem presunção automática de tráfico pela condição social.'
+]);
+reviewQuestion58('q516',3,[
+'Duas pessoas satisfazem o mínimo numérico, mas não provam estabilidade e permanência. A jurisprudência distingue vínculo associativo de coautoria eventual.',
+'Pluralidade não elimina tráfico. Pode haver colaboração no delito principal sem associação autônoma configurada.',
+'Atuação conjunta isolada pode integrar concurso no tráfico, mas não basta para art. 35 sem vínculo estável. Número de participantes e natureza do liame são requisitos distintos.',
+'O mínimo legal é de duas pessoas. A insuficiência do caso está no vínculo associativo, não em exigir quatro autores.',
+'Coautoria não é causa de atipicidade. O fato principal continua sujeito a apuração dos seus elementos.'
+]);
+reviewQuestion58('q517',2,[
+'Os quatro requisitos do § 4º foram demonstrados e deve ser examinada a redução de um sexto a dois terços. O benefício altera a pena, sem desclassificar automaticamente tráfico como uso pessoal.',
+'O § 4º não prevê perdão obrigatório. O efeito é causa de diminuição nas condições e faixa legais.',
+'O tipo não se torna automaticamente art. 28. Os elementos do tráfico reconhecido e a redução de pena são análises diferentes.',
+'A redução não extingue por si a punibilidade. A sentença continua a fixar a sanção segundo o regime aplicável.',
+'Não foi descrito o contexto especial do art. 40-A. Não se presume organização criminosa quando o enunciado afirma ausência de integração e oferece os requisitos do benefício.'
+]);
+reviewQuestion58('q518',3,[
+'O art. 28 trata de destinação pessoal, não de custear tráfico alheio. A finalidade descrita pertence a outro tipo.',
+'O art. 38 contempla prescrição ou administração culposa. Não é a figura autônoma de financiamento.',
+'O art. 39 versa sobre embarcação ou aeronave após consumo com perigo potencial. Não corresponde a custeio de produção ou tráfico.',
+'O art. 36 é dedicado a financiar ou custear os delitos nele referidos. A pergunta o delimita como tipo autônomo, sem autorizar dupla punição automática da mesma contribuição.',
+'Associação do art. 35 exige vínculo próprio. Financiar um delito não prova necessariamente estabilidade associativa, e o tipo autônomo pedido é art. 36.'
+]);
+reviewQuestion58('q519',4,[
+'Segurança pública não elimina irretroatividade penal prejudicial. O agravamento deve respeitar a data do fato.',
+'A sentença posterior não autoriza aplicar qualquer lei nova mais severa. A garantia temporal não depende apenas da data em que se julga.',
+'Prevalência automática da lei gravosa contraria o art. 5º, XL. Leis posteriores exigem comparar seus efeitos para o fato anterior.',
+'A garantia se refere à lei penal, admitindo retroatividade benéfica. Não é simples vedação de retroatividade processual.',
+'A duplicação mais gravosa não retroage para fato anterior à vigência. A alteração da política criminal não afasta essa garantia constitucional.'
+]);
+reviewQuestion58('q520',0,[
+'I é verdadeira e II também: o ECA considera a idade na data do fato. A alternativa exclui critério temporal correto.',
+'Ato infracional corresponde a crime ou contravenção e considera a idade do fato. III é falsa porque criança recebe medidas de proteção, não internação socioeducativa obrigatória.',
+'II é verdadeira, mas III confunde resposta protetiva da criança com socioeducativa do adolescente. I também corresponde ao art. 103.',
+'I é verdadeira, porém III não corresponde ao art. 105. II deve ser incluída pelo art. 104, parágrafo único.',
+'A terceira assertiva impede marcar todas. Inimputabilidade não elimina resposta estatal, mas a espécie de medida depende da idade e da lei.'
+]);
+reviewQuestion58('q521',1,[
+'O art. 108 fixa 45 dias. Trinta dias não é o teto da internação provisória previsto no dispositivo.',
+'Três meses é limite específico da internação-sanção por descumprimento reiterado e injustificável. Não é o prazo da provisória anterior à sentença.',
+'A internação provisória tem teto de 45 dias e exige decisão fundamentada com os pressupostos legais. O prazo não é autorização para internar todo adolescente automaticamente.',
+'Seis meses é o intervalo máximo ordinário de reavaliação da medida definitiva, não o prazo provisório do art. 108.',
+'Três anos é teto da internação definitiva nas condições legais. Não pode ser transferido à cautelar anterior à sentença.'
+]);
+reviewQuestion58('q522',2,[
+'Serviços comunitários têm máximo de seis meses; liberdade assistida tem mínimo de seis. A mesma quantidade com sentidos opostos exige atenção às palavras máximo e mínimo.',
+'No art. 117, seis meses é limite máximo, não duração mínima. A alternativa aplica a direção da liberdade assistida às duas medidas.',
+'No art. 118, seis meses é mínimo. A liberdade assistida pode ser prorrogada, revogada ou substituída nas condições legais, sem teto geral de seis meses nesse texto.',
+'Os artigos não fixam três meses para ambas. Esse prazo pertence a outra hipótese específica de internação.',
+'Quarenta e cinco dias é teto da internação provisória. Não define duração dessas duas medidas em meio aberto.'
+]);
+reviewQuestion58('q523',3,[
+'O intervalo máximo é de seis meses e a liberação compulsória ocorre aos 21. Dezoito anos não é término automático de toda medida em execução.',
+'Um ano supera o intervalo de reavaliação do art. 121, § 2º. A idade de 21 correta não sana o erro de periodicidade.',
+'O intervalo está correto, mas a idade compulsória é 21. A maioridade civil ou penal posterior não extingue automaticamente a execução.',
+'O art. 121 exige reavaliação no máximo semestral e liberação compulsória aos 21 anos. Isso convive com brevidade, excepcionalidade e teto ordinário de três anos da medida.',
+'Nem dois anos de intervalo nem 25 de idade têm fundamento nesses dispositivos. Não se pode alongar a medida além dos limites do Estatuto.'
+]);
+reviewQuestion58('q524',9,[
+'A oferta pode integrar o tipo básico conforme o verbo e as condições, mas a majorante exige utilização ou consumo efetivo. Não confunda conduta com resultado adicional.',
+'Primariedade não é causa de aumento do art. 243. A norma agravadora olha para utilização ou consumo pela criança ou adolescente.',
+'Venda a adulto não é a hipótese de proteção do artigo. A condição etária da vítima integra o âmbito do tipo.',
+'O tipo pode ocorrer gratuitamente. O pagamento não é condição necessária da majorante nem de todas as condutas básicas.',
+'O consumo ou utilização pela criança ou adolescente aciona a majorante de um terço até metade. É necessário vincular esse resultado ao fornecimento nas condições legais.'
+]);
+reviewQuestion58('q525',0,[
+'A idade no julgamento não transforma ato de menor em crime de adulto. O marco do art. 104 é a data do fato.',
+'Aos 17 anos na conduta, aplica-se o regime do ECA nas condições legais. Completar 18 antes da decisão não altera retroativamente esse marco nem extingue automaticamente a apuração.',
+'A maioridade posterior não é causa geral de extinção automática. O Estatuto possui limites e regras próprios para apuração e execução.',
+'Ato infracional pode gerar resposta socioeducativa legalmente prevista, não apenas multa administrativa. A natureza da consequência deve ser identificada corretamente.',
+'O julgador não escolhe livremente entre pena de adulto e ECA. A idade do fato e o regime legal vinculam a análise.'
+]);
+reviewQuestion58('q526',1,[
+'O art. 109 veda identificação compulsória do civilmente identificado, ressalvada dúvida fundada. Rotina geral não substitui a exceção legal.',
+'Ser adolescente não elimina o valor da identificação civil. A idade, isoladamente, não justifica repetir compulsoriamente a identificação.',
+'Sem dúvida fundada, não cabe impor identificação compulsória ao civilmente identificado. A ressalva legal permite confronto quando houver dúvida concreta, e não por hábito da fiscalização.',
+'A norma exige fundamento para a exceção. Não permite coerção identificatória por simples conveniência sem motivo.',
+'Documento civil não perde validade por o titular ter menos de dezoito. A alternativa inventa restrição etária ausente do artigo.'
+]);
+reviewQuestion58('q527',3,[
+'O art. 122, § 2º, impede internação quando outra medida for adequada. Mesmo diante do descumprimento, deve-se observar excepcionalidade e a resposta menos restritiva suficiente.',
+'Não existe internação obrigatória de três anos por qualquer descumprimento. A hipótese de internação-sanção tem limite e pressupostos específicos.',
+'A internação-sanção exige devido processo. A urgência ou o histórico de descumprimento não afastam as garantias pertinentes.',
+'O limite específico nessa hipótese é de três meses, sem obrigatoriedade de aplicação. Seis meses não é pena fixa de descumprimento.',
+'Internação não é decidida unilateralmente por autoridade administrativa. A privação deve seguir as hipóteses e o procedimento judicial do Estatuto.'
+]);
+reviewQuestion58('q528',9,[
+'O art. 243 inclui fornecer gratuitamente. Ausência de pagamento não exclui o delito quando seus demais elementos estão presentes.',
+'A conduta possui previsão penal, além da análise administrativa cabível. Uma esfera não elimina automaticamente a outra.',
+'O caso informa consumo, elemento adicional do parágrafo único. Não é correto afastar toda possibilidade de aumento.',
+'Fornecimento gratuito preenche verbo típico e o consumo permite aumento de um terço até metade. O enunciado afasta crime mais grave e afirma os demais elementos.',
+'Corrupção de menores do art. 244-B possui estrutura própria. Não é substituição automática do fornecimento de bebida apenas porque envolve adolescente.'
+]);
+reviewQuestion58('q529',9,[
+'A Súmula 500 dispensa demonstração de corrupção efetiva porque o delito é formal. Não exige medir mudança moral posterior no adolescente.',
+'Atos infracionais anteriores não afastam por si o art. 244-B. A tese não condiciona a proteção a uma suposta ausência de histórico.',
+'O artigo abrange menor de dezoito anos, e não apenas criança menor de doze. A alternativa reduz indevidamente a faixa protegida.',
+'Condenação prévia do menor não é requisito. A responsabilidade do adulto depende dos elementos do tipo, sem essa condição adicional.',
+'Presentes os elementos, a Súmula 500 dispensa prova de corrupção efetiva. A prática anterior de atos pelo adolescente não torna automaticamente atípica a colaboração ou indução descrita.'
+]);
+reviewQuestion58('v52-eca-geral',5,null);
+reviewQuestion58('v52-eca-custodia',6,null);
+reviewQuestion58('v52-eca-entrega',7,null);
+reviewQuestion58('v52-eca-digital',8,null);
+reviewQuestion58('v52-eca-desaparecimento',9,null);
+reviewQuestion58('v52-eca-maustratos',10,null);
+reviewQuestion58('v52-eca-classificacao',11,null);
+reviewQuestion58('v52-eca-cadastros',12,null);
+reviewQuestion58('v52-eca-bebida',12,null);
+reviewQuestion58('v52-eca-identidade',10,null);
+reviewQuestion58('q530',0,[
+'I é verdadeira, mas II também pelo art. 95. O vínculo familiar não faz incidir automaticamente escusas patrimoniais nos crimes do Estatuto.',
+'I e II correspondem ao art. 95. III é falsa porque a redação após Lei 15.163/2025 afasta a Lei 9.099 nas hipóteses indicadas, sem a antiga generalização por pena.',
+'II é verdadeira, mas III ignora a mudança de 2025. I também deve ser incluída pela ação pública incondicionada.',
+'I é verdadeira, porém III não corresponde ao art. 94 atual. II também é expressa quanto às escusas do CP.',
+'A terceira assertiva impede marcar todas. A pergunta exige a redação vigente, sem reaplicar a disciplina anterior como regra universal.'
+]);
+reviewQuestion58('q531',1,[
+'O § 2º não exige mais de oitenta anos. O aumento decorre da relação de cuidado ou responsabilidade do autor.',
+'Ser funcionário público não aciona automaticamente essa majorante. O vínculo legalmente relevante aqui é cuidado ou responsabilidade sobre a vítima.',
+'O art. 96, § 2º, aumenta um terço quando a vítima está sob cuidado ou responsabilidade. É um requisito adicional à discriminação, não consequência de toda idade avançada.',
+'O § 3º ressalva negativa de crédito por superendividamento. Essa situação não é fundamento da majorante de cuidado.',
+'Primariedade não integra essa causa de aumento. É condição de outros institutos e não substitui o vínculo do § 2º.'
+]);
+reviewQuestion58('q532',2,[
+'O parágrafo único do art. 97 aumenta metade pela lesão grave e triplica pela morte resultantes da omissão. Os resultados exigem vínculo de imputação, sem bastar coincidência posterior.',
+'A lei não usa um terço e dobro nesse artigo. A correspondência correta é metade e triplo.',
+'Os dois resultados não recebem o mesmo efeito. Lesão grave aumenta metade, enquanto morte triplica.',
+'Triplicar também pela lesão grave ultrapassaria a fração legal. O resultado deve ser relacionado ao aumento específico.',
+'A lesão grave não reduz pena. A norma é agravadora e diferencia as consequências dos resultados.'
+]);
+reviewQuestion58('q533',2,[
+'A redação vigente do art. 99 tem reclusão e figuras próprias. A detenção indicada não corresponde ao § 2º cobrado.',
+'Dois a cinco anos correspondem ao caput após 2025. O § 2º contempla resultado morte e possui faixa maior.',
+'Três a sete anos correspondem à lesão grave do § 1º. Não são os limites da figura com morte.',
+'O § 2º prevê reclusão de oito a quatorze anos se resulta morte. Para memorizar, separe os três degraus: perigo básico, lesão grave e morte, sem trocar suas faixas.',
+'Quatro a doze anos não é a faixa atual desse parágrafo. A pena deve ser retirada da figura específica, não de crime parecido.'
+]);
+reviewQuestion58('q534',4,[
+'Idade de sessenta anos não basta para todo contrato configurar o art. 106. O tipo exige falta de discernimento e induzimento para procuração patrimonial.',
+'Coação tem figura própria no art. 107. O art. 106 se distingue pelo induzimento de pessoa sem discernimento.',
+'O art. 106 não depende de apropriação posterior de benefício. Seu núcleo e sua finalidade se referem à outorga da procuração.',
+'Lavrar ato notarial envolvendo pessoa sem discernimento sem representação devida é matéria do art. 108. Não esgota a conduta de induzir descrita no 106.',
+'O art. 106 exige induzir pessoa idosa sem discernimento a outorgar procuração para administrar ou dispor de bens. A incapacidade não pode ser presumida apenas pela idade.'
+]);
+reviewQuestion58('q535',1,[
+'O § 3º contém ressalva para superendividamento. Nem toda negativa de crédito é discriminação criminal por idade.',
+'A motivação exclusiva de superendividamento está ressalvada pelo § 3º, nas condições dadas. Isso não autoriza humilhação ou recusa discriminatória fundada apenas na idade.',
+'Não há retenção de cartão ou documento para dívida. O art. 104 tem conduta e finalidade distintas.',
+'Não foi descrito vínculo de cuidado ou responsabilidade. A majorante não surge automaticamente da relação bancária.',
+'Não houve apropriação ou desvio de patrimônio. Negar crédito pelo fundamento ressalvado não realiza por si o art. 102.'
+]);
+reviewQuestion58('q536',2,[
+'A faixa proposta se refere a outro tipo e não à exposição a perigo com lesão grave. O caso exige art. 99 qualificado.',
+'Dois a cinco anos é a figura básica sem o resultado agravador. O enunciado comprova lesão grave imputável.',
+'O art. 99, § 1º, após a alteração indicada, prevê três a sete anos de reclusão pela lesão grave. Nexo e imputação estão afirmados, não podendo o resultado ser desprezado.',
+'Oito a quatorze anos pertencem ao resultado morte. Não há esse resultado na premissa.',
+'A figura prevê reclusão, não apenas multa. A exposição com resultado grave tem sanção legal própria.'
+]);
+reviewQuestion58('q537',3,[
+'O art. 103 pune negar acolhimento ou permanência por recusa de outorgar procuração à entidade. O condicionamento está descrito, sem exigir lesão física para a figura.',
+'O art. 104 exige retenção de cartão ou documento com finalidade de assegurar dívida. A negativa de acolhimento por procuração tem tipo específico.',
+'O art. 108 trata de lavratura notarial envolvendo pessoa sem discernimento sem representação. Não é o ato praticado pela entidade.',
+'O art. 103 descreve diretamente a condição imposta ao acolhimento. Não se deve ignorá-lo para afirmar necessariamente apenas omissão de socorro.',
+'O tipo não exige resultado lesão. A ilicitude não desaparece apenas porque a negativa ainda não produziu dano corporal.'
+]);
+reviewQuestion58('q538',3,[
+'O art. 105 se refere à veiculação de conteúdo depreciativo ou injurioso. Não descreve retenção coercitiva de cartão.',
+'O art. 106 exige induzir pessoa sem discernimento a procuração patrimonial. Essa dinâmica não está no caso.',
+'O art. 101 versa sobre ordem judicial em ação com pessoa idosa. Não há descumprimento dessa ordem narrado.',
+'O art. 104 alcança retenção de cartão ou documento para garantir pagamento ou ressarcimento de dívida. A finalidade demonstrada diferencia a guarda legítima da retenção coercitiva.',
+'Existir dívida não autoriza qualquer meio de cobrança. O crédito não torna lícita a retenção típica do cartão de benefício.'
+]);
+reviewQuestion58('q539',4,[
+'O art. 107 não exige falta de discernimento. Uma pessoa plenamente capaz também pode ser vítima de coação para os atos enumerados.',
+'O art. 106 tem induzimento de pessoa sem discernimento para procuração. O caso destaca coação e testamento, abrangidos pelo 107.',
+'Capacidade civil não torna coação lícita. Autonomia exige decisão livre, e não submissão forçada à vontade de terceiro.',
+'O art. 107 inclui testar, doar, contratar e outorgar procuração. Não restringe toda hipótese à procuração.',
+'A coação para testar está expressa no art. 107. Discernimento preservado não afasta esse tipo e reforça que idade não equivale automaticamente a incapacidade.'
+]);
+reviewQuestion58('q540',0,[
+'I é verdadeira, mas II também corresponde ao § 1º. A relação de cuidado e responsabilidade pode agravar a discriminação.',
+'I e II são corretas. III é falsa porque a publicação do § 2º prevê reclusão de dois a cinco anos e multa, não apenas multa.',
+'II é verdadeira, mas III omite pena privativa de liberdade. I também reproduz os verbos da discriminação.',
+'I é verdadeira, porém III reduz indevidamente a sanção. II deve ser incluída pelo aumento específico de um terço.',
+'A terceira assertiva impede marcar todas. A forma por publicação tem faixa própria de reclusão cumulada com multa.'
+]);
+reviewQuestion58('q541',1,[
+'Detenção de seis meses a dois anos é faixa do art. 91, com multa. Não corresponde à discriminação por comunicação social ou publicação.',
+'Um a três anos e multa é a pena básica do art. 88. O § 2º possui faixa própria mais elevada.',
+'O § 2º prevê dois a cinco anos de reclusão e multa. É uma pena autônoma da forma por comunicação ou publicação, não apenas percentual adicionado ao caput.',
+'Três a sete anos corresponde a outra figura, relacionada a resultado lesão grave no abandono. O enunciado pede discriminação publicada.',
+'A multa é cumulada com reclusão. Não existe sanção exclusivamente pecuniária nessa forma do § 2º.'
+]);
+reviewQuestion58('q542',3,[
+'A alteração de 2025 prevê três a sete anos de reclusão e multa por lesão grave. A figura exige resultado imputável, não apenas perigo básico.',
+'Dois a cinco anos é faixa básica do abandono e ainda deve ser considerada a multa. Não resolve a figura qualificada por lesão grave.',
+'Detenção de seis meses a três anos não corresponde à redação vigente solicitada. É necessário conferir espécie e limites da pena.',
+'Oito a quatorze anos correspondem à morte e incluem multa. A alternativa muda o resultado e omite sanção cumulativa.',
+'O § 1º tem faixa qualificada própria, não aumento fixo de metade sobre a básica. Qualificadora e majorante são técnicas diferentes.'
+]);
+reviewQuestion58('q543',4,[
+'Um a quatro anos de reclusão e multa é a pena do art. 89, de apropriação ou desvio. O art. 91 tem detenção própria.',
+'Dois a cinco anos de reclusão e multa correspondem à figura básica do art. 90, não à retenção ou utilização de instrumento financeiro.',
+'Um a três anos de detenção não é a faixa do art. 91. Não se pode usar pena de outro tipo por semelhança de assunto.',
+'O art. 91 prevê seis meses a dois anos de detenção e multa. Além da conduta, exige finalidade de vantagem indevida nos termos legais.',
+'A lei não prevê somente multa. A detenção integra a pena básica cumulativamente.'
+]);
+reviewQuestion58('q544',1,[
+'Medidas anteriores ao inquérito podem existir no § 3º, mas destruição como efeito da condenação segue o trânsito exigido pelo § 4º.',
+'Oferecer denúncia não equivale a condenação transitada. O marco definitivo do § 4º não pode ser antecipado automaticamente.',
+'Apreender conserva o material sob controle; destruir é providência distinta. A simples apreensão não dispensa o requisito legal posterior.',
+'O § 4º exige trânsito em julgado da condenação. Não autoriza destruir em todos os casos antes da sentença.',
+'O efeito de destruição previsto depende de trânsito em julgado. Diferencie cautela sobre circulação de material e consequência definitiva da condenação.'
+]);
+reviewQuestion58('q545',0,[
+'Cuidado não concede imunidade para discriminar. O vínculo, quando satisfaz a hipótese legal, agrava em vez de isentar.',
+'O art. 88, § 1º, aumenta um terço pela vítima sob cuidado e responsabilidade do agente. A proteção especial decorre do vínculo, sem presumir crime apenas pela condição de cuidador.',
+'A fração legal é um terço, não metade obrigatória. O fundamento correto não permite alterar o percentual.',
+'A conduta reconhecida como art. 88 é penal. O vínculo de cuidado não a converte automaticamente apenas em questão civil.',
+'Deficiência não elimina capacidade legal. O crime praticado pelo cuidador não produz incapacidade automática da vítima.'
+]);
+reviewQuestion58('q546',2,[
+'Curatela não transfere propriedade dos rendimentos ao curador. Gestão legítima deve respeitar finalidade e limites, sem apropriação pessoal.',
+'O caso afirma desvio de rendimentos, núcleo do art. 89. Não exige necessariamente retenção ou uso de instrumento financeiro específico do 91.',
+'O desvio para proveito próprio corresponde ao art. 89 e a condição de curador está na majorante de um terço. A relação protetiva não legitima usar os bens como pessoais.',
+'Não há abandono em estabelecimento ou desprovimento de necessidades descrito. O fato central é desviar patrimônio.',
+'O vínculo não afasta tipicidade e pode aumentar a pena. Confiança recebida não autoriza incorporar rendimentos alheios.'
+]);
+reviewQuestion58('q547',3,[
+'O art. 90, § 2º, prevê oito a quatorze anos de reclusão e multa pela morte imputável. O caso delimita vigência posterior para não utilizar a pena antiga.',
+'A detenção indicada não corresponde à figura com morte após 2025. A alteração estabeleceu reclusão em faixa própria.',
+'Dois a cinco anos é a forma básica, sem considerar o resultado morte. A resposta não pode ignorar o agravamento comprovado.',
+'Três a sete anos é a hipótese de lesão grave. O resultado narrado foi morte e tem faixa distinta.',
+'A norma não prevê apenas multa. A morte resultante da conduta nas condições legais tem sanção privativa de liberdade cumulada.'
+]);
+reviewQuestion58('q548',4,[
+'Apropriação efetiva não foi demonstrada para afirmar necessariamente art. 89 consumado. O art. 91 possui núcleo e finalidade específicos que podem ser pertinentes.',
+'O caso não informa abandono. Utilizar instrumento financeiro para vantagem indevida não é o núcleo do art. 90.',
+'Não há discriminação por deficiência narrada. A proteção patrimonial tem tipos próprios e não se resume ao art. 88.',
+'O art. 91 abrange uso indevido do meio financeiro com a finalidade indicada, sem exigir apropriação efetiva como elemento adicional universal. A condição de tutor aumenta um terço.',
+'Tutela não autoriza vantagem indevida. O dever de gestão protetiva não transforma utilização abusiva em fato lícito.'
+]);
+reviewQuestion58('q549',0,[
+'A LBI preserva capacidade legal e não associa automaticamente deficiência à incapacidade. Diagnóstico não dispensa respeito à vontade da pessoa.',
+'Curatela é limitada nos termos da LBI e não alcança indistintamente todos os direitos pessoais. Não autoriza apagar autonomia geral.',
+'Acompanhante não substitui automaticamente a vontade. É necessário garantir meios acessíveis de manifestação da própria pessoa.',
+'Avaliar necessidades e circunstâncias é indispensável. A condição de deficiência não permite conclusões uniformes sobre discernimento ou comunicação.',
+'A deficiência não elimina capacidade legal por si. O atendimento deve garantir acessibilidade, respeitar autonomia e examinar se a recusa concreta configura discriminação, sem presumir incapacidade.'
+]);
+reviewQuestion58('q550',0,[
+'I é verdadeira, mas II também: o conceito abrange função transitória ou sem remuneração. A alternativa restringe indevidamente as assertivas corretas.',
+'I exige finalidade específica e II reconhece conceito amplo de agente. III é falsa: divergência interpretativa ou probatória, por si, não configura abuso pelo art. 1º, § 2º.',
+'II é verdadeira, mas III cria criminalização automática da divergência. I também deve ser incluída pela finalidade especial do § 1º.',
+'I é verdadeira, porém III contraria a ressalva legal. II também corresponde ao conceito de sujeito ativo do art. 2º.',
+'A terceira assertiva impede marcar todas. A lei não pune toda decisão depois reformada nem cria responsabilidade penal objetiva.'
+]);
+reviewQuestion58('q551',1,[
+'O parágrafo único exige reincidência em abuso e declaração motivada. Primariedade com automatismo é o oposto da condição legal.',
+'Qualquer condenação anterior não basta. A reincidência deve ser em crime de abuso de autoridade, além da motivação.',
+'Os efeitos dos incisos II e III dependem de reincidência em abuso e declaração motivada na sentença. Não confunda essas condições com a reparação do dano do inciso I ou sanções substitutivas.',
+'São efeitos da condenação penal nas condições do art. 4º. Não se limitam a sanção administrativa independente.',
+'Pena superior a oito anos não é requisito desse parágrafo. A alternativa acrescenta condição e omite a reincidência específica e a motivação.'
+]);
+reviewQuestion58('q552',1,[
+'O art. 3º, § 2º, conta seis meses do fim do prazo para denúncia. A ação subsidiária pressupõe inércia tempestiva do MP, sem tornar privada a natureza original da persecução.',
+'Cinco dias da prisão não é a disciplina da ação subsidiária. Prisão e esgotamento do prazo acusatório são marcos distintos.',
+'A regra não conta um ano da sentença. A ação subsidiária serve à omissão de acusação no prazo, antes dessa sentença.',
+'Três meses após investigação não é o prazo legal. É necessário identificar quando se esgotou o prazo para oferecer denúncia.',
+'Os seis meses não começam necessariamente no fato. O marco expresso é o esgotamento do prazo do Ministério Público para denúncia.'
+]);
+reviewQuestion58('q553',1,[
+'Um a cinco anos é a faixa de inabilitação como efeito do art. 4º. Suspensão substitutiva do art. 5º tem duração e função distintas.',
+'Dois a oito anos não corresponde à sanção substitutiva. A lei fixa meses e não essa faixa de anos.',
+'Vinte e quatro horas é prazo de outros deveres, como nota de culpa. Não é duração da suspensão funcional substitutiva.',
+'O art. 5º, II, prevê suspensão por um a seis meses com perda de vencimentos e vantagens. Distinga-a da inabilitação funcional de um a cinco anos como efeito da condenação.',
+'A suspensão tem limite de um a seis meses. Não se pode impor prazo indeterminado à margem da previsão legal.'
+]);
+reviewQuestion58('q554',3,[
+'Permitir intimidação por terceiro na hipótese legal aumenta a pena, não a reduz. A proteção visa evitar revitimização.',
+'O § 1º prevê dois terços, não triplo. A intensidade do fato não autoriza inventar fração.',
+'Um sexto não é a fração do § 1º do art. 15-A. A norma estabelece aumento de dois terços.',
+'A duplicação pertence à intimidação direta do § 2º. O caso descreve permitir a atuação de terceiro, hipótese distinta.',
+'O § 1º aumenta dois terços quando o agente permite a intimidação por terceiro com indevida revitimização. Se o próprio agente intimida, deve-se examinar a regra diversa de duplicação.'
+]);
+reviewQuestion58('q555',0,[
+'Anulação ou reforma do ato não comprova por si crime. A lei exige conduta típica e finalidade especial demonstrada.',
+'A divergência interpretativa, por si, não configura abuso. Sem prova da finalidade especial e dos demais elementos, a posterior reforma judicial não autoriza responsabilização penal automática.',
+'Não há responsabilidade penal objetiva na lei. Finalidade específica e elementos do tipo concreto devem ser comprovados.',
+'Não obter vantagem pessoal não prova capricho. Cada finalidade deve ser demonstrada, sem inferência automática por exclusão de outra.',
+'Perda funcional exige as condições do art. 4º, não surge automaticamente de qualquer reforma judicial. O caso sequer demonstra crime de abuso.'
+]);
+reviewQuestion58('q556',2,[
+'O art. 9º trata de decretação ou omissões judiciais relativas à privação ilegal. O caso é impedir entrevista reservada, com tipo específico.',
+'O art. 22 tutela ingresso e permanência em imóvel. Não descreve a comunicação confidencial com a defesa.',
+'O art. 20 protege a entrevista pessoal e reservada com advogado contra impedimento sem justa causa. A satisfação pessoal e os demais elementos estão dados para a análise típica.',
+'O art. 25 trata de obtenção e uso consciente de prova ilícita. Não é o núcleo específico da restrição de entrevista narrada.',
+'Agente público é sujeito abrangido, não causa de atipicidade. O exercício da função deve respeitar as garantias do preso.'
+]);
+reviewQuestion58('q557',2,[
+'O art. 16 prevê identificação falsa ao preso nos momentos legalmente indicados. Captura e finalidade de prejudicar estão dadas, sem que a legalidade da prisão legitime essa falsidade.',
+'O art. 32 versa sobre acesso aos autos. Não corresponde ao dever de identificação perante o preso.',
+'O art. 4º prevê efeitos da condenação e não é tipo penal autônomo. A conduta deve ser subsumida ao artigo específico.',
+'O art. 16 descreve precisamente a identificação falsa. O art. 33 não deve ser aplicado necessariamente no lugar do tipo específico sem seus elementos.',
+'Captura legítima não autoriza violar outros deveres da custódia. É possível analisar separadamente a prisão e a falsa identificação.'
+]);
+reviewQuestion58('q558',3,[
+'O § 2º ressalva socorro nas condições legais. Nem todo ingresso sem mandado constitui abuso.',
+'A ausência de mandado não basta se existe hipótese constitucional e legal de socorro comprovada. A tipicidade não é automática.',
+'Socorro é exceção que não depende sempre de ordem judicial prévia. A exigência universal inviabilizaria a própria finalidade emergencial.',
+'O art. 22, § 2º, ressalva socorro, com verificação concreta de seus pressupostos. O caso afirma necessidade comprovada, sem conceder autorização genérica para qualquer entrada alegadamente protetiva.',
+'Consentimento posterior não é requisito dessa ressalva. O fundamento é a necessidade legítima de socorro, não validação retroativa pelo ocupante.'
+]);
+reviewQuestion58('q559',4,[
+'Sigilo genérico não autoriza negar tudo. O art. 32 ressalva estritamente diligências em curso ou futuras cujo segredo seja imprescindível, sem bloquear automaticamente elementos já documentados.',
+'O acesso da defesa não nasce apenas depois de condenação. A garantia se aplica aos procedimentos nas condições legais.',
+'Vantagem econômica não é elementar universal desse artigo. A finalidade de prejudicar é uma das hipóteses subjetivas do art. 1º.',
+'A finalidade específica continua indispensável. A recusa isolada deve ser analisada com o tipo e suas exceções, sem responsabilidade objetiva.',
+'O pedido envolve elementos documentados sem a ressalva de sigilo imprescindível e a recusa visa prejudicar. Pode incidir o art. 32, comprovados os demais elementos, sem converter toda restrição de acesso em crime.'
+]);
+reviewQuestion58('v52-abuso-esferas',5,null);
+reviewQuestion58('v52-abuso-noite',6,null);
+reviewQuestion58('v52-abuso-cela',7,null);
+reviewQuestion58('v52-abuso-cenario',8,null);
+reviewQuestion58('v52-abuso-indicios',9,null);
+reviewQuestion58('v52-abuso-bloqueio',10,null);
+reviewQuestion58('v52-abuso-silencio',6,null);
+reviewQuestion58('v52-abuso-pedido',7,null);
+[
+['penal:19',[
+'Pessoa afirma ser fiscal, mas não pratica ato de função; outra efetivamente passa a exercê-la sem autorização. O art. 328 exige usurpar o exercício, não mera afirmação. Vantagem efetivamente auferida qualifica, enquanto simples pretensão não basta para esse resultado.',
+'O particular ameaça auxiliar do funcionário para impedir ato legal, mas a equipe conclui a medida. Pode haver resistência básica, pois o auxiliar é protegido e a frustração não é requisito do caput. A não execução causada pela resistência é hipótese qualificada.',
+'Motorista recusa deliberadamente ordem legal de parada em policiamento preventivo criminal. O Tema 1060 admite desobediência nesse contexto. Isso não significa converter toda infração administrativa de trânsito em crime.',
+'Usuária reclama firmemente e pede identificação para formalizar queixa, sem insultos ou ameaças. A crítica legítima não configura automaticamente desacato. A ADPF 496 manteve o tipo, mas exige interpretação restritiva e atenção ao menosprezo funcional efetivo.',
+'Particular cobra por suposta influência sobre fiscal e insinua repasse de parte do valor. Aponta tráfico de influência e sua majorante, mesmo com fiscal alheio. Já oferecer vantagem diretamente ao funcionário para alterar ato exige comparar corrupção ativa, consumável apesar da recusa.'
+]],
+['penal:16',[
+'A pessoa adulta é submetida a conduta sexual mediante fraude que impede sua vontade livre, sem violência, grave ameaça ou vulnerabilidade legal. O art. 215 merece exame. Ausência de violência não torna todo fato automaticamente importunação.',
+'Chefe constrange subordinada para favorecimento sexual usando autoridade funcional e é recusado. A obtenção não é indispensável ao assédio do art. 216-A. Já ato libidinoso sem anuência, sem relação hierárquica e sem crime mais grave pode apontar importunação.',
+'O registro íntimo foi autorizado, mas antigo parceiro o publica sem anuência para humilhar. Registrar e divulgar exigem consentimentos distintos. A divulgação pode realizar art. 218-C e sua causa de aumento, sem depender de vantagem econômica.',
+'No fato regido pela redação indicada, a vítima é menor de quatorze e há os demais elementos do art. 217-A. Consentimento e experiência anterior não afastam a vulnerabilidade legal. Não se exige violência física como condição adicional universal dessa hipótese etária.',
+'A vítima não oferece representação em delito dos Capítulos I ou II do Título VI. O art. 225 prevê ação pública incondicionada. Isso não elimina privacidade e assistência, nem autoriza exposição desnecessária dos dados da ocorrência.'
+]],
+['penal:17',[
+'Cartão de crédito é documento particular por equiparação; testamento particular é equiparado a público no art. 297. O nome civil do documento não substitui essas regras especiais. No aumento funcional do art. 297, a fração é um sexto.',
+'Documento autêntico contém declaração falsa inserida para criar obrigação juridicamente relevante. A alteração está no conteúdo ideológico, não necessariamente na forma material. Uso consciente do documento tem disciplina própria e exige examinar absorção quando praticado pelo mesmo falsificador.',
+'Pessoa fornece nome falso por vantagem sem documento; outra apresenta documento verdadeiro de terceiro como próprio. A primeira aponta art. 307, a segunda art. 308. Documento verdadeiro alheio não é automaticamente documento materialmente falso do art. 304.',
+'Manifestação pública estimula prática criminosa; outra exalta fato criminoso ocorrido. Compare incitação e apologia pelos verbos. Defender alteração de lei ou criticar política criminal não equivale necessariamente a nenhuma delas.',
+'Quatro pessoas combinam apenas um delito isolado, sem vínculo estável. Pode haver concurso, sem associação básica automática. O § 2º do art. 288 tem outra hipótese para solicitar ou contratar crime a integrante de associação, sem exigir ingresso estável do solicitante.'
+]],
+['penal:20',[
+'Autoridade conclui que racismo exige prisão preventiva automática por ser inafiançável. A vedação de fiança não elimina análise cautelar fundamentada. Imprescritibilidade é outro efeito constitucional, ligado ao transcurso do tempo e não à prisão obrigatória.',
+'Dois autores ofendem a dignidade de alguém por etnia. Pode incidir injúria racial com aumento de metade pelo concurso. Religião integra o art. 1º, mas não deve ser inserida silenciosamente no rol específico do art. 2º-A.',
+'Restaurante recusa atendimento por cor e repartição impede pessoa habilitada de assumir cargo por procedência nacional. Os tipos específicos são diferentes, arts. 8º e 3º. Comece pelo comportamento e pelo serviço, sem chamar toda discriminação de injúria.',
+'Autor alega brincadeira em conduta já configurada como crime. Contexto ou finalidade recreativa pode aumentar a pena pelo art. 20-A. A majorante funcional do 20-B tem alcance próprio e não se estende indistintamente a todos os artigos.',
+'Sentença pretende perda de cargo apenas por existir condenação. O art. 18 exige declaração motivada desse efeito. Não confunda essa regra com a Lei de Tortura, cujo efeito funcional tem disciplina e entendimento próprios.'
+]],
+['penal:21',[
+'Uma pessoa é investigada por hediondo e a autoridade considera impossível qualquer liberdade sem fiança. Inafiançabilidade não é prisão automática. A custódia depende dos requisitos cautelares e a classificação não torna todos os crimes imprescritíveis.',
+'Roubo apresenta somente arma branca, sem outra hipótese do rol. Não se acrescenta hediondez por analogia ou impressão de gravidade. O rol seleciona figuras específicas, inclusive nos contextos de lesão escolar.',
+'O caso envolve arma de uso restrito, sem outra circunstância, e o candidato marca todo art. 16 como hediondo. A Lei 8.072 delimita uso proibido nessa previsão. Crimes especiais e novos artigos do ECA devem corresponder às remissões exatas do rol.',
+'O juiz fixa fechado apenas porque o crime é hediondo. O Tema 972 exige individualização e não determina aberto para todos. A temporária, quando cabível, tem 30 dias prorrogáveis em extrema e comprovada necessidade, sem prisão obrigatória.',
+'O fato é anterior à lei que tornou a progressão mais rigorosa. A lei penal gravosa não retroage apenas porque a execução ocorre depois. Fração de progressão, regime inicial e livramento condicional são questões relacionadas, mas distintas.'
+]],
+['penal:22',[
+'Particular constrange por grave ameaça e sofrimento mental para obter confissão, sem conseguir obtê-la. A modalidade não exige servidor nem sucesso da finalidade. Tortura-castigo possui vínculo e finalidade diferentes, que devem ser demonstrados.',
+'Após a alteração indicada, mulher sofre reiteradamente intenso sofrimento mental em contexto doméstico e familiar. É necessário examinar o inciso III por seus elementos próprios. Não se presume tortura em todo conflito nem se exige automaticamente confissão ou custódia estatal.',
+'Quem devia apurar tortura toma conhecimento e deliberadamente se omite podendo agir. O § 2º descreve omissão própria, com detenção de um a quatro anos. Não executar pessoalmente a violência não elimina esse dever concreto.',
+'Condenado a quatro anos por tortura sofre interdição pelo dobro: oito anos, no regime do § 5º. Majorante por agente público é outro cálculo, de um sexto a um terço. Perda funcional não se confunde com a duração dessa interdição.',
+'Tortura ocorre no exterior contra vítima brasileira. O art. 2º apresenta esse vínculo e, alternativamente, agente em local sob jurisdição brasileira. Não exija as duas condições juntas nem confunda incidência da lei com poder irrestrito de investigar fora do país.'
+]],
+['penal:23',[
+'Guarda de Município pequeno tem pedido negado exclusivamente por população. O STF afastou essa barreira, mas não dispensou formação e controle. Registro da arma, possibilidade de porte funcional e autorização concreta precisam ser examinados separadamente.',
+'Arma de uso permitido é mantida irregularmente na residência do agente. O art. 12 tem detenção, enquanto outras condutas do art. 14 têm reclusão. Não se deve trocar posse e porte sem examinar local, autorização e condição do responsável.',
+'O candidato lê proibição de fiança nos parágrafos dos arts. 14 e 15 e conclui por prisão automática. A ADI 3112 afastou as restrições indicadas. No disparo, ainda se observa subsidiariedade em relação à finalidade de outro crime.',
+'Comércio ilegal de armas funciona clandestinamente em residência. O art. 17 contempla a equiparação e não exige loja registrada. Tráfico internacional tem elemento próprio e não decorre simplesmente da clandestinidade.',
+'A arma está ligada ao contexto de drogas previsto no art. 21-A. A fração é dois terços e os tipos abrangidos são os legalmente indicados. Não se aplica automaticamente a toda infração de armas nem retroativamente quando mais grave.'
+]],
+['penal:24',[
+'Mulher sofreu violência de antigo parceiro com quem nunca morou. Coabitação não é requisito universal da relação íntima de afeto do art. 5º. Violência vicária protetiva também não equivale necessariamente ao crime específico de vicaricídio.',
+'Delegado em Município que não é sede de comarca avalia monitoração emergencial. O art. 12-D tem hipótese própria e não repete a atribuição excepcional ao policial sem delegado do art. 12-C. Não copie permissões de um artigo para outro.',
+'A vítima pede medida urgente sem boletim ou ação ajuizada e há risco demonstrado. O art. 19 permite proteção autônoma, sem aguardar condenação. A duração se liga à persistência do risco, não a prazo máximo abstrato inventado.',
+'Após descumprimento anterior, o juiz decide não monitorar sem explicar a opção. Nas hipóteses prioritárias, o § 9º exige motivação expressa. Medidas cíveis executáveis não dependem de ação principal pela regra do § 10.',
+'O agressor descumpre dolosamente decisão judicial de medida e é preso em flagrante. O art. 24-A prevê reclusão de dois a cinco anos e multa, com fiança somente judicial. Não se pode usar a antiga pena ou a competência geral policial sem a regra especial.'
+]],
+['penal:25',[
+'A destinação da cannabis ao próprio consumo está comprovada. O Tema 506 afasta a natureza penal nessa hipótese, sem legalizar comércio ou descriminalizar todas as drogas. Quantidade isolada não permite substituir a análise dos elementos objetivos.',
+'O fornecimento é gratuito, mas não reúne os requisitos especiais de oferecimento eventual para consumo conjunto. Gratuidade não exclui todo tráfico. Compare os verbos e as finalidades antes de optar entre caput, § 3º e consumo próprio.',
+'O condenado é primário, mas há dedicação criminosa demonstrada. Primariedade sozinha não satisfaz o § 4º. A redução exige os requisitos cumulativos e não desclassifica automaticamente o delito para art. 28.',
+'Duas pessoas colaboram em um episódio sem vínculo estável. Pode existir concurso no tráfico, sem associação do art. 35 automática. Financiamento, informação e prescrição culposa têm tipos autônomos com elementos distintos.',
+'Fato antigo é julgado após criação da duplicação especial do art. 40-A. Se mais gravosa, a nova norma não retroage. As majorantes do art. 40 também exigem hipótese e artigos abrangidos, sem incluir todo delito da lei.'
+]],
+['penal:26',[
+'Ato correspondente a contravenção é praticado aos 17 anos, com julgamento após a maioridade. O ECA considera a idade do fato e inclui contravenção no ato infracional. Para criança, a resposta é protetiva, sem internação socioeducativa obrigatória.',
+'Adolescente civilmente identificado é submetido a nova identificação compulsória por rotina, sem dúvida fundada. O art. 109 não autoriza essa prática genérica. A internação provisória também exige fundamentos próprios e não pode ultrapassar 45 dias.',
+'A questão compara serviços comunitários e liberdade assistida. Os primeiros têm máximo de seis meses, a segunda mínimo de seis. A mesma quantidade não significa o mesmo sentido de limite.',
+'Após descumprimento de medida, ainda existe outra resposta adequada. O art. 122, § 2º, impede internação nessa situação. Na internação definitiva, reavalie ao menos semestralmente e observe teto e liberação compulsória próprios.',
+'O estabelecimento vende bebida e invoca apenas multa administrativa. O tipo penal do art. 243 continua a exigir exame separado, sem que a esfera administrativa o substitua. Os crimes do Estatuto têm ação pública incondicionada e regras próprias de procedimento.'
+]],
+['penal:27',[
+'Parente desvia benefício da pessoa idosa e pede escusa familiar. O art. 95 exclui arts. 181 e 182 nos crimes do Estatuto e prevê ação pública incondicionada. A disciplina processual após 2025 também não deve ser substituída pela antiga regra da Lei 9.099.',
+'O banco nega crédito só por superendividamento comprovado, sem discriminação adicional. O art. 96, § 3º, ressalva essa hipótese. Isso não autoriza negar serviço simplesmente pela idade ou humilhar o cliente.',
+'Exposição da pessoa idosa a condições degradantes causa lesão grave imputável. O art. 99, § 1º, atual prevê três a sete anos de reclusão. Diferencie da morte do § 2º e da figura de abandono do art. 98.',
+'Credor retém cartão de benefício para assegurar dívida. O art. 104 contém essa finalidade e a dívida não legitima o meio. Condicionar acolhimento à procuração em favor da entidade é outra figura, do art. 103.',
+'Pessoa idosa lúcida é coagida a testar. O art. 107 não exige falta de discernimento, ao contrário de elementos específicos de outros tipos. Idade não autoriza presumir incapacidade nem negar autonomia.'
+]],
+['penal:28',[
+'Atendente recusa ouvir pessoa com deficiência e se dirige apenas ao acompanhante. A LBI preserva capacidade e autonomia, exigindo acessibilidade e avaliação concreta. Deficiência intelectual não autoriza supressão automática da vontade.',
+'A discriminação é praticada por publicação. O art. 88, § 2º, tem faixa de dois a cinco anos e multa. A destruição do material como efeito da condenação requer trânsito, diferente das providências provisórias.',
+'Curador desvia rendimentos para si. A curatela não lhe transfere propriedade; art. 89 e aumento de um terço devem ser examinados. O vínculo protetivo não é imunidade para apropriação.',
+'Abandono causa morte após a mudança de 2025. O art. 90, § 2º, prevê oito a quatorze anos e multa, com nexo e imputação do resultado. Encaminhamento regular a serviço especializado não é abandono automático.',
+'Tutor usa meio eletrônico de benefício para vantagem indevida sem apropriação efetiva comprovada. O art. 91 tem conduta e finalidade próprias e aumento pelo vínculo. Não se deve afirmar necessariamente art. 89 consumado sem seu núcleo demonstrado.'
+]],
+['penal:29',[
+'Ato é reformado por interpretação divergente e não se prova finalidade de prejudicar, beneficiar ou agir por capricho. A reforma isolada não basta para crime de abuso. Examine sujeito, tipo específico e finalidade, sem responsabilidade objetiva.',
+'A sentença impõe perda funcional sem reincidência em abuso e sem motivação. O art. 4º exige essas condições para os efeitos indicados. Suspensão substitutiva de um a seis meses é sanção diferente da inabilitação de um a cinco anos.',
+'A prisão foi legal, mas o agente identifica-se falsamente ao preso para prejudicá-lo e impede contato reservado com advogado sem justa causa. A licitude inicial não autoriza os demais atos. Cada dever e finalidade devem ser individualizados.',
+'Agente entra exclusivamente para socorro de necessidade comprovada. O art. 22 ressalva essa situação, sem fazer da ausência de mandado prova automática de abuso. Já intimidar diretamente vítima com indevida revitimização tem consequência distinta de permitir intimidação por terceiro.',
+'Defesa pede diligências já documentadas sem sigilo imprescindível de atos em andamento ou futuros. A negativa destinada a prejudicar pode configurar art. 32, presentes seus requisitos. Sigilo genérico não autoriza bloquear todo o procedimento.'
+]]
+].forEach(([id,cases])=>{cases.forEach((text,chapter)=>reviewChapter58(id,chapter,'Exemplo resolvido: '+text));REVIEW_V58.checkedLessons.push(id);});
