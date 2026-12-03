@@ -7,7 +7,7 @@ with sync_playwright() as p:
  c=b.new_context(viewport={'width':390,'height':844},ignore_https_errors=True);page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(sys.argv[1] if len(sys.argv)>1 else 'http://127.0.0.1:3011');page.wait_for_function('state!==null')
  page.evaluate('state.onboardingDone=true;store()')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V59'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')==(sys.argv[2] if len(sys.argv)>2 else 'V59')
  def chapter(id,n):
   page.evaluate('''([id,n])=>{activeLesson=id;view='lesson';readerMobilePanel='';state.readingPositions[id]=n;lessonReader(LESSONS[id]).studyMode='theory';render()}''',[id,n])
  ids=page.evaluate('Object.keys(MATH_VISUAL_V59)');checks=0
@@ -39,7 +39,7 @@ with sync_playwright() as p:
  page.set_viewport_size({'width':390,'height':844});chapter('rlm:6',0)
  page.locator('.math-lab').screenshot(path='/tmp/math-v59-mobile.png')
  page.evaluate('navigator.serviceWorker.register("./sw.js")');page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v59-matematica-1")).match("./matematica-visual-v59.js"))')
+ page.wait_for_function('async cache=>!!(await (await caches.open(cache)).match("./matematica-visual-v59.js"))',arg=sys.argv[3] if len(sys.argv)>3 else "rota-study-v59-matematica-1")
  c.set_offline(True);page.reload();page.wait_for_function('state!==null');chapter('rlm:0',1)
  assert page.locator('.math-fraction-bar').count()==3
  assert page.evaluate("lessonReader(LESSONS['rlm:0']).notes[1]")=='Nota preservada V59'

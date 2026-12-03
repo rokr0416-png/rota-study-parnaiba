@@ -70,3 +70,11 @@ Usar `referenceType: 'study'` nas aulas sem estudo de dispositivos legais. O lei
 Nos capítulos dessa disciplina, apresentar uma representação do conceito antes do aprofundamento em prosa: barras para partes de um todo, diagramas para relações entre conjuntos, gráficos e retas para raízes e sinais, tabelas-verdade para conectivos e quadros de transformação para cálculos. A representação precisa mostrar uma relação matemática; não usar imagens apenas decorativas.
 
 Explicar cada etapa da resolução, explicitar as hipóteses do modelo e destacar o detalhe que altera a resposta. Acrescentar uma aplicação curta com dados diferentes e resposta inicialmente recolhida, acessível por teclado. Manter texto equivalente para diagramas, indicar escalas ilustrativas e não depender apenas de cores. Preservar os parágrafos originais e seus índices para compatibilidade com notas e destaques.
+
+## Ambiente das aulas — leitor de documentos da V60
+
+Aplicar a moldura compartilhada a todas as disciplinas: folha central com margens legíveis, fundo neutro, índice lateral recolhível e ferramentas em painel separado. A barra fixa reúne navegação por seções, zoom de leitura, ajuste de largura, busca, anotações e impressão da seção atual. A numeração corresponde às seções reais da aula: capítulos, recordação e referências.
+
+Manter a paleta do documento independente da moldura. No tema padrão, usar folha clara; respeitar preferências explícitas por claro, sépia ou escuro. Em telas estreitas, os painéis se tornam diálogos com fechamento por botão, fundo externo e Escape; manter foco dentro do painel aberto e devolvê-lo ao controle de origem. A navegação por seção também aceita o número seguido de Enter.
+
+Busca, controles e impressão devem funcionar sem reescrever o material, sem alterar IDs de progresso ou índices de parágrafos. Preservar consulta às leis, destaques, trechos pessoais, notas e recordação. Verificar todas as disciplinas, ampliação, temas, teclado e funcionamento offline ao alterar o leitor.

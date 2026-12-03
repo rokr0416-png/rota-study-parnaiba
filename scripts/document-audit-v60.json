@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "url": "http://127.0.0.1:3011",
+  "responsiveThemeCombinations": 20,
+  "search": "accent-insensitive, visual content, chapter passage navigation, empty result and escaped query passed",
+  "sectionNavigation": "passed",
+  "zoomAndWidth": "passed",
+  "mobileKeyboardAndFocus": "passed",
+  "legalConsultation": "passed",
+  "printCurrentSection": "passed",
+  "notesAndMarks": "preserved",
+  "offline": "passed",
+  "errors": []
+}
