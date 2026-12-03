@@ -150,3 +150,40 @@ body.light .document-reader{--doc-ui-bg:#fff;--doc-ui-panel:#f7f8fa;--doc-ui-tex
  .document-header .workspace-normal-bar{grid-template-columns:minmax(0,1fr) auto;padding:6px 8px;gap:4px}
  .document-reading-controls{min-width:0;gap:0}.document-zoom .btn{min-width:28px}.document-zoom select{width:62px}.document-header .document-fit{min-width:30px;padding:5px}
 }
+
+/* V60.1 — hierarquia mais leve e maior área útil para leitura. */
+.document-header .workspace-normal-bar{min-height:48px;padding-top:5px;padding-bottom:5px}
+.document-location{padding-top:4px;padding-bottom:4px}
+.document-reader .reader-content .study-mode-options{display:flex;justify-content:flex-start}
+.document-reader .reader-content .study-mode-button{flex:0 1 auto;min-width:0;white-space:nowrap}
+.document-reader .reader-content .study-mode{padding-bottom:14px;margin-bottom:22px}
+.document-reader .reader-content .reader-chapter h2{margin-top:10px;margin-bottom:24px}
+.document-reader .reader-index-item{transition:background-color .15s,border-color .15s}
+.document-reader .reader-index-item:hover{background:#7aa6f010}
+.document-reader .reader-content .math-lab{border-radius:8px;background:var(--panel-2);padding:clamp(16px,2.3vw,26px)}
+.document-reader .reader-content .math-lab header h3{font-size:1.25em;line-height:1.4}
+.document-reader .reader-content .math-lab h4{margin-top:24px}
+.document-reader .reader-content .math-steps li{padding-bottom:8px}
+.document-reader .workspace-tools .reader-toolbar{gap:8px;border-bottom:1px solid var(--doc-ui-line);padding-bottom:16px}
+.document-reader .workspace-tools .reader-toolbar .btn[aria-expanded=true]{color:var(--doc-ui-accent);background:#7aa6f018;border-color:var(--doc-ui-accent)}
+.document-reader .reader-tool-panel textarea:focus{border-color:var(--doc-ui-accent);outline:2px solid #7aa6f030;outline-offset:2px}
+.document-reader .document-search-result:hover strong{text-decoration:underline;text-underline-offset:3px}
+@media(min-width:1100px){
+ .reader-workspace .document-reader .reader-content{margin-top:24px;padding-top:32px}
+ .reader-workspace .document-reader .reader-index,.reader-workspace .document-reader .workspace-tools{top:158px;margin-top:24px;max-height:calc(100dvh - 174px)}
+}
+@media(max-width:700px){
+ .document-header .document-title h1{font-weight:600}
+ .document-header .workspace-normal-bar{padding-top:3px;padding-bottom:3px}
+ .document-location{padding-top:3px;padding-bottom:3px}
+ .reader-workspace .document-reader .reader-content,.reader-focus.reader-workspace .document-reader .reader-content{padding:20px 16px}
+ .document-reader .reader-content .study-mode{margin-bottom:20px;padding-bottom:12px}
+ .document-reader .reader-content .study-mode-button{font-size:10px;padding:7px 9px}
+ .document-reader .reader-content .reader-chapter h2{font-size:22px;line-height:1.35;margin-bottom:22px}
+ .document-reader .reader-content .math-lab{margin-top:22px;padding:16px 12px}
+ .document-reader .reader-content .math-lab header h3{font-size:1.2em}
+ .document-reader .reader-content .math-lab p{line-height:1.7}
+ .document-reader .reader-content .math-warning{padding:12px}
+ .document-reader .reader-content .math-steps{padding-left:20px}
+}
+@media(prefers-reduced-motion:reduce){.document-reader .reader-index-item{transition:none}}
