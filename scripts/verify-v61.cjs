@@ -15,3 +15,6 @@ assert.ok(app.includes("k!=='law'||(hasLawStudyMode(l)&&!editorialPilot61(l.id))
 assert.ok(app.includes("mode==='law'&&(!hasLawStudyMode(l)||editorialPilot61(l.id))"),'Modo legado deve retornar à teoria no piloto');
 assert.ok(app.includes('renderLawNotes(l,page)+readerChapterRecall(l,page)'),'Legislação comentada continua no capítulo');
 assert.ok(app.includes("hasLawStudyMode(l)&&!editorialPilot61(l.id)?studyModeJump('law','Consultar lei seca')"),'Sem atalho redundante na revisão piloto');
+
+const sizes=JSON.parse(vm.runInContext('JSON.stringify(editorialSizeOptions61(14.4))',c));assert.equal(sizes.length,16);assert.equal(sizes[0][0],'14');assert.equal(sizes.at(-1)[0],'28');assert.ok(sizes.some(x=>x[0]==='14.4'));
+assert.ok(js.includes('editorialPreferences61(p)'));assert.ok(app.includes('syncEditorialPreferences61(el,p)'));assert.ok(app.includes("reader-reset-appearance"));assert.ok(app.includes("reader-text-size"));

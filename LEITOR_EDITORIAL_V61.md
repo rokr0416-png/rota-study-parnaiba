@@ -26,3 +26,7 @@ Os botões de dispositivos citados agora expandem o texto legal diretamente abai
 ## V61.3 — acabamento editorial
 
 Refinamento restrito às três aulas piloto. Ajusta medida e ritmo do texto, hierarquia do título, abas, índice, estado ativo das ferramentas, legislação contextual sem molduras redundantes, revisão e recordação ativa. Mantém a consulta jurídica integrada ao conteúdo e a paleta aprovada. Preserva as opções de tamanho, fonte, espaçamento, largura e tema. Nenhum conteúdo ou banco foi alterado. Validação visual e testes de navegador ainda pendentes.
+
+## V61.4 — personalização de leitura
+
+O menu Aa no cabeçalho concentra aparência, tipografia, tamanho (14–28 px), espaçamento e largura, com amostra e restauração dos padrões. As mudanças atualizam a aparência sem reconstruir o conteúdo ou abrir Ferramentas. A impressão permanece no menu. As preferências existentes continuam salvas pelo mesmo mecanismo; nenhum conteúdo, marcação ou progresso é alterado pelo reset. As três aulas piloto mantêm o novo leitor. Fontes locais com fallback, sem dependência de rede. Testes em navegador pendentes.

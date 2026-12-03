@@ -224,3 +224,32 @@ body:not(.light) .document-reader.editorial-reader[data-reader-theme=system] .re
   .editorial-reader .reader-content .reader-passage.reader-callout{padding:14px 34px 14px 12px}
  }
 }
+
+/* V61.4 — um único lugar para ajustar a leitura; amostra local e ajustes imediatos. */
+@media screen {
+ .editorial-reader .editorial-preferences>summary{gap:8px;font:600 12px/1.4 var(--ed-sans);color:var(--ed-ink)}
+ .editorial-reader .ed-aa{font-size:17px;letter-spacing:-.05em;font-weight:650}
+ .editorial-reader .editorial-preferences .document-options-body{width:min(336px,calc(100vw - 20px));max-height:calc(100dvh - 90px);overflow-y:auto;overscroll-behavior:contain;padding:18px;box-sizing:border-box;border-radius:12px}
+ .editorial-reader .ed-pref-heading{margin:0 0 16px}
+ .editorial-reader .ed-pref-heading strong{font:650 15px/1.4 var(--ed-sans)}
+ .editorial-reader .ed-pref-heading p,.editorial-reader .ed-pref-save{font:400 12px/1.5 var(--ed-sans);color:var(--ed-muted);margin:5px 0 0}
+ .editorial-reader .ed-pref-field{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);align-items:center;gap:8px;margin:9px 0}
+ .editorial-reader .ed-pref-field label{font:550 12px/1.4 var(--ed-sans);color:var(--ed-ink)}
+ .editorial-reader .ed-pref-field select{box-sizing:border-box;width:100%;min-width:0;min-height:40px;padding:7px 8px;color:var(--ed-ink);background:var(--ed-paper);border:1px solid var(--ed-line);border-radius:7px;font:500 12px/1.4 var(--ed-sans)}
+ .editorial-reader .ed-pref-preview{margin:16px 0 10px;padding:14px 12px;background:var(--ed-paper);border:1px solid var(--ed-line);border-radius:8px}
+ .editorial-reader .ed-pref-preview span{font:600 10px/1.4 var(--ed-sans);letter-spacing:.07em;color:var(--ed-muted)}
+ .editorial-reader .ed-pref-preview p{font-family:var(--ed-body);font-size:var(--reader-size);line-height:var(--reader-leading);color:var(--ed-ink);margin:8px 0 0;overflow-wrap:anywhere}
+ .editorial-reader .ed-pref-footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:4px;border-top:1px solid var(--ed-line);margin-top:14px;padding-top:8px}
+ .editorial-reader .ed-pref-footer .btn{width:auto;margin:0;padding:8px;font-size:12px;min-height:44px}
+ .reader-workspace .document-reader.editorial-reader[data-reader-spacing=compact]{--reader-leading:1.6}
+ .reader-workspace .document-reader.editorial-reader[data-reader-spacing=normal]{--reader-leading:1.78}
+ .reader-workspace .document-reader.editorial-reader[data-reader-spacing=wide]{--reader-leading:2}
+ .editorial-reader .reader-chapter .law-verbatim p{font-family:var(--ed-body);font-size:var(--reader-size);line-height:var(--reader-leading)}
+ @media(max-width:700px){
+  .editorial-reader .ed-options-label{display:none}
+  .editorial-reader .editorial-preferences>summary{min-width:44px;justify-content:center}
+  .editorial-reader .editorial-preferences .document-options-body{padding:14px;max-height:calc(100dvh - 100px)}
+  .editorial-reader .ed-pref-field select{font-size:16px;min-height:44px}
+  .editorial-reader .ed-pref-field label{font-size:12px}
+ }
+}
