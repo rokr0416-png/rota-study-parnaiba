@@ -15,7 +15,7 @@ with sync_playwright() as p:
    page.set_viewport_size({'width':width,'height':900})
    for view in ['contests','today','lessons','edital','questions','review','progress','settings']:
     page.evaluate('(v)=>navigate(v)',view)
-    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(theme,width,view)
+    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(theme,width,view,page.evaluate("""()=>[...document.querySelectorAll('body *')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.right>innerWidth+1&&getComputedStyle(e).position!=='fixed'}).slice(0,12).map(e=>[e.tagName,e.className?.baseVal||String(e.className),Math.round(e.getBoundingClientRect().right)])"""))
    page.evaluate("activeLesson='const:1';view='lesson';readerMobilePanel='';readerState().prefs.theme='system';render()")
    reader=page.locator('.editorial-reader')
    assert reader.evaluate("(el)=>getComputedStyle(el).getPropertyValue('--ed-accent').trim().toLowerCase()")==accent
@@ -38,7 +38,7 @@ with sync_playwright() as p:
  assert page.evaluate("SNIP_COLORS.green")=='Lavanda'
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v64-focus-1")).match("./design-system-focus-v64.css"))')
+ page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v641-hoje-1")).match("./design-system-focus-v64.css"))')
  ctx.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.locator('link[href="design-system-focus-v64.css"]').count()==1
  assert not errors,errors

@@ -47,7 +47,7 @@ with sync_playwright() as p:
  assert page.locator('[data-action="errors-history-open"]').count()==2
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v64-focus-1");return !!(await c.match("./caderno-erros-v621.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v641-hoje-1");return !!(await c.match("./caderno-erros-v621.js"))}')
  ctx.set_offline(True);page.reload();page.wait_for_function('state!==null')
  page.evaluate('navigate("questions")')
  page.locator('[data-tab="history"]').click()
