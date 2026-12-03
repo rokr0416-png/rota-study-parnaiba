@@ -434,7 +434,7 @@ function readerToolPanel(l,page){
  if(readerTools==='search')return renderDocumentSearch60(l);
  if(readerTools==='appearance')return '<section class="reader-tool-panel" aria-label="Preferências de leitura"><div class="reader-tool-heading"><strong>Preferências de leitura</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div><div class="reader-pref-row"><span>Tamanho do texto</span><div><button class="btn secondary small" data-action="reader-size" data-delta="-2" '+(p.size<=14?'disabled':'')+' aria-label="Diminuir texto">A−</button> <strong>'+p.size+' px</strong> <button class="btn secondary small" data-action="reader-size" data-delta="2" '+(p.size>=28?'disabled':'')+' aria-label="Aumentar texto">A+</button></div></div><div class="reader-pref-row"><label for="reader-theme">Aparência</label><select id="reader-theme" data-action="reader-theme">'+[['system','Do aplicativo'],['light','Claro'],['sepia','Sépia'],['dark','Escuro']].map(([v,t])=>'<option value="'+v+'" '+(p.theme===v?'selected':'')+'>'+t+'</option>').join('')+'</select></div><div class="reader-pref-row"><label for="reader-spacing">Espaçamento</label><select id="reader-spacing" data-action="reader-spacing">'+[['compact','Compacto'],['normal','Normal'],['wide','Amplo']].map(([v,t])=>'<option value="'+v+'" '+(p.spacing===v?'selected':'')+'>'+t+'</option>').join('')+'</select></div>'+(editorialPilot61(l.id)?editorialFontControl61(p):'')+'<p class="caption">Ajustes exclusivos do leitor, salvos neste dispositivo.</p></section>';
  if(readerTools==='snippets')return '<section class="reader-tool-panel" aria-label="Trechos e flashcards pessoais"><div class="reader-tool-heading"><strong>Meus trechos</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div>'+snipNotebook(l)+'</section>';
- if(readerTools==='notes')return '<section class="reader-tool-panel" aria-label="Caderno da aula"><div class="reader-tool-heading"><strong>Caderno da aula</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div>'+(page<l.chapters.length?'<label for="reader-note">Anotação do capítulo '+(page+1)+'</label><textarea id="reader-note" data-action="reader-note" rows="4" maxlength="12000" placeholder="Escreva com suas palavras…">'+escapeHtml(r.notes[page]||'')+'</textarea><p class="caption">Salvamento automático ao digitar.</p>':'<p class="caption">Abra um capítulo para escrever uma anotação.</p>')+'<div class="reader-notebook">'+l.chapters.map((ch,i)=>{const marks=r.marks[i]||[],note=r.notes[i]||'';return note||marks.length?'<details><summary>'+escapeHtml(ch.title)+' · '+marks.length+' destaque(s)</summary>'+(note?'<p class="reader-note-copy">'+escapeHtml(note)+'</p>':'')+marks.map(j=>'<blockquote>'+escapeHtml(ch.paras[j]||'')+'</blockquote>').join('')+'<button class="btn ghost small" data-action="reading-page" data-page="'+i+'">Ir ao capítulo '+icon('arrow',14)+'</button></details>':''}).join('')+'</div></section>';
+ if(readerTools==='notes')return '<section class="reader-tool-panel" aria-label="Caderno da aula"><div class="reader-tool-heading"><strong>Caderno da aula</strong><button class="btn ghost small" data-action="reader-tool" data-tool="">Fechar</button></div>'+(page<l.chapters.length?'<label for="reader-note">Anotação do capítulo '+(page+1)+'</label><textarea id="reader-note" data-action="reader-note" rows="4" maxlength="12000" placeholder="Escreva com suas palavras…">'+escapeHtml(r.notes[page]||'')+'</textarea><p class="caption">Salvamento automático ao digitar.</p>'+(editorialPilot61(l.id)?'<p class="caption ed-note-count" id="ed-note-count">'+editorialNoteCount61(r.notes[page])+'</p>':'')+'':'<p class="caption">Abra um capítulo para escrever uma anotação.</p>')+'<div class="reader-notebook">'+l.chapters.map((ch,i)=>{const marks=r.marks[i]||[],note=r.notes[i]||'';return note||marks.length?'<details><summary>'+escapeHtml(ch.title)+' · '+marks.length+' destaque(s)</summary>'+(note?'<p class="reader-note-copy">'+escapeHtml(note)+'</p>':'')+marks.map(j=>'<blockquote>'+escapeHtml(ch.paras[j]||'')+'</blockquote>').join('')+'<button class="btn ghost small" data-action="reading-page" data-page="'+i+'">Ir ao capítulo '+icon('arrow',14)+'</button></details>':''}).join('')+'</div></section>';
  return '';
 }
 function readerParagraph(l,page,p,i){
@@ -817,18 +817,25 @@ function snipCapture(){
  const start=before.toString().length,quote=r.toString(),text=el.textContent||'',end=start+quote.length;
  if(!quote.trim()||quote.length>1600||text.slice(start,end)!==quote){snipClear();return;}
  snipDraft={lesson:l.id,segment:el.dataset.snipSegment,source:el.dataset.snipSource||'Trecho da aula',start,end,quote,hash:snipHash(text)};
- snipShow(el);
+ snipShow(el,r);
 }
 function snipClear(){snipDraft=null;snipEditing=false;$('#snip-toolbar')?.remove();}
-function snipShow(el){
- const host=$('.reader-page');if(!host)return;
- let bar=$('#snip-toolbar');if(bar&&bar.parentElement===host)return;
+function snipShow(el,range){
+ const host=$('.reader-page'),l=lessonForTopic(activeLesson);if(!host||!l)return;
+ const editorial=editorialPilot61(l.id);
+ let bar=$('#snip-toolbar');if(bar&&bar.parentElement===host&&!editorial)return;
+ if(editorial){
+  if(!bar||bar.parentElement!==host){bar?.remove();bar=document.createElement('section');bar.id='snip-toolbar';bar.className='snip-toolbar ed-snip-toolbar';bar.setAttribute('aria-label','Ações do trecho selecionado');host.append(bar);}
+  bar.innerHTML='<div class="snip-head"><strong>Trecho selecionado</strong><button type="button" class="btn ghost small" data-action="snip-cancel">Fechar</button></div>'+editorialSnipControls61(l);
+  positionEditorialSnip61(bar,range);return;
+ }
  bar?.remove();bar=document.createElement('section');bar.id='snip-toolbar';bar.className='snip-toolbar';bar.setAttribute('aria-label','Ações do trecho selecionado');
  bar.innerHTML='<div class="snip-head"><strong>Trecho selecionado</strong><button type="button" class="btn ghost small" data-action="snip-cancel">Fechar</button></div><div class="snip-actions">'+SNIP_KEYS.map(c=>'<button type="button" class="snip-swatch" data-color="'+c+'" data-action="snip-mark" aria-label="Destacar em '+SNIP_COLORS[c]+'" title="'+SNIP_COLORS[c]+'"><span></span></button>').join('')+'<button type="button" class="btn secondary small" data-action="snip-create">'+icon('layers',15)+' Flashcard</button></div><p class="caption">Escolha a cor ou crie um cartão.</p>';host.append(bar);
 }
 function snipEditor(){
  const bar=$('#snip-toolbar');if(!bar||!snipDraft)return;snipEditing=true;
- bar.innerHTML='<div class="snip-head"><strong>Novo flashcard pessoal</strong><button type="button" class="btn ghost small" data-action="snip-cancel">Cancelar</button></div><label for="snip-question">Pergunta (com suas palavras)</label><textarea id="snip-question" maxlength="240" rows="2" placeholder="O que preciso lembrar?"></textarea><div class="snip-preview"><span class="kicker">RESPOSTA · TRECHO SELECIONADO</span><p>'+escapeHtml(snipDraft.quote)+'</p><small class="caption">'+escapeHtml(snipDraft.source)+'</small></div><button type="button" class="btn block" data-action="snip-save">Salvar flashcard</button><p class="caption">O cartão entrará na revisão espaçada desta aula.</p>';$('#snip-question')?.focus({preventScroll:true});
+ const editorial=bar.classList.contains('ed-snip-toolbar');if(editorial){bar.classList.remove('ed-snip-anchored');bar.classList.add('ed-snip-editing');}
+ bar.innerHTML='<div class="snip-head"><strong>Novo flashcard pessoal</strong><button type="button" class="btn ghost small" data-action="snip-cancel">Cancelar</button></div><label for="snip-question">Pergunta (com suas palavras)</label><textarea id="snip-question" maxlength="240" rows="2" placeholder="O que preciso lembrar?"></textarea>'+(editorial?'<p class="caption ed-card-count" id="ed-card-count">0 / 240</p>':'')+'<div class="snip-preview"><span class="kicker">RESPOSTA · TRECHO SELECIONADO</span><p>'+escapeHtml(snipDraft.quote)+'</p><small class="caption">'+escapeHtml(snipDraft.source)+'</small></div><button type="button" class="btn block" data-action="snip-save" '+(editorial?'disabled':'')+'>Salvar flashcard</button><p class="caption">O cartão entrará na revisão espaçada desta aula.</p>';$('#snip-question')?.focus({preventScroll:true});
 }
 function snipNotebook(l){
  const r=snipData(l);
@@ -845,6 +852,13 @@ function snipAct(act,b){
   store();snipRefresh(l);return;
  }
  if(!snipDraft||snipDraft.lesson!==l.id)return;
+ if(act==='snip-note'&&editorialPilot61(l.id)){
+  const page=readingPage(l);if(page>=l.chapters.length)return;
+  const next=editorialAppendNote61(r.notes[page],snipDraft.quote,snipDraft.source);
+  if(next.status!=='ok'){notify(next.status==='limit'?'A anotação chegou ao limite de 12.000 caracteres.':next.status==='duplicate'?'Este trecho já está na anotação.':'Selecione um trecho válido.');return;}
+  r.notes[page]=next.value;store();const field=$('#reader-note');if(field){field.value=next.value;const count=$('#ed-note-count');if(count)count.textContent=editorialNoteCount61(next.value);}
+  window.getSelection?.()?.removeAllRanges();snipClear();notify('Trecho adicionado à anotação do capítulo.');return;
+ }
  if(act==='snip-create'){snipEditor();return;}
  if(act==='snip-save'){
   const q=($('#snip-question')?.value||'').trim();if(!q||q.length>240){$('#snip-question')?.focus();return;}

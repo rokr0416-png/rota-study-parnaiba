@@ -34,3 +34,7 @@ O menu Aa no cabeçalho concentra aparência, tipografia, tamanho (14–28 px), 
 ## V61.5 — componentes didáticos
 
 Distingue exemplos, comparações e alertas mediante marcadores já escritos no material, sem alterar o texto ou os IDs dos trechos. A cor âmbar suave é reservada a alertas e exceções, e acompanha os temas. Tabelas, fluxos matemáticos, frações, diagramas, etapas numeradas, exercícios de resposta oculta e legislação comentada recebem acabamento editorial e adaptação móvel. Nenhuma alteração em MATH_VISUAL_V59, aulas, banco de questões, textos legais ou armazenamento. Escopo: as três aulas piloto. Testes de navegador pendentes.
+
+## V61.6 — anotações e interações
+
+O menu contextual acompanha a seleção quando há espaço no desktop e usa um painel inferior no celular. Mostra o trecho e sua origem, oferece quatro cores, criação de flashcard e inclusão do trecho no caderno do capítulo sem abrir Ferramentas. O texto acrescentado conserva o conteúdo anterior; não corta anotações ao ultrapassar 12.000 caracteres. O editor de flashcards informa o limite de 240 caracteres e bloqueia envio vazio. As marcações usam o mesmo esquema, hashes e identificadores. Não há alterações na base didática ou no armazenamento. A interface nova permanece nas três aulas piloto. Testes de navegador pendentes.

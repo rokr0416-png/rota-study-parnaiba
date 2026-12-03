@@ -25,3 +25,12 @@ for(const [input,expected] of [['Exemplo: caso','example'],['Outro exemplo: caso
 assert.ok(app.includes('editorialPilot61(l.id)?editorialCallout61(p):'));
 assert.match(css,/\.math-steps li::before/);
 assert.match(css,/\.reader-callout-warning/);
+
+const append=(old,quote,source)=>JSON.parse(vm.runInContext('JSON.stringify(editorialAppendNote61('+[old,quote,source].map(JSON.stringify).join(',')+'))',c));
+const note=append('Minha nota','Trecho legal','Art. 5º');
+assert.equal(note.status,'ok');assert.equal(note.value,'Minha nota\n\n“Trecho legal”\nFonte: Art. 5º');
+assert.equal(append(note.value,'Trecho legal','Art. 5º').status,'duplicate');
+assert.equal(append('x'.repeat(12000),'Trecho','Fonte').status,'limit');
+assert.equal(append('Minha nota','  ','Fonte').status,'empty');
+assert.ok(app.includes("act==='snip-note'&&editorialPilot61(l.id)"));
+assert.ok(app.includes('snipMerge(r.snippets,draft,color,snipId(r.snippets))'));

@@ -409,3 +409,52 @@ body:not(.light) .document-reader.editorial-reader[data-reader-theme=system] .re
   .editorial-reader .reader-content .math-steps li{padding-left:38px}
  }
 }
+
+/* V61.6 — seleção contextual, caderno e criação de cartões pessoais. */
+@media screen{
+ .editorial-reader .ed-snip-toolbar{
+  --panel:var(--ed-paper);--panel-2:var(--ed-soft);--text:var(--ed-ink);--muted:var(--ed-muted);
+  --line:var(--ed-line);--line2:var(--ed-line);--accent:var(--ed-accent);--accent-ink:var(--ed-accent-ink);
+  background:var(--ed-paper);color:var(--ed-ink);font-family:var(--ed-sans);
+  border:1px solid var(--ed-line);border-radius:12px;padding:14px;
+  width:min(350px,calc(100vw - 24px));box-shadow:0 8px 32px #0003;gap:12px;
+ }
+ .editorial-reader .ed-snip-toolbar.ed-snip-anchored{left:var(--ed-snip-x);top:var(--ed-snip-y);right:auto;bottom:auto}
+ .editorial-reader .ed-snip-toolbar .snip-head{align-items:center;gap:8px}
+ .editorial-reader .ed-snip-toolbar .snip-head strong{font-size:14px;font-weight:650}
+ .editorial-reader .ed-snip-toolbar .snip-head .btn{min-height:36px;padding:7px 10px}
+ .editorial-reader .ed-snip-selection{border-left:2px solid var(--ed-accent);padding:10px 12px;background:var(--ed-soft);border-radius:0 5px 5px 0}
+ .editorial-reader .ed-snip-selection p{font:400 14px/1.55 var(--ed-body);max-height:82px;overflow:auto;margin:0 0 6px;white-space:pre-wrap}
+ .editorial-reader .ed-snip-selection span{font:400 11px/1.5 var(--ed-sans);color:var(--ed-muted);display:block;overflow-wrap:anywhere}
+ .editorial-reader .ed-snip-colors{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px}
+ .editorial-reader .ed-snip-colors>span{font-size:12px;color:var(--ed-muted)}
+ .editorial-reader .ed-snip-colors .snip-actions{gap:4px}
+ .editorial-reader .ed-snip-toolbar .snip-swatch{width:36px;height:36px;background:transparent;border-color:transparent}
+ .editorial-reader .ed-snip-toolbar .snip-swatch:hover{background:var(--ed-soft);border-color:var(--ed-line)}
+ .editorial-reader .ed-snip-toolbar .snip-swatch span{width:19px;height:19px}
+ .editorial-reader .ed-snip-actions{display:flex;gap:6px;flex-wrap:wrap;border-top:1px solid var(--ed-line);padding-top:10px}
+ .editorial-reader .ed-snip-actions .btn{flex:1 1 auto;min-height:42px;justify-content:center;font-size:12px;padding:8px}
+ .editorial-reader .ed-snip-toolbar.ed-snip-editing{width:min(420px,calc(100vw - 24px));gap:10px}
+ .editorial-reader .ed-snip-toolbar .snip-preview{border-radius:6px;background:var(--ed-soft);padding:12px;max-height:180px}
+ .editorial-reader .ed-snip-toolbar .snip-preview p{font:400 15px/1.6 var(--ed-body);margin:8px 0}
+ .editorial-reader .ed-snip-toolbar .snip-preview small{color:var(--ed-muted)}
+ .editorial-reader .ed-snip-toolbar textarea{min-height:80px;padding:12px;border-radius:7px;font-size:15px;line-height:1.5}
+ .editorial-reader .ed-snip-toolbar .ed-card-count,.editorial-reader .ed-note-count{text-align:right;font-size:11px;color:var(--ed-muted);margin-top:0}
+ .editorial-reader .ed-snip-toolbar [data-action="snip-save"]{min-height:44px;background:var(--ed-accent);color:var(--ed-accent-ink);border-color:transparent}
+ .editorial-reader .ed-snip-toolbar [data-action="snip-save"]:disabled{opacity:.45}
+ .editorial-reader .workspace-tools #reader-note{min-height:150px;resize:vertical;font-size:14px;line-height:1.65;border-radius:7px;padding:12px}
+ .editorial-reader .workspace-tools .reader-notebook{margin-top:20px}
+ .editorial-reader .workspace-tools .reader-notebook summary{font:600 12px/1.5 var(--ed-sans)}
+ .editorial-reader .workspace-tools .reader-notebook details{padding:14px 0}
+ .editorial-reader .workspace-tools .reader-notebook blockquote{font-family:var(--ed-body);border-left-width:2px}
+ .editorial-reader .workspace-tools .snip-item{padding:12px 0;border:0;border-top:1px solid var(--ed-line);border-radius:0}
+ .editorial-reader .workspace-tools .snip-item blockquote{font:400 14px/1.6 var(--ed-body);padding-left:10px;border-left:2px solid var(--ed-line)}
+ .editorial-reader .workspace-tools .snip-notebook h4{font:650 13px/1.5 var(--ed-sans);margin:22px 0 8px}
+ @media(max-width:1099px),(pointer:coarse){
+  .editorial-reader .ed-snip-toolbar{left:12px;right:12px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:auto;max-height:55dvh}
+  .editorial-reader .ed-snip-toolbar.ed-snip-editing{width:auto;max-height:65dvh}
+  .editorial-reader .ed-snip-toolbar .snip-swatch{width:44px;height:44px}
+  .editorial-reader .ed-snip-actions .btn{min-height:44px}
+  .editorial-reader .ed-snip-toolbar textarea,.editorial-reader .workspace-tools #reader-note{font-size:16px}
+ }
+}

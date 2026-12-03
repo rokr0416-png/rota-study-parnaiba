@@ -54,3 +54,44 @@ function editorialCallout61(p){
  if(/^(?:compare|comparação|compareção)\s*:/i.test(text))return 'comparison';
  return '';
 }
+
+
+/* V61.6 — ações contextuais sobre trechos, mantendo IDs e hashes originais. */
+function editorialAppendNote61(previous,quote,source){
+ const old=String(previous||''),q=String(quote||''),s=String(source||'Trecho da aula');
+ if(!q.trim())return {status:'empty',value:old};
+ const entry='“'+q+'”\nFonte: '+s;
+ if(old.split('\n\n').includes(entry)||old===entry)return {status:'duplicate',value:old};
+ const value=old+(old?'\n\n':'')+entry;
+ return value.length>12000?{status:'limit',value:old}:{status:'ok',value};
+}
+function editorialSnipControls61(l){
+ const canNote=readingPage(l)<l.chapters.length;
+ return '<div class="ed-snip-selection"><p>'+escapeHtml(snipDraft.quote)+'</p><span>'+escapeHtml(snipDraft.source)+'</span></div><div class="ed-snip-colors"><span>Marcar trecho</span><div class="snip-actions">'+SNIP_KEYS.map(c=>'<button type="button" class="snip-swatch" data-color="'+c+'" data-action="snip-mark" aria-label="Destacar em '+SNIP_COLORS[c]+'" title="'+SNIP_COLORS[c]+'"><span></span></button>').join('')+'</div></div><div class="ed-snip-actions">'+(canNote?'<button type="button" class="btn secondary small" data-action="snip-note">'+icon('note',15)+' Anotar trecho</button>':'')+'<button type="button" class="btn secondary small" data-action="snip-create">'+icon('layers',15)+' Criar flashcard</button></div>';
+}
+function positionEditorialSnip61(bar,range){
+ if(!bar||!range||snipEditing||!bar.classList.contains('ed-snip-toolbar'))return;
+ bar.classList.remove('ed-snip-anchored');
+ if(!window.matchMedia('(min-width:1100px) and (pointer:fine)').matches)return;
+ const rect=range.getBoundingClientRect(),header=readerTopInset60(),w=bar.offsetWidth,h=bar.offsetHeight;
+ if(!rect.width&&!rect.height||rect.bottom<header||rect.top>=innerHeight||h>innerHeight-header-24)return;
+ const x=Math.max(12,Math.min(innerWidth-w-12,rect.left+(rect.width-w)/2));
+ let y=rect.bottom+12;if(y+h>innerHeight-12)y=rect.top-h-12;
+ if(y<header+6||y+h>innerHeight-12)return;
+ bar.style.setProperty('--ed-snip-x',Math.round(x)+'px');bar.style.setProperty('--ed-snip-y',Math.round(y)+'px');bar.classList.add('ed-snip-anchored');
+}
+function editorialNoteCount61(value){return String(value||'').length+' / 12.000 caracteres';}
+if(typeof document!=='undefined'){
+ document.addEventListener('input',e=>{
+  if(e.target.id==='reader-note'){const count=document.getElementById('ed-note-count');if(count)count.textContent=editorialNoteCount61(e.target.value);}
+  if(e.target.id==='snip-question'){const count=document.getElementById('ed-card-count');if(count)count.textContent=e.target.value.length+' / 240';const save=document.querySelector('#snip-toolbar [data-action="snip-save"]');if(save&&count)save.disabled=!e.target.value.trim();}
+ });
+ window.addEventListener('scroll',()=>{
+  const bar=document.querySelector('.ed-snip-toolbar.ed-snip-anchored');if(!bar||snipEditing)return;
+  const sel=window.getSelection();if(sel&&!sel.isCollapsed&&sel.rangeCount===1)positionEditorialSnip61(bar,sel.getRangeAt(0));else bar.classList.remove('ed-snip-anchored');
+ },{passive:true});
+ window.addEventListener('resize',()=>{
+  const bar=document.querySelector('.ed-snip-toolbar');if(!bar||snipEditing)return;
+  const sel=window.getSelection();if(sel&&!sel.isCollapsed&&sel.rangeCount===1)positionEditorialSnip61(bar,sel.getRangeAt(0));else bar.classList.remove('ed-snip-anchored');
+ });
+}
