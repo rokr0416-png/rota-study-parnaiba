@@ -5,3 +5,5 @@ Contabiliza milissegundos de atividade estimada em aula (por capítulo), exercí
 Diário agregado local por data/atividade/aula/capítulo em journal, espelhado no estado e no backup. Metas e conclusão da aula deixam de acrescentar duração prevista. Registros históricos manuais são preservados, exibidos separadamente. O painel Hoje usa o tempo do dia frente à meta, Evolução mostra hoje/7 dias/mês/acumulado, atividades, disciplinas e aulas/capítulos. Não é medição de atenção nem avaliação de aprendizado. Não envia dados a servidores.
 
 Validação automatizada na branch antes de integrar main.
+
+Correção após auditoria: o primeiro teste de troca de aba expirou aguardando a liberação do Web Lock no Chromium headless. A suspensão agora fica explícita até a retomada por foco/atividade, com solicitação cooperativa de transferência entre abas e teste de exclusão do lock seguido de blur/focus determinísticos. A execução em dispositivos físicos continua recomendada.

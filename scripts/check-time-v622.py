@@ -31,9 +31,17 @@ with sync_playwright() as p:
  assert not page.locator('.editorial-header [data-study-clock622]').is_visible()
  page.wait_for_function('clockOwn622')
  page.wait_for_timeout(1100)
- second=ctx.new_page();second.goto(url);second.wait_for_function('state!==null');second.bring_to_front()
+ # The headless browser may report multiple pages as focused. First verify that the
+ # second page cannot obtain the held Web Lock, then emulate a blur deterministically.
+ second=ctx.new_page();second.on('pageerror',lambda e:errors.append(str(e)));second.goto(url);second.wait_for_function('state!==null');second.bring_to_front()
  second.evaluate('activeLesson="rlm:0";view="lesson";render()')
+ assert not (page.evaluate('clockOwn622') and second.evaluate('clockOwn622'))
+ page.evaluate('window.dispatchEvent(new Event("blur"))')
+ page.wait_for_function('!clockOwn622 && clockSuspended622')
+ second.evaluate('window.dispatchEvent(new Event("focus"))')
  second.wait_for_function('clockOwn622')
+ assert not page.evaluate('clockOwn622')
+ page.wait_for_timeout(1200)
  assert not page.evaluate('clockOwn622')
  second.evaluate('clockFlush622();navigate("questions");beginQuiz(5)')
  second.wait_for_function('clockOwn622');second.wait_for_timeout(1200)

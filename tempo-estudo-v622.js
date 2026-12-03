@@ -1,7 +1,7 @@
 /* V62.2 — tempo de atividade estimado, armazenamento exclusivamente local. */
-const CLOCK_JOURNAL622='rota-study-time-v622',CLOCK_LOCK622='rota-study-time-owner-v622',CLOCK_SAVE622=15000;
+const CLOCK_JOURNAL622='rota-study-time-v622',CLOCK_LOCK622='rota-study-time-owner-v622',CLOCK_HANDOFF622='rota-study-time-handoff-v622',CLOCK_SAVE622=15000;
 const CLOCK_IDLE622=[3,5,10,15],CLOCK_KINDS622=['lesson','quiz','review'];
-let clockContext622=null,clockLast622=0,clockWall622=0,clockActivity622=0,clockPending622={},clockSaved622=0,clockOwn622=false,clockRequest622=false,clockRelease622=null,clockPaused622=false,clockFallback622=false;
+let clockHandoffAt622=0,clockContext622=null,clockLast622=0,clockWall622=0,clockActivity622=0,clockPending622={},clockSaved622=0,clockOwn622=false,clockRequest622=false,clockRelease622=null,clockPaused622=false,clockFallback622=false,clockSuspended622=false;
 const clockClient622=Math.random().toString(36).slice(2)+'-'+Date.now().toString(36);
 function normalizeClockPrefs622(p){return {idle:CLOCK_IDLE622.includes(p?.idle)?p.idle:5,show:p?.show!==false};}
 function normalizeClockData622(raw){
@@ -49,7 +49,7 @@ function clockContextKey622(){
  if(view==='review'&&flashQueue().length)return 'review|'+(flashLesson==='all'?'mixed':flashLesson)+'|-1';
  return null;
 }
-function clockVisible622(){return document.visibilityState==='visible'&&document.hasFocus();}
+function clockVisible622(){return !clockSuspended622&&document.visibilityState==='visible'&&document.hasFocus();}
 function clockLease622(){
  try{const raw=JSON.parse(localStorage.getItem(CLOCK_LOCK622)||'null'),now=Date.now();
   if(raw&&raw.owner!==clockClient622&&raw.until>now){clockOwn622=false;return;}
@@ -60,6 +60,7 @@ function clockLease622(){
 function clockAcquire622(){
  if(clockOwn622||clockRequest622||!clockContext622||clockPaused622||!clockVisible622())return;
  if(!navigator.locks||clockFallback622){clockLease622();return;}
+ const wall=Date.now();if(wall-clockHandoffAt622>=1500){clockHandoffAt622=wall;try{localStorage.setItem(CLOCK_HANDOFF622,JSON.stringify({client:clockClient622,at:wall}));}catch(e){}}
  clockRequest622=true;
  navigator.locks.request(CLOCK_LOCK622,{ifAvailable:true},lock=>{
   clockRequest622=false;
@@ -107,11 +108,12 @@ function clockSync622(){
  }
 }
 function clockActivityEvent622(e){
- if(!state||!clockContext622||!e.isTrusted||!clockVisible622())return;
+ if(!state||!clockContext622||!e.isTrusted||document.visibilityState!=='visible'||!document.hasFocus())return;
+ if(clockSuspended622){clockResume622();}
  clockTick622();clockActivity622=performance.now();clockAcquire622();
 }
-function clockSuspend622(){if(!state)return;clockTick622(performance.now(),Date.now(),false);clockFlush622();clockReleaseOwner622();}
-function clockResume622(){if(!state)return;clockLast622=performance.now();clockWall622=Date.now();clockActivity622=clockLast622;clockAcquire622();}
+function clockSuspend622(){clockSuspended622=true;if(!state)return;clockTick622(performance.now(),Date.now(),false);clockFlush622();clockReleaseOwner622();}
+function clockResume622(){if(document.visibilityState!=='visible'||!document.hasFocus())return;clockSuspended622=false;if(!state)return;clockLast622=performance.now();clockWall622=Date.now();clockActivity622=clockLast622;clockAcquire622();}
 function clockEntries622(){
  const rows=clockMerge622(state?.trackedTime,clockReadJournal622());
  for(const [day,items] of Object.entries(clockPending622)){const dest=rows[day]||(rows[day]={});for(const [key,ms] of Object.entries(items))dest[key]=(dest[key]||0)+ms;}
@@ -152,7 +154,10 @@ if(typeof document!=='undefined'){
  document.addEventListener('visibilitychange',()=>document.visibilityState==='hidden'?clockSuspend622():clockResume622());
  window.addEventListener('blur',clockSuspend622);window.addEventListener('focus',clockResume622);
  window.addEventListener('pagehide',clockSuspend622);window.addEventListener('pageshow',clockResume622);
- window.addEventListener('storage',e=>{if(e.key===CLOCK_JOURNAL622&&state){clockMergeState622();clockUpdateDisplay622();}});
+ window.addEventListener('storage',e=>{
+  if(e.key===CLOCK_JOURNAL622&&state){clockMergeState622();clockUpdateDisplay622();}
+  if(e.key===CLOCK_HANDOFF622&&clockOwn622&&!clockVisible622())clockSuspend622();
+ });
  document.addEventListener('change',e=>{
   const a=e.target.dataset.action;if(!state)return;
   if(a==='clock-show622'){state.clockPrefs.show=e.target.checked;store();clockUpdateDisplay622();}
