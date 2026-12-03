@@ -1,0 +1,256 @@
+{
+  "CPP": {
+    "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+    "retrieved": "2026-12-02",
+    "sha256": "e6e68e8afc1da9aeac8970fb106d7d49e88eec11d67db3b704c8c6db65c2fe0f",
+    "articles": [
+      "240",
+      "241",
+      "242",
+      "243",
+      "244",
+      "245",
+      "246",
+      "247",
+      "248",
+      "249",
+      "250",
+      "301",
+      "302",
+      "303",
+      "304",
+      "305",
+      "306",
+      "307",
+      "308",
+      "309",
+      "310",
+      "310-A",
+      "311",
+      "312",
+      "313",
+      "314",
+      "315",
+      "316"
+    ]
+  },
+  "L8069": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+    "retrieved": "2026-12-02",
+    "sha256": "b846fb7376d7522d3b11e33122a9a84137fcdcd8950e8629f2e7d1a477d87ea6",
+    "articles": [
+      "171",
+      "172",
+      "173",
+      "174",
+      "175",
+      "176",
+      "177",
+      "178"
+    ]
+  },
+  "L9099": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9099-26-setembro-1995-348608-normaatualizada-pl.html",
+    "retrieved": "2026-12-02",
+    "sha256": "8dc7e91a4723a552034231716e1f058cb2f6d0b771280a15337d2babda30534e",
+    "articles": [
+      "61",
+      "69",
+      "70",
+      "71",
+      "72",
+      "73",
+      "74",
+      "75",
+      "76"
+    ]
+  },
+  "L7960": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1989/lei-7960-21-dezembro-1989-365581-normaatualizada-pl.html",
+    "retrieved": "2026-12-02",
+    "sha256": "bef79209f8560c101f24111bf68f640a4ad8b5215351e3eef9aa0cd1c23ee281",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "5"
+    ]
+  },
+  "CADH": {
+    "url": "https://www2.camara.leg.br/legin/fed/decret/1992/decreto-678-6-novembro-1992-449028-publicacaooriginal-1-pe.html",
+    "retrieved": "2026-12-02",
+    "sha256": "2e8721d3e077ae6bc6f9a8d407b9bb63d88726883fbff8a9d534e7b9907cddc8",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "33",
+      "41",
+      "44",
+      "46",
+      "61",
+      "62",
+      "64"
+    ]
+  },
+  "DUDH": {
+    "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos",
+    "retrieved": "2026-12-02",
+    "sha256": "91cfec2aa864638ad967473c982b3b1cfe695bfe21bcd656e325df0280a184ad",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25",
+      "26",
+      "27",
+      "28",
+      "29",
+      "30"
+    ]
+  },
+  "MANDELA": {
+    "url": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-P-ebook.pdf",
+    "sha256": "5135d2b9c2ffb5d2bb5f48c17e4795f132b9aee860956d00e54994268f319abe",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "1",
+      "2",
+      "24",
+      "43",
+      "44",
+      "45",
+      "47",
+      "48"
+    ]
+  },
+  "LOMPHB": {
+    "url": "https://www.parnaiba.pi.leg.br/wp-content/uploads/2025/06/LEI-ORGANICA-CONSOLIDADA-em-15-10-2024.pdf",
+    "sha256": "2b89b21d0040cb64d4a7c5627a919131651660e0499b161fb82eefc31d3e2af8",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "1",
+      "2",
+      "3",
+      "4p3",
+      "10",
+      "11I",
+      "13",
+      "71I",
+      "76",
+      "85",
+      "86"
+    ],
+    "partial": true
+  },
+  "M1989": {
+    "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/5afae04d-705c-443a-8bac-593081df2ddc.pdf",
+    "sha256": "d263a253f5454302d3b4016f7bf89828f5ec3f67c42cb787d5c03ab16d59f28e",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "28p",
+      "29",
+      "30",
+      "31",
+      "34"
+    ],
+    "partial": true
+  },
+  "M053": {
+    "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/a2a513e7-000c-4c11-816c-056fce1d0718.pdf",
+    "sha256": "a90d58e746ed066583a04d11c825327b2a2bc88aea3d2d68c6c9b0bb057532b3",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "8",
+      "8A",
+      "8BI",
+      "8BIII"
+    ],
+    "partial": true
+  },
+  "M096": {
+    "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/5e6f17e3-9201-4346-9c50-4ea03d7995aa.pdf",
+    "sha256": "a296001d367987926ded059d075ab6b8dcbd68942c0a40f570c438e52c973044",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "1",
+      "2"
+    ],
+    "partial": true
+  },
+  "M023": {
+    "url": "https://sts-gestao.s3.amazonaws.com/uploads/leis/6300f8b05b77bc6df2d422f28445aec8.pdf",
+    "sha256": "f88b1b8b0d314f741fc746cfbaf9b1896ef98afa2ea04fc21b721f3e96b22f5c",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "1"
+    ],
+    "partial": true
+  },
+  "M010": {
+    "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/cda3c223-dc32-4287-9e29-698e4b35b043.pdf",
+    "sha256": "cffd891a3f790fbac1841bdeda08a47513df7d6f731d4c24b33966e804af1e05",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "1",
+      "3"
+    ],
+    "partial": true
+  },
+  "M020": {
+    "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/0caa4be9-7511-4050-bc44-913e56322f62.pdf",
+    "sha256": "c98e4bfa017e33ba94c88e5d19d678d1f0425aa863578ce81ce2e19f47422b7b",
+    "retrieved": "2026-12-02",
+    "articles": [
+      "3"
+    ],
+    "partial": true
+  }
+}

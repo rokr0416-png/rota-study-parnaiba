@@ -1,8 +1,10 @@
-# Rota Study — V55
+# Rota Study — V56
 
 Plataforma de estudo para o concurso de Guarda Civil Municipal de Parnaíba (PI), baseada no edital IGEDUC nº 001/2026. A versão publicada está em [GitHub Pages](https://rokr0416-png.github.io/rota-study-parnaiba/). O material é independente, com aulas e questões autorais; não reproduz questões oficiais da banca.
 
 ## Nesta versão
+
+A V56 acrescenta 37 aulas nas cinco disciplinas restantes, com 128 capítulos, 139 questões comentadas e 256 cartões de recordação. O bloco da Lei nº 1.366/1992 foi adiado pelo usuário e permanece sinalizado em Legislação Municipal. Consulte a [entrega e suas verificações](ENTREGA_DISCIPLINAS_V56.md).
 
 A V55 acrescenta dez aulas de Português, 40 capítulos, 100 questões com todas as alternativas comentadas e 80 cartões de recordação. Os 16 tópicos da disciplina no mapa dão acesso às aulas correspondentes. O [registro da entrega](ENTREGA_PORTUGUES_V55.md) descreve fontes, limites e verificações. A [continuidade das disciplinas](PLANO_DISCIPLINAS.md) mantém a auditoria geral para o fechamento do conjunto.
 
@@ -16,7 +18,7 @@ A V52 ampliou Direito Penal com 24 capítulos e 32 questões e concluiu a [revis
 
 O aplicativo é estático, sem etapa de build. Sirva esta pasta por HTTP para desenvolvimento. O `index.html` carrega os scripts na ordem necessária; `sw.js` lista os arquivos usados offline. A publicação ocorre a partir de `main`, na raiz do repositório, pelo GitHub Pages.
 
-O progresso é salvo no próprio dispositivo sob `rota-study-state` (IndexedDB, com fallback para localStorage). A V53 preserva domínio, chave, IDs e posições de capítulos e cartões. Para transferir dados entre dispositivos, use a exportação e importação em **Ajustes**. Uma atualização de cache pode exigir recarregar a página.
+O progresso é salvo no próprio dispositivo sob `rota-study-state` (IndexedDB, com fallback para localStorage). As versões preservam domínio, chave, IDs e posições de capítulos e cartões. Para transferir dados entre dispositivos, use a exportação e importação em **Ajustes**. Uma atualização de cache pode exigir recarregar a página.
 
 ## Padrões e fontes
 
