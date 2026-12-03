@@ -1,0 +1,20 @@
+{
+  "CTB": {
+    "url": "https://www2.camara.leg.br/legin/fed/lei/1997/lei-9503-23-setembro-1997-372348-normaatualizada-pl.pdf",
+    "bytes": 888580,
+    "sha256": "30920d01ed8b0f4ac5d8ca36110d4107f4d078720798dd67b7c005cb99ac7288",
+    "consultation": "2026-12-03 UTC / 02-12-2026 America/Fortaleza"
+  },
+  "MAPA_IBGE": {
+    "url": "https://geoftp.ibge.gov.br/cartas_e_mapas/mapas_municipais/colecao_de_mapas_municipais/2022/PI/parnaiba/A0_2207702_MM.pdf",
+    "bytes": 29805568,
+    "sha256": "a0417946af08b88214d52b49194beedd1deaaf3f0079ff266fdf093a092813bf",
+    "consultation": "2026-12-03 UTC / 02-12-2026 America/Fortaleza"
+  },
+  "CPRM_PARNAIBA": {
+    "url": "https://rigeo.sgb.gov.br/server/api/core/bitstreams/a8565adf-5ec8-4a50-ae38-54143b09ffd3/content",
+    "bytes": 609477,
+    "sha256": "0138e0d16ef7a557ac769acd2ec97293f645ed619a6a1c647a7ec15a8c057b52",
+    "consultation": "2026-12-03 UTC / 02-12-2026 America/Fortaleza"
+  }
+}

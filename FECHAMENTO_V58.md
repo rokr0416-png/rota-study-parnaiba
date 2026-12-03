@@ -1,0 +1,14 @@
+# Fechamento das pendências da V57 — trabalho em andamento
+
+Escopo autorizado: aprofundar correções e aulas, mapear as 572 questões antigas, repor a documentação geográfica e concluir a conferência semântica do material. A Lei nº 1.366/1992 permanece adiada pelo usuário. Este arquivo é um controle de execução, não uma aprovação antecipada.
+
+- [x] Geografia: limites conferidos visualmente no mapa IBGE 2022; diagnóstico físico oficial CPRM 2004 obtido pelo repositório SGB e identificado como leitura complementar datada. Os trechos foram ajustados, sem projetar números históricos para 2026, e o endereço inacessível foi retirado. A restrição de fontes das questões regionais continua vigente.
+- [x] Trânsito: 130 questões conferidas e vinculadas; 110 correções reescritas, 64 exemplos nas 11 aulas restantes e 10 questões novas para cobrir os capítulos sem exercício próprio. Verificação funcional integrada ainda ao fim.
+- [ ] Administrativo: 100 questões com capítulos e revisão das aulas/correções.
+- [ ] Constitucional: 70 questões com capítulos e revisão das aulas/correções.
+- [ ] Penal: 272 questões com capítulos e revisão das aulas/correções.
+- [ ] Português, RLM, TIC, Regionais, Municipal e DH: concluir revisão de correspondência, gabaritos e distratores.
+- [ ] Revalidar referências legais, registrar alterações e limites do recorte do edital.
+- [ ] Verificar compatibilidade, testes funcionais, offline e preservação de progresso; publicar e conferir produção.
+
+As revisões serão registradas por ID de questão e índice de capítulo; os parágrafos novos serão anexados para preservar posições anteriores. Não será atribuído capítulo por aproximação automática de palavras, nem ampliada justificativa com texto genérico para cumprir contagem de caracteres.
