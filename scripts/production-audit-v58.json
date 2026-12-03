@@ -1,0 +1,85 @@
+{
+  "lessons": 101,
+  "chapters": 494,
+  "modes": 1362,
+  "questions": 842,
+  "issues": [],
+  "demo": {
+    "total": 20,
+    "correct": 20
+  },
+  "desktopEntries": 101,
+  "backupRoundTrip": "passed",
+  "keyboardFocus": "passed",
+  "offline": "passed",
+  "geographicSource": "replaced",
+  "officialAlternative": "available",
+  "errors": [],
+  "environment": "Perfil isolado no GitHub Pages público",
+  "url": "https://rokr0416-png.github.io/rota-study-parnaiba/",
+  "contentCommit": "1233437d5cc03f35f9d23d4aca6cdf18d4d8d79d",
+  "workflow": "https://github.com/rokr0416-png/rota-study-parnaiba/actions/runs/47079702631",
+  "workflowConclusion": "success",
+  "fileVerification": {
+    "url": "https://rokr0416-png.github.io/rota-study-parnaiba/",
+    "release": "1233437",
+    "files": [
+      {
+        "file": "index.html",
+        "matches": true,
+        "sha256": "96b0fb1bfd8053e5599fbcc32abd9d25035558d3acb8aa07b02d30a03b67c736"
+      },
+      {
+        "file": "app.js",
+        "matches": true,
+        "sha256": "f732a535c9eb9ae424ab8ef8e15180beb5db90f553abfca861d82bec355cff85"
+      },
+      {
+        "file": "sw.js",
+        "matches": true,
+        "sha256": "a15f2b8e0a9eedccd2c710aa14cb66b73c12da3ff7a0cf1acc6edca72827bb21"
+      },
+      {
+        "file": "revisao-v58-core.js",
+        "matches": true,
+        "sha256": "d2ba314b3c70fcb2d7e1e9b89b99f37d9ed92f8b658c2ca57fc9edb14859422b"
+      },
+      {
+        "file": "revisao-transito-v58.js",
+        "matches": true,
+        "sha256": "21b2f8497cccc43192e69133012009c193d0a6048807394734a2dd8b9aba1f74"
+      },
+      {
+        "file": "revisao-administrativo-v58.js",
+        "matches": true,
+        "sha256": "25b04ad759a018869908a6cbd8fae7c1ae749083ae8ef10000800dbd3add5be1"
+      },
+      {
+        "file": "revisao-constitucional-v58.js",
+        "matches": true,
+        "sha256": "f8c33c47d2a9eda0b87688fa7769562f63a8c9e757276e87951f3e0bae0158a0"
+      },
+      {
+        "file": "revisao-penal-v58.js",
+        "matches": true,
+        "sha256": "dd8001d3c6723fc00bc2b61d02266afaf472f677c9b772c3bf6131f2e8b0a7a9"
+      },
+      {
+        "file": "revisao-demais-v58.js",
+        "matches": true,
+        "sha256": "0e23625f573b84dffefc4809c30ffb43670dfe7c891da877910b467a85604e76"
+      },
+      {
+        "file": "geografia-v58.js",
+        "matches": true,
+        "sha256": "f3d6426182858bae780a5fc165e1fc6fbd5cf67a23b3b32ff0402d668d5c55e1"
+      },
+      {
+        "file": "fontes-v58.js",
+        "matches": true,
+        "sha256": "e2d61e302295b941a0552e7a36bfe706d78fc22a40ad1a52ef679ba2f5e21657"
+      }
+    ],
+    "allMatch": true
+  }
+}

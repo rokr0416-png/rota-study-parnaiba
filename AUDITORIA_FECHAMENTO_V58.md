@@ -56,7 +56,7 @@ Os testes funcionais conferem execução, apresentação e correspondência com 
 
 ## Publicação
 
-A versão é identificada como V58 e utiliza o cache `rota-study-v58-fechamento-1`. A atualização é publicada pelo GitHub Pages a partir de `main`. A conferência em produção deve verificar versão, arquivos da camada e execução do curso após a conclusão do deploy.
+A versão é identificada como V58 e utiliza o cache `rota-study-v58-fechamento-1`. A atualização é publicada pelo GitHub Pages a partir de `main`. A conferência em produção foi concluída no conteúdo `1233437d5cc03f35f9d23d4aca6cdf18d4d8d79d`: [deploy aprovado](https://github.com/rokr0416-png/rota-study-parnaiba/actions/runs/47079702631), 11 arquivos principais com hashes idênticos aos locais e repetição integral da varredura pública. As 1.362 renderizações, 862 questões, backup, teclado e offline passaram sem erros. O registro está em [scripts/production-audit-v58.json](scripts/production-audit-v58.json).
 
 ## Pendência deliberadamente mantida
 

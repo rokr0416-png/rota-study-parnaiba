@@ -10,6 +10,6 @@ Escopo autorizado: aprofundar correções e aulas, mapear as 572 questões antig
 - [x] Português, RLM, TIC, Regionais, Municipal e DH: segunda leitura das 239 questões temáticas e 20 introdutórias. Corrigida ambiguidade de regência em Português e delimitado o padrão tradicional em outra questão; 19 distratores regionais substituídos por erros pertinentes ao conteúdo, preservando índices corretos. Ortografia de “Infração” corrigida na demonstração.
 - [x] Revalidar referências legais, registrar alterações e limites do recorte do edital. Ver AUDITORIA_FECHAMENTO_V58.md e scripts/v58-sources.json.
 - [x] Verificar compatibilidade, testes funcionais, offline e preservação de progresso.
-- [ ] Publicar e conferir produção.
+- [x] Publicar e conferir produção: deploy do conteúdo `1233437` concluído, 11 arquivos principais idênticos aos locais e varredura pública integral aprovada.
 
 As revisões serão registradas por ID de questão e índice de capítulo; os parágrafos novos serão anexados para preservar posições anteriores. Não será atribuído capítulo por aproximação automática de palavras, nem ampliada justificativa com texto genérico para cumprir contagem de caracteres.
