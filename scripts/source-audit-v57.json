@@ -1,0 +1,812 @@
+{
+  "baseline": "c692eafd8834dc22ae2dfecbd05eb4b516fb1b66",
+  "recordedAtUTC": "2026-12-03T00:40:35.515071+00:00",
+  "method": "GET de 146 URLs com leitura inicial de até 1500 bytes, sem equiparar resposta HTTP a validação de conteúdo. Documentos da seção fullDownloads foram baixados integralmente. Falhas 503 não provam retirada permanente.",
+  "httpChecks": [
+    {
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997",
+      "status": 200,
+      "type": "text/html; charset=iso-8859-1",
+      "final": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997"
+    },
+    {
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+      "status": 200,
+      "type": "text/html; charset=iso-8859-1",
+      "final": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026"
+    },
+    {
+      "url": "https://www.igeduc.org.br/informacoes/190",
+      "status": 200,
+      "type": "text/html; charset=ISO-8859-1",
+      "final": "https://www.igeduc.org.br/informacoes/190"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9503compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14599.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14599-19-junho-2023-794340-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2023/lei-14599-19-junho-2023-794340-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997",
+      "status": 200,
+      "type": "text/html; charset=iso-8859-1",
+      "final": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997"
+    },
+    {
+      "url": "https://legis.senado.leg.br/norma/551379/publicacao/34619690",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://legis.senado.leg.br/norma/551379/publicacao/34619690"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15153.htm",
+      "status": 503
+    },
+    {
+      "url": "https://legis.senado.leg.br/norma/43366400/publicacao/43370368",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://legis.senado.leg.br/norma/43366400/publicacao/43370368"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15503.htm",
+      "status": 503
+    },
+    {
+      "url": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&h=true&i=1&l=10&livre=575&materia=%22DIREITO+PENAL%22&ordenacao=MAT&p=false",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://scon.stj.jus.br/SCON/sumstj/doc.jsp?b=SUMU&h=true&i=1&l=10&livre=575&materia=%22DIREITO+PENAL%22&ordenacao=MAT&p=false"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9784.htm",
+      "status": 503
+    },
+    {
+      "url": "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://jurisprudencia.stf.jus.br/pages/search/seq-sumula473/false"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0200.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13303.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l4717.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=138",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=138"
+    },
+    {
+      "url": "https://planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://planalto.gov.br/ccivil_03/leis/l5172compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2019/lei/l13869compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l13022.htm",
+      "status": 503
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=532"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=656"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=612",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciarepercussao/tema.asp?num=612"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm",
+      "status": 503
+    },
+    {
+      "url": "https://planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm",
+      "status": 503
+    },
+    {
+      "url": "https://planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm",
+      "status": 503
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=130"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=592",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=592"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=940"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1237",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=1237"
+    },
+    {
+      "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=995",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6444398"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=280",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=280"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc131.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del3689compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2007-2010/2009/lei/l12016.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9507.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2016/lei/l13300.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc139.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc138.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc140.htm",
+      "status": 503
+    },
+    {
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://noticias.stf.jus.br/postsnoticias/stf-valida-emenda-que-flexibilizou-regime-de-contratacao-de-servidores-publicos/"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2018/lei/l13675.htm",
+      "status": 503
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=472",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=472"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del2848compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html"
+    },
+    {
+      "url": "https://scon.stj.jus.br/SCON/jt/doc.jsp?livre=%2720%27+INPATH%28TIT%29+E+%27CONTINUADO%27+INPATH%28TIT%29",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://scon.stj.jus.br/SCON/jt/doc.jsp?livre=%2720%27+INPATH%28TIT%29+E+%27CONTINUADO%27+INPATH%28TIT%29"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15163.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15384.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15397.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-publicacaooriginal-181458-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2026/lei-15517-22-setembro-2026-800012-publicacaooriginal-181458-pl.html"
+    },
+    {
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Informacao-Juridica/Sumulas/Sumulas-do-STJ.aspx",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://www.stj.jus.br/sites/portalp/Paginas/Informacao-Juridica/Sumulas/Sumulas-do-STJ.aspx"
+    },
+    {
+      "url": "https://portal.stf.jus.br/processos/listarProcessos.asp?classe=ADPF&numeroProcesso=54",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=2226954"
+    },
+    {
+      "url": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1060&cod_tema_inicial=1060&novaConsulta=true&tipo_pesquisa=T",
+      "status": 200,
+      "type": "text/html;charset=ISO-8859-1",
+      "final": "https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?cod_tema_final=1060&cod_tema_inicial=1060&novaConsulta=true&tipo_pesquisa=T"
+    },
+    {
+      "url": "https://noticias.stf.jus.br/postsnoticias/tipificacao-do-crime-de-desacato-nao-viola-a-garantia-de-liberdade-de-expressao/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://noticias.stf.jus.br/postsnoticias/tipificacao-do-crime-de-desacato-nao-viola-a-garantia-de-liberdade-de-expressao/"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15280.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15353.htm",
+      "status": 503
+    },
+    {
+      "url": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=522.num.",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://scon.stj.jus.br/SCON/sumstj/toc.jsp?sumula=522.num."
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2025/lei/l15245.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7716compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1036.htm",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://www.stf.jus.br/arquivo/informativo/documento/informativo1036.htm"
+    },
+    {
+      "url": "https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADO&numProcesso=26",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/peticaoInicial/verPeticaoInicial.asp?base=ADO&numProcesso=26"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8072compilada.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7210compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=972",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=972"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9455.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/l15410.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2019/Restabelecida-perda-de-cargo-publico-a-policial-condenado-por-tortura-em-Cuiaba.aspx",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://www.stj.jus.br/sites/portalp/Paginas/Comunicacao/Noticias-antigas/2019/Restabelecida-perda-de-cargo-publico-a-policial-condenado-por-tortura-em-Cuiaba.aspx"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.826compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-supremo-julga-inconstitucional-a-proibicao-de-fianca-e-da-liberdade-provisoria-no-estatuto-do-desarmamento/",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://noticias.stf.jus.br/postsnoticias/direto-do-plenario-supremo-julga-inconstitucional-a-proibicao-de-fianca-e-da-liberdade-provisoria-no-estatuto-do-desarmamento/"
+    },
+    {
+      "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461415&ori=1.",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=461415&ori=1."
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10826-22-dezembro-2003-490580-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2003/lei-10826-22-dezembro-2003-490580-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regras-para-concessao-de-porte-de-arma-a-guardas-municipais",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://noticias.stf.jus.br/postsnoticias/stf-mantem-regras-para-concessao-de-porte-de-arma-a-guardas-municipais/"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11340-7-agosto-2006-545133-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2006/lei-11343-23-agosto-2006-545399-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4034145&numeroTema=506",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=4034145&numeroTema=506"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8069compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/1990/lei-8069-13-julho-1990-372211-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13146.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13869-5-setembro-2019-789094-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2019/lei-13869-5-setembro-2019-789094-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=381510&ori=1",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=381510&ori=1"
+    },
+    {
+      "url": "https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://www.gov.br/cidades/pt-br/midia/documentos/pdf/manualderedacao.pdf"
+    },
+    {
+      "url": "https://academia.org.br/nossa-lingua/vocabulario-ortografico",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://academia.org.br/nossa-lingua/vocabulario-ortografico"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/55817e18-d856-44f6-a29c-17a628ca6b4f.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/55817e18-d856-44f6-a29c-17a628ca6b4f.pdf"
+    },
+    {
+      "url": "https://igeduc.selecao.net.br/informacoes/190",
+      "status": 200,
+      "type": "text/html; charset=ISO-8859-1",
+      "final": "https://igeduc.selecao.net.br/informacoes/190"
+    },
+    {
+      "url": "https://portaldaobmep.impa.br/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://portaldaobmep.impa.br/"
+    },
+    {
+      "url": "https://cartilha.cert.br/fasciculos/",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://cartilha.cert.br/fasciculos/"
+    },
+    {
+      "url": "https://help.libreoffice.org/latest/pt-BR/text/scalc/guide/relativ_absolut_ref.html",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://help.libreoffice.org/latest/pt-BR/text/scalc/guide/relativ_absolut_ref.html"
+    },
+    {
+      "url": "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://support.microsoft.com/pt-br/excel/get-started/overview-of-formulas-in-excel"
+    },
+    {
+      "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/documentos-tecnicos-orientativos"
+    },
+    {
+      "url": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www.unicef.org/brazil/declaracao-universal-dos-direitos-humanos"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1992/decreto-678-6-novembro-1992-449028-publicacaooriginal-1-pe.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/decret/1992/decreto-678-6-novembro-1992-449028-publicacaooriginal-1-pe.html"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-3689-3-outubro-1941-322206-normaatualizada-pe.html"
+    },
+    {
+      "url": "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumulaVinculante/anexo/2020SmulaVinculante1a29e31a58Completocapaecontedo.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumulaVinculante/anexo/2020SmulaVinculante1a29e31a58Completocapaecontedo.pdf"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3774503&numeroProcesso=603616&numeroTema=280",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?classeProcesso=RE&incidente=3774503&numeroProcesso=603616&numeroTema=280"
+    },
+    {
+      "url": "https://bibliotecadigital.cnj.jus.br/jspui/handle/123456789/403",
+      "status": 200,
+      "type": "text/html;charset=UTF-8",
+      "final": "https://bibliotecadigital.cnj.jus.br/jspui/handle/123456789/403"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12341-23-dezembro-2024-796804-publicacaooriginal-173910-pe.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/decret/2024/decreto-12341-23-dezembro-2024-796804-publicacaooriginal-173910-pe.html"
+    },
+    {
+      "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=481715",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=481715"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1989/lei-7960-21-dezembro-1989-365581-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/1989/lei-7960-21-dezembro-1989-365581-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9099-26-setembro-1995-348608-normaatualizada-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/1995/lei-9099-26-setembro-1995-348608-normaatualizada-pl.html"
+    },
+    {
+      "url": "https://www.ibge.gov.br/cidades-e-estados/pi/parnaiba.html",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://www.ibge.gov.br/cidades-e-estados/pi/parnaiba.html"
+    },
+    {
+      "url": "https://www.ibge.gov.br/biblioteca/visualizacao/dtb/piaui/parnaiba.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://www.ibge.gov.br/biblioteca/visualizacao/dtb/piaui/parnaiba.pdf"
+    },
+    {
+      "url": "https://www.gov.br/iphan/pt-br/superintendencias/piaui/patrimonio-material",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://www.gov.br/iphan/pt-br/superintendencias/piaui/patrimonio-material"
+    },
+    {
+      "url": "https://www.parnaiba.pi.leg.br/wp-content/uploads/2025/06/LEI-ORGANICA-CONSOLIDADA-em-15-10-2024.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://www.parnaiba.pi.leg.br/wp-content/uploads/2025/06/LEI-ORGANICA-CONSOLIDADA-em-15-10-2024.pdf"
+    },
+    {
+      "url": "https://parnaiba.pi.gov.br/storage/leis/leis_36283d09-83cc-4895-bc84-f5a7c9fd4abd.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://parnaiba.pi.gov.br/storage/leis/leis_36283d09-83cc-4895-bc84-f5a7c9fd4abd.pdf"
+    },
+    {
+      "url": "https://parnaiba.pi.gov.br/phb/wp-content/uploads/2021/11/EIA-2-PONTE-RIO-IGARA%C3%87U-PARNA%C3%8DBA-PI.pdf",
+      "status": 404
+    },
+    {
+      "url": "https://www.parnaiba.pi.gov.br/noticia/prefeitura-de-parnaiba-lanca-editais-no-032026-e-no-042026-xxiv-sao-joao-da-parnaiba-2026/2026-05-01KRQ7-377",
+      "status": 200,
+      "type": "text/html; charset=utf-8",
+      "final": "https://www.parnaiba.pi.gov.br/noticia/prefeitura-de-parnaiba-lanca-editais-no-032026-e-no-042026-xxiv-sao-joao-da-parnaiba-2026/2026-05-01KRQ7-377"
+    },
+    {
+      "url": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/apa-delta-do-parnaiba",
+      "status": 200,
+      "type": "text/html;charset=utf-8",
+      "final": "https://www.gov.br/icmbio/pt-br/assuntos/unidade-de-conservacao/unidades-de-biomas/marinho/lista-de-ucs/apa-delta-do-parnaiba"
+    },
+    {
+      "url": "https://sts-gestao.s3.amazonaws.com/uploads/leis/6300f8b05b77bc6df2d422f28445aec8.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://sts-gestao.s3.amazonaws.com/uploads/leis/6300f8b05b77bc6df2d422f28445aec8.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/cda3c223-dc32-4287-9e29-698e4b35b043.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/cda3c223-dc32-4287-9e29-698e4b35b043.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/24287cca-4027-4ed2-895e-adbaba9bbebe.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/24287cca-4027-4ed2-895e-adbaba9bbebe.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/0caa4be9-7511-4050-bc44-913e56322f62.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/0caa4be9-7511-4050-bc44-913e56322f62.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/a2a513e7-000c-4c11-816c-056fce1d0718.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/a2a513e7-000c-4c11-816c-056fce1d0718.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/5afae04d-705c-443a-8bac-593081df2ddc.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/5afae04d-705c-443a-8bac-593081df2ddc.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/5e6f17e3-9201-4346-9c50-4ea03d7995aa.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/5e6f17e3-9201-4346-9c50-4ea03d7995aa.pdf"
+    },
+    {
+      "url": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/2f965454-7ae4-4db9-9a9d-c937e0281f1d.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://anexos-r2.selecao.net.br/uploads/797/concursos/190/anexos/2f965454-7ae4-4db9-9a9d-c937e0281f1d.pdf"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/ConstituicaoCompilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/Leis/L9503Compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del2848compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/LEIS/2002/L10406compilada.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del3689Compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/Leis/L5172Compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del4657compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/Decreto-Lei/Del0200.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/L4717.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/L8987compilada.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/L9507.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/L9784.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2007-2010/2009/Lei/L12016.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2011-2014/2014/Lei/L13022.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Lei/L13300.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2016/Lei/L13303.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2015-2018/2018/Lei/L13675.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2019/Lei/L13869compilado.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_Ato2019-2022/2021/Lei/L14133.htm",
+      "status": 503
+    },
+    {
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+      "status": 200,
+      "type": "text/html; charset=iso-8859-1",
+      "final": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026"
+    },
+    {
+      "url": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=1602",
+      "status": 200,
+      "type": "text/html",
+      "final": "https://portal.stf.jus.br/jurisprudencia/sumariosumulas.asp?base=30&sumula=1602"
+    },
+    {
+      "url": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-P-ebook.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://www.unodc.org/documents/justice-and-prison-reform/Nelson_Mandela_Rules-P-ebook.pdf"
+    },
+    {
+      "url": "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Resumido.pdf",
+      "status": 200,
+      "type": "application/pdf",
+      "final": "https://www.stf.jus.br/arquivo/cms/jurisprudenciaSumula/anexo/Enunciados_Sumulas_STF_1_a_736_Resumido.pdf"
+    },
+    {
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12760.htm",
+      "status": 503
+    },
+    {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12760-20-dezembro-2012-774812-publicacaooriginal-138431-pl.html",
+      "status": 200,
+      "type": "text/html; charset=UTF-8",
+      "final": "https://www2.camara.leg.br/legin/fed/lei/2012/lei-12760-20-dezembro-2012-774812-publicacaooriginal-138431-pl.html"
+    }
+  ],
+  "fullDownloads": {
+    "CF": {
+      "url": "https://www2.camara.leg.br/legin/fed/consti/1988/constituicao-1988-5-outubro-1988-322142-normaatualizada-pl.html",
+      "bytes": 1730116,
+      "sha256": "9af575a08bc74fce65c884bb1e4d53d2ec6aa967cdea3d4a34de545207b09fdc",
+      "contentType": "text/html; charset=UTF-8",
+      "retrieved": "2026-12-03"
+    },
+    "CP": {
+      "url": "https://www2.camara.leg.br/legin/fed/declei/1940-1949/decreto-lei-2848-7-dezembro-1940-412868-normaatualizada-pe.html",
+      "bytes": 819766,
+      "sha256": "57547f371c5dd6e609f453397d2098e3930876b03f7233096b0dff907832b3e4",
+      "contentType": "text/html; charset=UTF-8",
+      "retrieved": "2026-12-03"
+    },
+    "IBGE": {
+      "url": "https://www.ibge.gov.br/cidades-e-estados/pi/parnaiba.html",
+      "bytes": 78682,
+      "sha256": "6c1b1d446691a5ecca262761ee8d7b18dce695678db6dafbb93963b7f199f4b5",
+      "contentType": "text/html; charset=utf-8",
+      "retrieved": "2026-12-03"
+    },
+    "CTB_ANTT": {
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7155&cod_modulo=161&link=S&numeroAto=00009503&orgao=NI&seqAto=000&tipo=LEI&valorAno=1997",
+      "bytes": 599156,
+      "sha256": "f814af590560d598a2edb2d69a7df34c5579c4d03506b351fb58b0629f852f2e"
+    },
+    "R1031": {
+      "url": "https://anttlegis.antt.gov.br/action/ActionDatalegis.php?acao=abrirTextoAto&cod_menu=7145&cod_modulo=420&nomeTitulo=codigos&numeroAto=00001031&orgao=CONTRAN%2FMT&seqAto=000&tipo=RES&valorAno=2026",
+      "bytes": 47387,
+      "sha256": "607a167528e6dfec9bb442a44b0e92d807cd5c097405e3145233ed4b0795dc08"
+    },
+    "L13022": {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/2014/lei-13022-8-agosto-2014-779152-normaatualizada-pl.html",
+      "bytes": 54659,
+      "sha256": "3c8c19cb6fd08f32a7e05ec35a80b5678a153158bcb4014c8b78373dc8a1ee20"
+    },
+    "L9784": {
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1999/lei-9784-29-janeiro-1999-322239-normaatualizada-pl.html",
+      "bytes": 96407,
+      "sha256": "87cd4730fda84e28bdfc490c4cd6635b8eb86c98a4ab2daf29e380eb62c0a80b"
+    },
+    "PPA_PORTAL": {
+      "url": "https://transparencia.parnaiba.pi.leg.br/parnaiba/informacoesgerais/leis/?ano=2021",
+      "bytes": 21327,
+      "sha256": "06636da5756fad0f249d1ea54b04e95445ef1dc122ee8c6ed446f4eba2ea474b"
+    }
+  },
+  "unverified": [
+    "Nova cópia cartográfica municipal do IBGE: obtenção não concluída; não usada como prova.",
+    "Reposição do EIA municipal antigo: não localizada nesta rodada."
+  ],
+  "semanticScope": {
+    "rlm": "42 questões revisadas por enunciado, alternativas, gabarito e cálculo/lógica; sem divergência confirmada.",
+    "legal": "Comparação dirigida de seleções de CF, CP, Lei 13.022 e Lei 9.784; CTB e Resolução 1.031 também consultados. A comparação do CTB encontrou divergências de extração/consolidação que não foram tratadas automaticamente como erro do curso.",
+    "limits": "Não é certificação jurídica individual das 831 questões nem declaração de que todas as aulas atendem ao padrão didático."
+  }
+}

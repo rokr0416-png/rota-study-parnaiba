@@ -618,3 +618,7 @@ body:not(.light)[data-dark-preset] .btn:not(.secondary):not(.ghost):hover:not(:d
  .reader-workspace .reader-page[data-law-open=true] .workspace-tools{display:block!important;height:0;padding:0;margin:0;border:0;overflow:visible}
  .reader-page[data-law-open=true] #workspace-tools>:not(.law-reader-dialog){display:none!important}
 }
+
+/* V57 — retorno ao fundamento sem alargar a tela de correção. */
+.quiz-foundation-link{max-width:100%;white-space:normal;text-align:left}
+.source-unavailable{overflow-wrap:anywhere}

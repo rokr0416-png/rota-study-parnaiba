@@ -2,7 +2,7 @@
 
 Diretriz do usuário: avançar nas disciplinas restantes mantendo o padrão didático e de UI/UX, e realizar uma auditoria geral quando o conjunto estiver pronto. Cada entrega mantém suas verificações funcionais e de compatibilidade.
 
-## Situação após a V56
+## Situação após a V57
 
 - Trânsito, Administrativo, Constitucional e Penal: aulas preexistentes; a V53 iniciou o aprofundamento didático de Trânsito e a V54 padronizou o leitor de todas as disciplinas. Os outros módulos de Trânsito ainda precisam do aprofundamento registrado em `REVISAO_TRANSITO_V53.md`.
 - Português: V55 acrescenta dez aulas, 40 capítulos e 100 questões, com ligação aos 16 tópicos do mapa. Revisão geral de profundidade e calibragem ainda pertence ao fechamento.
@@ -14,4 +14,4 @@ Diretriz do usuário: avançar nas disciplinas restantes mantendo o padrão did�
 
 O [registro da V56](ENTREGA_DISCIPLINAS_V56.md) detalha a seleção de fontes, a diferenciação de redações históricas e os testes da entrega.
 
-O fechamento inclui completar as disciplinas, retomar os aprofundamentos pendentes e só então auditar, de modo transversal, cobertura, fontes, didática, equivalência entre aulas e questões, gabaritos e experiência de estudo. A presença de um tópico no mapa ou de uma aula vinculada não substitui essa verificação.
+A [auditoria geral V57](AUDITORIA_GERAL_V57.md) foi realizada: varredura estrutural e funcional integral, revisão de conteúdo dirigida e diagnóstico editorial. O curso ainda não está aprovado para fechamento didático. As prioridades são aprofundar as 11 aulas restantes de Trânsito, reescrever correções insuficientes de Penal/Constitucional/Administrativo e mapear seus capítulos, repor a documentação de Geografia local e calibrar os exercícios. A lei municipal adiada permanece fora desta rodada. Presença de tópico ou vínculo de aula não substitui validação de conteúdo.

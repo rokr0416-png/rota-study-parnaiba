@@ -1,0 +1,8628 @@
+{
+  "method": "Censo estrutural integral; métricas de texto são somente triagem. Não validam semanticamente gabaritos.",
+  "totals": {
+    "lessons": 101,
+    "chapters": 494,
+    "thematicQuestions": 811,
+    "demonstrativeQuestions": 20,
+    "topics": 189
+  },
+  "subjects": [
+    {
+      "id": "port",
+      "name": "Língua Portuguesa",
+      "topics": 16,
+      "lessons": 10,
+      "chapters": 40,
+      "questions": 100,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "rlm",
+      "name": "Raciocínio Lógico e Matemático",
+      "topics": 15,
+      "lessons": 9,
+      "chapters": 31,
+      "questions": 42,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "tic",
+      "name": "Conhecimentos de Tecnologia da Informação e Comunicação",
+      "topics": 20,
+      "lessons": 7,
+      "chapters": 28,
+      "questions": 28,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 1
+    },
+    {
+      "id": "reg",
+      "name": "Conhecimentos Regionais de Parnaíba",
+      "topics": 13,
+      "lessons": 7,
+      "chapters": 21,
+      "questions": 21,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "mun",
+      "name": "Legislação Municipal",
+      "topics": 14,
+      "lessons": 4,
+      "chapters": 15,
+      "questions": 15,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 0
+    },
+    {
+      "id": "ctb",
+      "name": "Legislação de Trânsito",
+      "topics": 22,
+      "lessons": 13,
+      "chapters": 76,
+      "questions": 130,
+      "questionsWithoutChapter": 130,
+      "questionsWithShortExplanation": 90
+    },
+    {
+      "id": "adm",
+      "name": "Direito Administrativo",
+      "topics": 17,
+      "lessons": 10,
+      "chapters": 60,
+      "questions": 100,
+      "questionsWithoutChapter": 100,
+      "questionsWithShortExplanation": 98
+    },
+    {
+      "id": "const",
+      "name": "Direito Constitucional",
+      "topics": 17,
+      "lessons": 7,
+      "chapters": 45,
+      "questions": 70,
+      "questionsWithoutChapter": 70,
+      "questionsWithShortExplanation": 67
+    },
+    {
+      "id": "penal",
+      "name": "Direito Penal",
+      "topics": 32,
+      "lessons": 24,
+      "chapters": 145,
+      "questions": 272,
+      "questionsWithoutChapter": 272,
+      "questionsWithShortExplanation": 239
+    },
+    {
+      "id": "dh",
+      "name": "Direitos Humanos",
+      "topics": 23,
+      "lessons": 10,
+      "chapters": 33,
+      "questions": 33,
+      "questionsWithoutChapter": 0,
+      "questionsWithShortExplanation": 1
+    }
+  ],
+  "structuralIssues": [],
+  "uncovered": [
+    {
+      "id": "mun:3",
+      "title": "Estatuto e regime dos servidores",
+      "lessons": []
+    },
+    {
+      "id": "mun:4",
+      "title": "Deveres, proibições e responsabilidades",
+      "lessons": []
+    },
+    {
+      "id": "mun:12",
+      "title": "Lei nº 1.366/1992: deveres, proibições e responsabilidade do servidor",
+      "lessons": []
+    },
+    {
+      "id": "mun:13",
+      "title": "Lei nº 1.366/1992: procedimento e regime disciplinar",
+      "lessons": []
+    }
+  ],
+  "triage": {
+    "unmappedQuestions": [
+      "q20",
+      "q21",
+      "q22",
+      "q23",
+      "q24",
+      "q25",
+      "q26",
+      "q27",
+      "q28",
+      "q29",
+      "q30",
+      "q31",
+      "q32",
+      "q33",
+      "q34",
+      "q35",
+      "q36",
+      "q37",
+      "q38",
+      "q39",
+      "q40",
+      "q41",
+      "q42",
+      "q43",
+      "q44",
+      "q45",
+      "q46",
+      "q47",
+      "q48",
+      "q49",
+      "q50",
+      "q51",
+      "q52",
+      "q53",
+      "q54",
+      "q55",
+      "q56",
+      "q57",
+      "q58",
+      "q59",
+      "q60",
+      "q61",
+      "q62",
+      "q63",
+      "q64",
+      "q65",
+      "q66",
+      "q67",
+      "q68",
+      "q69",
+      "q70",
+      "q71",
+      "q72",
+      "q73",
+      "q74",
+      "q75",
+      "q76",
+      "q77",
+      "q78",
+      "q79",
+      "q80",
+      "q81",
+      "q82",
+      "q83",
+      "q84",
+      "q85",
+      "q86",
+      "q87",
+      "q88",
+      "q89",
+      "q90",
+      "q91",
+      "q92",
+      "q93",
+      "q94",
+      "q95",
+      "q96",
+      "q97",
+      "q98",
+      "q99",
+      "q100",
+      "q101",
+      "q102",
+      "q103",
+      "q104",
+      "q105",
+      "q106",
+      "q107",
+      "q108",
+      "q109",
+      "q110",
+      "q111",
+      "q112",
+      "q113",
+      "q114",
+      "q115",
+      "q116",
+      "q117",
+      "q118",
+      "q119",
+      "q120",
+      "q121",
+      "q122",
+      "q123",
+      "q124",
+      "q125",
+      "q126",
+      "q127",
+      "q128",
+      "q129",
+      "q130",
+      "q131",
+      "q132",
+      "q133",
+      "q134",
+      "q135",
+      "q136",
+      "q137",
+      "q138",
+      "q139",
+      "q140",
+      "q141",
+      "q142",
+      "q143",
+      "q144",
+      "q145",
+      "q146",
+      "q147",
+      "q148",
+      "q149",
+      "q150",
+      "q151",
+      "q152",
+      "q153",
+      "q154",
+      "q155",
+      "q156",
+      "q157",
+      "q158",
+      "q159",
+      "q160",
+      "q161",
+      "q162",
+      "q163",
+      "q164",
+      "q165",
+      "q166",
+      "q167",
+      "q168",
+      "q169",
+      "q170",
+      "q171",
+      "q172",
+      "q173",
+      "q174",
+      "q175",
+      "q176",
+      "q177",
+      "q178",
+      "q179",
+      "q180",
+      "q181",
+      "q182",
+      "q183",
+      "q184",
+      "q185",
+      "q186",
+      "q187",
+      "q188",
+      "q189",
+      "q190",
+      "q191",
+      "q192",
+      "q193",
+      "q194",
+      "q195",
+      "q196",
+      "q197",
+      "q198",
+      "q199",
+      "q200",
+      "q201",
+      "q202",
+      "q203",
+      "q204",
+      "q205",
+      "q206",
+      "q207",
+      "q208",
+      "q209",
+      "q210",
+      "q211",
+      "q212",
+      "q213",
+      "q214",
+      "q215",
+      "q216",
+      "q217",
+      "q218",
+      "q219",
+      "q220",
+      "q221",
+      "q222",
+      "q223",
+      "q224",
+      "q225",
+      "q226",
+      "q227",
+      "q228",
+      "q229",
+      "q230",
+      "q231",
+      "q232",
+      "q233",
+      "q234",
+      "q235",
+      "q236",
+      "q237",
+      "q238",
+      "q239",
+      "q240",
+      "q241",
+      "q242",
+      "q243",
+      "q244",
+      "q245",
+      "q246",
+      "q247",
+      "q248",
+      "q249",
+      "q250",
+      "q251",
+      "q252",
+      "q253",
+      "q254",
+      "q255",
+      "q256",
+      "q257",
+      "q258",
+      "q259",
+      "q260",
+      "q261",
+      "q262",
+      "q263",
+      "q264",
+      "q265",
+      "q266",
+      "q267",
+      "q268",
+      "q269",
+      "q270",
+      "q271",
+      "q272",
+      "q273",
+      "q274",
+      "q275",
+      "q276",
+      "q277",
+      "q278",
+      "q279",
+      "q280",
+      "q281",
+      "q282",
+      "q283",
+      "q284",
+      "q285",
+      "q286",
+      "q287",
+      "q288",
+      "q289",
+      "q290",
+      "q291",
+      "q292",
+      "q293",
+      "q294",
+      "q295",
+      "q296",
+      "q297",
+      "q298",
+      "q299",
+      "q300",
+      "q301",
+      "q302",
+      "q303",
+      "q304",
+      "q305",
+      "q306",
+      "q307",
+      "q308",
+      "q309",
+      "q310",
+      "q311",
+      "q312",
+      "q313",
+      "q314",
+      "q315",
+      "q316",
+      "q317",
+      "q318",
+      "q319",
+      "q320",
+      "q321",
+      "q322",
+      "q323",
+      "q324",
+      "q325",
+      "q326",
+      "q327",
+      "q328",
+      "q329",
+      "q330",
+      "q331",
+      "q332",
+      "q333",
+      "q334",
+      "q335",
+      "q336",
+      "q337",
+      "q338",
+      "q339",
+      "q340",
+      "q341",
+      "q342",
+      "q343",
+      "q344",
+      "q345",
+      "q346",
+      "q347",
+      "q348",
+      "q349",
+      "q350",
+      "q351",
+      "q352",
+      "q353",
+      "q354",
+      "q355",
+      "q356",
+      "q357",
+      "q358",
+      "q359",
+      "q360",
+      "q361",
+      "q362",
+      "q363",
+      "q364",
+      "q365",
+      "q366",
+      "q367",
+      "q368",
+      "q369",
+      "q370",
+      "q371",
+      "q372",
+      "q373",
+      "q374",
+      "q375",
+      "q376",
+      "q377",
+      "q378",
+      "q379",
+      "q380",
+      "q381",
+      "q382",
+      "q383",
+      "q384",
+      "q385",
+      "q386",
+      "q387",
+      "q388",
+      "q389",
+      "q390",
+      "q391",
+      "q392",
+      "q393",
+      "q394",
+      "q395",
+      "q396",
+      "q397",
+      "q398",
+      "q399",
+      "q400",
+      "q401",
+      "q402",
+      "q403",
+      "q404",
+      "q405",
+      "q406",
+      "q407",
+      "q408",
+      "q409",
+      "q410",
+      "q411",
+      "q412",
+      "q413",
+      "q414",
+      "q415",
+      "q416",
+      "q417",
+      "q418",
+      "q419",
+      "q420",
+      "q421",
+      "q422",
+      "q423",
+      "q424",
+      "q425",
+      "q426",
+      "q427",
+      "q428",
+      "q429",
+      "q430",
+      "q431",
+      "q432",
+      "q433",
+      "q434",
+      "q435",
+      "q436",
+      "q437",
+      "q438",
+      "q439",
+      "q440",
+      "q441",
+      "q442",
+      "q443",
+      "q444",
+      "q445",
+      "q446",
+      "q447",
+      "q448",
+      "q449",
+      "q450",
+      "q451",
+      "q452",
+      "q453",
+      "q454",
+      "q455",
+      "q456",
+      "q457",
+      "q458",
+      "q459",
+      "q460",
+      "q461",
+      "q462",
+      "q463",
+      "q464",
+      "q465",
+      "q466",
+      "q467",
+      "q468",
+      "q469",
+      "q470",
+      "q471",
+      "q472",
+      "q473",
+      "q474",
+      "q475",
+      "q476",
+      "q477",
+      "q478",
+      "q479",
+      "q480",
+      "q481",
+      "q482",
+      "q483",
+      "q484",
+      "q485",
+      "q486",
+      "q487",
+      "q488",
+      "q489",
+      "q490",
+      "q491",
+      "q492",
+      "q493",
+      "q494",
+      "q495",
+      "q496",
+      "q497",
+      "q498",
+      "q499",
+      "q500",
+      "q501",
+      "q502",
+      "q503",
+      "q504",
+      "q505",
+      "q506",
+      "q507",
+      "q508",
+      "q509",
+      "q510",
+      "q511",
+      "q512",
+      "q513",
+      "q514",
+      "q515",
+      "q516",
+      "q517",
+      "q518",
+      "q519",
+      "q520",
+      "q521",
+      "q522",
+      "q523",
+      "q524",
+      "q525",
+      "q526",
+      "q527",
+      "q528",
+      "q529",
+      "q530",
+      "q531",
+      "q532",
+      "q533",
+      "q534",
+      "q535",
+      "q536",
+      "q537",
+      "q538",
+      "q539",
+      "q540",
+      "q541",
+      "q542",
+      "q543",
+      "q544",
+      "q545",
+      "q546",
+      "q547",
+      "q548",
+      "q549",
+      "q550",
+      "q551",
+      "q552",
+      "q553",
+      "q554",
+      "q555",
+      "q556",
+      "q557",
+      "q558",
+      "q559",
+      "v52-domicilio",
+      "v52-apropriacao",
+      "v52-condescendencia",
+      "v52-advocacia",
+      "v52-violencia",
+      "v52-emergencia",
+      "v52-sinarm",
+      "v52-porte",
+      "v52-embriaguez",
+      "v52-multa",
+      "v52-eca-geral",
+      "v52-eca-custodia",
+      "v52-eca-entrega",
+      "v52-eca-digital",
+      "v52-eca-desaparecimento",
+      "v52-eca-maustratos",
+      "v52-eca-classificacao",
+      "v52-eca-cadastros",
+      "v52-abuso-esferas",
+      "v52-abuso-noite",
+      "v52-abuso-cela",
+      "v52-abuso-cenario",
+      "v52-abuso-indicios",
+      "v52-abuso-bloqueio",
+      "v52-domicilio-lei",
+      "v52-apropriacao-lei",
+      "v52-registro-caso",
+      "v52-eca-bebida",
+      "v52-eca-identidade",
+      "v52-abuso-silencio",
+      "v52-abuso-pedido",
+      "v52-concurso-elementar"
+    ],
+    "shortExplanations": [
+      {
+        "question": "q23",
+        "option": 3,
+        "text": "I e II são verdadeiros; III é falso."
+      },
+      {
+        "question": "q40",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q40",
+        "option": 1,
+        "text": "I também é verdadeira."
+      },
+      {
+        "question": "q40",
+        "option": 4,
+        "text": "III é falsa pelo art. 29, II."
+      },
+      {
+        "question": "q41",
+        "option": 2,
+        "text": "Correta. É a regra da alínea a."
+      },
+      {
+        "question": "q41",
+        "option": 3,
+        "text": "A alínea c indica a direita."
+      },
+      {
+        "question": "q42",
+        "option": 3,
+        "text": "Correta. É a condição do § 2º."
+      },
+      {
+        "question": "q43",
+        "option": 1,
+        "text": "Arterial tem limite geral de 60 km/h."
+      },
+      {
+        "question": "q43",
+        "option": 2,
+        "text": "Trânsito rápido tem 80 e arterial 60."
+      },
+      {
+        "question": "q43",
+        "option": 3,
+        "text": "Coletora tem 40 e local 30."
+      },
+      {
+        "question": "q43",
+        "option": 4,
+        "text": "O limite geral de trânsito rápido é 80."
+      },
+      {
+        "question": "q44",
+        "option": 0,
+        "text": "III é falsa: o seguro é exigido."
+      },
+      {
+        "question": "q44",
+        "option": 1,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q44",
+        "option": 2,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q44",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q45",
+        "option": 4,
+        "text": "O porte não é o critério."
+      },
+      {
+        "question": "q46",
+        "option": 2,
+        "text": "Pisca-alerta não cria exceção."
+      },
+      {
+        "question": "q46",
+        "option": 3,
+        "text": "A manobra mantém o risco de bloqueio."
+      },
+      {
+        "question": "q48",
+        "option": 2,
+        "text": "O limite do caminhão é 90."
+      },
+      {
+        "question": "q48",
+        "option": 3,
+        "text": "O limite do automóvel é 100."
+      },
+      {
+        "question": "q49",
+        "option": 0,
+        "text": "A prioridade possui condições legais."
+      },
+      {
+        "question": "q50",
+        "option": 1,
+        "text": "Não são espécies do art. 87."
+      },
+      {
+        "question": "q50",
+        "option": 3,
+        "text": "São categorias de competência."
+      },
+      {
+        "question": "q50",
+        "option": 4,
+        "text": "São funções de órgãos."
+      },
+      {
+        "question": "q51",
+        "option": 0,
+        "text": "III inverte a hierarquia."
+      },
+      {
+        "question": "q51",
+        "option": 1,
+        "text": "III é falsa e II verdadeira."
+      },
+      {
+        "question": "q51",
+        "option": 2,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q51",
+        "option": 4,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q53",
+        "option": 0,
+        "text": "São deveres distintos."
+      },
+      {
+        "question": "q53",
+        "option": 2,
+        "text": "Correta. É a previsão do § 2º."
+      },
+      {
+        "question": "q53",
+        "option": 4,
+        "text": "Há exceção para emergência."
+      },
+      {
+        "question": "q54",
+        "option": 1,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q54",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q54",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q55",
+        "option": 0,
+        "text": "O art. 89 não estabelece essa ordem."
+      },
+      {
+        "question": "q55",
+        "option": 1,
+        "text": "O inciso I não exige semáforo apagado."
+      },
+      {
+        "question": "q55",
+        "option": 2,
+        "text": "Correta. A ordem do agente prevalece."
+      },
+      {
+        "question": "q55",
+        "option": 3,
+        "text": "O inciso I determina o contrário."
+      },
+      {
+        "question": "q55",
+        "option": 4,
+        "text": "O porte não define a hierarquia."
+      },
+      {
+        "question": "q56",
+        "option": 1,
+        "text": "O artigo estabelece exceção expressa."
+      },
+      {
+        "question": "q56",
+        "option": 4,
+        "text": "O caso não cria automaticamente crime."
+      },
+      {
+        "question": "q57",
+        "option": 1,
+        "text": "O usuário não é o responsável indicado."
+      },
+      {
+        "question": "q57",
+        "option": 2,
+        "text": "A JARI não executa essa função."
+      },
+      {
+        "question": "q57",
+        "option": 4,
+        "text": "A obrigação existe preventivamente."
+      },
+      {
+        "question": "q58",
+        "option": 3,
+        "text": "A adequação deve preceder a reabertura."
+      },
+      {
+        "question": "q58",
+        "option": 4,
+        "text": "Não há essa competência da JARI."
+      },
+      {
+        "question": "q59",
+        "option": 1,
+        "text": "A JARI julga recursos."
+      },
+      {
+        "question": "q60",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q60",
+        "option": 2,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q62",
+        "option": 0,
+        "text": "A ampliação é específica, não geral."
+      },
+      {
+        "question": "q62",
+        "option": 3,
+        "text": "A lotação exclui o motorista."
+      },
+      {
+        "question": "q62",
+        "option": 4,
+        "text": "O § 1º exige ao menos um ano em B."
+      },
+      {
+        "question": "q64",
+        "option": 2,
+        "text": "Não corresponde à ressalva legal."
+      },
+      {
+        "question": "q64",
+        "option": 3,
+        "text": "A norma não exige reciclagem universal."
+      },
+      {
+        "question": "q65",
+        "option": 2,
+        "text": "Correta. Art. 123, § 1º, fixa 30 dias."
+      },
+      {
+        "question": "q65",
+        "option": 3,
+        "text": "Não é esse o prazo do comprador."
+      },
+      {
+        "question": "q66",
+        "option": 4,
+        "text": "Pagamento não modifica a natureza."
+      },
+      {
+        "question": "q69",
+        "option": 0,
+        "text": "Dez anos é a regra para menores de 50."
+      },
+      {
+        "question": "q69",
+        "option": 3,
+        "text": "Não corresponde às faixas do art. 147."
+      },
+      {
+        "question": "q70",
+        "option": 0,
+        "text": "R$ 293,47 é o valor-base gravíssimo."
+      },
+      {
+        "question": "q70",
+        "option": 2,
+        "text": "Leve corresponde a três pontos."
+      },
+      {
+        "question": "q70",
+        "option": 3,
+        "text": "R$ 195,23 é a multa-base grave."
+      },
+      {
+        "question": "q70",
+        "option": 4,
+        "text": "Grave corresponde a cinco pontos."
+      },
+      {
+        "question": "q71",
+        "option": 0,
+        "text": "I também é verdadeira."
+      },
+      {
+        "question": "q71",
+        "option": 1,
+        "text": "III é falsa e II verdadeira."
+      },
+      {
+        "question": "q71",
+        "option": 3,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q73",
+        "option": 0,
+        "text": "A primeira faixa é média."
+      },
+      {
+        "question": "q73",
+        "option": 1,
+        "text": "A segunda faixa é grave."
+      },
+      {
+        "question": "q73",
+        "option": 2,
+        "text": "O inciso III exige mais de 50%."
+      },
+      {
+        "question": "q73",
+        "option": 4,
+        "text": "Correta. Corresponde ao inciso III."
+      },
+      {
+        "question": "q74",
+        "option": 0,
+        "text": "Correta. É a situação descrita no § 6º."
+      },
+      {
+        "question": "q74",
+        "option": 1,
+        "text": "O § 5º inclui o excesso nos eixos."
+      },
+      {
+        "question": "q75",
+        "option": 3,
+        "text": "Não se alcançou a faixa do inciso III."
+      },
+      {
+        "question": "q75",
+        "option": 4,
+        "text": "Não existe essa referência de 150 km/h."
+      },
+      {
+        "question": "q76",
+        "option": 3,
+        "text": "O art. 167 trata do cinto de segurança."
+      },
+      {
+        "question": "q76",
+        "option": 4,
+        "text": "Conexão à internet não é requisito."
+      },
+      {
+        "question": "q77",
+        "option": 0,
+        "text": "A natureza do art. 233 é média."
+      },
+      {
+        "question": "q77",
+        "option": 1,
+        "text": "Não corresponde à natureza legal."
+      },
+      {
+        "question": "q77",
+        "option": 2,
+        "text": "Não se trata de infração leve."
+      },
+      {
+        "question": "q78",
+        "option": 0,
+        "text": "Nenhuma das duas é média."
+      },
+      {
+        "question": "q78",
+        "option": 1,
+        "text": "O art. 167 é grave."
+      },
+      {
+        "question": "q78",
+        "option": 2,
+        "text": "A ordem das naturezas foi invertida."
+      },
+      {
+        "question": "q79",
+        "option": 0,
+        "text": "Correta. É a ordem do art. 257, § 7º."
+      },
+      {
+        "question": "q79",
+        "option": 4,
+        "text": "Não existe esse critério."
+      },
+      {
+        "question": "q80",
+        "option": 1,
+        "text": "Remoção é medida; multa é penalidade."
+      },
+      {
+        "question": "q81",
+        "option": 1,
+        "text": "III é falsa e II é verdadeira."
+      },
+      {
+        "question": "q81",
+        "option": 2,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q81",
+        "option": 4,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q82",
+        "option": 0,
+        "text": "Inverte os limites de 20 e 40."
+      },
+      {
+        "question": "q82",
+        "option": 4,
+        "text": "A ordem não corresponde ao inciso I."
+      },
+      {
+        "question": "q83",
+        "option": 1,
+        "text": "Correta. É a previsão do § 2º."
+      },
+      {
+        "question": "q84",
+        "option": 0,
+        "text": "O § 9º-B não enumera o art. 169."
+      },
+      {
+        "question": "q84",
+        "option": 1,
+        "text": "O dispositivo não enumera o art. 167."
+      },
+      {
+        "question": "q84",
+        "option": 2,
+        "text": "Não é hipótese expressa do § 9º-B."
+      },
+      {
+        "question": "q84",
+        "option": 3,
+        "text": "O § 9º-B não enumera esse artigo."
+      },
+      {
+        "question": "q87",
+        "option": 0,
+        "text": "Não é o limite do art. 270."
+      },
+      {
+        "question": "q87",
+        "option": 1,
+        "text": "Não corresponde à previsão legal."
+      },
+      {
+        "question": "q87",
+        "option": 4,
+        "text": "Excede o limite legal."
+      },
+      {
+        "question": "q88",
+        "option": 0,
+        "text": "Não há prazo punitivo dessa natureza."
+      },
+      {
+        "question": "q88",
+        "option": 4,
+        "text": "Correta. Arts. 269, § 2º, e 270, § 1º."
+      },
+      {
+        "question": "q89",
+        "option": 4,
+        "text": "Não há fundamento para cassação."
+      },
+      {
+        "question": "q90",
+        "option": 3,
+        "text": "Tipificação é exigida pelo inciso I."
+      },
+      {
+        "question": "q91",
+        "option": 0,
+        "text": "III contraria o art. 281-A."
+      },
+      {
+        "question": "q91",
+        "option": 1,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q91",
+        "option": 3,
+        "text": "III é falsa e II verdadeira."
+      },
+      {
+        "question": "q91",
+        "option": 4,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q92",
+        "option": 4,
+        "text": "Não corresponde à regra do § 6º."
+      },
+      {
+        "question": "q94",
+        "option": 4,
+        "text": "Correta. Reúne as condições do § 1º."
+      },
+      {
+        "question": "q96",
+        "option": 2,
+        "text": "Correta. Art. 281, § 1º, II."
+      },
+      {
+        "question": "q97",
+        "option": 3,
+        "text": "O prazo continua existindo."
+      },
+      {
+        "question": "q98",
+        "option": 0,
+        "text": "A lei prevê validade nessa hipótese."
+      },
+      {
+        "question": "q98",
+        "option": 3,
+        "text": "Correta. Art. 282, § 1º."
+      },
+      {
+        "question": "q99",
+        "option": 2,
+        "text": "Não há previsão geral desse percentual."
+      },
+      {
+        "question": "q100",
+        "option": 0,
+        "text": "III também é verdadeira."
+      },
+      {
+        "question": "q100",
+        "option": 1,
+        "text": "II é falsa."
+      },
+      {
+        "question": "q100",
+        "option": 3,
+        "text": "II é falsa e I verdadeira."
+      },
+      {
+        "question": "q100",
+        "option": 4,
+        "text": "II é falsa."
+      },
+      {
+        "question": "q101",
+        "option": 1,
+        "text": "Inverte os prazos."
+      },
+      {
+        "question": "q101",
+        "option": 2,
+        "text": "A regra atual prevê 24 meses."
+      },
+      {
+        "question": "q101",
+        "option": 3,
+        "text": "O prazo de interposição é diferente."
+      },
+      {
+        "question": "q102",
+        "option": 3,
+        "text": "Correta. Art. 288, caput e § 1º."
+      },
+      {
+        "question": "q103",
+        "option": 2,
+        "text": "Não decorre cassação."
+      },
+      {
+        "question": "q103",
+        "option": 3,
+        "text": "O atraso não equivale a renúncia."
+      },
+      {
+        "question": "q103",
+        "option": 4,
+        "text": "A lei prevê prescrição."
+      },
+      {
+        "question": "q104",
+        "option": 1,
+        "text": "A lavratura inicia o procedimento."
+      },
+      {
+        "question": "q104",
+        "option": 2,
+        "text": "Identificação tem finalidade diferente."
+      },
+      {
+        "question": "q104",
+        "option": 3,
+        "text": "Defesa integra o processo."
+      },
+      {
+        "question": "q104",
+        "option": 4,
+        "text": "Correta. Art. 290, II."
+      },
+      {
+        "question": "q105",
+        "option": 0,
+        "text": "Correta. Art. 286."
+      },
+      {
+        "question": "q105",
+        "option": 1,
+        "text": "A lei dispensa pagamento para recorrer."
+      },
+      {
+        "question": "q105",
+        "option": 2,
+        "text": "A natureza não cria essa condição."
+      },
+      {
+        "question": "q105",
+        "option": 3,
+        "text": "Há recurso administrativo."
+      },
+      {
+        "question": "q105",
+        "option": 4,
+        "text": "Não há depósito parcial obrigatório."
+      },
+      {
+        "question": "q106",
+        "option": 0,
+        "text": "Não é segunda instância municipal."
+      },
+      {
+        "question": "q106",
+        "option": 2,
+        "text": "Correta. Art. 289, II."
+      },
+      {
+        "question": "q106",
+        "option": 3,
+        "text": "Não é competência da PRF."
+      },
+      {
+        "question": "q106",
+        "option": 4,
+        "text": "É o conselho do Distrito Federal."
+      },
+      {
+        "question": "q107",
+        "option": 0,
+        "text": "O § 1º contém exceção."
+      },
+      {
+        "question": "q107",
+        "option": 1,
+        "text": "Correta. §§ 1º e 5º."
+      },
+      {
+        "question": "q107",
+        "option": 2,
+        "text": "A tempestividade é relevante."
+      },
+      {
+        "question": "q107",
+        "option": 3,
+        "text": "Não há restituição automática."
+      },
+      {
+        "question": "q107",
+        "option": 4,
+        "text": "Não decorre conversão."
+      },
+      {
+        "question": "q108",
+        "option": 0,
+        "text": "O protocolo não altera competência."
+      },
+      {
+        "question": "q108",
+        "option": 2,
+        "text": "A origem não muda."
+      },
+      {
+        "question": "q108",
+        "option": 3,
+        "text": "Correta. Art. 287 e parágrafo único."
+      },
+      {
+        "question": "q108",
+        "option": 4,
+        "text": "Não existe nulidade por esse motivo."
+      },
+      {
+        "question": "q109",
+        "option": 1,
+        "text": "O recorrente não renunciou."
+      },
+      {
+        "question": "q109",
+        "option": 2,
+        "text": "Não existe multa em dobro por isso."
+      },
+      {
+        "question": "q109",
+        "option": 4,
+        "text": "Correta. Arts. 285, § 6º, e 289-A."
+      },
+      {
+        "question": "q110",
+        "option": 0,
+        "text": "Faixa básica da lesão culposa."
+      },
+      {
+        "question": "q110",
+        "option": 1,
+        "text": "Correta. Art. 302, § 3º."
+      },
+      {
+        "question": "q110",
+        "option": 2,
+        "text": "Faixa básica do homicídio culposo."
+      },
+      {
+        "question": "q110",
+        "option": 3,
+        "text": "Faixa do art. 303, § 2º."
+      },
+      {
+        "question": "q110",
+        "option": 4,
+        "text": "Faixa do art. 308, § 1º."
+      },
+      {
+        "question": "q111",
+        "option": 1,
+        "text": "O prejuízo material é pressuposto."
+      },
+      {
+        "question": "q111",
+        "option": 2,
+        "text": "O § 1º estabelece limite."
+      },
+      {
+        "question": "q111",
+        "option": 3,
+        "text": "Correta. Caput e § 1º."
+      },
+      {
+        "question": "q111",
+        "option": 4,
+        "text": "O § 3º prevê desconto."
+      },
+      {
+        "question": "q112",
+        "option": 0,
+        "text": "Não está no rol."
+      },
+      {
+        "question": "q112",
+        "option": 1,
+        "text": "Regularidade do veículo não é exceção."
+      },
+      {
+        "question": "q112",
+        "option": 2,
+        "text": "Correta. Inciso I."
+      },
+      {
+        "question": "q112",
+        "option": 3,
+        "text": "Não é situação prevista."
+      },
+      {
+        "question": "q112",
+        "option": 4,
+        "text": "A profissão isolada não consta do § 1º."
+      },
+      {
+        "question": "q113",
+        "option": 0,
+        "text": "Correta. Parágrafo único."
+      },
+      {
+        "question": "q113",
+        "option": 1,
+        "text": "Não há esse requisito."
+      },
+      {
+        "question": "q113",
+        "option": 2,
+        "text": "O sinistro com vítima integra o tipo."
+      },
+      {
+        "question": "q113",
+        "option": 4,
+        "text": "Trata-se de crime."
+      },
+      {
+        "question": "q114",
+        "option": 0,
+        "text": "A regra é específica."
+      },
+      {
+        "question": "q114",
+        "option": 1,
+        "text": "Não está no rol."
+      },
+      {
+        "question": "q114",
+        "option": 2,
+        "text": "Não está no rol."
+      },
+      {
+        "question": "q114",
+        "option": 3,
+        "text": "Não estão no rol."
+      },
+      {
+        "question": "q114",
+        "option": 4,
+        "text": "Correta. São os dispositivos expressos."
+      },
+      {
+        "question": "q115",
+        "option": 0,
+        "text": "O socorro não extingue o crime."
+      },
+      {
+        "question": "q115",
+        "option": 1,
+        "text": "Correta. É a garantia legal."
+      },
+      {
+        "question": "q115",
+        "option": 2,
+        "text": "A investigação continua possível."
+      },
+      {
+        "question": "q115",
+        "option": 3,
+        "text": "Não altera natureza do fato."
+      },
+      {
+        "question": "q115",
+        "option": 4,
+        "text": "O artigo não prevê isenção civil."
+      },
+      {
+        "question": "q116",
+        "option": 0,
+        "text": "Lesão não é exigida."
+      },
+      {
+        "question": "q116",
+        "option": 3,
+        "text": "Correta. Art. 310 e Súmula 575."
+      },
+      {
+        "question": "q117",
+        "option": 1,
+        "text": "Falta elemento expressamente exigido."
+      },
+      {
+        "question": "q117",
+        "option": 2,
+        "text": "Art. 310 trata da entrega ou permissão."
+      },
+      {
+        "question": "q117",
+        "option": 4,
+        "text": "Não há resultado morte."
+      },
+      {
+        "question": "q118",
+        "option": 1,
+        "text": "Não há requisito de morte."
+      },
+      {
+        "question": "q118",
+        "option": 2,
+        "text": "Correta. Art. 304, parágrafo único."
+      },
+      {
+        "question": "q118",
+        "option": 3,
+        "text": "O artigo é penal."
+      },
+      {
+        "question": "q118",
+        "option": 4,
+        "text": "A fuga é figura distinta."
+      },
+      {
+        "question": "q119",
+        "option": 0,
+        "text": "Não é a pena da forma qualificada."
+      },
+      {
+        "question": "q119",
+        "option": 1,
+        "text": "Não corresponde ao § 1º."
+      },
+      {
+        "question": "q119",
+        "option": 2,
+        "text": "É a faixa do § 2º, resultado morte."
+      },
+      {
+        "question": "q119",
+        "option": 3,
+        "text": "É a faixa do art. 303, § 2º."
+      },
+      {
+        "question": "q130",
+        "option": 0,
+        "text": "O § 1º estabelece equiparação."
+      },
+      {
+        "question": "q130",
+        "option": 1,
+        "text": "O § 2º determina bordo da pista."
+      },
+      {
+        "question": "q130",
+        "option": 2,
+        "text": "Correta. § 3º."
+      },
+      {
+        "question": "q130",
+        "option": 4,
+        "text": "O § 6º exige proteção e sinalização."
+      },
+      {
+        "question": "q131",
+        "option": 0,
+        "text": "Correta. É o limite expresso."
+      },
+      {
+        "question": "q131",
+        "option": 1,
+        "text": "Não é o limite legal."
+      },
+      {
+        "question": "q131",
+        "option": 2,
+        "text": "Não corresponde ao art. 69."
+      },
+      {
+        "question": "q131",
+        "option": 3,
+        "text": "Excede o limite indicado."
+      },
+      {
+        "question": "q131",
+        "option": 4,
+        "text": "Excede o limite indicado."
+      },
+      {
+        "question": "q132",
+        "option": 0,
+        "text": "III contraria o art. 59."
+      },
+      {
+        "question": "q132",
+        "option": 1,
+        "text": "III é falsa; II é verdadeira."
+      },
+      {
+        "question": "q132",
+        "option": 2,
+        "text": "III é falsa; I é verdadeira."
+      },
+      {
+        "question": "q133",
+        "option": 0,
+        "text": "Não é a classificação do art. 201."
+      },
+      {
+        "question": "q133",
+        "option": 1,
+        "text": "Correta. Art. 201."
+      },
+      {
+        "question": "q133",
+        "option": 3,
+        "text": "A lei classifica como média."
+      },
+      {
+        "question": "q133",
+        "option": 4,
+        "text": "Existe dispositivo específico."
+      },
+      {
+        "question": "q134",
+        "option": 0,
+        "text": "Inverte a regra de proteção."
+      },
+      {
+        "question": "q134",
+        "option": 1,
+        "text": "Inverte a relação legal."
+      },
+      {
+        "question": "q134",
+        "option": 3,
+        "text": "Ciclistas são usuários protegidos."
+      },
+      {
+        "question": "q134",
+        "option": 4,
+        "text": "Correta. Resume as relações previstas."
+      },
+      {
+        "question": "q135",
+        "option": 0,
+        "text": "Correta. Art. 70, parágrafo único."
+      },
+      {
+        "question": "q135",
+        "option": 2,
+        "text": "Não pode colocar o pedestre em risco."
+      },
+      {
+        "question": "q135",
+        "option": 3,
+        "text": "A lei protege a conclusão da travessia."
+      },
+      {
+        "question": "q136",
+        "option": 1,
+        "text": "A equiparação não depende disso."
+      },
+      {
+        "question": "q136",
+        "option": 2,
+        "text": "Correta. Art. 68, § 1º."
+      },
+      {
+        "question": "q136",
+        "option": 3,
+        "text": "Não exige autorização individual."
+      },
+      {
+        "question": "q136",
+        "option": 4,
+        "text": "O equipamento não altera a regra."
+      },
+      {
+        "question": "q137",
+        "option": 1,
+        "text": "Correta. Art. 58 e parágrafo único."
+      },
+      {
+        "question": "q138",
+        "option": 1,
+        "text": "Há dispositivo específico."
+      },
+      {
+        "question": "q138",
+        "option": 2,
+        "text": "Os deveres são independentes."
+      },
+      {
+        "question": "q138",
+        "option": 3,
+        "text": "Correta. Art. 220, XIII."
+      },
+      {
+        "question": "q138",
+        "option": 4,
+        "text": "A natureza prevista é gravíssima."
+      },
+      {
+        "question": "q139",
+        "option": 1,
+        "text": "A JARI não desempenha essa função."
+      },
+      {
+        "question": "q139",
+        "option": 2,
+        "text": "O § 6º determina proteção."
+      },
+      {
+        "question": "q139",
+        "option": 3,
+        "text": "Não é a orientação legal."
+      },
+      {
+        "question": "q139",
+        "option": 4,
+        "text": "Correta. Art. 68, § 6º."
+      },
+      {
+        "question": "q140",
+        "option": 0,
+        "text": "Tração possui critérios próprios."
+      },
+      {
+        "question": "q140",
+        "option": 2,
+        "text": "Correta. Art. 96, III."
+      },
+      {
+        "question": "q140",
+        "option": 3,
+        "text": "Não se confunde com CNH."
+      },
+      {
+        "question": "q140",
+        "option": 4,
+        "text": "PBT é característica técnica."
+      },
+      {
+        "question": "q141",
+        "option": 0,
+        "text": "Correta. Caput do art. 101."
+      },
+      {
+        "question": "q141",
+        "option": 1,
+        "text": "O § 2º mantém responsabilidade."
+      },
+      {
+        "question": "q141",
+        "option": 2,
+        "text": "Não é atribuição da JARI."
+      },
+      {
+        "question": "q141",
+        "option": 3,
+        "text": "A autorização tem prazo certo."
+      },
+      {
+        "question": "q141",
+        "option": 4,
+        "text": "O § 1º prevê especificação do percurso."
+      },
+      {
+        "question": "q142",
+        "option": 0,
+        "text": "Inverte as competências."
+      },
+      {
+        "question": "q142",
+        "option": 1,
+        "text": "Não são os órgãos indicados."
+      },
+      {
+        "question": "q142",
+        "option": 2,
+        "text": "Não corresponde ao dispositivo."
+      },
+      {
+        "question": "q142",
+        "option": 3,
+        "text": "Correta. Art. 104."
+      },
+      {
+        "question": "q143",
+        "option": 0,
+        "text": "Não é o limite do art. 105."
+      },
+      {
+        "question": "q143",
+        "option": 2,
+        "text": "A relação é superior, não inferior."
+      },
+      {
+        "question": "q143",
+        "option": 3,
+        "text": "Não é o limite legal."
+      },
+      {
+        "question": "q143",
+        "option": 4,
+        "text": "O dispositivo especifica limite."
+      },
+      {
+        "question": "q144",
+        "option": 0,
+        "text": "O ano não pode ser alterado."
+      },
+      {
+        "question": "q144",
+        "option": 1,
+        "text": "A autoridade deve autorizar."
+      },
+      {
+        "question": "q144",
+        "option": 3,
+        "text": "A prova de propriedade é exigida."
+      },
+      {
+        "question": "q144",
+        "option": 4,
+        "text": "Correta. São os requisitos do § 2º."
+      },
+      {
+        "question": "q145",
+        "option": 1,
+        "text": "Inverte os critérios."
+      },
+      {
+        "question": "q145",
+        "option": 2,
+        "text": "B é categoria da habilitação."
+      },
+      {
+        "question": "q145",
+        "option": 3,
+        "text": "Aluguel e oficial são categorias."
+      },
+      {
+        "question": "q145",
+        "option": 4,
+        "text": "Aprendizagem é categoria."
+      },
+      {
+        "question": "q146",
+        "option": 0,
+        "text": "O § 2º determina o contrário."
+      },
+      {
+        "question": "q146",
+        "option": 1,
+        "text": "A JARI não tem esse papel."
+      },
+      {
+        "question": "q146",
+        "option": 2,
+        "text": "Correta. Art. 101, § 2º."
+      },
+      {
+        "question": "q146",
+        "option": 3,
+        "text": "O prazo não cria imunidade."
+      },
+      {
+        "question": "q147",
+        "option": 0,
+        "text": "O § 5º prevê outra medida."
+      },
+      {
+        "question": "q147",
+        "option": 1,
+        "text": "Correta. Retenção."
+      },
+      {
+        "question": "q147",
+        "option": 3,
+        "text": "Não é a providência indicada."
+      },
+      {
+        "question": "q147",
+        "option": 4,
+        "text": "Não há essa suspensão automática."
+      },
+      {
+        "question": "q148",
+        "option": 0,
+        "text": "A propriedade não dispensa autorização."
+      },
+      {
+        "question": "q148",
+        "option": 1,
+        "text": "O ano deve ser preservado."
+      },
+      {
+        "question": "q148",
+        "option": 3,
+        "text": "Correta. Art. 114, § 2º."
+      },
+      {
+        "question": "q149",
+        "option": 0,
+        "text": "O § 1º não prevê essa exceção."
+      },
+      {
+        "question": "q149",
+        "option": 1,
+        "text": "A marca não altera a regra."
+      },
+      {
+        "question": "q149",
+        "option": 2,
+        "text": "Taxa não afasta a proibição."
+      },
+      {
+        "question": "q149",
+        "option": 3,
+        "text": "Categoria particular não cria exceção."
+      },
+      {
+        "question": "q150",
+        "option": 0,
+        "text": "O alcance é mais amplo."
+      },
+      {
+        "question": "q151",
+        "option": 0,
+        "text": "A promoção pessoal é vedada."
+      },
+      {
+        "question": "q151",
+        "option": 2,
+        "text": "Correta. É o conteúdo do § 1º."
+      },
+      {
+        "question": "q152",
+        "option": 2,
+        "text": "Não corresponde à hipótese expressa."
+      },
+      {
+        "question": "q152",
+        "option": 3,
+        "text": "Correta. Art. 50, V."
+      },
+      {
+        "question": "q152",
+        "option": 4,
+        "text": "A norma trata de atos administrativos."
+      },
+      {
+        "question": "q153",
+        "option": 0,
+        "text": "Não é o prazo do art. 54."
+      },
+      {
+        "question": "q153",
+        "option": 1,
+        "text": "Prazo incorreto; há ressalva de má-fé."
+      },
+      {
+        "question": "q153",
+        "option": 2,
+        "text": "O prazo legal não é decenal."
+      },
+      {
+        "question": "q153",
+        "option": 3,
+        "text": "A segurança jurídica estabelece limite."
+      },
+      {
+        "question": "q153",
+        "option": 4,
+        "text": "Correta. Art. 54, caput."
+      },
+      {
+        "question": "q154",
+        "option": 3,
+        "text": "A súmula ressalva apreciação judicial."
+      },
+      {
+        "question": "q155",
+        "option": 4,
+        "text": "A presunção não autoriza favoritismo."
+      },
+      {
+        "question": "q156",
+        "option": 2,
+        "text": "Não houve transferência de atividade."
+      },
+      {
+        "question": "q156",
+        "option": 3,
+        "text": "Revogar não é requisito para decidir."
+      },
+      {
+        "question": "q156",
+        "option": 4,
+        "text": "O defeito indicado é de fundamentação."
+      },
+      {
+        "question": "q157",
+        "option": 3,
+        "text": "Economia não elimina direitos."
+      },
+      {
+        "question": "q157",
+        "option": 4,
+        "text": "Publicidade não sana esse vício."
+      },
+      {
+        "question": "q158",
+        "option": 0,
+        "text": "Não corresponde ao problema narrado."
+      },
+      {
+        "question": "q158",
+        "option": 1,
+        "text": "O fato não trata de orçamento."
+      },
+      {
+        "question": "q158",
+        "option": 2,
+        "text": "Capital votante refere-se a sociedades."
+      },
+      {
+        "question": "q159",
+        "option": 1,
+        "text": "Não se discute subordinação."
+      },
+      {
+        "question": "q159",
+        "option": 2,
+        "text": "Não se discute divulgação."
+      },
+      {
+        "question": "q160",
+        "option": 0,
+        "text": "Decreto não substitui lei específica."
+      },
+      {
+        "question": "q160",
+        "option": 1,
+        "text": "A exigência constitucional é distinta."
+      },
+      {
+        "question": "q160",
+        "option": 3,
+        "text": "Há exigência de autorização legal."
+      },
+      {
+        "question": "q161",
+        "option": 0,
+        "text": "Correta. Art. 4º."
+      },
+      {
+        "question": "q161",
+        "option": 1,
+        "text": "A personalidade é privada."
+      },
+      {
+        "question": "q161",
+        "option": 2,
+        "text": "O controle votante é público."
+      },
+      {
+        "question": "q161",
+        "option": 3,
+        "text": "A participação privada é compatível."
+      },
+      {
+        "question": "q161",
+        "option": 4,
+        "text": "A lei autoriza sua instituição."
+      },
+      {
+        "question": "q162",
+        "option": 0,
+        "text": "São estruturas da direta."
+      },
+      {
+        "question": "q162",
+        "option": 1,
+        "text": "O rol inclui outras categorias."
+      },
+      {
+        "question": "q162",
+        "option": 3,
+        "text": "Correta. Art. 4º, II."
+      },
+      {
+        "question": "q162",
+        "option": 4,
+        "text": "A lista está incompleta e inclui órgão."
+      },
+      {
+        "question": "q163",
+        "option": 1,
+        "text": "Correta. Art. 1º, § 2º, II."
+      },
+      {
+        "question": "q163",
+        "option": 2,
+        "text": "Corresponde à definição de autoridade."
+      },
+      {
+        "question": "q163",
+        "option": 3,
+        "text": "Entidade distingue-se de órgão."
+      },
+      {
+        "question": "q163",
+        "option": 4,
+        "text": "Não é a definição legal."
+      },
+      {
+        "question": "q164",
+        "option": 1,
+        "text": "A lei não exige associação."
+      },
+      {
+        "question": "q164",
+        "option": 3,
+        "text": "Possui patrimônio próprio."
+      },
+      {
+        "question": "q164",
+        "option": 4,
+        "text": "Correta. Art. 3º e parágrafo único."
+      },
+      {
+        "question": "q165",
+        "option": 1,
+        "text": "Não foi criada pessoa jurídica."
+      },
+      {
+        "question": "q165",
+        "option": 2,
+        "text": "Não há particular delegado."
+      },
+      {
+        "question": "q165",
+        "option": 3,
+        "text": "Não existe empresa instituída."
+      },
+      {
+        "question": "q165",
+        "option": 4,
+        "text": "A personalidade permanece a mesma."
+      },
+      {
+        "question": "q166",
+        "option": 2,
+        "text": "Correta. Elementos de autarquia."
+      },
+      {
+        "question": "q166",
+        "option": 3,
+        "text": "Possui personalidade privada."
+      },
+      {
+        "question": "q166",
+        "option": 4,
+        "text": "Não é a entidade pública descrita."
+      },
+      {
+        "question": "q167",
+        "option": 0,
+        "text": "Concessão não cria autarquia."
+      },
+      {
+        "question": "q167",
+        "option": 2,
+        "text": "É pessoa jurídica distinta."
+      },
+      {
+        "question": "q167",
+        "option": 4,
+        "text": "A natureza não muda automaticamente."
+      },
+      {
+        "question": "q168",
+        "option": 1,
+        "text": "Não é órgão interno."
+      },
+      {
+        "question": "q169",
+        "option": 1,
+        "text": "Autarquia não possui soberania."
+      },
+      {
+        "question": "q169",
+        "option": 2,
+        "text": "Há controle nos limites legais."
+      },
+      {
+        "question": "q169",
+        "option": 3,
+        "text": "Autarquia não é ente político."
+      },
+      {
+        "question": "q170",
+        "option": 1,
+        "text": "Correta. Art. 13, II."
+      },
+      {
+        "question": "q170",
+        "option": 3,
+        "text": "Delegação parcial pode ser admitida."
+      },
+      {
+        "question": "q171",
+        "option": 1,
+        "text": "A regra envolve órgãos administrativos."
+      },
+      {
+        "question": "q171",
+        "option": 2,
+        "text": "Correta. São os requisitos do art. 15."
+      },
+      {
+        "question": "q171",
+        "option": 3,
+        "text": "Não é regra de todo recurso."
+      },
+      {
+        "question": "q171",
+        "option": 4,
+        "text": "Há exigência de hierarquia."
+      },
+      {
+        "question": "q172",
+        "option": 0,
+        "text": "Descreve ilegalidade do objeto."
+      },
+      {
+        "question": "q172",
+        "option": 1,
+        "text": "Descreve incompetência."
+      },
+      {
+        "question": "q172",
+        "option": 2,
+        "text": "Descreve vício de forma."
+      },
+      {
+        "question": "q172",
+        "option": 3,
+        "text": "Correta. Art. 2º, parágrafo único, e."
+      },
+      {
+        "question": "q173",
+        "option": 0,
+        "text": "Não há exigência geral de escritura."
+      },
+      {
+        "question": "q173",
+        "option": 1,
+        "text": "A previsão legal precisa ser observada."
+      },
+      {
+        "question": "q173",
+        "option": 2,
+        "text": "Não há exigência universal de cartório."
+      },
+      {
+        "question": "q173",
+        "option": 3,
+        "text": "A forma escrita é prevista no § 1º."
+      },
+      {
+        "question": "q173",
+        "option": 4,
+        "text": "Correta. Art. 22, caput."
+      },
+      {
+        "question": "q174",
+        "option": 0,
+        "text": "Correta. Art. 50, II."
+      },
+      {
+        "question": "q174",
+        "option": 1,
+        "text": "A lei disciplina atos administrativos."
+      },
+      {
+        "question": "q174",
+        "option": 2,
+        "text": "Não é hipótese expressa indicada."
+      },
+      {
+        "question": "q174",
+        "option": 4,
+        "text": "Não corresponde ao dispositivo."
+      },
+      {
+        "question": "q175",
+        "option": 1,
+        "text": "As presunções são relativas."
+      },
+      {
+        "question": "q175",
+        "option": 2,
+        "text": "Revogação trata da retirada do ato."
+      },
+      {
+        "question": "q175",
+        "option": 3,
+        "text": "Desconcentração distribui competências."
+      },
+      {
+        "question": "q175",
+        "option": 4,
+        "text": "Convalidação corrige vício sanável."
+      },
+      {
+        "question": "q176",
+        "option": 4,
+        "text": "Há limites legais de cobrança."
+      },
+      {
+        "question": "q177",
+        "option": 1,
+        "text": "Não há conflito federativo descrito."
+      },
+      {
+        "question": "q177",
+        "option": 3,
+        "text": "Capital não é elemento em análise."
+      },
+      {
+        "question": "q177",
+        "option": 4,
+        "text": "Não há classificação patrimonial."
+      },
+      {
+        "question": "q178",
+        "option": 2,
+        "text": "Deliberação não é acordo contratual."
+      },
+      {
+        "question": "q178",
+        "option": 4,
+        "text": "Não há exigência adicional narrada."
+      },
+      {
+        "question": "q179",
+        "option": 0,
+        "text": "A legalidade é controlável."
+      },
+      {
+        "question": "q179",
+        "option": 2,
+        "text": "O mérito tem limites jurídicos."
+      },
+      {
+        "question": "q180",
+        "option": 3,
+        "text": "Não há esse dever geral."
+      },
+      {
+        "question": "q180",
+        "option": 4,
+        "text": "O artigo reconhece autotutela."
+      },
+      {
+        "question": "q181",
+        "option": 0,
+        "text": "Correta. São as condições legais."
+      },
+      {
+        "question": "q181",
+        "option": 1,
+        "text": "O vício deve ser sanável."
+      },
+      {
+        "question": "q181",
+        "option": 2,
+        "text": "A ausência de prejuízo é requisito."
+      },
+      {
+        "question": "q182",
+        "option": 0,
+        "text": "Não é o termo inicial legal."
+      },
+      {
+        "question": "q182",
+        "option": 1,
+        "text": "Exercício financeiro não é o critério."
+      },
+      {
+        "question": "q182",
+        "option": 2,
+        "text": "Defesa não define início."
+      },
+      {
+        "question": "q182",
+        "option": 3,
+        "text": "Correta. Art. 54, § 1º."
+      },
+      {
+        "question": "q182",
+        "option": 4,
+        "text": "Revogação é instituto diferente."
+      },
+      {
+        "question": "q183",
+        "option": 1,
+        "text": "Correta. Art. 21, caput."
+      },
+      {
+        "question": "q184",
+        "option": 0,
+        "text": "A súmula ressalva controle judicial."
+      },
+      {
+        "question": "q184",
+        "option": 3,
+        "text": "Reconhece possibilidade de anulação."
+      },
+      {
+        "question": "q184",
+        "option": 4,
+        "text": "Correta. Resume a distinção da súmula."
+      },
+      {
+        "question": "q185",
+        "option": 1,
+        "text": "Não foi apontada ilegalidade inicial."
+      },
+      {
+        "question": "q185",
+        "option": 2,
+        "text": "Não existe defeito de forma narrado."
+      },
+      {
+        "question": "q185",
+        "option": 3,
+        "text": "Não há descumprimento descrito."
+      },
+      {
+        "question": "q185",
+        "option": 4,
+        "text": "O ato foi regularmente constituído."
+      },
+      {
+        "question": "q187",
+        "option": 4,
+        "text": "O controle judicial permanece."
+      },
+      {
+        "question": "q188",
+        "option": 0,
+        "text": "O ato era inicialmente válido."
+      },
+      {
+        "question": "q188",
+        "option": 2,
+        "text": "Não há saneamento de vício originário."
+      },
+      {
+        "question": "q189",
+        "option": 0,
+        "text": "Não há vício sanável."
+      },
+      {
+        "question": "q189",
+        "option": 1,
+        "text": "Não foi descrito defeito original."
+      },
+      {
+        "question": "q189",
+        "option": 2,
+        "text": "Não é sanção disciplinar."
+      },
+      {
+        "question": "q190",
+        "option": 0,
+        "text": "A finalidade não supre competência."
+      },
+      {
+        "question": "q190",
+        "option": 4,
+        "text": "O regulamento não substitui a lei."
+      },
+      {
+        "question": "q191",
+        "option": 0,
+        "text": "Contraria os requisitos da tese."
+      },
+      {
+        "question": "q191",
+        "option": 1,
+        "text": "A delegação deve ocorrer por lei."
+      },
+      {
+        "question": "q191",
+        "option": 2,
+        "text": "O regime deve ser não concorrencial."
+      },
+      {
+        "question": "q192",
+        "option": 0,
+        "text": "Correta. Hipótese expressa da alínea b."
+      },
+      {
+        "question": "q192",
+        "option": 2,
+        "text": "A hipótese expressa exige vacância."
+      },
+      {
+        "question": "q192",
+        "option": 3,
+        "text": "Não é autorização penal."
+      },
+      {
+        "question": "q193",
+        "option": 0,
+        "text": "A lei exige finalidade especial."
+      },
+      {
+        "question": "q193",
+        "option": 1,
+        "text": "O § 2º afasta essa conclusão."
+      },
+      {
+        "question": "q193",
+        "option": 3,
+        "text": "O conceito de agente é mais amplo."
+      },
+      {
+        "question": "q194",
+        "option": 0,
+        "text": "A tese admite atuação mais ampla."
+      },
+      {
+        "question": "q194",
+        "option": 2,
+        "text": "O controle externo cabe ao MP."
+      },
+      {
+        "question": "q196",
+        "option": 2,
+        "text": "Não se trata de criação constitucional."
+      },
+      {
+        "question": "q196",
+        "option": 4,
+        "text": "A aplicação é administrativa."
+      },
+      {
+        "question": "q197",
+        "option": 3,
+        "text": "Trata-se de controle administrativo."
+      },
+      {
+        "question": "q197",
+        "option": 4,
+        "text": "Não é sanção."
+      },
+      {
+        "question": "q198",
+        "option": 0,
+        "text": "A ordem estabelece condições gerais."
+      },
+      {
+        "question": "q198",
+        "option": 1,
+        "text": "Licença corresponde ao consentimento."
+      },
+      {
+        "question": "q198",
+        "option": 4,
+        "text": "Não é retirada de ato válido."
+      },
+      {
+        "question": "q199",
+        "option": 0,
+        "text": "Finalidade não substitui competência."
+      },
+      {
+        "question": "q199",
+        "option": 2,
+        "text": "A presunção é relativa."
+      },
+      {
+        "question": "q199",
+        "option": 3,
+        "text": "Não se trata de edição normativa."
+      },
+      {
+        "question": "q200",
+        "option": 0,
+        "text": "A Constituição exige vínculo efetivo."
+      },
+      {
+        "question": "q200",
+        "option": 1,
+        "text": "Correta. Regra expressa do inciso V."
+      },
+      {
+        "question": "q200",
+        "option": 2,
+        "text": "Não é restrição a agentes políticos."
+      },
+      {
+        "question": "q201",
+        "option": 1,
+        "text": "A Constituição admite prorrogação."
+      },
+      {
+        "question": "q201",
+        "option": 2,
+        "text": "Correta. Regra expressa do inciso III."
+      },
+      {
+        "question": "q201",
+        "option": 3,
+        "text": "O concurso possui prazo definido."
+      },
+      {
+        "question": "q202",
+        "option": 0,
+        "text": "Concessão não cria cargo efetivo."
+      },
+      {
+        "question": "q202",
+        "option": 2,
+        "text": "Cargo em comissão tem regime distinto."
+      },
+      {
+        "question": "q202",
+        "option": 3,
+        "text": "Correta. Caput e § 4º."
+      },
+      {
+        "question": "q203",
+        "option": 0,
+        "text": "A idade mínima federal é 18 anos."
+      },
+      {
+        "question": "q203",
+        "option": 2,
+        "text": "A lei prevê nacionalidade brasileira."
+      },
+      {
+        "question": "q203",
+        "option": 3,
+        "text": "Não é requisito federal geral."
+      },
+      {
+        "question": "q203",
+        "option": 4,
+        "text": "Correta. Incisos IV e V."
+      },
+      {
+        "question": "q204",
+        "option": 2,
+        "text": "Não há essa reserva."
+      },
+      {
+        "question": "q205",
+        "option": 2,
+        "text": "Não existe essa finalidade."
+      },
+      {
+        "question": "q206",
+        "option": 0,
+        "text": "Prazo é apenas um dos requisitos."
+      },
+      {
+        "question": "q206",
+        "option": 3,
+        "text": "Não produz estabilidade por si só."
+      },
+      {
+        "question": "q206",
+        "option": 4,
+        "text": "O concurso permanece como regra."
+      },
+      {
+        "question": "q207",
+        "option": 0,
+        "text": "O conceito amplo não exige remuneração."
+      },
+      {
+        "question": "q207",
+        "option": 1,
+        "text": "Não existe esse vínculo permanente."
+      },
+      {
+        "question": "q207",
+        "option": 3,
+        "text": "Não há investidura efetiva automática."
+      },
+      {
+        "question": "q207",
+        "option": 4,
+        "text": "Não foi eleita para mandato político."
+      },
+      {
+        "question": "q208",
+        "option": 0,
+        "text": "A garantia não constitui imunidade."
+      },
+      {
+        "question": "q208",
+        "option": 1,
+        "text": "O tempo de serviço não impede apuração."
+      },
+      {
+        "question": "q208",
+        "option": 3,
+        "text": "Correta. Art. 41, § 1º, II."
+      },
+      {
+        "question": "q208",
+        "option": 4,
+        "text": "A apuração não depende de renúncia."
+      },
+      {
+        "question": "q209",
+        "option": 0,
+        "text": "A natureza civil permanece."
+      },
+      {
+        "question": "q209",
+        "option": 2,
+        "text": "Não há essa exigência federal."
+      },
+      {
+        "question": "q209",
+        "option": 3,
+        "text": "Curso não constitui patente."
+      },
+      {
+        "question": "q209",
+        "option": 4,
+        "text": "Correta. Arts. 2º e 11."
+      },
+      {
+        "question": "q210",
+        "option": 1,
+        "text": "Correta. Art. 2º, II."
+      },
+      {
+        "question": "q210",
+        "option": 4,
+        "text": "A licitação é exigida."
+      },
+      {
+        "question": "q211",
+        "option": 0,
+        "text": "A permissão exige licitação e contrato."
+      },
+      {
+        "question": "q211",
+        "option": 1,
+        "text": "Não há vínculo de emprego."
+      },
+      {
+        "question": "q211",
+        "option": 2,
+        "text": "Correta. Art. 40."
+      },
+      {
+        "question": "q211",
+        "option": 4,
+        "text": "Não transfere propriedade por doação."
+      },
+      {
+        "question": "q212",
+        "option": 1,
+        "text": "Não há liberdade irrestrita."
+      },
+      {
+        "question": "q212",
+        "option": 2,
+        "text": "A lei prevê hipóteses administrativas."
+      },
+      {
+        "question": "q212",
+        "option": 3,
+        "text": "Correta. Art. 6º, §§ 3º e 4º."
+      },
+      {
+        "question": "q212",
+        "option": 4,
+        "text": "Não se limita a pedido do usuário."
+      },
+      {
+        "question": "q213",
+        "option": 0,
+        "text": "30 dias é prazo de instauração."
+      },
+      {
+        "question": "q213",
+        "option": 1,
+        "text": "Não corresponde ao limite."
+      },
+      {
+        "question": "q213",
+        "option": 2,
+        "text": "Não é o prazo legal."
+      },
+      {
+        "question": "q213",
+        "option": 3,
+        "text": "Não é o prazo do § 2º."
+      },
+      {
+        "question": "q213",
+        "option": 4,
+        "text": "Correta. Art. 33, § 2º."
+      },
+      {
+        "question": "q214",
+        "option": 0,
+        "text": "Correta. Art. 37."
+      },
+      {
+        "question": "q214",
+        "option": 1,
+        "text": "Não é causa de encampação."
+      },
+      {
+        "question": "q214",
+        "option": 2,
+        "text": "Trata-se de hipótese de caducidade."
+      },
+      {
+        "question": "q214",
+        "option": 4,
+        "text": "O término regular é forma distinta."
+      },
+      {
+        "question": "q215",
+        "option": 0,
+        "text": "Correta. A delegação alcança execução."
+      },
+      {
+        "question": "q215",
+        "option": 1,
+        "text": "Não cria ente político."
+      },
+      {
+        "question": "q215",
+        "option": 3,
+        "text": "Concessionária privada não é órgão."
+      },
+      {
+        "question": "q215",
+        "option": 4,
+        "text": "A natureza pública permanece."
+      },
+      {
+        "question": "q216",
+        "option": 3,
+        "text": "O vencimento não afasta a restrição."
+      },
+      {
+        "question": "q216",
+        "option": 4,
+        "text": "A lei não proíbe toda interrupção."
+      },
+      {
+        "question": "q217",
+        "option": 1,
+        "text": "Não se narra fim do prazo."
+      },
+      {
+        "question": "q217",
+        "option": 2,
+        "text": "Correta. Art. 38."
+      },
+      {
+        "question": "q217",
+        "option": 4,
+        "text": "Não se trata de saneamento de vício."
+      },
+      {
+        "question": "q218",
+        "option": 1,
+        "text": "A ação não autoriza paralisação."
+      },
+      {
+        "question": "q218",
+        "option": 2,
+        "text": "O regime do serviço impõe deveres."
+      },
+      {
+        "question": "q219",
+        "option": 3,
+        "text": "A lei prevê assunção do serviço."
+      },
+      {
+        "question": "q219",
+        "option": 4,
+        "text": "Correta. Art. 35, §§ 1º a 3º."
+      },
+      {
+        "question": "q220",
+        "option": 1,
+        "text": "Correta. Art. 99, II."
+      },
+      {
+        "question": "q220",
+        "option": 3,
+        "text": "Ruas e praças exemplificam uso comum."
+      },
+      {
+        "question": "q220",
+        "option": 4,
+        "text": "Não é o critério legal."
+      },
+      {
+        "question": "q221",
+        "option": 0,
+        "text": "O art. 101 admite alienação."
+      },
+      {
+        "question": "q221",
+        "option": 1,
+        "text": "Existem requisitos legais."
+      },
+      {
+        "question": "q221",
+        "option": 2,
+        "text": "Correta. Regra expressa."
+      },
+      {
+        "question": "q221",
+        "option": 3,
+        "text": "O ocupante não dispõe do bem público."
+      },
+      {
+        "question": "q221",
+        "option": 4,
+        "text": "Alienação e usucapião são distintas."
+      },
+      {
+        "question": "q222",
+        "option": 0,
+        "text": "A vedação alcança dominicais."
+      },
+      {
+        "question": "q222",
+        "option": 2,
+        "text": "A vedação é geral."
+      },
+      {
+        "question": "q222",
+        "option": 3,
+        "text": "Correta. Art. 102."
+      },
+      {
+        "question": "q222",
+        "option": 4,
+        "text": "A titularidade pública pode permanecer."
+      },
+      {
+        "question": "q223",
+        "option": 0,
+        "text": "A lei admite remuneração."
+      },
+      {
+        "question": "q223",
+        "option": 1,
+        "text": "Também admite gratuidade."
+      },
+      {
+        "question": "q223",
+        "option": 3,
+        "text": "A lei prevê disciplina da entidade."
+      },
+      {
+        "question": "q223",
+        "option": 4,
+        "text": "Correta. Art. 103."
+      },
+      {
+        "question": "q224",
+        "option": 0,
+        "text": "Correta. Caput e inciso I."
+      },
+      {
+        "question": "q224",
+        "option": 1,
+        "text": "Avaliação é requisito, mas não único."
+      },
+      {
+        "question": "q224",
+        "option": 2,
+        "text": "A modalidade indicada é leilão."
+      },
+      {
+        "question": "q224",
+        "option": 3,
+        "text": "O ocupante não substitui a autoridade."
+      },
+      {
+        "question": "q224",
+        "option": 4,
+        "text": "A justificativa é exigida."
+      },
+      {
+        "question": "q225",
+        "option": 2,
+        "text": "O Município é titular."
+      },
+      {
+        "question": "q225",
+        "option": 3,
+        "text": "A destinação é serviço específico."
+      },
+      {
+        "question": "q225",
+        "option": 4,
+        "text": "O bem possui titularidade."
+      },
+      {
+        "question": "q226",
+        "option": 0,
+        "text": "O prazo não supera a vedação."
+      },
+      {
+        "question": "q226",
+        "option": 2,
+        "text": "Dominicais também são imprescritíveis."
+      },
+      {
+        "question": "q226",
+        "option": 4,
+        "text": "Não há transferência automática."
+      },
+      {
+        "question": "q227",
+        "option": 0,
+        "text": "Não se trata de execução patrimonial."
+      },
+      {
+        "question": "q227",
+        "option": 1,
+        "text": "Não há aquisição por posse."
+      },
+      {
+        "question": "q227",
+        "option": 2,
+        "text": "Correta. A destinação é retirada."
+      },
+      {
+        "question": "q227",
+        "option": 4,
+        "text": "A titularidade permanece."
+      },
+      {
+        "question": "q228",
+        "option": 1,
+        "text": "É bem de uso comum."
+      },
+      {
+        "question": "q228",
+        "option": 2,
+        "text": "Interesse público deve ser justificado."
+      },
+      {
+        "question": "q228",
+        "option": 3,
+        "text": "Correta. Art. 100 do CC."
+      },
+      {
+        "question": "q228",
+        "option": 4,
+        "text": "O Município já é titular no caso."
+      },
+      {
+        "question": "q229",
+        "option": 0,
+        "text": "Uso e domínio são distintos."
+      },
+      {
+        "question": "q229",
+        "option": 1,
+        "text": "Não há transformação automática."
+      },
+      {
+        "question": "q229",
+        "option": 2,
+        "text": "Permissão não é alienação."
+      },
+      {
+        "question": "q230",
+        "option": 3,
+        "text": "O regresso exige elemento subjetivo."
+      },
+      {
+        "question": "q231",
+        "option": 0,
+        "text": "Contrato direto não é requisito."
+      },
+      {
+        "question": "q231",
+        "option": 1,
+        "text": "A tese não se limita a empregados."
+      },
+      {
+        "question": "q232",
+        "option": 1,
+        "text": "Não é a orientação fixada."
+      },
+      {
+        "question": "q232",
+        "option": 2,
+        "text": "A chefia não define legitimidade."
+      },
+      {
+        "question": "q232",
+        "option": 3,
+        "text": "Correta. Resume o Tema 940."
+      },
+      {
+        "question": "q233",
+        "option": 1,
+        "text": "O dano pode persistir."
+      },
+      {
+        "question": "q233",
+        "option": 2,
+        "text": "Não muda o regime regressivo."
+      },
+      {
+        "question": "q233",
+        "option": 4,
+        "text": "Correta. É a disciplina do art. 945."
+      },
+      {
+        "question": "q234",
+        "option": 1,
+        "text": "A tese não exige condenação penal."
+      },
+      {
+        "question": "q234",
+        "option": 3,
+        "text": "A tese não autoriza generalização."
+      },
+      {
+        "question": "q234",
+        "option": 4,
+        "text": "O dever de proteção é constitucional."
+      },
+      {
+        "question": "q235",
+        "option": 2,
+        "text": "O vínculo municipal não altera a regra."
+      },
+      {
+        "question": "q235",
+        "option": 4,
+        "text": "As esferas são distintas."
+      },
+      {
+        "question": "q236",
+        "option": 3,
+        "text": "Regresso exige dolo ou culpa."
+      },
+      {
+        "question": "q237",
+        "option": 0,
+        "text": "Pagamento não é requisito da tese."
+      },
+      {
+        "question": "q237",
+        "option": 1,
+        "text": "Não se exige relação contratual direta."
+      },
+      {
+        "question": "q238",
+        "option": 0,
+        "text": "O regresso é subjetivo."
+      },
+      {
+        "question": "q238",
+        "option": 1,
+        "text": "As garantias processuais permanecem."
+      },
+      {
+        "question": "q239",
+        "option": 1,
+        "text": "O STF aplica risco administrativo."
+      },
+      {
+        "question": "q239",
+        "option": 2,
+        "text": "Não há essa condição na tese."
+      },
+      {
+        "question": "q240",
+        "option": 0,
+        "text": "A natureza institucional é civil."
+      },
+      {
+        "question": "q240",
+        "option": 2,
+        "text": "Correta. Incisos II e V."
+      },
+      {
+        "question": "q240",
+        "option": 3,
+        "text": "Arrecadação não é princípio listado."
+      },
+      {
+        "question": "q241",
+        "option": 0,
+        "text": "Correta. Inciso I."
+      },
+      {
+        "question": "q241",
+        "option": 4,
+        "text": "Não é o limite do inciso I."
+      },
+      {
+        "question": "q242",
+        "option": 0,
+        "text": "O limite legal é superior a 50."
+      },
+      {
+        "question": "q242",
+        "option": 4,
+        "text": "Não depende de ordem judicial."
+      },
+      {
+        "question": "q243",
+        "option": 1,
+        "text": "Correta. Regra expressa."
+      },
+      {
+        "question": "q243",
+        "option": 2,
+        "text": "Não é atribuição de trânsito."
+      },
+      {
+        "question": "q243",
+        "option": 4,
+        "text": "A instituição é municipal."
+      },
+      {
+        "question": "q244",
+        "option": 0,
+        "text": "O art. 21 estabelece preferência."
+      },
+      {
+        "question": "q244",
+        "option": 1,
+        "text": "O art. 14 veda regulamento militar."
+      },
+      {
+        "question": "q244",
+        "option": 3,
+        "text": "O art. 17 prevê 153."
+      },
+      {
+        "question": "q244",
+        "option": 4,
+        "text": "Correta. Art. 18."
+      },
+      {
+        "question": "q245",
+        "option": 0,
+        "text": "Correta. Art. 13, II."
+      },
+      {
+        "question": "q245",
+        "option": 2,
+        "text": "Armamento não é condição da ouvidoria."
+      },
+      {
+        "question": "q246",
+        "option": 1,
+        "text": "Correta. Inciso I do art. 13."
+      },
+      {
+        "question": "q246",
+        "option": 2,
+        "text": "A JARI julga recursos de trânsito."
+      },
+      {
+        "question": "q246",
+        "option": 3,
+        "text": "A ouvidoria é exigida em todas."
+      },
+      {
+        "question": "q246",
+        "option": 4,
+        "text": "A corregedoria exerce controle interno."
+      },
+      {
+        "question": "q247",
+        "option": 0,
+        "text": "Não há transferência automática."
+      },
+      {
+        "question": "q247",
+        "option": 4,
+        "text": "A proteção é mais ampla."
+      },
+      {
+        "question": "q248",
+        "option": 0,
+        "text": "Não é o instrumento previsto."
+      },
+      {
+        "question": "q248",
+        "option": 1,
+        "text": "A lei exige consórcio público."
+      },
+      {
+        "question": "q248",
+        "option": 2,
+        "text": "Não corresponde à finalidade do artigo."
+      },
+      {
+        "question": "q248",
+        "option": 3,
+        "text": "Correta. Art. 8º."
+      },
+      {
+        "question": "q249",
+        "option": 0,
+        "text": "A exceção possui período delimitado."
+      },
+      {
+        "question": "q249",
+        "option": 1,
+        "text": "O caput estabelece o contrário."
+      },
+      {
+        "question": "q249",
+        "option": 2,
+        "text": "O período são os primeiros quatro anos."
+      },
+      {
+        "question": "q249",
+        "option": 3,
+        "text": "A regra refere-se a cargos em comissão."
+      },
+      {
+        "question": "q250",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q250",
+        "option": 2,
+        "text": "III está incorreta e I está correta."
+      },
+      {
+        "question": "q250",
+        "option": 3,
+        "text": "III está incorreta e II está correta."
+      },
+      {
+        "question": "q251",
+        "option": 0,
+        "text": "São fundamentos do art. 1º."
+      },
+      {
+        "question": "q251",
+        "option": 2,
+        "text": "São objetivos do art. 3º."
+      },
+      {
+        "question": "q251",
+        "option": 3,
+        "text": "Correta. Art. 4º, III e IV."
+      },
+      {
+        "question": "q253",
+        "option": 0,
+        "text": "Asilo político integra o art. 4º."
+      },
+      {
+        "question": "q253",
+        "option": 2,
+        "text": "Correta. Corresponde ao inciso III."
+      },
+      {
+        "question": "q254",
+        "option": 2,
+        "text": "A região mencionada é a América Latina."
+      },
+      {
+        "question": "q255",
+        "option": 0,
+        "text": "A união federativa é indissolúvel."
+      },
+      {
+        "question": "q255",
+        "option": 1,
+        "text": "Autonomia não é soberania."
+      },
+      {
+        "question": "q255",
+        "option": 2,
+        "text": "Correta. Arts. 1º e 18."
+      },
+      {
+        "question": "q255",
+        "option": 4,
+        "text": "Consulta não autoriza secessão."
+      },
+      {
+        "question": "q256",
+        "option": 1,
+        "text": "É função típica, não exclusiva."
+      },
+      {
+        "question": "q256",
+        "option": 2,
+        "text": "Não existe essa condição geral."
+      },
+      {
+        "question": "q257",
+        "option": 0,
+        "text": "Pluralismo não legitima favorecimento."
+      },
+      {
+        "question": "q258",
+        "option": 1,
+        "text": "O art. 1º admite ambas as formas."
+      },
+      {
+        "question": "q258",
+        "option": 2,
+        "text": "A titularidade é do povo."
+      },
+      {
+        "question": "q258",
+        "option": 3,
+        "text": "Correta. Arts. 1º e 14."
+      },
+      {
+        "question": "q259",
+        "option": 0,
+        "text": "O art. 4º também prevê cooperação."
+      },
+      {
+        "question": "q259",
+        "option": 2,
+        "text": "Paz não significa isolamento."
+      },
+      {
+        "question": "q259",
+        "option": 4,
+        "text": "Correta. Os princípios coexistem."
+      },
+      {
+        "question": "q260",
+        "option": 0,
+        "text": "Não é o procedimento qualificado."
+      },
+      {
+        "question": "q260",
+        "option": 1,
+        "text": "Exige ambas as Casas e dois turnos."
+      },
+      {
+        "question": "q261",
+        "option": 1,
+        "text": "Correta. Inciso XIX."
+      },
+      {
+        "question": "q261",
+        "option": 2,
+        "text": "A criação independe de autorização."
+      },
+      {
+        "question": "q262",
+        "option": 2,
+        "text": "Correta. Inciso XLII."
+      },
+      {
+        "question": "q262",
+        "option": 4,
+        "text": "Não há essa regra geral."
+      },
+      {
+        "question": "q264",
+        "option": 1,
+        "text": "Não integram essa lista do art. 6º."
+      },
+      {
+        "question": "q264",
+        "option": 2,
+        "text": "Referem-se aos arts. 1º e 4º."
+      },
+      {
+        "question": "q265",
+        "option": 2,
+        "text": "Não há exigência judicial geral."
+      },
+      {
+        "question": "q265",
+        "option": 3,
+        "text": "A garantia não se restringe a partidos."
+      },
+      {
+        "question": "q265",
+        "option": 4,
+        "text": "Não decorre criminalização automática."
+      },
+      {
+        "question": "q266",
+        "option": 3,
+        "text": "O horário não dispensa fundamento."
+      },
+      {
+        "question": "q267",
+        "option": 1,
+        "text": "A garantia possui alcance mais amplo."
+      },
+      {
+        "question": "q268",
+        "option": 2,
+        "text": "Não é desapropriação."
+      },
+      {
+        "question": "q269",
+        "option": 0,
+        "text": "Trata-se de garantia constitucional."
+      },
+      {
+        "question": "q269",
+        "option": 1,
+        "text": "O flagrante não retira direitos."
+      },
+      {
+        "question": "q269",
+        "option": 3,
+        "text": "As garantias coexistem."
+      },
+      {
+        "question": "q269",
+        "option": 4,
+        "text": "Correta. Inciso LXIII."
+      },
+      {
+        "question": "q270",
+        "option": 1,
+        "text": "Correta. As duas vias são alternativas."
+      },
+      {
+        "question": "q270",
+        "option": 2,
+        "text": "Naturalização é nacionalidade derivada."
+      },
+      {
+        "question": "q270",
+        "option": 3,
+        "text": "Residência isolada não basta nessa via."
+      },
+      {
+        "question": "q271",
+        "option": 0,
+        "text": "Esses cargos não constam do rol."
+      },
+      {
+        "question": "q271",
+        "option": 3,
+        "text": "Correta. Incisos III e VII."
+      },
+      {
+        "question": "q272",
+        "option": 0,
+        "text": "Correta. Art. 12, § 4º, II."
+      },
+      {
+        "question": "q272",
+        "option": 3,
+        "text": "O inciso I exige sentença judicial."
+      },
+      {
+        "question": "q273",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q273",
+        "option": 1,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q273",
+        "option": 2,
+        "text": "Correta. §§ 1º, 2º e 4º do art. 14."
+      },
+      {
+        "question": "q273",
+        "option": 3,
+        "text": "III contraria o § 2º."
+      },
+      {
+        "question": "q273",
+        "option": 4,
+        "text": "A terceira assertiva é falsa."
+      },
+      {
+        "question": "q274",
+        "option": 0,
+        "text": "A vigência é imediata."
+      },
+      {
+        "question": "q274",
+        "option": 2,
+        "text": "O artigo não exige essa aprovação."
+      },
+      {
+        "question": "q274",
+        "option": 3,
+        "text": "Não há essa proibição de publicação."
+      },
+      {
+        "question": "q275",
+        "option": 1,
+        "text": "Não há perda automática nessa situação."
+      },
+      {
+        "question": "q275",
+        "option": 4,
+        "text": "O fato não impõe residência permanente."
+      },
+      {
+        "question": "q276",
+        "option": 0,
+        "text": "Prefeito exige 21 anos."
+      },
+      {
+        "question": "q276",
+        "option": 1,
+        "text": "Correta. Prefeito: 21; Vereador: 18."
+      },
+      {
+        "question": "q276",
+        "option": 4,
+        "text": "A idade mínima de Vereador é 18."
+      },
+      {
+        "question": "q277",
+        "option": 0,
+        "text": "O § 6º exige renúncia antecipada."
+      },
+      {
+        "question": "q277",
+        "option": 1,
+        "text": "A disputa é por outro cargo."
+      },
+      {
+        "question": "q277",
+        "option": 2,
+        "text": "Correta. Regra do art. 14, § 6º."
+      },
+      {
+        "question": "q277",
+        "option": 3,
+        "text": "O termo é anterior à eleição."
+      },
+      {
+        "question": "q278",
+        "option": 0,
+        "text": "Irmãos são parentes de segundo grau."
+      },
+      {
+        "question": "q278",
+        "option": 4,
+        "text": "Nacionalidade não está em discussão."
+      },
+      {
+        "question": "q279",
+        "option": 0,
+        "text": "São situações jurídicas distintas."
+      },
+      {
+        "question": "q279",
+        "option": 1,
+        "text": "A acusação não basta."
+      },
+      {
+        "question": "q279",
+        "option": 3,
+        "text": "Cassação é vedada."
+      },
+      {
+        "question": "q280",
+        "option": 0,
+        "text": "O objeto não é patrimônio em geral."
+      },
+      {
+        "question": "q280",
+        "option": 1,
+        "text": "Correta. Art. 5º, LXVIII."
+      },
+      {
+        "question": "q281",
+        "option": 1,
+        "text": "Condenação não é requisito."
+      },
+      {
+        "question": "q281",
+        "option": 2,
+        "text": "Correta. Art. 8º, parágrafo único, I."
+      },
+      {
+        "question": "q281",
+        "option": 3,
+        "text": "O pedido prévio é administrativo."
+      },
+      {
+        "question": "q281",
+        "option": 4,
+        "text": "Não se exige prejuízo financeiro."
+      },
+      {
+        "question": "q282",
+        "option": 0,
+        "text": "Não é o prazo legal."
+      },
+      {
+        "question": "q282",
+        "option": 1,
+        "text": "A ciência do ato é o termo previsto."
+      },
+      {
+        "question": "q282",
+        "option": 2,
+        "text": "O prazo legal não é de 90 dias."
+      },
+      {
+        "question": "q282",
+        "option": 3,
+        "text": "Correta. Art. 23."
+      },
+      {
+        "question": "q282",
+        "option": 4,
+        "text": "Confunde com outros prazos jurídicos."
+      },
+      {
+        "question": "q283",
+        "option": 0,
+        "text": "A lei indica legitimados específicos."
+      },
+      {
+        "question": "q283",
+        "option": 1,
+        "text": "Existem legitimados coletivos."
+      },
+      {
+        "question": "q283",
+        "option": 4,
+        "text": "Correta. Art. 12, I e IV."
+      },
+      {
+        "question": "q284",
+        "option": 1,
+        "text": "Contraria a ressalva expressa."
+      },
+      {
+        "question": "q284",
+        "option": 2,
+        "text": "A garantia não depende desse requisito."
+      },
+      {
+        "question": "q284",
+        "option": 3,
+        "text": "O vínculo funcional não é necessário."
+      },
+      {
+        "question": "q285",
+        "option": 1,
+        "text": "Protege dados pessoais."
+      },
+      {
+        "question": "q286",
+        "option": 0,
+        "text": "Não há restrição de locomoção."
+      },
+      {
+        "question": "q286",
+        "option": 2,
+        "text": "Não há omissão normativa impeditiva."
+      },
+      {
+        "question": "q287",
+        "option": 4,
+        "text": "Não há coação à locomoção."
+      },
+      {
+        "question": "q288",
+        "option": 0,
+        "text": "Não há coação à locomoção."
+      },
+      {
+        "question": "q288",
+        "option": 1,
+        "text": "Não se trata de cadastro."
+      },
+      {
+        "question": "q289",
+        "option": 1,
+        "text": "Não há pedido de dados próprios."
+      },
+      {
+        "question": "q289",
+        "option": 2,
+        "text": "Não envolve locomoção."
+      },
+      {
+        "question": "q289",
+        "option": 3,
+        "text": "Não há omissão normativa descrita."
+      },
+      {
+        "question": "q290",
+        "option": 1,
+        "text": "Correta. Arts. 22, XI; 23, XII; 30, I."
+      },
+      {
+        "question": "q291",
+        "option": 0,
+        "text": "Correta. É a disciplina dos §§ 1º e 3º."
+      },
+      {
+        "question": "q291",
+        "option": 3,
+        "text": "O rol contém União, Estados e DF."
+      },
+      {
+        "question": "q292",
+        "option": 1,
+        "text": "São exigidos dois turnos."
+      },
+      {
+        "question": "q292",
+        "option": 2,
+        "text": "Correta. Art. 29, caput."
+      },
+      {
+        "question": "q293",
+        "option": 0,
+        "text": "O controle externo é legislativo."
+      },
+      {
+        "question": "q293",
+        "option": 1,
+        "text": "O quórum é de dois terços."
+      },
+      {
+        "question": "q294",
+        "option": 0,
+        "text": "II é falsa; I e III são verdadeiras."
+      },
+      {
+        "question": "q294",
+        "option": 1,
+        "text": "II contraria o art. 32."
+      },
+      {
+        "question": "q294",
+        "option": 2,
+        "text": "II é falsa e I é verdadeira."
+      },
+      {
+        "question": "q294",
+        "option": 3,
+        "text": "A segunda assertiva é falsa."
+      },
+      {
+        "question": "q294",
+        "option": 4,
+        "text": "Correta. Arts. 18, § 2º, 19, I e 32."
+      },
+      {
+        "question": "q295",
+        "option": 0,
+        "text": "Correta. Art. 24, § 4º."
+      },
+      {
+        "question": "q295",
+        "option": 3,
+        "text": "A suplementação permanece possível."
+      },
+      {
+        "question": "q297",
+        "option": 0,
+        "text": "A Constituição utiliza eleitores."
+      },
+      {
+        "question": "q297",
+        "option": 1,
+        "text": "Não há soma desses indicadores."
+      },
+      {
+        "question": "q297",
+        "option": 3,
+        "text": "Não cabe escolha local dessa regra."
+      },
+      {
+        "question": "q297",
+        "option": 4,
+        "text": "Número de vereadores não é o critério."
+      },
+      {
+        "question": "q298",
+        "option": 0,
+        "text": "Dois terços de quinze equivalem a dez."
+      },
+      {
+        "question": "q298",
+        "option": 1,
+        "text": "O art. 31 exige quórum qualificado."
+      },
+      {
+        "question": "q298",
+        "option": 3,
+        "text": "Correta. O requisito é de dez votos."
+      },
+      {
+        "question": "q299",
+        "option": 0,
+        "text": "A Constituição já autoriza a atuação."
+      },
+      {
+        "question": "q299",
+        "option": 4,
+        "text": "Correta. As competências coexistem."
+      },
+      {
+        "question": "q300",
+        "option": 0,
+        "text": "A exceção exige um cargo de professor."
+      },
+      {
+        "question": "q300",
+        "option": 2,
+        "text": "Não corresponde às exceções gerais."
+      },
+      {
+        "question": "q301",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q301",
+        "option": 1,
+        "text": "III é falsa; I é verdadeira."
+      },
+      {
+        "question": "q301",
+        "option": 3,
+        "text": "III é falsa e II é verdadeira."
+      },
+      {
+        "question": "q302",
+        "option": 0,
+        "text": "Não corresponde à ressalva literal."
+      },
+      {
+        "question": "q302",
+        "option": 1,
+        "text": "Não é a exceção indicada."
+      },
+      {
+        "question": "q302",
+        "option": 3,
+        "text": "Correta. Art. 38, IV."
+      },
+      {
+        "question": "q302",
+        "option": 4,
+        "text": "A ressalva é promoção por merecimento."
+      },
+      {
+        "question": "q303",
+        "option": 1,
+        "text": "Há outras hipóteses constitucionais."
+      },
+      {
+        "question": "q303",
+        "option": 2,
+        "text": "A remuneração prevista é proporcional."
+      },
+      {
+        "question": "q303",
+        "option": 4,
+        "text": "Correta. Art. 41, § 3º."
+      },
+      {
+        "question": "q304",
+        "option": 2,
+        "text": "A remuneração de origem é mantida."
+      },
+      {
+        "question": "q304",
+        "option": 4,
+        "text": "Não há essa conversão constitucional."
+      },
+      {
+        "question": "q305",
+        "option": 1,
+        "text": "A natureza civil não exclui a hipótese."
+      },
+      {
+        "question": "q305",
+        "option": 2,
+        "text": "Compatibilidade continua necessária."
+      },
+      {
+        "question": "q305",
+        "option": 3,
+        "text": "A norma abrange os entes federativos."
+      },
+      {
+        "question": "q305",
+        "option": 4,
+        "text": "Não há autorização para terceiro cargo."
+      },
+      {
+        "question": "q306",
+        "option": 2,
+        "text": "Não é condição constitucional."
+      },
+      {
+        "question": "q307",
+        "option": 0,
+        "text": "O STF preservou vínculos existentes."
+      },
+      {
+        "question": "q307",
+        "option": 3,
+        "text": "O art. 37, II, permanece vigente."
+      },
+      {
+        "question": "q308",
+        "option": 0,
+        "text": "Não se trata de punição ao ocupante."
+      },
+      {
+        "question": "q308",
+        "option": 3,
+        "text": "Correta. Art. 41, § 2º."
+      },
+      {
+        "question": "q309",
+        "option": 2,
+        "text": "Não existe extensão geral aos efetivos."
+      },
+      {
+        "question": "q309",
+        "option": 3,
+        "text": "O regime aplicável permanece relevante."
+      },
+      {
+        "question": "q310",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q310",
+        "option": 1,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q310",
+        "option": 3,
+        "text": "III é falsa e II é verdadeira."
+      },
+      {
+        "question": "q311",
+        "option": 0,
+        "text": "Correta. § 1º, IV."
+      },
+      {
+        "question": "q311",
+        "option": 1,
+        "text": "O § 2º refere-se às rodovias federais."
+      },
+      {
+        "question": "q311",
+        "option": 2,
+        "text": "O § 4º ressalva as infrações militares."
+      },
+      {
+        "question": "q312",
+        "option": 0,
+        "text": "O alcance inclui educação e engenharia."
+      },
+      {
+        "question": "q313",
+        "option": 2,
+        "text": "Polícia marítima é atribuição da PF."
+      },
+      {
+        "question": "q313",
+        "option": 3,
+        "text": "Inverte e confunde as competências."
+      },
+      {
+        "question": "q314",
+        "option": 1,
+        "text": "A tese exclui polícia judiciária."
+      },
+      {
+        "question": "q314",
+        "option": 4,
+        "text": "Correta. Resume o Tema 656."
+      },
+      {
+        "question": "q315",
+        "option": 1,
+        "text": "Contraria a tese do STF."
+      },
+      {
+        "question": "q316",
+        "option": 1,
+        "text": "Correta. Art. 5º, XIV, e Tema 656."
+      },
+      {
+        "question": "q316",
+        "option": 3,
+        "text": "A cooperação é legalmente prevista."
+      },
+      {
+        "question": "q317",
+        "option": 2,
+        "text": "Correta. Distingue § 2º e § 10, II."
+      },
+      {
+        "question": "q317",
+        "option": 3,
+        "text": "Não há essa condição constitucional."
+      },
+      {
+        "question": "q317",
+        "option": 4,
+        "text": "O inciso I contempla fiscalização."
+      },
+      {
+        "question": "q318",
+        "option": 1,
+        "text": "A guarda permanece civil."
+      },
+      {
+        "question": "q318",
+        "option": 2,
+        "text": "As competências permanecem distintas."
+      },
+      {
+        "question": "q318",
+        "option": 4,
+        "text": "A tese não impõe essa condição."
+      },
+      {
+        "question": "q319",
+        "option": 0,
+        "text": "O controle interno não é exclusivo."
+      },
+      {
+        "question": "q319",
+        "option": 2,
+        "text": "A tese inclui expressamente o controle."
+      },
+      {
+        "question": "q319",
+        "option": 4,
+        "text": "Correta. É um limite expresso da tese."
+      },
+      {
+        "question": "q320",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q320",
+        "option": 2,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q320",
+        "option": 3,
+        "text": "III é falsa; II é verdadeira."
+      },
+      {
+        "question": "q320",
+        "option": 4,
+        "text": "O tempo do crime segue a atividade."
+      },
+      {
+        "question": "q321",
+        "option": 1,
+        "text": "O art. 6º adota ubiquidade."
+      },
+      {
+        "question": "q322",
+        "option": 0,
+        "text": "Correta. Art. 7º, I, c."
+      },
+      {
+        "question": "q322",
+        "option": 1,
+        "text": "Inciso II, b, sujeito ao § 2º."
+      },
+      {
+        "question": "q322",
+        "option": 2,
+        "text": "§ 3º, sujeito a requisitos adicionais."
+      },
+      {
+        "question": "q322",
+        "option": 3,
+        "text": "Inciso II, c, sujeito às condições."
+      },
+      {
+        "question": "q322",
+        "option": 4,
+        "text": "Inciso II, a, condicionado."
+      },
+      {
+        "question": "q323",
+        "option": 0,
+        "text": "Não constitui condição geral do § 2º."
+      },
+      {
+        "question": "q323",
+        "option": 2,
+        "text": "Correta. Alíneas a e b do § 2º."
+      },
+      {
+        "question": "q324",
+        "option": 0,
+        "text": "O artigo estabelece efeitos expressos."
+      },
+      {
+        "question": "q324",
+        "option": 2,
+        "text": "Inverte as hipóteses legais."
+      },
+      {
+        "question": "q325",
+        "option": 3,
+        "text": "A legalidade limita a escolha."
+      },
+      {
+        "question": "q325",
+        "option": 4,
+        "text": "A sucessão não extingue a tipicidade."
+      },
+      {
+        "question": "q326",
+        "option": 0,
+        "text": "Art. 3º determina ultratividade."
+      },
+      {
+        "question": "q326",
+        "option": 1,
+        "text": "Não exige início da execução."
+      },
+      {
+        "question": "q326",
+        "option": 4,
+        "text": "Reedição não é requisito."
+      },
+      {
+        "question": "q327",
+        "option": 1,
+        "text": "Confunde resultado com tempo legal."
+      },
+      {
+        "question": "q327",
+        "option": 3,
+        "text": "Ubiquidade trata do espaço."
+      },
+      {
+        "question": "q328",
+        "option": 0,
+        "text": "A ubiquidade inclui o resultado."
+      },
+      {
+        "question": "q328",
+        "option": 1,
+        "text": "Residência não é o critério do art. 6º."
+      },
+      {
+        "question": "q328",
+        "option": 4,
+        "text": "Atividade define tempo, não lugar."
+      },
+      {
+        "question": "q329",
+        "option": 4,
+        "text": "Correta. Art. 2º, caput."
+      },
+      {
+        "question": "q330",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q330",
+        "option": 1,
+        "text": "III é falsa e I é verdadeira."
+      },
+      {
+        "question": "q330",
+        "option": 3,
+        "text": "III é falsa; II é verdadeira."
+      },
+      {
+        "question": "q331",
+        "option": 0,
+        "text": "Correta. Art. 14, parágrafo único."
+      },
+      {
+        "question": "q331",
+        "option": 1,
+        "text": "A desistência deve ser voluntária."
+      },
+      {
+        "question": "q331",
+        "option": 4,
+        "text": "Art. 17 exige impossibilidade absoluta."
+      },
+      {
+        "question": "q332",
+        "option": 3,
+        "text": "Correta. Requisitos do art. 16."
+      },
+      {
+        "question": "q333",
+        "option": 1,
+        "text": "Correta. Art. 20 e art. 21."
+      },
+      {
+        "question": "q334",
+        "option": 0,
+        "text": "Art. 28, I, não exclui imputabilidade."
+      },
+      {
+        "question": "q334",
+        "option": 1,
+        "text": "Art. 28, II, afasta essa conclusão."
+      },
+      {
+        "question": "q334",
+        "option": 4,
+        "text": "Correta. Art. 28, § 1º."
+      },
+      {
+        "question": "q335",
+        "option": 2,
+        "text": "Inverte os institutos do art. 15."
+      },
+      {
+        "question": "q335",
+        "option": 3,
+        "text": "Não há impossibilidade absoluta em I."
+      },
+      {
+        "question": "q336",
+        "option": 0,
+        "text": "O resultado já ocorreu."
+      },
+      {
+        "question": "q336",
+        "option": 3,
+        "text": "Não houve interrupção executória."
+      },
+      {
+        "question": "q336",
+        "option": 4,
+        "text": "A regra é diminuição de pena."
+      },
+      {
+        "question": "q337",
+        "option": 3,
+        "text": "Inverte a classificação."
+      },
+      {
+        "question": "q337",
+        "option": 4,
+        "text": "Ambos preveem o resultado."
+      },
+      {
+        "question": "q338",
+        "option": 4,
+        "text": "Não há embriaguez narrada."
+      },
+      {
+        "question": "q339",
+        "option": 2,
+        "text": "Contraria o § 1º."
+      },
+      {
+        "question": "q340",
+        "option": 3,
+        "text": "II está incorreta e I está correta."
+      },
+      {
+        "question": "q340",
+        "option": 4,
+        "text": "II não integra o rol do art. 23."
+      },
+      {
+        "question": "q341",
+        "option": 0,
+        "text": "Reúne os requisitos do caput."
+      },
+      {
+        "question": "q341",
+        "option": 2,
+        "text": "Também protege direito alheio."
+      },
+      {
+        "question": "q341",
+        "option": 3,
+        "text": "O § 1º dispõe em sentido contrário."
+      },
+      {
+        "question": "q342",
+        "option": 2,
+        "text": "O art. 25 admite defesa de terceiro."
+      },
+      {
+        "question": "q342",
+        "option": 3,
+        "text": "É a combinação exigida pelo caput."
+      },
+      {
+        "question": "q343",
+        "option": 0,
+        "text": "O parágrafo único inclui dolo e culpa."
+      },
+      {
+        "question": "q343",
+        "option": 3,
+        "text": "A gravidade isolada não demonstra dolo."
+      },
+      {
+        "question": "q345",
+        "option": 3,
+        "text": "Não há erro sobre a ilicitude narrado."
+      },
+      {
+        "question": "q346",
+        "option": 1,
+        "text": "A legítima defesa não cobre vingança."
+      },
+      {
+        "question": "q346",
+        "option": 3,
+        "text": "Não há perigo atual."
+      },
+      {
+        "question": "q347",
+        "option": 2,
+        "text": "A hierarquia não supera a legalidade."
+      },
+      {
+        "question": "q348",
+        "option": 0,
+        "text": "A agressão não existia."
+      },
+      {
+        "question": "q348",
+        "option": 3,
+        "text": "Não havia perigo atual real descrito."
+      },
+      {
+        "question": "q350",
+        "option": 1,
+        "text": "III é incorreta e II correta."
+      },
+      {
+        "question": "q350",
+        "option": 2,
+        "text": "III é incorreta e I correta."
+      },
+      {
+        "question": "q350",
+        "option": 3,
+        "text": "III é incorreta."
+      },
+      {
+        "question": "q351",
+        "option": 1,
+        "text": "A lei ressalva as elementares."
+      },
+      {
+        "question": "q351",
+        "option": 2,
+        "text": "É a regra expressa do art. 30."
+      },
+      {
+        "question": "q351",
+        "option": 3,
+        "text": "A lei não estabelece esse critério."
+      },
+      {
+        "question": "q352",
+        "option": 3,
+        "text": "Preserva a regra e a exceção expressa."
+      },
+      {
+        "question": "q352",
+        "option": 4,
+        "text": "O dispositivo admite a tentativa."
+      },
+      {
+        "question": "q353",
+        "option": 0,
+        "text": "O art. 70 exige uma só ação ou omissão."
+      },
+      {
+        "question": "q354",
+        "option": 1,
+        "text": "O caput usa exasperação."
+      },
+      {
+        "question": "q354",
+        "option": 2,
+        "text": "Pressupõe mais de uma ação ou omissão."
+      },
+      {
+        "question": "q354",
+        "option": 4,
+        "text": "Reúne requisitos e frações do caput."
+      },
+      {
+        "question": "q355",
+        "option": 3,
+        "text": "O ajuste indica vínculo subjetivo."
+      },
+      {
+        "question": "q355",
+        "option": 4,
+        "text": "O art. 29 individualiza as penas."
+      },
+      {
+        "question": "q356",
+        "option": 3,
+        "text": "Essa fração não é a regra do § 2º."
+      },
+      {
+        "question": "q357",
+        "option": 0,
+        "text": "O art. 30 ressalva elementares."
+      },
+      {
+        "question": "q357",
+        "option": 4,
+        "text": "A regra é penal."
+      },
+      {
+        "question": "q358",
+        "option": 3,
+        "text": "I tem ações separadas; II é ação única."
+      },
+      {
+        "question": "q359",
+        "option": 0,
+        "text": "Ignora o teto legal."
+      },
+      {
+        "question": "q359",
+        "option": 3,
+        "text": "Não há fundamento para esse cálculo."
+      },
+      {
+        "question": "q360",
+        "option": 0,
+        "text": "III também está correta."
+      },
+      {
+        "question": "q360",
+        "option": 2,
+        "text": "II é incorreta e I correta."
+      },
+      {
+        "question": "q360",
+        "option": 3,
+        "text": "II contraria o caput."
+      },
+      {
+        "question": "q360",
+        "option": 4,
+        "text": "II é incorreta."
+      },
+      {
+        "question": "q361",
+        "option": 0,
+        "text": "É a antiga pena básica."
+      },
+      {
+        "question": "q361",
+        "option": 1,
+        "text": "Corresponde ao resultado lesão grave."
+      },
+      {
+        "question": "q361",
+        "option": 2,
+        "text": "É a pena do caput atual."
+      },
+      {
+        "question": "q361",
+        "option": 3,
+        "text": "Corresponde ao resultado morte."
+      },
+      {
+        "question": "q361",
+        "option": 4,
+        "text": "É a pena básica da omissão de socorro."
+      },
+      {
+        "question": "q362",
+        "option": 0,
+        "text": "Corresponde às duas hipóteses legais."
+      },
+      {
+        "question": "q362",
+        "option": 1,
+        "text": "Não é a fração prevista."
+      },
+      {
+        "question": "q362",
+        "option": 2,
+        "text": "A regra refere-se à lesão grave."
+      },
+      {
+        "question": "q362",
+        "option": 3,
+        "text": "Inverte e altera as frações legais."
+      },
+      {
+        "question": "q362",
+        "option": 4,
+        "text": "A morte implica triplicação."
+      },
+      {
+        "question": "q363",
+        "option": 1,
+        "text": "Tratamento está expressamente previsto."
+      },
+      {
+        "question": "q363",
+        "option": 3,
+        "text": "É a majorante do § 3º."
+      },
+      {
+        "question": "q364",
+        "option": 0,
+        "text": "Presença não equivale a participação."
+      },
+      {
+        "question": "q364",
+        "option": 1,
+        "text": "O texto exige lesão grave ou morte."
+      },
+      {
+        "question": "q364",
+        "option": 3,
+        "text": "O caput ressalva essa intervenção."
+      },
+      {
+        "question": "q364",
+        "option": 4,
+        "text": "Corresponde ao parágrafo único."
+      },
+      {
+        "question": "q365",
+        "option": 3,
+        "text": "Não houve morte."
+      },
+      {
+        "question": "q366",
+        "option": 2,
+        "text": "O tipo não exige vínculo especial."
+      },
+      {
+        "question": "q367",
+        "option": 1,
+        "text": "Não foi descrito abandono."
+      },
+      {
+        "question": "q367",
+        "option": 3,
+        "text": "Não há confronto coletivo."
+      },
+      {
+        "question": "q367",
+        "option": 4,
+        "text": "Não houve morte."
+      },
+      {
+        "question": "q368",
+        "option": 2,
+        "text": "O enunciado não descreve omissão."
+      },
+      {
+        "question": "q368",
+        "option": 3,
+        "text": "É a exceção expressa do caput."
+      },
+      {
+        "question": "q368",
+        "option": 4,
+        "text": "A responsabilidade penal é pessoal."
+      },
+      {
+        "question": "q369",
+        "option": 0,
+        "text": "Contraria a ressalva expressa."
+      },
+      {
+        "question": "q369",
+        "option": 3,
+        "text": "A lesão não é exigida no caput."
+      },
+      {
+        "question": "q370",
+        "option": 0,
+        "text": "II contraria o § 3º."
+      },
+      {
+        "question": "q370",
+        "option": 2,
+        "text": "II é falsa e I é verdadeira."
+      },
+      {
+        "question": "q370",
+        "option": 3,
+        "text": "II está incorreta."
+      },
+      {
+        "question": "q370",
+        "option": 4,
+        "text": "A II contraria a exceção legal."
+      },
+      {
+        "question": "q371",
+        "option": 2,
+        "text": "É a pena legal da modalidade virtual."
+      },
+      {
+        "question": "q371",
+        "option": 3,
+        "text": "Não corresponde à figura."
+      },
+      {
+        "question": "q371",
+        "option": 4,
+        "text": "É faixa prevista em outros tipos."
+      },
+      {
+        "question": "q372",
+        "option": 1,
+        "text": "O § 2º ressalva a hipótese do § 1º."
+      },
+      {
+        "question": "q372",
+        "option": 4,
+        "text": "A multa continua prevista no caput."
+      },
+      {
+        "question": "q373",
+        "option": 0,
+        "text": "O tipo admite qualquer meio."
+      },
+      {
+        "question": "q373",
+        "option": 1,
+        "text": "A reiteração é elementar."
+      },
+      {
+        "question": "q373",
+        "option": 4,
+        "text": "O § 3º exige representação."
+      },
+      {
+        "question": "q374",
+        "option": 0,
+        "text": "É o núcleo básico, quando ilícita."
+      },
+      {
+        "question": "q374",
+        "option": 4,
+        "text": "É a previsão expressa do inciso III."
+      },
+      {
+        "question": "q376",
+        "option": 1,
+        "text": "Não se descreve reiteração."
+      },
+      {
+        "question": "q376",
+        "option": 3,
+        "text": "Não há privação da liberdade."
+      },
+      {
+        "question": "q377",
+        "option": 2,
+        "text": "Falta o contexto específico."
+      },
+      {
+        "question": "q378",
+        "option": 1,
+        "text": "A lei prevê aumento, não atenuante."
+      },
+      {
+        "question": "q379",
+        "option": 0,
+        "text": "O prazo qualifica o delito."
+      },
+      {
+        "question": "q379",
+        "option": 2,
+        "text": "O núcleo narrado é privar a liberdade."
+      },
+      {
+        "question": "q380",
+        "option": 0,
+        "text": "III também é verdadeira."
+      },
+      {
+        "question": "q380",
+        "option": 2,
+        "text": "II é falsa e I verdadeira."
+      },
+      {
+        "question": "q380",
+        "option": 3,
+        "text": "II é falsa."
+      },
+      {
+        "question": "q380",
+        "option": 4,
+        "text": "II contraria o texto."
+      },
+      {
+        "question": "q381",
+        "option": 0,
+        "text": "O parentesco não é requisito expresso."
+      },
+      {
+        "question": "q381",
+        "option": 1,
+        "text": "Primariedade não basta."
+      },
+      {
+        "question": "q381",
+        "option": 2,
+        "text": "Corresponde ao perdão judicial legal."
+      },
+      {
+        "question": "q381",
+        "option": 4,
+        "text": "Não é requisito do dispositivo."
+      },
+      {
+        "question": "q382",
+        "option": 0,
+        "text": "Corresponde aos dois incisos do § 1º."
+      },
+      {
+        "question": "q382",
+        "option": 1,
+        "text": "A lei não exige casamento."
+      },
+      {
+        "question": "q382",
+        "option": 2,
+        "text": "Não é suficiente isoladamente."
+      },
+      {
+        "question": "q382",
+        "option": 3,
+        "text": "Exige-se a elementar específica."
+      },
+      {
+        "question": "q383",
+        "option": 0,
+        "text": "§ 1º, IV."
+      },
+      {
+        "question": "q383",
+        "option": 1,
+        "text": "§ 1º, II."
+      },
+      {
+        "question": "q383",
+        "option": 2,
+        "text": "§ 1º, III."
+      },
+      {
+        "question": "q383",
+        "option": 3,
+        "text": "§ 2º, I."
+      },
+      {
+        "question": "q383",
+        "option": 4,
+        "text": "§ 1º, I."
+      },
+      {
+        "question": "q384",
+        "option": 0,
+        "text": "A alteração é específica."
+      },
+      {
+        "question": "q384",
+        "option": 1,
+        "text": "O rol já era mais amplo."
+      },
+      {
+        "question": "q384",
+        "option": 3,
+        "text": "Nexo funcional é matéria do § 12."
+      },
+      {
+        "question": "q384",
+        "option": 4,
+        "text": "É a alteração de julho de 2026."
+      },
+      {
+        "question": "q385",
+        "option": 1,
+        "text": "Estão presentes os requisitos do § 1º."
+      },
+      {
+        "question": "q385",
+        "option": 2,
+        "text": "Não se descreve erro."
+      },
+      {
+        "question": "q385",
+        "option": 3,
+        "text": "Emoção não exclui dolo."
+      },
+      {
+        "question": "q385",
+        "option": 4,
+        "text": "O privilégio não é perdão."
+      },
+      {
+        "question": "q386",
+        "option": 0,
+        "text": "Há dolo de morte."
+      },
+      {
+        "question": "q386",
+        "option": 1,
+        "text": "Não se trata de resultado não querido."
+      },
+      {
+        "question": "q386",
+        "option": 4,
+        "text": "A figura exige morte."
+      },
+      {
+        "question": "q387",
+        "option": 0,
+        "text": "O prazo supera trinta dias."
+      },
+      {
+        "question": "q387",
+        "option": 1,
+        "text": "Não há incapacidade permanente."
+      },
+      {
+        "question": "q387",
+        "option": 4,
+        "text": "Não houve morte."
+      },
+      {
+        "question": "q388",
+        "option": 0,
+        "text": "Falta dolo de matar."
+      },
+      {
+        "question": "q388",
+        "option": 1,
+        "text": "Desconsidera o antecedente doloso."
+      },
+      {
+        "question": "q388",
+        "option": 3,
+        "text": "Corresponde ao § 3º."
+      },
+      {
+        "question": "q389",
+        "option": 1,
+        "text": "O feminicídio é autônomo."
+      },
+      {
+        "question": "q390",
+        "option": 3,
+        "text": "A fração do § 1º é metade."
+      },
+      {
+        "question": "q390",
+        "option": 4,
+        "text": "Não corresponde à redação vigente."
+      },
+      {
+        "question": "q391",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q391",
+        "option": 1,
+        "text": "I também está correta."
+      },
+      {
+        "question": "q391",
+        "option": 4,
+        "text": "III é incorreta."
+      },
+      {
+        "question": "q392",
+        "option": 0,
+        "text": "É a faixa atual do caput."
+      },
+      {
+        "question": "q392",
+        "option": 3,
+        "text": "É a faixa do resultado lesão grave."
+      },
+      {
+        "question": "q393",
+        "option": 0,
+        "text": "A lei prevê diminuição, não isenção."
+      },
+      {
+        "question": "q393",
+        "option": 1,
+        "text": "A fração é incorreta."
+      },
+      {
+        "question": "q393",
+        "option": 2,
+        "text": "Não é a consequência do § 4º."
+      },
+      {
+        "question": "q393",
+        "option": 3,
+        "text": "É a redução expressa no § 4º."
+      },
+      {
+        "question": "q393",
+        "option": 4,
+        "text": "O dispositivo não estabelece extinção."
+      },
+      {
+        "question": "q394",
+        "option": 0,
+        "text": "Não há esse prazo no § 3º."
+      },
+      {
+        "question": "q394",
+        "option": 2,
+        "text": "O intuito integra o tipo de extorsão."
+      },
+      {
+        "question": "q394",
+        "option": 3,
+        "text": "A necessidade da restrição é expressa."
+      },
+      {
+        "question": "q395",
+        "option": 0,
+        "text": "Não há violência ou grave ameaça."
+      },
+      {
+        "question": "q395",
+        "option": 3,
+        "text": "Falta constrangimento típico."
+      },
+      {
+        "question": "q396",
+        "option": 4,
+        "text": "Não se descreve privação da liberdade."
+      },
+      {
+        "question": "q397",
+        "option": 4,
+        "text": "Confunde consumação com exaurimento."
+      },
+      {
+        "question": "q398",
+        "option": 4,
+        "text": "O pagamento é desnecessário."
+      },
+      {
+        "question": "q399",
+        "option": 1,
+        "text": "A morte altera a classificação."
+      },
+      {
+        "question": "q399",
+        "option": 2,
+        "text": "O resultado é morte, não lesão grave."
+      },
+      {
+        "question": "q399",
+        "option": 3,
+        "text": "O mínimo foi elevado em 2026."
+      },
+      {
+        "question": "q400",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q400",
+        "option": 2,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q400",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q400",
+        "option": 4,
+        "text": "III não corresponde ao art. 167."
+      },
+      {
+        "question": "q401",
+        "option": 0,
+        "text": "Não há modalidade culposa criada."
+      },
+      {
+        "question": "q401",
+        "option": 1,
+        "text": "Essa é a faixa da fraude eletrônica."
+      },
+      {
+        "question": "q401",
+        "option": 2,
+        "text": "A revogação consta da Lei 15.397/2026."
+      },
+      {
+        "question": "q401",
+        "option": 4,
+        "text": "O § 2º-A prevê reclusão e multa."
+      },
+      {
+        "question": "q402",
+        "option": 0,
+        "text": "É a faixa atual do caput."
+      },
+      {
+        "question": "q402",
+        "option": 1,
+        "text": "É a faixa anterior."
+      },
+      {
+        "question": "q402",
+        "option": 2,
+        "text": "Corresponde à figura qualificada."
+      },
+      {
+        "question": "q402",
+        "option": 4,
+        "text": "Não corresponde ao caput."
+      },
+      {
+        "question": "q403",
+        "option": 0,
+        "text": "O rol do art. 181 é específico."
+      },
+      {
+        "question": "q403",
+        "option": 1,
+        "text": "O art. 182 trata de representação."
+      },
+      {
+        "question": "q403",
+        "option": 2,
+        "text": "O roubo integra as exceções."
+      },
+      {
+        "question": "q403",
+        "option": 3,
+        "text": "É o disposto no art. 183, III."
+      },
+      {
+        "question": "q403",
+        "option": 4,
+        "text": "O art. 183, II, excepciona o estranho."
+      },
+      {
+        "question": "q404",
+        "option": 0,
+        "text": "A abrangência é maior."
+      },
+      {
+        "question": "q404",
+        "option": 2,
+        "text": "A finalidade é expressa."
+      },
+      {
+        "question": "q404",
+        "option": 4,
+        "text": "Corresponde ao tipo vigente."
+      },
+      {
+        "question": "q405",
+        "option": 0,
+        "text": "Não houve subtração."
+      },
+      {
+        "question": "q405",
+        "option": 3,
+        "text": "Falta fraude e disposição patrimonial."
+      },
+      {
+        "question": "q405",
+        "option": 4,
+        "text": "A conduta foi dolosa."
+      },
+      {
+        "question": "q406",
+        "option": 1,
+        "text": "A vítima dispôs do patrimônio em erro."
+      },
+      {
+        "question": "q407",
+        "option": 1,
+        "text": "O § 4º afasta esse requisito."
+      },
+      {
+        "question": "q407",
+        "option": 2,
+        "text": "O conhecimento demonstrado aponta dolo."
+      },
+      {
+        "question": "q407",
+        "option": 4,
+        "text": "Não há fraude patrimonial narrada."
+      },
+      {
+        "question": "q408",
+        "option": 0,
+        "text": "O § 2º contempla o comércio irregular."
+      },
+      {
+        "question": "q408",
+        "option": 1,
+        "text": "A clandestinidade não exclui o tipo."
+      },
+      {
+        "question": "q408",
+        "option": 2,
+        "text": "Há conhecimento da origem."
+      },
+      {
+        "question": "q408",
+        "option": 3,
+        "text": "A equiparação legal resolve a questão."
+      },
+      {
+        "question": "q409",
+        "option": 1,
+        "text": "O art. 183 afasta ambas as regras."
+      },
+      {
+        "question": "q409",
+        "option": 4,
+        "text": "É a exceção legal aplicável."
+      },
+      {
+        "question": "q410",
+        "option": 0,
+        "text": "O caput não exige morte."
+      },
+      {
+        "question": "q410",
+        "option": 2,
+        "text": "O § 5º recebeu nova redação em 2024."
+      },
+      {
+        "question": "q410",
+        "option": 4,
+        "text": "As frações variam."
+      },
+      {
+        "question": "q411",
+        "option": 0,
+        "text": "Faltam as demais elementares."
+      },
+      {
+        "question": "q411",
+        "option": 1,
+        "text": "Não há prazo numérico."
+      },
+      {
+        "question": "q411",
+        "option": 2,
+        "text": "É a estrutura do tipo."
+      },
+      {
+        "question": "q411",
+        "option": 3,
+        "text": "Não há essa exigência."
+      },
+      {
+        "question": "q411",
+        "option": 4,
+        "text": "Não integra o tipo."
+      },
+      {
+        "question": "q412",
+        "option": 0,
+        "text": "Reproduz a incidência e as frações."
+      },
+      {
+        "question": "q412",
+        "option": 3,
+        "text": "Morte implica duplicação."
+      },
+      {
+        "question": "q412",
+        "option": 4,
+        "text": "A lei não estabelece triplicação."
+      },
+      {
+        "question": "q413",
+        "option": 0,
+        "text": "Não é a hipótese legal."
+      },
+      {
+        "question": "q413",
+        "option": 1,
+        "text": "A lei exige consentimento."
+      },
+      {
+        "question": "q413",
+        "option": 2,
+        "text": "Não cabe ao agente decidir."
+      },
+      {
+        "question": "q413",
+        "option": 3,
+        "text": "Corresponde ao inciso II."
+      },
+      {
+        "question": "q413",
+        "option": 4,
+        "text": "O inciso não contém esse requisito."
+      },
+      {
+        "question": "q414",
+        "option": 0,
+        "text": "Não é a finalidade típica."
+      },
+      {
+        "question": "q414",
+        "option": 1,
+        "text": "Não é a elementar."
+      },
+      {
+        "question": "q414",
+        "option": 2,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q414",
+        "option": 3,
+        "text": "Não está no tipo."
+      },
+      {
+        "question": "q414",
+        "option": 4,
+        "text": "É a finalidade especial expressa."
+      },
+      {
+        "question": "q415",
+        "option": 0,
+        "text": "Não é a figura descrita."
+      },
+      {
+        "question": "q415",
+        "option": 1,
+        "text": "Reúne as elementares do art. 123."
+      },
+      {
+        "question": "q415",
+        "option": 2,
+        "text": "Não se descreve abandono."
+      },
+      {
+        "question": "q415",
+        "option": 3,
+        "text": "O fato ocorreu logo após o parto."
+      },
+      {
+        "question": "q415",
+        "option": 4,
+        "text": "O núcleo descrito é matar."
+      },
+      {
+        "question": "q416",
+        "option": 0,
+        "text": "A conduta é de terceiro."
+      },
+      {
+        "question": "q416",
+        "option": 1,
+        "text": "Não se descreve necessidade médica."
+      },
+      {
+        "question": "q416",
+        "option": 3,
+        "text": "O parágrafo único incide."
+      },
+      {
+        "question": "q416",
+        "option": 4,
+        "text": "Não se narra resultado grave."
+      },
+      {
+        "question": "q417",
+        "option": 0,
+        "text": "É a conclusão do julgamento."
+      },
+      {
+        "question": "q417",
+        "option": 1,
+        "text": "Não houve alteração textual do Código."
+      },
+      {
+        "question": "q417",
+        "option": 2,
+        "text": "A decisão tem alcance específico."
+      },
+      {
+        "question": "q417",
+        "option": 3,
+        "text": "Não é requisito do julgamento."
+      },
+      {
+        "question": "q417",
+        "option": 4,
+        "text": "O objeto foi a anencefalia."
+      },
+      {
+        "question": "q418",
+        "option": 0,
+        "text": "Não se trata de queixa."
+      },
+      {
+        "question": "q418",
+        "option": 1,
+        "text": "O tipo é de perigo."
+      },
+      {
+        "question": "q418",
+        "option": 2,
+        "text": "O § 2º exige representação."
+      },
+      {
+        "question": "q418",
+        "option": 3,
+        "text": "É a regra expressa."
+      },
+      {
+        "question": "q419",
+        "option": 0,
+        "text": "Falta elemento especial."
+      },
+      {
+        "question": "q419",
+        "option": 1,
+        "text": "Outro tipo pode incidir."
+      },
+      {
+        "question": "q419",
+        "option": 3,
+        "text": "A subsunção exige exame individual."
+      },
+      {
+        "question": "q419",
+        "option": 4,
+        "text": "Distingue as elementares dos tipos."
+      },
+      {
+        "question": "q420",
+        "option": 0,
+        "text": "O conceito não se restringe a efetivos."
+      },
+      {
+        "question": "q420",
+        "option": 2,
+        "text": "A estabilidade não é requisito."
+      },
+      {
+        "question": "q420",
+        "option": 3,
+        "text": "O § 1º exige condições específicas."
+      },
+      {
+        "question": "q421",
+        "option": 0,
+        "text": "III também é correta."
+      },
+      {
+        "question": "q421",
+        "option": 1,
+        "text": "II contraria o § 1º."
+      },
+      {
+        "question": "q421",
+        "option": 2,
+        "text": "I e III correspondem ao caput e § 2º."
+      },
+      {
+        "question": "q421",
+        "option": 3,
+        "text": "II é falsa e I verdadeira."
+      },
+      {
+        "question": "q421",
+        "option": 4,
+        "text": "II é incorreta."
+      },
+      {
+        "question": "q422",
+        "option": 0,
+        "text": "É a regra expressa."
+      },
+      {
+        "question": "q422",
+        "option": 2,
+        "text": "A fração posterior é metade."
+      },
+      {
+        "question": "q422",
+        "option": 3,
+        "text": "A norma refere-se ao § 2º."
+      },
+      {
+        "question": "q422",
+        "option": 4,
+        "text": "O § 3º prevê efeitos penais."
+      },
+      {
+        "question": "q423",
+        "option": 1,
+        "text": "Relacionam-se ao peculato."
+      },
+      {
+        "question": "q423",
+        "option": 2,
+        "text": "Relacionam-se à prevaricação."
+      },
+      {
+        "question": "q423",
+        "option": 3,
+        "text": "São os verbos da corrupção passiva."
+      },
+      {
+        "question": "q423",
+        "option": 4,
+        "text": "É figura do peculato-furto."
+      },
+      {
+        "question": "q424",
+        "option": 0,
+        "text": "Não é a finalidade do tipo."
+      },
+      {
+        "question": "q424",
+        "option": 2,
+        "text": "É matéria do art. 313."
+      },
+      {
+        "question": "q424",
+        "option": 3,
+        "text": "É peculato-desvio."
+      },
+      {
+        "question": "q425",
+        "option": 2,
+        "text": "Não há exigência de vantagem."
+      },
+      {
+        "question": "q425",
+        "option": 3,
+        "text": "A apropriação foi intencional."
+      },
+      {
+        "question": "q425",
+        "option": 4,
+        "text": "Não se descreve influência externa."
+      },
+      {
+        "question": "q426",
+        "option": 0,
+        "text": "Não houve recebimento por erro."
+      },
+      {
+        "question": "q426",
+        "option": 1,
+        "text": "A subtração é dolosa."
+      },
+      {
+        "question": "q426",
+        "option": 3,
+        "text": "O núcleo é subtrair, não deteriorar."
+      },
+      {
+        "question": "q426",
+        "option": 4,
+        "text": "Não houve exigência."
+      },
+      {
+        "question": "q427",
+        "option": 0,
+        "text": "A exigência é núcleo do art. 316."
+      },
+      {
+        "question": "q427",
+        "option": 2,
+        "text": "O verbo exigir caracteriza a concussão."
+      },
+      {
+        "question": "q427",
+        "option": 4,
+        "text": "Não houve apropriação por erro."
+      },
+      {
+        "question": "q428",
+        "option": 0,
+        "text": "Solicitar difere de exigir."
+      },
+      {
+        "question": "q428",
+        "option": 1,
+        "text": "A vantagem indevida orienta o art. 317."
+      },
+      {
+        "question": "q428",
+        "option": 2,
+        "text": "Não houve desvio de bem sob posse."
+      },
+      {
+        "question": "q428",
+        "option": 4,
+        "text": "O recebimento é verbo alternativo."
+      },
+      {
+        "question": "q429",
+        "option": 0,
+        "text": "Não há exigência ou apropriação."
+      },
+      {
+        "question": "q429",
+        "option": 1,
+        "text": "Não houve vantagem nas hipóteses."
+      },
+      {
+        "question": "q430",
+        "option": 2,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q430",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q430",
+        "option": 4,
+        "text": "III confunde caput e § 1º."
+      },
+      {
+        "question": "q431",
+        "option": 0,
+        "text": "É a faixa do § 1º."
+      },
+      {
+        "question": "q431",
+        "option": 2,
+        "text": "É a figura do § 1º."
+      },
+      {
+        "question": "q431",
+        "option": 4,
+        "text": "A legalidade do ato integra o tipo."
+      },
+      {
+        "question": "q432",
+        "option": 0,
+        "text": "Corresponde aos arts. 330 e 331."
+      },
+      {
+        "question": "q432",
+        "option": 1,
+        "text": "Ambos preveem detenção."
+      },
+      {
+        "question": "q432",
+        "option": 2,
+        "text": "A multa é cumulativa no art. 330."
+      },
+      {
+        "question": "q432",
+        "option": 3,
+        "text": "Há detenção cumulada."
+      },
+      {
+        "question": "q432",
+        "option": 4,
+        "text": "A multa é alternativa no art. 331."
+      },
+      {
+        "question": "q433",
+        "option": 0,
+        "text": "Não é a regra do art. 332."
+      },
+      {
+        "question": "q433",
+        "option": 1,
+        "text": "A regra é de aumento."
+      },
+      {
+        "question": "q433",
+        "option": 3,
+        "text": "É a fração do parágrafo único."
+      },
+      {
+        "question": "q433",
+        "option": 4,
+        "text": "A fração é metade."
+      },
+      {
+        "question": "q435",
+        "option": 0,
+        "text": "A ameaça integra a resistência."
+      },
+      {
+        "question": "q435",
+        "option": 2,
+        "text": "O § 1º exige que o ato não se execute."
+      },
+      {
+        "question": "q436",
+        "option": 0,
+        "text": "Faltam os meios exigidos no art. 329."
+      },
+      {
+        "question": "q436",
+        "option": 1,
+        "text": "Não há menosprezo funcional descrito."
+      },
+      {
+        "question": "q436",
+        "option": 3,
+        "text": "O art. 330 não exige violência."
+      },
+      {
+        "question": "q436",
+        "option": 4,
+        "text": "Não há oferta de vantagem."
+      },
+      {
+        "question": "q437",
+        "option": 2,
+        "text": "O STF manteve a tipificação."
+      },
+      {
+        "question": "q437",
+        "option": 3,
+        "text": "Faltam os elementos do art. 329."
+      },
+      {
+        "question": "q437",
+        "option": 4,
+        "text": "Não houve ordem legal descumprida."
+      },
+      {
+        "question": "q438",
+        "option": 0,
+        "text": "Não há exigência atribuída ao fiscal."
+      },
+      {
+        "question": "q438",
+        "option": 1,
+        "text": "Não há conduta do fiscal descrita."
+      },
+      {
+        "question": "q439",
+        "option": 0,
+        "text": "Não houve exigência do funcionário."
+      },
+      {
+        "question": "q440",
+        "option": 0,
+        "text": "II também corresponde ao tipo."
+      },
+      {
+        "question": "q440",
+        "option": 2,
+        "text": "III é incorreta e I é correta."
+      },
+      {
+        "question": "q440",
+        "option": 3,
+        "text": "III é incorreta."
+      },
+      {
+        "question": "q440",
+        "option": 4,
+        "text": "O art. 216-B não exige divulgação."
+      },
+      {
+        "question": "q441",
+        "option": 0,
+        "text": "É a antiga faixa básica."
+      },
+      {
+        "question": "q441",
+        "option": 1,
+        "text": "Não é a faixa do dispositivo."
+      },
+      {
+        "question": "q441",
+        "option": 2,
+        "text": "Corresponde ao caput vigente."
+      },
+      {
+        "question": "q442",
+        "option": 0,
+        "text": "Corresponde ao caput e ao § 2º."
+      },
+      {
+        "question": "q442",
+        "option": 1,
+        "text": "A pena básica é detenção."
+      },
+      {
+        "question": "q442",
+        "option": 4,
+        "text": "A fração é de até um terço."
+      },
+      {
+        "question": "q443",
+        "option": 0,
+        "text": "A ação é pública."
+      },
+      {
+        "question": "q443",
+        "option": 1,
+        "text": "A regra não exige representação."
+      },
+      {
+        "question": "q443",
+        "option": 2,
+        "text": "Não é a regra do artigo."
+      },
+      {
+        "question": "q443",
+        "option": 3,
+        "text": "Corresponde ao dispositivo vigente."
+      },
+      {
+        "question": "q443",
+        "option": 4,
+        "text": "Não há tal requisito."
+      },
+      {
+        "question": "q444",
+        "option": 0,
+        "text": "O texto afirma o contrário."
+      },
+      {
+        "question": "q444",
+        "option": 1,
+        "text": "Consentimento não afasta a regra."
+      },
+      {
+        "question": "q444",
+        "option": 2,
+        "text": "O caput não exige lesão grave."
+      },
+      {
+        "question": "q444",
+        "option": 3,
+        "text": "O § 5º afasta esse critério."
+      },
+      {
+        "question": "q444",
+        "option": 4,
+        "text": "É a inovação expressa do § 4º-A."
+      },
+      {
+        "question": "q445",
+        "option": 0,
+        "text": "Não há ascendência funcional narrada."
+      },
+      {
+        "question": "q445",
+        "option": 2,
+        "text": "Não se descreve vulnerabilidade legal."
+      },
+      {
+        "question": "q445",
+        "option": 3,
+        "text": "Não houve registro de conteúdo."
+      },
+      {
+        "question": "q446",
+        "option": 1,
+        "text": "Contato físico não é requisito do tipo."
+      },
+      {
+        "question": "q446",
+        "option": 3,
+        "text": "Falta a conduta típica do art. 215-A."
+      },
+      {
+        "question": "q446",
+        "option": 4,
+        "text": "Não houve registro."
+      },
+      {
+        "question": "q447",
+        "option": 1,
+        "text": "São autorizações distintas."
+      },
+      {
+        "question": "q447",
+        "option": 4,
+        "text": "Lucro não é requisito do caput."
+      },
+      {
+        "question": "q448",
+        "option": 1,
+        "text": "Não se descreve ascendência funcional."
+      },
+      {
+        "question": "q448",
+        "option": 2,
+        "text": "Não há produção de registro."
+      },
+      {
+        "question": "q448",
+        "option": 4,
+        "text": "Não se narra divulgação."
+      },
+      {
+        "question": "q449",
+        "option": 0,
+        "text": "A presunção é absoluta."
+      },
+      {
+        "question": "q449",
+        "option": 1,
+        "text": "Violência não integra o caput."
+      },
+      {
+        "question": "q450",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q450",
+        "option": 2,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q450",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q450",
+        "option": 4,
+        "text": "A fração do § 1º é um sexto."
+      },
+      {
+        "question": "q451",
+        "option": 0,
+        "text": "O tipo abrange ambos."
+      },
+      {
+        "question": "q451",
+        "option": 1,
+        "text": "As faixas são distintas."
+      },
+      {
+        "question": "q451",
+        "option": 4,
+        "text": "A omissão é modalidade expressa."
+      },
+      {
+        "question": "q452",
+        "option": 0,
+        "text": "É a remissão legal expressa."
+      },
+      {
+        "question": "q452",
+        "option": 1,
+        "text": "Não existe essa faixa geral."
+      },
+      {
+        "question": "q452",
+        "option": 3,
+        "text": "Não é a regra legal."
+      },
+      {
+        "question": "q452",
+        "option": 4,
+        "text": "O art. 304 remete aos arts. 297 a 302."
+      },
+      {
+        "question": "q453",
+        "option": 0,
+        "text": "O mínimo é três."
+      },
+      {
+        "question": "q453",
+        "option": 1,
+        "text": "As hipóteses do § 1º são alternativas."
+      },
+      {
+        "question": "q453",
+        "option": 3,
+        "text": "É a figura equiparada incluída em 2025."
+      },
+      {
+        "question": "q453",
+        "option": 4,
+        "text": "O caput permanece vigente."
+      },
+      {
+        "question": "q454",
+        "option": 1,
+        "text": "A publicidade é expressa."
+      },
+      {
+        "question": "q455",
+        "option": 4,
+        "text": "Não houve exercício indevido de função."
+      },
+      {
+        "question": "q456",
+        "option": 0,
+        "text": "O art. 307 não exige documento."
+      },
+      {
+        "question": "q456",
+        "option": 1,
+        "text": "Não houve uso documental."
+      },
+      {
+        "question": "q456",
+        "option": 4,
+        "text": "Não houve falsificação material."
+      },
+      {
+        "question": "q457",
+        "option": 1,
+        "text": "O documento não foi falsificado."
+      },
+      {
+        "question": "q458",
+        "option": 1,
+        "text": "O art. 288-A tem elementos próprios."
+      },
+      {
+        "question": "q459",
+        "option": 1,
+        "text": "A remissão é à reclusão do caput."
+      },
+      {
+        "question": "q459",
+        "option": 2,
+        "text": "Não é requisito dessa figura."
+      },
+      {
+        "question": "q459",
+        "option": 4,
+        "text": "Corresponde à redação vigente do § 2º."
+      },
+      {
+        "question": "q460",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q460",
+        "option": 1,
+        "text": "I e II corretas; o aumento é de metade."
+      },
+      {
+        "question": "q460",
+        "option": 2,
+        "text": "III é falsa; I é verdadeira."
+      },
+      {
+        "question": "q460",
+        "option": 3,
+        "text": "III erra a fração."
+      },
+      {
+        "question": "q460",
+        "option": 4,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q461",
+        "option": 0,
+        "text": "A norma é específica."
+      },
+      {
+        "question": "q461",
+        "option": 1,
+        "text": "O art. 3º não é indicado."
+      },
+      {
+        "question": "q461",
+        "option": 2,
+        "text": "É o alcance expresso."
+      },
+      {
+        "question": "q461",
+        "option": 3,
+        "text": "O art. 20-A trata de recreação."
+      },
+      {
+        "question": "q461",
+        "option": 4,
+        "text": "Não são os dispositivos indicados."
+      },
+      {
+        "question": "q462",
+        "option": 0,
+        "text": "O art. 18 exige motivação."
+      },
+      {
+        "question": "q462",
+        "option": 1,
+        "text": "Limite de três meses."
+      },
+      {
+        "question": "q462",
+        "option": 2,
+        "text": "Não é automática."
+      },
+      {
+        "question": "q462",
+        "option": 3,
+        "text": "Há limite legal."
+      },
+      {
+        "question": "q462",
+        "option": 4,
+        "text": "A motivação é expressa."
+      },
+      {
+        "question": "q463",
+        "option": 0,
+        "text": "Não é a fração legal."
+      },
+      {
+        "question": "q463",
+        "option": 1,
+        "text": "Não é a fração legal."
+      },
+      {
+        "question": "q463",
+        "option": 2,
+        "text": "Não é a fração legal."
+      },
+      {
+        "question": "q463",
+        "option": 3,
+        "text": "Corresponde ao parágrafo único."
+      },
+      {
+        "question": "q463",
+        "option": 4,
+        "text": "Não há duplicação."
+      },
+      {
+        "question": "q465",
+        "option": 0,
+        "text": "O concurso aciona o parágrafo único."
+      },
+      {
+        "question": "q465",
+        "option": 2,
+        "text": "Não há contexto recreativo narrado."
+      },
+      {
+        "question": "q465",
+        "option": 4,
+        "text": "Não se trata de acesso a cargo."
+      },
+      {
+        "question": "q466",
+        "option": 0,
+        "text": "Trata de restaurante e similares."
+      },
+      {
+        "question": "q466",
+        "option": 1,
+        "text": "Trata de ensino."
+      },
+      {
+        "question": "q466",
+        "option": 3,
+        "text": "É efeito da condenação."
+      },
+      {
+        "question": "q466",
+        "option": 4,
+        "text": "Trata de acompanhamento processual."
+      },
+      {
+        "question": "q467",
+        "option": 1,
+        "text": "Não existe tal previsão."
+      },
+      {
+        "question": "q467",
+        "option": 2,
+        "text": "A lei prevê aumento."
+      },
+      {
+        "question": "q468",
+        "option": 0,
+        "text": "Não se descreve injúria."
+      },
+      {
+        "question": "q468",
+        "option": 1,
+        "text": "Não se trata de cargo."
+      },
+      {
+        "question": "q468",
+        "option": 2,
+        "text": "Não se trata de ensino."
+      },
+      {
+        "question": "q468",
+        "option": 4,
+        "text": "É regra de efeitos."
+      },
+      {
+        "question": "q469",
+        "option": 0,
+        "text": "Art. 18 afasta automatismo."
+      },
+      {
+        "question": "q469",
+        "option": 1,
+        "text": "O art. 2º-A é expresso no art. 20-B."
+      },
+      {
+        "question": "q469",
+        "option": 2,
+        "text": "Não há esse requisito."
+      },
+      {
+        "question": "q469",
+        "option": 3,
+        "text": "São consequências distintas."
+      },
+      {
+        "question": "q470",
+        "option": 0,
+        "text": "II também é correta."
+      },
+      {
+        "question": "q470",
+        "option": 2,
+        "text": "III é falsa e I correta."
+      },
+      {
+        "question": "q470",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q470",
+        "option": 4,
+        "text": "Nem todo roubo consta do rol."
+      },
+      {
+        "question": "q471",
+        "option": 1,
+        "text": "O rol é mais amplo."
+      },
+      {
+        "question": "q471",
+        "option": 2,
+        "text": "É o conjunto legal."
+      },
+      {
+        "question": "q471",
+        "option": 3,
+        "text": "Prescrição não consta."
+      },
+      {
+        "question": "q471",
+        "option": 4,
+        "text": "Não há vedação geral de recurso."
+      },
+      {
+        "question": "q472",
+        "option": 0,
+        "text": "Corresponde ao § 4º."
+      },
+      {
+        "question": "q472",
+        "option": 1,
+        "text": "Não é o prazo especial."
+      },
+      {
+        "question": "q472",
+        "option": 2,
+        "text": "Não é o prazo legal."
+      },
+      {
+        "question": "q472",
+        "option": 3,
+        "text": "O prazo inicial é 30 dias."
+      },
+      {
+        "question": "q472",
+        "option": 4,
+        "text": "A medida tem prazo."
+      },
+      {
+        "question": "q473",
+        "option": 0,
+        "text": "Não é a consequência legal."
+      },
+      {
+        "question": "q473",
+        "option": 1,
+        "text": "É redução."
+      },
+      {
+        "question": "q473",
+        "option": 2,
+        "text": "A faixa é diversa."
+      },
+      {
+        "question": "q473",
+        "option": 3,
+        "text": "É a faixa prevista."
+      },
+      {
+        "question": "q473",
+        "option": 4,
+        "text": "A lei prevê redução."
+      },
+      {
+        "question": "q474",
+        "option": 0,
+        "text": "É parâmetro anterior."
+      },
+      {
+        "question": "q474",
+        "option": 1,
+        "text": "Não é o inciso V vigente."
+      },
+      {
+        "question": "q474",
+        "option": 2,
+        "text": "Não é o inciso V vigente."
+      },
+      {
+        "question": "q474",
+        "option": 4,
+        "text": "Corresponde ao inciso V."
+      },
+      {
+        "question": "q475",
+        "option": 0,
+        "text": "O rol é específico."
+      },
+      {
+        "question": "q475",
+        "option": 2,
+        "text": "Analogia prejudicial é vedada."
+      },
+      {
+        "question": "q475",
+        "option": 3,
+        "text": "Os institutos são distintos."
+      },
+      {
+        "question": "q475",
+        "option": 4,
+        "text": "Hediondez não gera imprescritibilidade."
+      },
+      {
+        "question": "q476",
+        "option": 0,
+        "text": "A alínea c prevê a hipótese."
+      },
+      {
+        "question": "q476",
+        "option": 1,
+        "text": "O inciso I-A inclui lesões específicas."
+      },
+      {
+        "question": "q476",
+        "option": 2,
+        "text": "É a previsão legal."
+      },
+      {
+        "question": "q476",
+        "option": 3,
+        "text": "O rol não abrange toda lesão."
+      },
+      {
+        "question": "q476",
+        "option": 4,
+        "text": "Não é requisito dessa alínea."
+      },
+      {
+        "question": "q477",
+        "option": 0,
+        "text": "É o entendimento constitucional."
+      },
+      {
+        "question": "q477",
+        "option": 1,
+        "text": "O automatismo é inconstitucional."
+      },
+      {
+        "question": "q477",
+        "option": 2,
+        "text": "O regime depende do caso."
+      },
+      {
+        "question": "q477",
+        "option": 3,
+        "text": "A decisão não revogou todo o artigo."
+      },
+      {
+        "question": "q477",
+        "option": 4,
+        "text": "Exige-se fundamentação concreta."
+      },
+      {
+        "question": "q478",
+        "option": 0,
+        "text": "A retroatividade prejudicial é vedada."
+      },
+      {
+        "question": "q478",
+        "option": 1,
+        "text": "Aplica-se o direito intertemporal."
+      },
+      {
+        "question": "q478",
+        "option": 2,
+        "text": "A data do fato é relevante."
+      },
+      {
+        "question": "q478",
+        "option": 3,
+        "text": "Preserva a garantia constitucional."
+      },
+      {
+        "question": "q478",
+        "option": 4,
+        "text": "A progressão possui requisitos."
+      },
+      {
+        "question": "q479",
+        "option": 0,
+        "text": "Não há prisão automática."
+      },
+      {
+        "question": "q479",
+        "option": 2,
+        "text": "A análise é individual."
+      },
+      {
+        "question": "q479",
+        "option": 3,
+        "text": "Presunção de inocência subsiste."
+      },
+      {
+        "question": "q480",
+        "option": 0,
+        "text": "II também é correta."
+      },
+      {
+        "question": "q480",
+        "option": 2,
+        "text": "III é falsa e I verdadeira."
+      },
+      {
+        "question": "q480",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q480",
+        "option": 4,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q481",
+        "option": 1,
+        "text": "O inciso III não exige essa condição."
+      },
+      {
+        "question": "q481",
+        "option": 2,
+        "text": "É a descrição própria da figura."
+      },
+      {
+        "question": "q481",
+        "option": 3,
+        "text": "Não é requisito do inciso III."
+      },
+      {
+        "question": "q481",
+        "option": 4,
+        "text": "Não é resultado exigido."
+      },
+      {
+        "question": "q482",
+        "option": 0,
+        "text": "É a sanção expressa."
+      },
+      {
+        "question": "q482",
+        "option": 1,
+        "text": "Pena básica das figuras comissivas."
+      },
+      {
+        "question": "q482",
+        "option": 2,
+        "text": "Não é a faixa prevista."
+      },
+      {
+        "question": "q482",
+        "option": 3,
+        "text": "A pena é privativa de liberdade."
+      },
+      {
+        "question": "q482",
+        "option": 4,
+        "text": "É a faixa do resultado morte."
+      },
+      {
+        "question": "q483",
+        "option": 0,
+        "text": "Não é a fração legal."
+      },
+      {
+        "question": "q483",
+        "option": 1,
+        "text": "Não é a fração legal."
+      },
+      {
+        "question": "q483",
+        "option": 2,
+        "text": "Não há duplicação."
+      },
+      {
+        "question": "q483",
+        "option": 3,
+        "text": "É a faixa expressa."
+      },
+      {
+        "question": "q483",
+        "option": 4,
+        "text": "Não corresponde à lei."
+      },
+      {
+        "question": "q484",
+        "option": 0,
+        "text": "Não é o critério."
+      },
+      {
+        "question": "q484",
+        "option": 1,
+        "text": "As condições são alternativas."
+      },
+      {
+        "question": "q484",
+        "option": 2,
+        "text": "A lei prevê hipótese extraterritorial."
+      },
+      {
+        "question": "q484",
+        "option": 3,
+        "text": "Não há dupla nacionalidade exigida."
+      },
+      {
+        "question": "q484",
+        "option": 4,
+        "text": "É o disposto no art. 2º."
+      },
+      {
+        "question": "q485",
+        "option": 1,
+        "text": "Os elementos correspondem à alínea a."
+      },
+      {
+        "question": "q485",
+        "option": 3,
+        "text": "A obtenção efetiva não é exigida."
+      },
+      {
+        "question": "q485",
+        "option": 4,
+        "text": "O tipo admite sofrimento mental."
+      },
+      {
+        "question": "q486",
+        "option": 0,
+        "text": "O § 2º prevê omissão."
+      },
+      {
+        "question": "q486",
+        "option": 1,
+        "text": "A lei pune também a omissão própria."
+      },
+      {
+        "question": "q486",
+        "option": 3,
+        "text": "Não é a pena legal."
+      },
+      {
+        "question": "q486",
+        "option": 4,
+        "text": "É elemento do tipo."
+      },
+      {
+        "question": "q487",
+        "option": 1,
+        "text": "Não é requisito dessa modalidade."
+      },
+      {
+        "question": "q487",
+        "option": 2,
+        "text": "A reiteração integra o tipo."
+      },
+      {
+        "question": "q487",
+        "option": 3,
+        "text": "A lei ressalva outras infrações."
+      },
+      {
+        "question": "q487",
+        "option": 4,
+        "text": "Não exige custódia estatal."
+      },
+      {
+        "question": "q488",
+        "option": 0,
+        "text": "O § 5º prevê efeito penal próprio."
+      },
+      {
+        "question": "q488",
+        "option": 1,
+        "text": "É o dobro da pena aplicada."
+      },
+      {
+        "question": "q488",
+        "option": 2,
+        "text": "A lei prevê perda e interdição."
+      },
+      {
+        "question": "q488",
+        "option": 3,
+        "text": "Aplica-se o dobro de quatro anos."
+      },
+      {
+        "question": "q488",
+        "option": 4,
+        "text": "Não é prazo simples."
+      },
+      {
+        "question": "q489",
+        "option": 1,
+        "text": "O regime depende dos critérios legais."
+      },
+      {
+        "question": "q489",
+        "option": 2,
+        "text": "Exige-se fundamentação individualizada."
+      },
+      {
+        "question": "q489",
+        "option": 3,
+        "text": "A jurisprudência não elimina a pena."
+      },
+      {
+        "question": "q490",
+        "option": 0,
+        "text": "II também é correta."
+      },
+      {
+        "question": "q490",
+        "option": 1,
+        "text": "I e II corretas; III omite detenção."
+      },
+      {
+        "question": "q490",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q490",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q490",
+        "option": 4,
+        "text": "O art. 13 também prevê detenção."
+      },
+      {
+        "question": "q491",
+        "option": 0,
+        "text": "Não é o prazo legal."
+      },
+      {
+        "question": "q491",
+        "option": 1,
+        "text": "Excede o prazo."
+      },
+      {
+        "question": "q491",
+        "option": 2,
+        "text": "É o prazo expresso."
+      },
+      {
+        "question": "q491",
+        "option": 3,
+        "text": "Excede o prazo."
+      },
+      {
+        "question": "q491",
+        "option": 4,
+        "text": "Não corresponde à lei."
+      },
+      {
+        "question": "q492",
+        "option": 0,
+        "text": "É a pena vigente."
+      },
+      {
+        "question": "q492",
+        "option": 1,
+        "text": "Faixa do art. 12."
+      },
+      {
+        "question": "q492",
+        "option": 2,
+        "text": "Faixa do art. 14."
+      },
+      {
+        "question": "q492",
+        "option": 3,
+        "text": "Faixa do art. 18."
+      },
+      {
+        "question": "q492",
+        "option": 4,
+        "text": "Faixa do art. 16, caput."
+      },
+      {
+        "question": "q493",
+        "option": 0,
+        "text": "Não é hipótese da norma."
+      },
+      {
+        "question": "q493",
+        "option": 2,
+        "text": "O local não é a hipótese prevista."
+      },
+      {
+        "question": "q493",
+        "option": 3,
+        "text": "Corresponde aos incisos I e II."
+      },
+      {
+        "question": "q493",
+        "option": 4,
+        "text": "Confissão não é causa de aumento."
+      },
+      {
+        "question": "q494",
+        "option": 0,
+        "text": "Não é a fração."
+      },
+      {
+        "question": "q494",
+        "option": 1,
+        "text": "Não é a fração."
+      },
+      {
+        "question": "q494",
+        "option": 2,
+        "text": "Corresponde a outras majorantes."
+      },
+      {
+        "question": "q494",
+        "option": 3,
+        "text": "Não é a fração legal."
+      },
+      {
+        "question": "q494",
+        "option": 4,
+        "text": "É a fração expressa."
+      },
+      {
+        "question": "q495",
+        "option": 0,
+        "text": "O STF afastou tal critério."
+      },
+      {
+        "question": "q495",
+        "option": 2,
+        "text": "Contraria o julgamento."
+      },
+      {
+        "question": "q495",
+        "option": 3,
+        "text": "A decisão não elimina requisitos."
+      },
+      {
+        "question": "q495",
+        "option": 4,
+        "text": "Não é o alcance do julgamento."
+      },
+      {
+        "question": "q496",
+        "option": 0,
+        "text": "Não se descreve comércio."
+      },
+      {
+        "question": "q496",
+        "option": 1,
+        "text": "Não há transnacionalidade."
+      },
+      {
+        "question": "q496",
+        "option": 3,
+        "text": "Não se descreve disparo."
+      },
+      {
+        "question": "q496",
+        "option": 4,
+        "text": "Não se descreve omissão de cautela."
+      },
+      {
+        "question": "q497",
+        "option": 0,
+        "text": "A equiparação é expressa."
+      },
+      {
+        "question": "q497",
+        "option": 2,
+        "text": "O contexto comercial é relevante."
+      },
+      {
+        "question": "q497",
+        "option": 3,
+        "text": "A lei equipara comércio clandestino."
+      },
+      {
+        "question": "q498",
+        "option": 0,
+        "text": "Contraria a ADI."
+      },
+      {
+        "question": "q498",
+        "option": 1,
+        "text": "Custódia exige fundamentação."
+      },
+      {
+        "question": "q498",
+        "option": 2,
+        "text": "O artigo foi invalidado."
+      },
+      {
+        "question": "q498",
+        "option": 3,
+        "text": "É a conclusão do julgamento."
+      },
+      {
+        "question": "q498",
+        "option": 4,
+        "text": "A análise deve ser individual."
+      },
+      {
+        "question": "q499",
+        "option": 0,
+        "text": "Generaliza o rol."
+      },
+      {
+        "question": "q499",
+        "option": 2,
+        "text": "O rol é taxativo."
+      },
+      {
+        "question": "q499",
+        "option": 3,
+        "text": "Há hipóteses expressas."
+      },
+      {
+        "question": "q499",
+        "option": 4,
+        "text": "É a distinção prevista."
+      },
+      {
+        "question": "q500",
+        "option": 0,
+        "text": "II também é correta."
+      },
+      {
+        "question": "q500",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q500",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q500",
+        "option": 4,
+        "text": "O rol não é fechado."
+      },
+      {
+        "question": "q501",
+        "option": 0,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q501",
+        "option": 1,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q501",
+        "option": 2,
+        "text": "É a autonomia legal da medida."
+      },
+      {
+        "question": "q501",
+        "option": 3,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q501",
+        "option": 4,
+        "text": "O § 1º permite concessão imediata."
+      },
+      {
+        "question": "q503",
+        "option": 0,
+        "text": "A lei dispensa ação principal."
+      },
+      {
+        "question": "q503",
+        "option": 1,
+        "text": "São medidas judiciais executáveis."
+      },
+      {
+        "question": "q503",
+        "option": 3,
+        "text": "É a inovação legal."
+      },
+      {
+        "question": "q503",
+        "option": 4,
+        "text": "Não há essa exigência."
+      },
+      {
+        "question": "q504",
+        "option": 0,
+        "text": "Faixa antiga e competência incorreta."
+      },
+      {
+        "question": "q504",
+        "option": 1,
+        "text": "Não é a pena vigente."
+      },
+      {
+        "question": "q504",
+        "option": 2,
+        "text": "Não é a sanção ou competência."
+      },
+      {
+        "question": "q504",
+        "option": 3,
+        "text": "Omite multa e erra competência."
+      },
+      {
+        "question": "q504",
+        "option": 4,
+        "text": "Corresponde ao caput e § 2º."
+      },
+      {
+        "question": "q505",
+        "option": 0,
+        "text": "A lei dispensa coabitação."
+      },
+      {
+        "question": "q505",
+        "option": 2,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q505",
+        "option": 3,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q506",
+        "option": 0,
+        "text": "§ 5º afasta essa condição."
+      },
+      {
+        "question": "q506",
+        "option": 1,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q506",
+        "option": 2,
+        "text": "§§ 1º e 5º autorizam essa solução."
+      },
+      {
+        "question": "q506",
+        "option": 3,
+        "text": "Audiência prévia é dispensável."
+      },
+      {
+        "question": "q506",
+        "option": 4,
+        "text": "A medida é autônoma."
+      },
+      {
+        "question": "q507",
+        "option": 1,
+        "text": "Está vigente."
+      },
+      {
+        "question": "q507",
+        "option": 2,
+        "text": "Há prioridade."
+      },
+      {
+        "question": "q507",
+        "option": 3,
+        "text": "A lei exige motivação."
+      },
+      {
+        "question": "q507",
+        "option": 4,
+        "text": "Compete à autoridade, não à vítima."
+      },
+      {
+        "question": "q508",
+        "option": 0,
+        "text": "A comunicação é prevista."
+      },
+      {
+        "question": "q508",
+        "option": 2,
+        "text": "O superior tem dever expresso."
+      },
+      {
+        "question": "q508",
+        "option": 4,
+        "text": "Exoneração não é requisito."
+      },
+      {
+        "question": "q509",
+        "option": 0,
+        "text": "A regra é de aumento."
+      },
+      {
+        "question": "q509",
+        "option": 1,
+        "text": "O tipo prevê reclusão."
+      },
+      {
+        "question": "q509",
+        "option": 2,
+        "text": "Existe tipo penal."
+      },
+      {
+        "question": "q509",
+        "option": 3,
+        "text": "A fração é diversa."
+      },
+      {
+        "question": "q509",
+        "option": 4,
+        "text": "É a majorante introduzida em 2026."
+      },
+      {
+        "question": "q510",
+        "option": 0,
+        "text": "II também está correta."
+      },
+      {
+        "question": "q510",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q510",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q510",
+        "option": 4,
+        "text": "III contraria o § 4º."
+      },
+      {
+        "question": "q511",
+        "option": 0,
+        "text": "A fração é variável."
+      },
+      {
+        "question": "q511",
+        "option": 1,
+        "text": "Não é a faixa legal."
+      },
+      {
+        "question": "q511",
+        "option": 2,
+        "text": "É a faixa expressa."
+      },
+      {
+        "question": "q511",
+        "option": 3,
+        "text": "É faixa distinta."
+      },
+      {
+        "question": "q511",
+        "option": 4,
+        "text": "Não é fixa."
+      },
+      {
+        "question": "q512",
+        "option": 0,
+        "text": "A culpa é expressa no art. 38."
+      },
+      {
+        "question": "q512",
+        "option": 1,
+        "text": "Exige finalidade associativa."
+      },
+      {
+        "question": "q512",
+        "option": 2,
+        "text": "Não há modalidade culposa expressa."
+      },
+      {
+        "question": "q512",
+        "option": 3,
+        "text": "Exige colaboração típica dolosa."
+      },
+      {
+        "question": "q512",
+        "option": 4,
+        "text": "Não prevê forma culposa."
+      },
+      {
+        "question": "q513",
+        "option": 2,
+        "text": "O art. 38 também está fora do recorte."
+      },
+      {
+        "question": "q514",
+        "option": 0,
+        "text": "Não há isenção."
+      },
+      {
+        "question": "q514",
+        "option": 1,
+        "text": "Não é causa de redução."
+      },
+      {
+        "question": "q514",
+        "option": 2,
+        "text": "Não é a fração prevista."
+      },
+      {
+        "question": "q514",
+        "option": 3,
+        "text": "A regra abrange as penas indicadas."
+      },
+      {
+        "question": "q514",
+        "option": 4,
+        "text": "É a determinação do caput."
+      },
+      {
+        "question": "q515",
+        "option": 1,
+        "text": "Corresponde à tese constitucional."
+      },
+      {
+        "question": "q515",
+        "option": 2,
+        "text": "O comércio não foi legalizado."
+      },
+      {
+        "question": "q515",
+        "option": 3,
+        "text": "O alcance da decisão é específico."
+      },
+      {
+        "question": "q515",
+        "option": 4,
+        "text": "A finalidade pessoal é decisiva."
+      },
+      {
+        "question": "q516",
+        "option": 0,
+        "text": "Exige-se vínculo associativo."
+      },
+      {
+        "question": "q516",
+        "option": 1,
+        "text": "A pluralidade não exclui o delito."
+      },
+      {
+        "question": "q516",
+        "option": 3,
+        "text": "O mínimo legal é dois."
+      },
+      {
+        "question": "q516",
+        "option": 4,
+        "text": "Não há essa excludente."
+      },
+      {
+        "question": "q517",
+        "option": 1,
+        "text": "Não há perdão obrigatório."
+      },
+      {
+        "question": "q517",
+        "option": 3,
+        "text": "Não é causa extintiva."
+      },
+      {
+        "question": "q517",
+        "option": 4,
+        "text": "Não se descreve o contexto especial."
+      },
+      {
+        "question": "q518",
+        "option": 0,
+        "text": "Trata de consumo pessoal."
+      },
+      {
+        "question": "q518",
+        "option": 1,
+        "text": "Trata de prescrição culposa."
+      },
+      {
+        "question": "q518",
+        "option": 2,
+        "text": "Trata de embarcação e aeronave."
+      },
+      {
+        "question": "q518",
+        "option": 3,
+        "text": "É o tipo de financiamento ou custeio."
+      },
+      {
+        "question": "q518",
+        "option": 4,
+        "text": "Associação exige elementos próprios."
+      },
+      {
+        "question": "q519",
+        "option": 1,
+        "text": "O momento do fato é determinante."
+      },
+      {
+        "question": "q519",
+        "option": 4,
+        "text": "É a regra do art. 5º, XL, da CF."
+      },
+      {
+        "question": "q520",
+        "option": 0,
+        "text": "II também é correta."
+      },
+      {
+        "question": "q520",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q520",
+        "option": 3,
+        "text": "III confunde proteção e socioeducação."
+      },
+      {
+        "question": "q520",
+        "option": 4,
+        "text": "A criança está sujeita ao art. 101."
+      },
+      {
+        "question": "q521",
+        "option": 0,
+        "text": "Não corresponde ao art. 108."
+      },
+      {
+        "question": "q521",
+        "option": 1,
+        "text": "É o limite da internação-sanção."
+      },
+      {
+        "question": "q521",
+        "option": 2,
+        "text": "Limite expresso do art. 108."
+      },
+      {
+        "question": "q521",
+        "option": 4,
+        "text": "Teto da internação definitiva."
+      },
+      {
+        "question": "q522",
+        "option": 0,
+        "text": "Arts. 117 e 118."
+      },
+      {
+        "question": "q522",
+        "option": 1,
+        "text": "Serviços têm máximo."
+      },
+      {
+        "question": "q522",
+        "option": 2,
+        "text": "Liberdade assistida tem mínimo."
+      },
+      {
+        "question": "q522",
+        "option": 3,
+        "text": "Não é a regra."
+      },
+      {
+        "question": "q522",
+        "option": 4,
+        "text": "Confunde internação provisória."
+      },
+      {
+        "question": "q523",
+        "option": 0,
+        "text": "Ambos incorretos."
+      },
+      {
+        "question": "q523",
+        "option": 1,
+        "text": "Intervalo superior ao legal."
+      },
+      {
+        "question": "q523",
+        "option": 2,
+        "text": "Idade incorreta."
+      },
+      {
+        "question": "q523",
+        "option": 3,
+        "text": "Art. 121, §§ 2º e 5º."
+      },
+      {
+        "question": "q523",
+        "option": 4,
+        "text": "Sem base legal."
+      },
+      {
+        "question": "q524",
+        "option": 0,
+        "text": "Não satisfaz o resultado da majorante."
+      },
+      {
+        "question": "q524",
+        "option": 1,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q524",
+        "option": 2,
+        "text": "Não é a hipótese."
+      },
+      {
+        "question": "q524",
+        "option": 3,
+        "text": "Gratuidade não exclui o tipo."
+      },
+      {
+        "question": "q524",
+        "option": 4,
+        "text": "Aumento de um terço até metade."
+      },
+      {
+        "question": "q525",
+        "option": 0,
+        "text": "A data do fato prevalece."
+      },
+      {
+        "question": "q525",
+        "option": 1,
+        "text": "Art. 104, parágrafo único."
+      },
+      {
+        "question": "q525",
+        "option": 3,
+        "text": "O ECA prevê resposta própria."
+      },
+      {
+        "question": "q525",
+        "option": 4,
+        "text": "A regra é legal."
+      },
+      {
+        "question": "q526",
+        "option": 0,
+        "text": "Não é a regra."
+      },
+      {
+        "question": "q526",
+        "option": 1,
+        "text": "A condição etária não basta."
+      },
+      {
+        "question": "q526",
+        "option": 2,
+        "text": "Art. 109."
+      },
+      {
+        "question": "q526",
+        "option": 3,
+        "text": "Exige exceção legal."
+      },
+      {
+        "question": "q526",
+        "option": 4,
+        "text": "Não há tal regra."
+      },
+      {
+        "question": "q527",
+        "option": 0,
+        "text": "Art. 122, § 2º."
+      },
+      {
+        "question": "q527",
+        "option": 2,
+        "text": "Exige devido processo."
+      },
+      {
+        "question": "q527",
+        "option": 3,
+        "text": "Limite específico é três meses."
+      },
+      {
+        "question": "q527",
+        "option": 4,
+        "text": "Exige decisão judicial."
+      },
+      {
+        "question": "q528",
+        "option": 0,
+        "text": "O art. 243 inclui gratuidade."
+      },
+      {
+        "question": "q528",
+        "option": 1,
+        "text": "Há previsão penal."
+      },
+      {
+        "question": "q528",
+        "option": 2,
+        "text": "O consumo aciona a majorante."
+      },
+      {
+        "question": "q528",
+        "option": 3,
+        "text": "O consumo é a hipótese legal."
+      },
+      {
+        "question": "q528",
+        "option": 4,
+        "text": "O art. 243 é o tipo específico narrado."
+      },
+      {
+        "question": "q529",
+        "option": 0,
+        "text": "O delito é formal."
+      },
+      {
+        "question": "q529",
+        "option": 1,
+        "text": "Não exclui por si."
+      },
+      {
+        "question": "q529",
+        "option": 2,
+        "text": "Abrange menores de 18."
+      },
+      {
+        "question": "q529",
+        "option": 3,
+        "text": "Não é requisito."
+      },
+      {
+        "question": "q529",
+        "option": 4,
+        "text": "Entendimento da Súmula 500."
+      },
+      {
+        "question": "q530",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q530",
+        "option": 1,
+        "text": "III contraria o art. 94 vigente."
+      },
+      {
+        "question": "q530",
+        "option": 2,
+        "text": "III é incorreta."
+      },
+      {
+        "question": "q530",
+        "option": 3,
+        "text": "III é incorreta."
+      },
+      {
+        "question": "q530",
+        "option": 4,
+        "text": "A regra processual mudou em 2025."
+      },
+      {
+        "question": "q531",
+        "option": 0,
+        "text": "Não é a hipótese do § 2º."
+      },
+      {
+        "question": "q531",
+        "option": 1,
+        "text": "Não é o requisito."
+      },
+      {
+        "question": "q531",
+        "option": 2,
+        "text": "Hipótese expressa."
+      },
+      {
+        "question": "q531",
+        "option": 3,
+        "text": "O § 3º ressalva essa hipótese."
+      },
+      {
+        "question": "q531",
+        "option": 4,
+        "text": "Não integra a majorante."
+      },
+      {
+        "question": "q532",
+        "option": 0,
+        "text": "Parágrafo único."
+      },
+      {
+        "question": "q532",
+        "option": 1,
+        "text": "Frações incorretas."
+      },
+      {
+        "question": "q532",
+        "option": 2,
+        "text": "As hipóteses diferem."
+      },
+      {
+        "question": "q532",
+        "option": 3,
+        "text": "Lesão grave tem aumento de metade."
+      },
+      {
+        "question": "q532",
+        "option": 4,
+        "text": "A norma prevê aumento."
+      },
+      {
+        "question": "q533",
+        "option": 0,
+        "text": "Redação e figura diversas."
+      },
+      {
+        "question": "q533",
+        "option": 1,
+        "text": "Caput."
+      },
+      {
+        "question": "q533",
+        "option": 2,
+        "text": "Lesão grave."
+      },
+      {
+        "question": "q533",
+        "option": 3,
+        "text": "Resultado morte."
+      },
+      {
+        "question": "q533",
+        "option": 4,
+        "text": "Faixa de outro delito."
+      },
+      {
+        "question": "q534",
+        "option": 0,
+        "text": "Idade não basta."
+      },
+      {
+        "question": "q534",
+        "option": 1,
+        "text": "Corresponde a hipótese diversa."
+      },
+      {
+        "question": "q534",
+        "option": 2,
+        "text": "Não é requisito desse tipo."
+      },
+      {
+        "question": "q534",
+        "option": 3,
+        "text": "É matéria do art. 108."
+      },
+      {
+        "question": "q534",
+        "option": 4,
+        "text": "Descrição específica."
+      },
+      {
+        "question": "q535",
+        "option": 0,
+        "text": "Há ressalva legal."
+      },
+      {
+        "question": "q535",
+        "option": 2,
+        "text": "Não há retenção."
+      },
+      {
+        "question": "q535",
+        "option": 3,
+        "text": "O vínculo não foi descrito."
+      },
+      {
+        "question": "q535",
+        "option": 4,
+        "text": "Não há apropriação."
+      },
+      {
+        "question": "q536",
+        "option": 0,
+        "text": "Art. 98, não art. 99 qualificado."
+      },
+      {
+        "question": "q536",
+        "option": 1,
+        "text": "Caput sem resultado grave."
+      },
+      {
+        "question": "q536",
+        "option": 2,
+        "text": "Art. 99, § 1º."
+      },
+      {
+        "question": "q536",
+        "option": 3,
+        "text": "Resultado morte."
+      },
+      {
+        "question": "q536",
+        "option": 4,
+        "text": "Não é a pena."
+      },
+      {
+        "question": "q537",
+        "option": 0,
+        "text": "A negativa tem a finalidade descrita."
+      },
+      {
+        "question": "q537",
+        "option": 1,
+        "text": "Não houve retenção de cartão."
+      },
+      {
+        "question": "q537",
+        "option": 2,
+        "text": "Não se descreve ato notarial."
+      },
+      {
+        "question": "q537",
+        "option": 3,
+        "text": "O art. 103 especifica a conduta."
+      },
+      {
+        "question": "q537",
+        "option": 4,
+        "text": "O tipo não exige lesão."
+      },
+      {
+        "question": "q538",
+        "option": 0,
+        "text": "Não há divulgação."
+      },
+      {
+        "question": "q538",
+        "option": 1,
+        "text": "Não há induzimento a procuração."
+      },
+      {
+        "question": "q538",
+        "option": 2,
+        "text": "Não há ordem judicial."
+      },
+      {
+        "question": "q538",
+        "option": 3,
+        "text": "A retenção tem a finalidade legal."
+      },
+      {
+        "question": "q539",
+        "option": 0,
+        "text": "Não exige."
+      },
+      {
+        "question": "q539",
+        "option": 1,
+        "text": "Não há o induzimento específico."
+      },
+      {
+        "question": "q539",
+        "option": 2,
+        "text": "A coação permanece relevante."
+      },
+      {
+        "question": "q539",
+        "option": 3,
+        "text": "O testamento é expresso."
+      },
+      {
+        "question": "q539",
+        "option": 4,
+        "text": "Presentes as demais elementares."
+      },
+      {
+        "question": "q540",
+        "option": 0,
+        "text": "II também é verdadeira."
+      },
+      {
+        "question": "q540",
+        "option": 1,
+        "text": "III ignora a reclusão do § 2º."
+      },
+      {
+        "question": "q540",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q540",
+        "option": 3,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q541",
+        "option": 1,
+        "text": "Faixa do caput."
+      },
+      {
+        "question": "q541",
+        "option": 2,
+        "text": "Faixa específica da publicação."
+      },
+      {
+        "question": "q541",
+        "option": 3,
+        "text": "Faixa do abandono com lesão grave."
+      },
+      {
+        "question": "q541",
+        "option": 4,
+        "text": "Há reclusão."
+      },
+      {
+        "question": "q542",
+        "option": 0,
+        "text": "É a faixa vigente."
+      },
+      {
+        "question": "q542",
+        "option": 1,
+        "text": "Não é a figura qualificada."
+      },
+      {
+        "question": "q542",
+        "option": 2,
+        "text": "Não corresponde à redação vigente."
+      },
+      {
+        "question": "q542",
+        "option": 3,
+        "text": "A hipótese de morte inclui multa."
+      },
+      {
+        "question": "q542",
+        "option": 4,
+        "text": "Há pena qualificada própria."
+      },
+      {
+        "question": "q543",
+        "option": 0,
+        "text": "Art. 89."
+      },
+      {
+        "question": "q543",
+        "option": 1,
+        "text": "Art. 90, caput."
+      },
+      {
+        "question": "q543",
+        "option": 2,
+        "text": "Faixa diversa."
+      },
+      {
+        "question": "q543",
+        "option": 3,
+        "text": "Corresponde ao caput."
+      },
+      {
+        "question": "q543",
+        "option": 4,
+        "text": "Há pena privativa de liberdade."
+      },
+      {
+        "question": "q544",
+        "option": 0,
+        "text": "O § 3º cuida de medidas antecedentes."
+      },
+      {
+        "question": "q544",
+        "option": 1,
+        "text": "Não é o marco previsto."
+      },
+      {
+        "question": "q544",
+        "option": 2,
+        "text": "Não é automática na apreensão."
+      },
+      {
+        "question": "q544",
+        "option": 3,
+        "text": "A condenação deve transitar."
+      },
+      {
+        "question": "q544",
+        "option": 4,
+        "text": "É o requisito expresso."
+      },
+      {
+        "question": "q545",
+        "option": 0,
+        "text": "O vínculo agrava."
+      },
+      {
+        "question": "q545",
+        "option": 2,
+        "text": "Fração diversa."
+      },
+      {
+        "question": "q545",
+        "option": 3,
+        "text": "O tipo é penal."
+      },
+      {
+        "question": "q545",
+        "option": 4,
+        "text": "Deficiência não implica incapacidade."
+      },
+      {
+        "question": "q546",
+        "option": 0,
+        "text": "Não transfere propriedade."
+      },
+      {
+        "question": "q546",
+        "option": 1,
+        "text": "Não há a conduta específica narrada."
+      },
+      {
+        "question": "q546",
+        "option": 2,
+        "text": "Curador figura no parágrafo único."
+      },
+      {
+        "question": "q546",
+        "option": 3,
+        "text": "Falta o núcleo típico."
+      },
+      {
+        "question": "q546",
+        "option": 4,
+        "text": "O vínculo é majorante."
+      },
+      {
+        "question": "q547",
+        "option": 0,
+        "text": "Art. 90, § 2º."
+      },
+      {
+        "question": "q547",
+        "option": 1,
+        "text": "Faixa diversa."
+      },
+      {
+        "question": "q547",
+        "option": 2,
+        "text": "Caput, sem considerar o resultado."
+      },
+      {
+        "question": "q547",
+        "option": 3,
+        "text": "Lesão grave."
+      },
+      {
+        "question": "q547",
+        "option": 4,
+        "text": "Não corresponde à lei."
+      },
+      {
+        "question": "q548",
+        "option": 0,
+        "text": "A apropriação não foi demonstrada."
+      },
+      {
+        "question": "q548",
+        "option": 1,
+        "text": "Não houve abandono."
+      },
+      {
+        "question": "q548",
+        "option": 2,
+        "text": "Não houve discriminação narrada."
+      },
+      {
+        "question": "q549",
+        "option": 0,
+        "text": "Contraria a LBI."
+      },
+      {
+        "question": "q549",
+        "option": 1,
+        "text": "Seu alcance é limitado."
+      },
+      {
+        "question": "q549",
+        "option": 2,
+        "text": "A autonomia deve ser respeitada."
+      },
+      {
+        "question": "q549",
+        "option": 3,
+        "text": "A avaliação deve ser concreta."
+      },
+      {
+        "question": "q549",
+        "option": 4,
+        "text": "Conforme os arts. 6º, 84 e 88."
+      },
+      {
+        "question": "q550",
+        "option": 0,
+        "text": "II também é correta."
+      },
+      {
+        "question": "q550",
+        "option": 1,
+        "text": "O § 2º afasta a generalização da III."
+      },
+      {
+        "question": "q550",
+        "option": 2,
+        "text": "III é falsa."
+      },
+      {
+        "question": "q550",
+        "option": 3,
+        "text": "III contraria a lei."
+      },
+      {
+        "question": "q551",
+        "option": 0,
+        "text": "A lei exige reincidência específica."
+      },
+      {
+        "question": "q551",
+        "option": 1,
+        "text": "Reincidência em abuso de autoridade."
+      },
+      {
+        "question": "q551",
+        "option": 2,
+        "text": "É o parágrafo único."
+      },
+      {
+        "question": "q551",
+        "option": 3,
+        "text": "São efeitos da condenação."
+      },
+      {
+        "question": "q551",
+        "option": 4,
+        "text": "Não é requisito legal."
+      },
+      {
+        "question": "q552",
+        "option": 0,
+        "text": "Art. 3º, § 2º."
+      },
+      {
+        "question": "q552",
+        "option": 1,
+        "text": "Marco e prazo incorretos."
+      },
+      {
+        "question": "q552",
+        "option": 2,
+        "text": "Não corresponde à regra."
+      },
+      {
+        "question": "q552",
+        "option": 3,
+        "text": "Não é o prazo legal."
+      },
+      {
+        "question": "q553",
+        "option": 0,
+        "text": "Faixa da inabilitação, efeito distinto."
+      },
+      {
+        "question": "q553",
+        "option": 1,
+        "text": "Não corresponde ao art. 5º."
+      },
+      {
+        "question": "q553",
+        "option": 2,
+        "text": "Prazo de outra matéria."
+      },
+      {
+        "question": "q553",
+        "option": 3,
+        "text": "Corresponde ao inciso II."
+      },
+      {
+        "question": "q553",
+        "option": 4,
+        "text": "Há limite legal."
+      },
+      {
+        "question": "q554",
+        "option": 0,
+        "text": "A lei prevê aumento."
+      },
+      {
+        "question": "q554",
+        "option": 1,
+        "text": "Não é a fração."
+      },
+      {
+        "question": "q554",
+        "option": 2,
+        "text": "Não corresponde ao § 1º."
+      },
+      {
+        "question": "q554",
+        "option": 4,
+        "text": "Corresponde ao § 1º."
+      },
+      {
+        "question": "q555",
+        "option": 0,
+        "text": "Invalidade não basta."
+      },
+      {
+        "question": "q555",
+        "option": 1,
+        "text": "Art. 1º, §§ 1º e 2º."
+      },
+      {
+        "question": "q555",
+        "option": 2,
+        "text": "A lei exige finalidade específica."
+      },
+      {
+        "question": "q555",
+        "option": 3,
+        "text": "O capricho exige demonstração."
+      },
+      {
+        "question": "q555",
+        "option": 4,
+        "text": "O art. 4º exige outros requisitos."
+      },
+      {
+        "question": "q556",
+        "option": 0,
+        "text": "Não há decretação descrita."
+      },
+      {
+        "question": "q556",
+        "option": 1,
+        "text": "Não há ingresso em imóvel."
+      },
+      {
+        "question": "q556",
+        "option": 3,
+        "text": "Não se descreve obtenção de prova."
+      },
+      {
+        "question": "q556",
+        "option": 4,
+        "text": "A condição funcional é abrangida."
+      },
+      {
+        "question": "q557",
+        "option": 1,
+        "text": "Não se descreve acesso a autos."
+      },
+      {
+        "question": "q557",
+        "option": 2,
+        "text": "Trata de efeitos."
+      },
+      {
+        "question": "q558",
+        "option": 0,
+        "text": "Há ressalva expressa."
+      },
+      {
+        "question": "q558",
+        "option": 1,
+        "text": "O § 2º prevê exceções."
+      },
+      {
+        "question": "q558",
+        "option": 2,
+        "text": "Não é a regra."
+      },
+      {
+        "question": "q558",
+        "option": 3,
+        "text": "Art. 22, § 2º."
+      },
+      {
+        "question": "q558",
+        "option": 4,
+        "text": "Não é requisito da ressalva."
+      },
+      {
+        "question": "q559",
+        "option": 0,
+        "text": "A ressalva é específica."
+      },
+      {
+        "question": "q559",
+        "option": 1,
+        "text": "Não é a regra."
+      },
+      {
+        "question": "q559",
+        "option": 2,
+        "text": "Não é elementar."
+      },
+      {
+        "question": "q559",
+        "option": 3,
+        "text": "Art. 1º exige finalidade específica."
+      },
+      {
+        "question": "v52-embriaguez",
+        "option": 0,
+        "text": "O § 2º prevê redução, não esse aumento."
+      },
+      {
+        "question": "v52-eca-custodia",
+        "option": 0,
+        "text": "O art. 233 está revogado."
+      },
+      {
+        "question": "v52-eca-entrega",
+        "option": 4,
+        "text": "O tipo não exige essa espécie de moeda."
+      },
+      {
+        "question": "v52-abuso-bloqueio",
+        "option": 2,
+        "text": "O art. 1º, § 1º, continua aplicável."
+      },
+      {
+        "question": "v52-abuso-pedido",
+        "option": 0,
+        "text": "Esse fato não está descrito no caso."
+      },
+      {
+        "question": "v52-abuso-pedido",
+        "option": 1,
+        "text": "O art. 11 está vetado."
+      },
+      {
+        "question": "v56-tic-6-2",
+        "option": 0,
+        "text": "Essa é a definição de falso negativo."
+      },
+      {
+        "question": "v56-dh-21-3",
+        "option": 1,
+        "text": "O artigo afasta esse efeito."
+      }
+    ],
+    "chaptersWithoutExplicitExampleMarker": [
+      "ctb:8:0",
+      "ctb:8:1",
+      "ctb:8:2",
+      "ctb:8:3",
+      "ctb:8:4",
+      "ctb:1:1",
+      "ctb:1:2",
+      "ctb:1:3",
+      "ctb:1:4",
+      "ctb:1:5",
+      "ctb:1:6",
+      "ctb:2:0",
+      "ctb:2:1",
+      "ctb:2:3",
+      "ctb:3:0",
+      "ctb:3:1",
+      "ctb:3:2",
+      "ctb:3:3",
+      "ctb:3:4",
+      "ctb:3:5",
+      "ctb:4:1",
+      "ctb:4:2",
+      "ctb:4:3",
+      "ctb:4:5",
+      "ctb:5:1",
+      "ctb:5:3",
+      "ctb:5:4",
+      "ctb:5:5",
+      "ctb:6:0",
+      "ctb:6:1",
+      "ctb:6:2",
+      "ctb:6:4",
+      "ctb:6:5",
+      "ctb:7:0",
+      "ctb:7:1",
+      "ctb:7:3",
+      "ctb:7:4",
+      "ctb:21:0",
+      "ctb:21:1",
+      "ctb:21:2",
+      "ctb:21:3",
+      "ctb:21:4",
+      "ctb:21:5",
+      "ctb:21:6",
+      "ctb:13:0",
+      "ctb:13:1",
+      "ctb:13:2",
+      "ctb:16:0",
+      "ctb:16:1",
+      "ctb:16:2",
+      "ctb:16:3",
+      "ctb:16:4",
+      "adm:0:0",
+      "adm:0:2",
+      "adm:0:4",
+      "adm:0:5",
+      "adm:1:0",
+      "adm:1:2",
+      "adm:1:3",
+      "adm:1:4",
+      "adm:1:5",
+      "adm:2:1",
+      "adm:2:2",
+      "adm:2:3",
+      "adm:2:5",
+      "adm:3:0",
+      "adm:3:2",
+      "adm:3:3",
+      "adm:3:4",
+      "adm:4:0",
+      "adm:4:1",
+      "adm:4:2",
+      "adm:4:4",
+      "adm:4:5",
+      "adm:7:0",
+      "adm:7:1",
+      "adm:7:2",
+      "adm:7:3",
+      "adm:7:4",
+      "adm:7:5",
+      "adm:12:0",
+      "adm:12:1",
+      "adm:12:2",
+      "adm:12:3",
+      "adm:12:4",
+      "adm:12:5",
+      "adm:13:1",
+      "adm:13:2",
+      "adm:13:3",
+      "adm:13:5",
+      "adm:15:0",
+      "adm:15:1",
+      "adm:15:2",
+      "adm:15:5",
+      "adm:6:0",
+      "adm:6:2",
+      "adm:6:3",
+      "adm:6:4",
+      "adm:6:5",
+      "const:0:0",
+      "const:0:1",
+      "const:0:3",
+      "const:0:4",
+      "const:1:1",
+      "const:1:2",
+      "const:1:3",
+      "const:1:4",
+      "const:1:5",
+      "const:1:6",
+      "const:1:7",
+      "const:2:0",
+      "const:2:1",
+      "const:2:2",
+      "const:2:3",
+      "const:2:4",
+      "const:2:5",
+      "const:2:6",
+      "const:6:0",
+      "const:6:1",
+      "const:6:2",
+      "const:6:3",
+      "const:6:4",
+      "const:6:5",
+      "const:3:0",
+      "const:3:1",
+      "const:3:2",
+      "const:3:3",
+      "const:3:4",
+      "const:3:5",
+      "const:4:0",
+      "const:4:1",
+      "const:4:2",
+      "const:4:3",
+      "const:4:4",
+      "const:4:5",
+      "const:4:6",
+      "const:5:0",
+      "const:5:1",
+      "const:5:2",
+      "const:5:3",
+      "const:5:4",
+      "penal:0:0",
+      "penal:0:2",
+      "penal:0:3",
+      "penal:0:4",
+      "penal:1:0",
+      "penal:1:1",
+      "penal:1:2",
+      "penal:1:3",
+      "penal:1:4",
+      "penal:1:5",
+      "penal:2:2",
+      "penal:2:3",
+      "penal:2:4",
+      "penal:12:0",
+      "penal:12:1",
+      "penal:12:2",
+      "penal:12:4",
+      "penal:13:0",
+      "penal:13:1",
+      "penal:13:2",
+      "penal:13:3",
+      "penal:13:4",
+      "penal:14:0",
+      "penal:14:1",
+      "penal:14:2",
+      "penal:14:3",
+      "penal:14:4",
+      "penal:3:0",
+      "penal:3:1",
+      "penal:3:2",
+      "penal:3:3",
+      "penal:15:0",
+      "penal:15:1",
+      "penal:15:2",
+      "penal:15:3",
+      "penal:30:0",
+      "penal:30:1",
+      "penal:30:2",
+      "penal:30:3",
+      "penal:30:4",
+      "penal:31:0",
+      "penal:31:1",
+      "penal:31:2",
+      "penal:31:3",
+      "penal:31:4",
+      "penal:18:0",
+      "penal:18:1",
+      "penal:18:2",
+      "penal:18:3",
+      "penal:18:4",
+      "penal:19:0",
+      "penal:19:1",
+      "penal:19:2",
+      "penal:19:3",
+      "penal:16:0",
+      "penal:16:1",
+      "penal:16:2",
+      "penal:16:4",
+      "penal:17:0",
+      "penal:17:1",
+      "penal:17:2",
+      "penal:17:3",
+      "penal:17:4",
+      "penal:20:0",
+      "penal:20:1",
+      "penal:20:2",
+      "penal:20:3",
+      "penal:20:4",
+      "penal:21:0",
+      "penal:21:1",
+      "penal:21:2",
+      "penal:21:3",
+      "penal:21:4",
+      "penal:22:0",
+      "penal:22:1",
+      "penal:22:2",
+      "penal:22:4",
+      "penal:23:0",
+      "penal:23:2",
+      "penal:23:3",
+      "penal:23:4",
+      "penal:24:1",
+      "penal:24:2",
+      "penal:24:3",
+      "penal:24:4",
+      "penal:25:1",
+      "penal:25:2",
+      "penal:25:3",
+      "penal:25:4",
+      "penal:26:0",
+      "penal:26:1",
+      "penal:26:2",
+      "penal:26:3",
+      "penal:26:4",
+      "penal:27:0",
+      "penal:27:1",
+      "penal:27:2",
+      "penal:27:3",
+      "penal:27:4",
+      "penal:28:0",
+      "penal:28:1",
+      "penal:28:2",
+      "penal:28:3",
+      "penal:29:0",
+      "penal:29:2",
+      "penal:29:3",
+      "penal:29:4"
+    ]
+  }
+}
