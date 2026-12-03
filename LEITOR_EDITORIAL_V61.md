@@ -46,3 +46,11 @@ Nas três aulas piloto, até 700 px, a barra de seis ações (Índice, Anterior,
 ## V61.8 — auditoria e estabilização
 
 Revisão estática encontrou três problemas: perda de expansões sem ID e da consulta jurídica ao redesenhar a aula, reconstrução redundante do menu contextual, e testes V60 incompatíveis com as novas opções e cache. Corrigidos e acrescentados casos de regressão. A aparência dos painéis agora usa a paleta do tema escolhido. A auditoria integral é configurada para rodar no GitHub Actions, em perfil de navegador isolado e sem dados de alunos. O navegador local está instalado, mas o clone do GitHub falhou por DNS. Não declarar aprovação nem promover V62 até confirmar os resultados reais. Nenhuma base didática foi alterada.
+
+## Resultado V61.8 confirmado
+
+GitHub Actions run 47177799061: todos os testes concluídos com sucesso, inclusive 101 aulas, 494 capítulos, 1.354 estados de modos (interface mista), 842 questões, backup e offline. Publicação Pages run 47177794343 concluída com sucesso. A auditoria estrutural não constitui validação semântica das questões.
+
+## V62 — expansão para o catálogo
+
+O leitor editorial agora é habilitado para toda aula registrada em LESSONS, e não apenas para as três referências piloto. Mantém IDs, hashes, dados, banco de questões, conteúdo, fontes e formato de armazenamento. O modo legado de lei seca é apresentado como teoria, com os dispositivos acessíveis no conteúdo e na legislação comentada. Mantém-se o modo revisão. A versão é validada em release/v62-editorial antes da integração a main. A auditoria exige 101 aulas, 494 capítulos, 988 estados de teoria/revisão, 842 questões e preservação de backup e offline. Nenhum arquivo de dados foi modificado.

@@ -7,7 +7,7 @@ with sync_playwright() as p:
  b=p.chromium.launch(executable_path=shutil.which('chromium'),headless=True,args=['--no-sandbox','--ignore-certificate-errors'])
  c=b.new_context(viewport={'width':1440,'height':1000},ignore_https_errors=True);page=c.new_page();errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
  page.goto(url);page.wait_for_function('state!==null');page.evaluate('state.onboardingDone=true;store()')
- assert page.locator('meta[name="application-version"]').get_attribute('content')=='V61.8'
+ assert page.locator('meta[name="application-version"]').get_attribute('content')=='V62'
  assert page.locator('link[href="leitor-documento-v60.css"]').count()==1
  def lesson(id,n=0):
   page.evaluate('''([id,n])=>{activeLesson=id;view='lesson';readerMobilePanel='';state.readingPositions[id]=n;lessonReader(LESSONS[id]).studyMode='theory';render();window.scrollTo(0,0)}''',[id,n])
@@ -91,7 +91,7 @@ with sync_playwright() as p:
  page.evaluate("state.theme='dark';render();window.scrollTo(0,0)");page.screenshot(path='/tmp/document-v60-dark.png')
  # Offline and persisted preferences, notes and marks.
  page.evaluate('navigator.serviceWorker.register("./sw.js")');page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v61-editorial-piloto-9");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v62-editorial-1");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null');lesson('rlm:0',1)
  assert page.locator('.document-header').is_visible()
  assert page.evaluate("lessonReader(LESSONS['rlm:0']).notes[1]")=='Anotação no leitor V60'
