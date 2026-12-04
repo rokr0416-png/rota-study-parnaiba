@@ -23,7 +23,8 @@ with sync_playwright() as p:
  assert page.evaluate('clockTotal622()')>0
  assert not page.evaluate('clockOwn622')
  page.evaluate('navigate("today")')
- assert page.locator('.clock-summary622').is_visible()
+ assert page.locator('.today-rhythm641').is_visible()
+ assert page.locator('.today-rhythm641 strong').first.inner_text()==page.evaluate('clockFormat622(clockTotal622(x=>x.day===todayKey()))')
  page.evaluate('navigate("settings")')
  page.locator('[data-action="clock-show622"]').uncheck()
  page.locator('#clock-idle622').select_option('10')
