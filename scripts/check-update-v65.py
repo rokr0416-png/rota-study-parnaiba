@@ -26,7 +26,7 @@ try:
   c=b.new_context(viewport={'width':390,'height':844});page=c.new_page();base='http://127.0.0.1:'+str(server.server_port)
   page.goto(base);page.wait_for_function('state!==null');page.evaluate('registerStudyWorker65()')
   page.wait_for_function('navigator.serviceWorker.controller!==null')
-  assert page.evaluate('caches.has("rota-study-v65-acesso-1")')
+  assert page.evaluate('caches.has("rota-study-v65-acesso-2")')
   # A missing optional icon must not prevent the course from being available offline.
   c.set_offline(True);page.goto(base+'/?utm_source=offline-test');page.wait_for_function('state!==null');assert page.evaluate('Object.keys(LESSONS).length')==101
   c.set_offline(False);requests=mode['requests'];page.reload();page.wait_for_function('state!==null');assert mode['requests']==requests

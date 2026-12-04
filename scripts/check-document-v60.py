@@ -91,7 +91,7 @@ with sync_playwright() as p:
  page.evaluate("state.theme='dark';render();window.scrollTo(0,0)");page.screenshot(path='/tmp/document-v60-dark.png')
  # Offline and persisted preferences, notes and marks.
  page.evaluate('navigator.serviceWorker.register("./sw.js")');page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>{const c=await caches.open("rota-study-v65-acesso-1");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
+ page.wait_for_function('async()=>{const c=await caches.open("rota-study-v65-acesso-2");return !!(await c.match("./leitor-documento-v60.css"))&&!!(await c.match("./leitor-documento-v60.js"))}')
  c.set_offline(True);page.reload();page.wait_for_function('state!==null');lesson('rlm:0',1)
  assert page.locator('.document-header').is_visible()
  assert page.evaluate("lessonReader(LESSONS['rlm:0']).notes[1]")=='Anotação no leitor V60'

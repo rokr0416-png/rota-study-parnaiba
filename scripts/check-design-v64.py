@@ -30,7 +30,7 @@ with sync_playwright() as p:
   assert page.locator('.correction[data-result="incorrect"]').evaluate("(el)=>getComputedStyle(el).borderTopColor")==('rgb(157, 64, 73)' if theme=='light' else 'rgb(240, 168, 176)')
   assert page.locator('.correction.good').first.evaluate("(el)=>getComputedStyle(el).borderTopColor")==('rgb(49, 93, 145)' if theme=='light' else 'rgb(169, 200, 240)')
  page.evaluate("state.theme='dark';state.darkPreset='nord';activeLesson='const:1';view='lesson';readerState().prefs.theme='system';render()")
- assert page.locator('.editorial-reader').evaluate("(el)=>getComputedStyle(el).getPropertyValue('--ed-accent').trim().toLowerCase()")=='#9fc3dd'
+ assert page.locator('.editorial-reader').evaluate("(el)=>getComputedStyle(el).getPropertyValue('--ed-accent').trim().toLowerCase()")=='#b1b6f1'
  page.evaluate("readerState().prefs.theme='light';readerAppearance()")
  assert page.locator('.editorial-reader').evaluate("(el)=>getComputedStyle(el).getPropertyValue('--ed-accent').trim().toLowerCase()")=='#4b518f'
  page.evaluate("readerState().prefs.theme='sepia';readerAppearance()")
@@ -38,7 +38,7 @@ with sync_playwright() as p:
  assert page.evaluate("SNIP_COLORS.green")=='Lavanda'
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v65-acesso-1")).match("./design-system-focus-v64.css"))')
+ page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v65-acesso-2")).match("./design-system-focus-v64.css"))')
  ctx.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.locator('link[href="design-system-focus-v64.css"]').count()==1
  assert not errors,errors

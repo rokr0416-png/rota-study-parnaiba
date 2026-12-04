@@ -10,7 +10,7 @@ for f in ['icons/icon-180.png','icons/icon-192.png','icons/icon-512.png','icons/
 required=[a for a in assets if not a.startswith('./icons/') and a!='./icon.svg']
 optional=[a for a in assets if a not in required]
 hashes={a:hashlib.sha256((root/a.removeprefix('./')).read_bytes()).hexdigest() for a in assets}
-head="const CACHE='rota-study-v65-acesso-1';\nconst ASSETS="+json.dumps(assets,separators=(',',':')).replace('"',"'")+";\nconst REQUIRED="+json.dumps(required,separators=(',',':'))+";\nconst OPTIONAL="+json.dumps(optional,separators=(',',':'))+";\nconst HASHES="+json.dumps(hashes,separators=(',',':'))+";\n"
+head="const CACHE='rota-study-v65-acesso-2';\nconst ASSETS="+json.dumps(assets,separators=(',',':')).replace('"',"'")+";\nconst REQUIRED="+json.dumps(required,separators=(',',':'))+";\nconst OPTIONAL="+json.dumps(optional,separators=(',',':'))+";\nconst HASHES="+json.dumps(hashes,separators=(',',':'))+";\n"
 body='''async function cacheVerified(cache,path){
  const response=await fetch(path+'?release='+HASHES[path],{cache:'reload'});
  if(!response.ok)throw new Error('Arquivo indisponível: '+path);
