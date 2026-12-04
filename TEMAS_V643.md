@@ -1,0 +1,3 @@
+# V64.3 — dois temas globais
+
+Claro (porcelana) e Escuro (grafite Focus). Removidos presets Nord, Âmbar, Lavanda, Carvão e seletor de paletas. Sépia e tema independente do leitor removidos. O tema global é aplicado e salvo imediatamente a partir de Configurações ou do leitor, sem redefinir fonte, espaçamento, posição, notas ou progresso. Backups legados preservam escolha global claro/escuro e descartam somente preferências obsoletas de paleta/tema independente. Sem alteração do catálogo, banco de questões, cronômetro ou armazenamento. Auditoria inclui migração, seleção, sincronização, responsividade e offline.
