@@ -1,8 +1,10 @@
-# Rota Study — V63
+# Rota Study — V65
 
 Plataforma de estudo para o concurso de Guarda Civil Municipal de Parnaíba (PI), baseada no edital IGEDUC nº 001/2026. A versão publicada está em [GitHub Pages](https://rokr0416-png.github.io/rota-study-parnaiba/). O material é independente, com aulas e questões autorais; não reproduz questões oficiais da banca.
 
 ## Nesta versão
+
+A V65 aplica as correções prioritárias da auditoria de usabilidade: início direto dos capítulos, Hoje simplificado, textos e controles maiores, navegação acessível, ícones PWA e atualização com aviso e verificação dos arquivos. Cronômetro e dados de estudo preservados. Veja [medições, testes e etapas restantes](MELHORIAS_USABILIDADE_V65.md).
 
 A V63 aprimora o leitor editorial da V62.1: filtros compactos no caderno de erros, retreino por questões menos praticadas, evolução por questão e assunto, prática por capítulo, confirmação de salvamento das notas e destaque da expressão buscada. Consulte a [entrega e seus testes](MELHORIAS_ESTUDO_V63.md).
 
@@ -26,7 +28,7 @@ A V52 ampliou Direito Penal com 24 capítulos e 32 questões e concluiu a [revis
 
 O aplicativo é estático, sem etapa de build. Sirva esta pasta por HTTP para desenvolvimento. O `index.html` carrega os scripts na ordem necessária; `sw.js` lista os arquivos usados offline. A publicação ocorre a partir de `main`, na raiz do repositório, pelo GitHub Pages.
 
-O progresso é salvo no próprio dispositivo sob `rota-study-state` (IndexedDB, com fallback para localStorage). As versões preservam domínio, chave, IDs e posições de capítulos e cartões. Para transferir dados entre dispositivos, use a exportação e importação em **Ajustes**. Uma atualização de cache pode exigir recarregar a página.
+O progresso é salvo no próprio dispositivo sob `rota-study-state` (IndexedDB, com fallback para localStorage). As versões preservam domínio, chave, IDs e posições de capítulos e cartões. Para transferir dados entre dispositivos, use a exportação e importação em **Ajustes**. Novas versões oferecem um aviso de atualização; o aplicativo salva o estado antes de aplicar a troca. Após alterar arquivos publicados, prepare e valide os hashes com `python scripts/prepare-cache65.py` e `node scripts/verify-v65.cjs`.
 
 ## Padrões e fontes
 

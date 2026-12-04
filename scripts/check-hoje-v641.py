@@ -9,7 +9,7 @@ with sync_playwright() as p:
  page.evaluate("""()=>{state.onboardingDone=true;state.dailyPlans[todayKey()]={tasks:[{id:'a',type:'study',topic:'const:1',title:'Direitos fundamentais',minutes:50,subject:'const',kicker:'Aprender'},{id:'b',type:'quiz',topic:null,title:'Treino de fixação',minutes:20,subject:'quiz',kicker:'Praticar'}]};state.doneTasks={};navigate('today')}""")
  assert 'Direitos fundamentais' in page.locator('.today-next641 h2').inner_text()
  assert page.locator('.today-next641 [data-action="open-lesson"]').count()==1
- assert page.locator('.today-rhythm641 strong').last.inner_text()=='0 / 2'
+ assert page.locator('.today-rhythm641').count()==0
  assert page.locator('.today-resume641').count()==0
  page.locator('.today-next641 [data-action="open-lesson"]').click()
  assert page.evaluate("state.lastLesson")=='const:1'

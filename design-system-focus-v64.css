@@ -267,3 +267,49 @@ body .error-nav{max-width:100%;flex-wrap:wrap}
  .library-row-title642 h3{font-size:14px}
  .library-group-meter642{width:52px}
 }
+/* V65 — acesso direto ao estudo, navegação e densidade legível. */
+.skip-content{position:fixed;top:8px;left:8px;z-index:10000;padding:12px 18px;background:var(--accent);color:var(--accent-ink);border-radius:6px;transform:translateY(-160%);font-size:16px;font-weight:650}
+.skip-content:focus{transform:none;outline:3px solid var(--text);outline-offset:3px}
+body .version-about65{max-width:850px;margin:24px auto 0;text-align:left;font-size:12px;line-height:1.7}
+.version-about65 summary{cursor:pointer;min-height:44px;padding:12px 0}
+.version-about65 p{font-size:14px;line-height:1.7}
+.quiz-screen-title65{font-size:20px;line-height:1.4;margin:0 0 16px;letter-spacing:-.02em}
+body .caption,body .kicker,body .eyebrow,body small{font-size:12px}
+body .btn.small,body .inline-link,body .reader-source-link{min-height:44px;font-size:14px}
+body .top-quick{width:44px;height:44px}
+body .day-btn{min-height:44px;min-width:44px}
+body .check-tile{min-height:44px}
+body .source-row a,body .edital-source a{min-height:44px;display:inline-flex;align-items:center}
+body .library-focus642 :is(.lesson-list-meta,.lesson-list-meta span,.lesson-status,.library-subject-meta642,.library-subject-meta642 span,.library-group-head .caption,.library-lesson-number,.library-item642 small){font-size:12px}
+body .library-focus642 .lesson-list-copy>p{font-size:14px;line-height:1.6}
+body .library-focus642 .library-subject-name{font-size:14px;line-height:1.5}
+body .library-focus642 .lesson-list-actions .btn{font-size:14px;min-height:44px}
+body .today-focus641 :is(.today-block-copy641>span,.today-next-copy641 .caption,.today-note641,.today-rhythm641 small,.today-rhythm641 .caption){font-size:12px;line-height:1.6}
+body .today-empty-review65{margin:12px 0;padding:12px 0;border-top:1px solid var(--line);font-size:14px}
+body .today-focus641 .today-head641 .kicker{font-size:12px}
+.reader-workspace .editorial-reader .reader-content>.ed-opening631{padding:0;margin:0 0 14px;background:transparent;border:0;border-bottom:1px solid var(--ed-line);border-radius:0;box-shadow:none}
+.editorial-reader .ed-opening631>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;min-height:44px;padding:10px 0;font-family:var(--ed-sans);font-size:14px;font-weight:600;color:var(--ed-ink)}
+.editorial-reader .ed-opening631>summary span{font-size:12px;font-weight:400;color:var(--ed-muted)}
+.editorial-reader .ed-opening631 .ed-opening-body631{display:block;padding:12px 0}
+.editorial-reader .ed-opening631 .ed-progress631{padding:12px 0}
+.editorial-reader .ed-opening631 .ed-objective631{margin:12px 0}
+.editorial-reader .reader-content .study-mode{margin-bottom:22px}
+@media(max-width:700px){
+ .editorial-reader .ed-opening631>summary{align-items:flex-start;flex-direction:column;gap:4px}
+ .editorial-reader .ed-opening631 .ed-progress631{grid-template-columns:1fr;gap:14px}
+ body .mobile-nav button span{font-size:12px;white-space:normal;line-height:1.2}
+ body .mobile-nav{min-height:72px}
+ body .editorial-reader .document-toolbar .btn span{font-size:12px}
+ body .topbar{gap:8px;padding-inline:15px}
+ body .today-rhythm641{margin-top:16px}
+ body .section-title{font-size:26px}
+}
+body .source-actions a{min-height:44px;display:inline-flex;align-items:center;padding:10px 12px;font-size:14px}
+.update-notice65{position:fixed;bottom:90px;right:16px;z-index:2000;max-width:min(440px,calc(100vw - 32px));padding:16px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;border:1px solid var(--line2);border-radius:10px;background:var(--panel);color:var(--text);box-shadow:0 8px 32px #0003}
+.update-notice65 p{flex-basis:100%;font-size:14px;line-height:1.5;margin:0}
+body .view button.btn:not(.opt){font-size:14px;min-height:44px}
+body .view .library-overview642 :is(.caption,small),body .view .library-subject642 :is(small,.library-icon642){font-size:12px}
+body .view .settings-grid :is(label,small,.day-btn,.check-tile){font-size:14px}
+body .view .settings-grid .check-tile span{font-size:14px}
+body .view .dark-preset-name small{font-size:12px}
+body .view .discipline-summary small,body .view .quiet-tag{font-size:12px}

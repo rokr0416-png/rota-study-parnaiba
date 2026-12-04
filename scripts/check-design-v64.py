@@ -38,7 +38,7 @@ with sync_playwright() as p:
  assert page.evaluate("SNIP_COLORS.green")=='Lavanda'
  page.evaluate('navigator.serviceWorker.register("./sw.js")')
  page.wait_for_function('navigator.serviceWorker.controller!==null')
- page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v642-biblioteca-1")).match("./design-system-focus-v64.css"))')
+ page.wait_for_function('async()=>!!(await (await caches.open("rota-study-v65-acesso-1")).match("./design-system-focus-v64.css"))')
  ctx.set_offline(True);page.reload();page.wait_for_function('state!==null')
  assert page.locator('link[href="design-system-focus-v64.css"]').count()==1
  assert not errors,errors
