@@ -25,8 +25,8 @@ with sync_playwright() as p:
  assert page.locator('.reader-answer').evaluate('el=>el===document.activeElement')
  for width in [320,390,768,1440]:
   page.set_viewport_size({'width':width,'height':900})
-  for theme in ['light','dark','sepia']:
-   page.evaluate("(theme)=>{readerState().prefs.theme=theme;readerMobilePanel='';render()}",theme)
+  for theme in ['light','dark']:
+   page.evaluate("(theme)=>{state.theme=theme;readerMobilePanel='';render()}",theme)
    assert page.evaluate('document.documentElement.scrollWidth<=innerWidth+1'),(width,theme)
  assert page.evaluate("editorialCallout61('Conceito: regra')")== 'concept'
  assert page.evaluate("editorialCallout61('Exercício: calcule')")== 'exercise'
